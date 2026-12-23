@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DRAW tablosu: Doküman bilgi kaydı (DMS) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA DRAW tablosu: Doküman bilgi kaydı (DMS). 10 alanın Türkçe açıklaması ve tipi: MANDT, DOKAR, DOKNR, DOKVR, DOKTL, DOKST.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DRAW.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DRAW", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DRAW.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m14">Genel Tanımlar, Veri Sözlüğü ve Sistem</a></nav>
+<h1><code>DRAW</code> tablosu</h1>
+<p>Doküman bilgi kaydı (DMS). SAP S/4HANA veritabanında, Genel Tanımlar, Veri Sözlüğü ve Sistem modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, DOKAR, DOKNR, DOKVR, DOKTL</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>DOKAR</code></td><td>Doküman türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKNR</code></td><td>Doküman numarası</td><td>CHAR (25)</td></tr>
+<tr><td><code>DOKVR</code></td><td>Doküman sürümü</td><td>CHAR (2)</td></tr>
+<tr><td><code>DOKTL</code></td><td>Doküman parçası</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKST</code></td><td>Doküman durumu</td><td>CHAR (2)</td></tr>
+<tr><td><code>DWNAM</code></td><td>Sorumlu kullanıcı</td><td>-</td></tr>
+<tr><td><code>ADATUM</code></td><td>Değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LABOR</code></td><td>Laboratuvar / tasarım ofisi</td><td>CHAR (3)</td></tr>
+<tr><td><code>AENNR</code></td><td>Değişiklik numarası</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DOKAR, DOKNR, DOKVR, DOKTL</code></td><td><a href="DRAT.html"><code>DRAT</code></a></td><td>Dört alan da eşit</td></tr>
+<tr><td><code>DOKAR, DOKNR, DOKVR, DOKTL</code></td><td><a href="DRAD.html"><code>DRAD</code></a></td><td>Dört alan da eşit</td></tr>
+<tr><td><code>DOKAR</code></td><td><a href="TDWA.html"><code>TDWA</code></a></td><td>DOKAR eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="DRAT.html"><code>DRAT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/15-genel.md#draw">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBRK tablosu: Satış faturası başlığı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VBRK tablosu: Satış faturası başlığı. 25 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, FKART, VBTYP, FKDAT, BUKRS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBRK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBRK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBRK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>VBRK</code> tablosu</h1>
+<p>Satış faturası başlığı. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, VBELN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>FKART</code></td><td>Fatura türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBTYP</code></td><td>Belge kategorisi (M: Fatura, N: Fatura iptali, O: Alacak dekontu, P: Borç dekontu, S: Alacak dekontu iptali, U: Proforma, 5 ve 6: Şirketler arası)</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKDAT</code></td><td>Fatura tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KUNAG</code></td><td>Siparişi veren müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRG</code></td><td>Ödeyen müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net tutar (belge para birimi)</td><td>CURR</td></tr>
+<tr><td><code>MWSBK</code></td><td>Vergi tutarı (belge para birimi)</td><td>CURR</td></tr>
+<tr><td><code>WAERK</code></td><td>Belge para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KURRF</code></td><td>Muhasebe kuru; eksi değer dolaylı kotasyon demektir</td><td>DEC (9,5)</td></tr>
+<tr><td><code>FKSTO</code></td><td>İptal edilmiş fatura (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SFAKN</code></td><td>İptal belgesinde, iptal edilen faturanın numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFBSK</code></td><td>Muhasebeye aktarım durumu (C: Aktarıldı) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>BELNR</code></td><td>Muhasebe belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Ödeme koşulu</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası</td><td>CHAR (16)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KUNAG</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR = KUNAG</td></tr>
+<tr><td><code>KNUMV</code></td><td><a href="PRCD_ELEMENTS.html"><code>PRCD_ELEMENTS</code></a></td><td>KNUMV eşit</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="VBRP.html"><code>VBRP</code></a></p>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_BILLINGDOCUMENTBASIC</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbrk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

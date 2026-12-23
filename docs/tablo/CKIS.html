@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CKIS tablosu: Maliyet tahmini kalemleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA CKIS tablosu: Maliyet tahmini kalemleri. 14 alanın Türkçe açıklaması ve tipi: MANDT, LEDNR, BZOBJ, KALNR, KALKA, KADKY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CKIS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m2">Kontrol (Maliyet Muhasebesi)</a></nav>
+<h1><code>CKIS</code> tablosu</h1>
+<p>Maliyet tahmini kalemleri. SAP S/4HANA veritabanında, Kontrol (Maliyet Muhasebesi) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, LEDNR, BZOBJ, KALNR, KALKA, KADKY, TVERS, BWVAR, KKZMA, POSNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Defter</td><td>CHAR (2)</td></tr>
+<tr><td><code>BZOBJ</code></td><td>Referans nesnesi (0: Malzeme) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALNR</code></td><td>Maliyet tahmini numarası</td><td>NUMC (12)</td></tr>
+<tr><td><code>KALKA</code></td><td>Maliyet tahmini türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>KADKY</code></td><td>Maliyet hesaplama tarihi (anahtar)</td><td>DATS (8)</td></tr>
+<tr><td><code>TVERS</code></td><td>Maliyet hesaplama sürümü</td><td>NUMC (2)</td></tr>
+<tr><td><code>BWVAR</code></td><td>Değerleme varyantı</td><td>CHAR (3)</td></tr>
+<tr><td><code>KKZMA</code></td><td>Maliyetler elle girildi</td><td>CHAR (1)</td></tr>
+<tr><td><code>POSNR</code></td><td>Tahmin kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>TYPPS</code></td><td>Kalem kategorisi (M: Malzeme, E: Kendi faaliyeti) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Masraf çeşidi</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#ckis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

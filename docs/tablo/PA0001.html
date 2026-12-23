@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA0001 tablosu: Organizasyonel tayin (bilgi tipi 0001) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA PA0001 tablosu: Organizasyonel tayin (bilgi tipi 0001). 19 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0001.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA0001", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0001.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m13">İnsan Kaynakları</a></nav>
+<h1><code>PA0001</code> tablosu</h1>
+<p>Organizasyonel tayin (bilgi tipi 0001). SAP S/4HANA veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA, BEGDA, SEQNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Alt tür</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJPS</code></td><td>Nesne tanımı</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPRPS</code></td><td>Kilit göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Geçerlilik bitişi (açık kayıtta 31.12.9999)</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Aynı anahtarlı kayıt sıra numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>WERKS</code></td><td>Personel alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>BTRTL</code></td><td>Personel alt alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERSG</code></td><td>Çalışan grubu</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERSK</code></td><td>Çalışan alt grubu</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORGEH</code></td><td>Organizasyon birimi</td><td>NUMC (8)</td></tr>
+<tr><td><code>PLANS</code></td><td>Pozisyon</td><td>NUMC (8)</td></tr>
+<tr><td><code>STELL</code></td><td>İş (görev tanımı)</td><td>NUMC (8)</td></tr>
+<tr><td><code>ABKRS</code></td><td>Bordro alanı</td><td>CHAR (2)</td></tr>
+<tr><td><code>ENAME</code></td><td>Çalışanın adı soyadı</td><td>CHAR (40)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORGEH</code></td><td><a href="HRP1000.html"><code>HRP1000</code></a></td><td>OBJID = ORGEH ve OTYPE = &#x27;O&#x27;</td></tr>
+<tr><td><code>PLANS</code></td><td><a href="HRP1000.html"><code>HRP1000</code></a></td><td>OBJID = PLANS ve OTYPE = &#x27;S&#x27;</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T500P.html"><code>T500P</code></a></td><td>PERSA = WERKS</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="EKPA.html"><code>EKPA</code></a>, <a href="CATSDB.html"><code>CATSDB</code></a>, <a href="PA0009.html"><code>PA0009</code></a>, <a href="PA0014.html"><code>PA0014</code></a>, <a href="PA0015.html"><code>PA0015</code></a>, <a href="PA0016.html"><code>PA0016</code></a>, <a href="PA0021.html"><code>PA0021</code></a>, <a href="PA0022.html"><code>PA0022</code></a>, <a href="PA0027.html"><code>PA0027</code></a>, <a href="PA0041.html"><code>PA0041</code></a>, <a href="PA0105.html"><code>PA0105</code></a>, <a href="PA2001.html"><code>PA2001</code></a>, <a href="PA2002.html"><code>PA2002</code></a>, <a href="PA2006.html"><code>PA2006</code></a>, <a href="PA2010.html"><code>PA2010</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa0001">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MBEW tablosu: Malzeme değerlemesi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA MBEW tablosu: Malzeme değerlemesi. 13 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, BWKEY, BWTAR, BKLAS, VPRSV.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MBEW.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MBEW", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MBEW.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
+<h1><code>MBEW</code> tablosu</h1>
+<p>Malzeme değerlemesi. SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p class="not">S/4HANA&#x27;da stok miktarı ve değeri (<code>LBKUM</code>, <code>SALK3</code>) hesaplanır; doğrudan veritabanından okurken tablo yerine uyumluluk görünümünü kullanın.</p>
+<p>Birincil anahtar: <code>MANDT, MATNR, BWKEY, BWTAR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>BWKEY</code></td><td>Değerleme alanı (çoğunlukla üretim yeri)</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü</td><td>CHAR (10)</td></tr>
+<tr><td><code>BKLAS</code></td><td>Değerleme sınıfı</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPRSV</code></td><td>Fiyat kontrolü (S: Standart fiyat, V: Hareketli ortalama) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>STPRS</code></td><td>Standart fiyat</td><td>CURR</td></tr>
+<tr><td><code>VERPR</code></td><td>Hareketli ortalama fiyat</td><td>CURR</td></tr>
+<tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için)</td><td>DEC (5)</td></tr>
+<tr><td><code>LBKUM</code></td><td>Değerlenmiş toplam stok</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SALK3</code></td><td>Değerlenmiş stokun tutarı</td><td>CURR</td></tr>
+<tr><td><code>KALN1</code></td><td>Maliyet tahmini numarası</td><td>NUMC (12)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>BWKEY</code></td><td><a href="T001K.html"><code>T001K</code></a></td><td>BWKEY eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mbew">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

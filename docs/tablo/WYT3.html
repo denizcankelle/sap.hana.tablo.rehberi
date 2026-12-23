@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WYT3 tablosu: Satıcının muhatap rolleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA WYT3 tablosu: Satıcının muhatap rolleri. 11 alanın Türkçe açıklaması ve tipi: MANDT, LIFNR, EKORG, LTSNR, WERKS, PARVW.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WYT3.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WYT3", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WYT3.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m1">İş Ortağı, Müşteri ve Satıcı</a></nav>
+<h1><code>WYT3</code> tablosu</h1>
+<p>Satıcının muhatap rolleri. SAP S/4HANA veritabanında, İş Ortağı, Müşteri ve Satıcı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, LIFNR, EKORG, LTSNR, WERKS, PARVW, PARZA</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>LTSNR</code></td><td>Satıcı alt grubu</td><td>CHAR (6)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>PARVW</code></td><td>Muhatap rolü (AG: Sipariş veren, WE: Malı teslim alan, RE: Fatura alıcısı, RG: Ödeyen) *</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARZA</code></td><td>Muhatap sayacı</td><td>NUMC (3)</td></tr>
+<tr><td><code>LIFN2</code></td><td>Muhatap rolündeki satıcı</td><td>CHAR (10)</td></tr>
+<tr><td><code>DEFPA</code></td><td>Standart muhatap</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>LIFNR, EKORG</code></td><td><a href="LFM1.html"><code>LFM1</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#wyt3">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

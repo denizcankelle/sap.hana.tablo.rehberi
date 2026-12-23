@@ -36,6 +36,8 @@ Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı deği
 
 ## Diğer dosyalar
 
+- [Bütün tabloların listesi](https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
+- [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
 - [Hızlı başlangıç: en çok kullanılan tablolar ve kod listeleri](sap/tablolar.md)
 - [ECC'den S/4HANA'ya neler değişti?](sap/ecc-farklari.md)
 - [Hazır raporlar](sap/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, mal girişi/fatura farkı, izin bakiyesi, IDoc hataları
@@ -45,6 +47,8 @@ Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı deği
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 
 Logo kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi), [Netsis Tablo Rehberi](https://github.com/denizcankelle/netsis.tablo.rehberi)
+
+Üç programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
 ## Okuma notları
 
@@ -81,7 +85,7 @@ Tablo ve alan adları şu açık lisanslı projelerle karşılaştırıldı. Aç
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek şirket verisi, şifre veya bağlantı bilgisi paylaşmayın; SAP dokümanından metin kopyalamayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
+Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek şirket verisi, şifre veya bağlantı bilgisi paylaşmayın; SAP dokümanından metin kopyalamayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
 
 ## Lisans
 

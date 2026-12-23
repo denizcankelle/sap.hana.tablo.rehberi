@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PACKPO tablosu: Ambalajlama talimatı kalemleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA PACKPO tablosu: Ambalajlama talimatı kalemleri. 13 alanın Türkçe açıklaması ve tipi: MANDT, PACKITEMID, ITCOUNT, PACKNR, PACKITEM, PAITEMTYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PACKPO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PACKPO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PACKPO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m12">Depo Yönetimi (WM ve EWM)</a></nav>
+<h1><code>PACKPO</code> tablosu</h1>
+<p>Ambalajlama talimatı kalemleri. SAP S/4HANA veritabanında, Depo Yönetimi (WM ve EWM) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, PACKITEMID, ITCOUNT</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>PACKITEMID</code></td><td>Talimat kaleminin iç numarası</td><td>-</td></tr>
+<tr><td><code>ITCOUNT</code></td><td>Kalem sayacı</td><td>-</td></tr>
+<tr><td><code>PACKNR</code></td><td>Ambalajlama talimatının iç numarası</td><td>CHAR (22)</td></tr>
+<tr><td><code>PACKITEM</code></td><td>Kalem numarası</td><td>-</td></tr>
+<tr><td><code>PAITEMTYPE</code></td><td>Kalem türü (M: Malzeme, P: Ambalaj malzemesi) *</td><td>-</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>SUBPACKNR</code></td><td>Alt ambalajlama talimatı</td><td>-</td></tr>
+<tr><td><code>TRGQTY</code></td><td>Hedef miktar</td><td>-</td></tr>
+<tr><td><code>MINQTY</code></td><td>En az miktar</td><td>-</td></tr>
+<tr><td><code>RNDQTY</code></td><td>Yuvarlama miktarı</td><td>-</td></tr>
+<tr><td><code>BASEUNIT</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>UNITQTY</code></td><td>Miktar birimi</td><td>-</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+</tbody></table>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_PACKINGINSTRUCTIONCOMPONENT</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/13-depo.md#packpo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

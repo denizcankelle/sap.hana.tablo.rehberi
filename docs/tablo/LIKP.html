@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LIKP tablosu: Teslimat başlığı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA LIKP tablosu: Teslimat başlığı. 22 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, LFART, VBTYP, ERDAT, ERNAM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LIKP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LIKP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LIKP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>LIKP</code> tablosu</h1>
+<p>Teslimat başlığı. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, VBELN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFART</code></td><td>Teslimat türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBTYP</code></td><td>Belge kategorisi (J: Teslimat, T: İade teslimatı, 7: Gelen teslimat)</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>VSTEL</code></td><td>Sevkiyat yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Malı teslim alan müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNAG</code></td><td>Siparişi veren müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFDAT</code></td><td>Teslimat tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planlanan mal hareketi tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>WADAT_IST</code></td><td>Gerçekleşen mal hareketi tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BTGEW</code></td><td>Toplam ağırlık</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net ağırlık</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Ağırlık birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>LIFEX</code></td><td>Dış teslimat numarası</td><td>CHAR (35)</td></tr>
+<tr><td><code>WBSTK</code></td><td>Mal hareketi durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSTK</code></td><td>Toplama (picking) durumu *</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKSTK</code></td><td>Fatura durumu *</td><td>CHAR (1)</td></tr>
+<tr><td><code>GBSTK</code></td><td>Genel durum *</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LIPS.html"><code>LIPS</code></a>, <a href="VTTP.html"><code>VTTP</code></a></p>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_DELIVERYDOCUMENT</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#likp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

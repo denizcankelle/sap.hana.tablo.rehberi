@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANLP tablosu: Dönemsel amortisman kayıtları (eski) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA ANLP tablosu: Dönemsel amortisman kayıtları (eski). 16 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, GJAHR, PERAF, AFBNR, ANLN1.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ANLP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m3">Duran Varlık</a></nav>
+<h1><code>ANLP</code> tablosu</h1>
+<p>Dönemsel amortisman kayıtları (eski). SAP S/4HANA veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">S/4HANA&#x27;da güncellenmez. Varlık hareketleri <code>ACDOCA</code> tablosundadır.</p>
+<p>Birincil anahtar: <code>MANDT, BUKRS, GJAHR, PERAF, AFBNR, ANLN1, ANLN2, AFABER, ZUJHR, ZUCOD</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERAF</code></td><td>Amortisman dönemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>AFBNR</code></td><td>Amortisman kaydının sıra numarası</td><td>NUMC (2)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Ana varlık numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Varlık alt numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>AFABER</code></td><td>Amortisman alanı</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZUJHR</code></td><td>Giriş yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZUCOD</code></td><td>Giriş alt kodu</td><td>NUMC (4)</td></tr>
+<tr><td><code>NAFAZ</code></td><td>Kaydedilecek normal amortisman</td><td>CURR</td></tr>
+<tr><td><code>KTOGR</code></td><td>Hesap belirleme</td><td>CHAR (8)</td></tr>
+<tr><td><code>AFASL</code></td><td>Amortisman anahtarı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/04-duran-varlik.md#anlp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

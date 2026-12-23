@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEBEP tablosu: Elektronik banka ekstresi kalemleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA FEBEP tablosu: Elektronik banka ekstresi kalemleri. 14 alanın Türkçe açıklaması ve tipi: MANDT, KUKEY, ESNUM, EPVOZ, KWBTR, KWAER.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FEBEP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FEBEP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FEBEP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m4">Banka ve Ödeme</a></nav>
+<h1><code>FEBEP</code> tablosu</h1>
+<p>Elektronik banka ekstresi kalemleri. SAP S/4HANA veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, KUKEY, ESNUM</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KUKEY</code></td><td>Ekstrenin iç anahtarı</td><td>NUMC (8)</td></tr>
+<tr><td><code>ESNUM</code></td><td>Kalem numarası</td><td>NUMC (5)</td></tr>
+<tr><td><code>EPVOZ</code></td><td>Borç/alacak göstergesi (banka açısından)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KWBTR</code></td><td>Hesap para biriminde tutar</td><td>CURR</td></tr>
+<tr><td><code>KWAER</code></td><td>Hesap para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>VGEXT</code></td><td>Bankanın işlem kodu</td><td>CHAR (27)</td></tr>
+<tr><td><code>VALUT</code></td><td>Valör tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>PAKTO</code></td><td>Karşı tarafın hesap numarası</td><td>CHAR (35)</td></tr>
+<tr><td><code>PARTN</code></td><td>Karşı tarafın adı</td><td>CHAR (55)</td></tr>
+<tr><td><code>BELNR</code></td><td>Oluşan muhasebe belgesi</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl *</td><td>NUMC (4)</td></tr>
+<tr><td><code>EPERL</code></td><td>Kalem tamamlandı *</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KUKEY</code></td><td><a href="FEBKO.html"><code>FEBKO</code></a></td><td>KUKEY eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/05-banka-odeme.md#febep">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

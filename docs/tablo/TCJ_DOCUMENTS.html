@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TCJ_DOCUMENTS tablosu: Kasa defteri belgeleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA TCJ_DOCUMENTS tablosu: Kasa defteri belgeleri. 15 alanın Türkçe açıklaması ve tipi: MANDT, COMP_CODE, CAJO_NUMBER, FISC_YEAR, POSTING_NUMBER, CURRENCY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TCJ_DOCUMENTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TCJ_DOCUMENTS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TCJ_DOCUMENTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m4">Banka ve Ödeme</a></nav>
+<h1><code>TCJ_DOCUMENTS</code> tablosu</h1>
+<p>Kasa defteri belgeleri. SAP S/4HANA veritabanında, Banka ve Ödeme modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, COMP_CODE, CAJO_NUMBER, FISC_YEAR, POSTING_NUMBER</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>COMP_CODE</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>CAJO_NUMBER</code></td><td>Kasa defteri numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>FISC_YEAR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>POSTING_NUMBER</code></td><td>Kasa belgesinin iç numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>CURRENCY</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>H_RECEIPTS</code></td><td>Belgedeki tahsilat tutarı</td><td>CURR</td></tr>
+<tr><td><code>H_PAYMENTS</code></td><td>Belgedeki ödeme tutarı</td><td>CURR</td></tr>
+<tr><td><code>H_NET_AMOUNT</code></td><td>Belgenin net tutarı</td><td>CURR</td></tr>
+<tr><td><code>H_TAX_AMOUNT</code></td><td>Belgenin vergi tutarı</td><td>CURR</td></tr>
+<tr><td><code>BP_NAME</code></td><td>İş ortağının adı</td><td>-</td></tr>
+<tr><td><code>DOCUMENT_DATE</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>POSTING_DATE</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DOCUMENT_STATUS</code></td><td>Belge durumu (S: Kaydedildi, P: Muhasebeleşti) *</td><td>-</td></tr>
+<tr><td><code>DOCUMENT_NUMBER</code></td><td>Kasa defteri belge numarası</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/05-banka-odeme.md#tcj_documents">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

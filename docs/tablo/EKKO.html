@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EKKO tablosu: Satınalma belgesi başlığı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA EKKO tablosu: Satınalma belgesi başlığı. 24 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, BSTYP, BSART, BUKRS, EKORG.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKKO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EKKO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKKO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m6">Satınalma ve Fatura Kontrolü</a></nav>
+<h1><code>EKKO</code> tablosu</h1>
+<p>Satınalma belgesi başlığı. SAP S/4HANA veritabanında, Satınalma ve Fatura Kontrolü modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, EBELN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Belge kategorisi (F: Sipariş, A: Teklif isteme, K: Sözleşme, L: Teslimat planı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSART</code></td><td>Belge türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Kaydın oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>WKURS</code></td><td>Kur</td><td>DEC (9,5)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Ödeme koşulu</td><td>CHAR (4)</td></tr>
+<tr><td><code>INCO1</code></td><td>Teslim koşulu (Incoterms)</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Silme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>RESWK</code></td><td>Stok nakli siparişinde gönderen üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>KDATB</code></td><td>Geçerlilik başlangıcı (sözleşme)</td><td>DATS (8)</td></tr>
+<tr><td><code>KDATE</code></td><td>Geçerlilik bitişi (sözleşme)</td><td>DATS (8)</td></tr>
+<tr><td><code>FRGKE</code></td><td>Onay göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRGZU</code></td><td>Onay durumu</td><td>CHAR (8)</td></tr>
+<tr><td><code>PROCSTAT</code></td><td>İşlem durumu</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONNR</code></td><td>Bağlı sözleşme</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+<tr><td><code>BSTYP, BSART</code></td><td><a href="T161T.html"><code>T161T</code></a></td><td>İki alan da eşit, dil filtreli</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="EKPO.html"><code>EKPO</code></a>, <a href="EKEK.html"><code>EKEK</code></a>, <a href="ESLH.html"><code>ESLH</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKAB.html"><code>EKAB</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPA.html"><code>EKPA</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ESSR.html"><code>ESSR</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="VFKP.html"><code>VFKP</code></a></p>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_PURCHASEORDERAPI01</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#ekko">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

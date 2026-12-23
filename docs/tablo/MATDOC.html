@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MATDOC tablosu: Malzeme belgeleri ve stok hareketleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA MATDOC tablosu: Malzeme belgeleri ve stok hareketleri. 51 alanın Türkçe açıklaması ve tipi: MANDT, KEY1, KEY2, KEY3, KEY4, KEY5.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MATDOC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MATDOC", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MATDOC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
+<h1><code>MATDOC</code> tablosu</h1>
+<p>Malzeme belgeleri ve stok hareketleri. SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p class="not">Yalnızca S/4HANA&#x27;da bulunur; MKPF ve MSEG&#x27;in yerini aldı. Stok bakiyesi de buradan hesaplanır.</p>
+<p class="not">Tabloda belge kalemi olmayan yardımcı kayıtlar da vardır. Hareket listesi için <code>RECORD_TYPE = &#x27;MDOC&#x27;</code> filtresi koyun; stok bakiyesi için bütün kayıt türlerini toplayın.</p>
+<p>Birincil anahtar: <code>MANDT, KEY1, KEY2, KEY3, KEY4, KEY5, KEY6</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KEY1</code></td><td>Teknik anahtar 1</td><td>RAW (4)</td></tr>
+<tr><td><code>KEY2</code></td><td>Teknik anahtar 2</td><td>RAW (4)</td></tr>
+<tr><td><code>KEY3</code></td><td>Teknik anahtar 3</td><td>RAW (5)</td></tr>
+<tr><td><code>KEY4</code></td><td>Teknik anahtar 4</td><td>RAW (1)</td></tr>
+<tr><td><code>KEY5</code></td><td>Teknik anahtar 5</td><td>RAW (1)</td></tr>
+<tr><td><code>KEY6</code></td><td>Teknik anahtar 6</td><td>RAW (1)</td></tr>
+<tr><td><code>RECORD_TYPE</code></td><td>Kayıt türü (MDOC: Malzeme belgesi kalemi)</td><td>CHAR (10)</td></tr>
+<tr><td><code>HEADER_COUNTER</code></td><td>Başlık sayacı; belge sayarken 1 olanları alın</td><td>INT4</td></tr>
+<tr><td><code>MBLNR</code></td><td>Malzeme belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Malzeme belgesi yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Malzeme belgesi kalemi</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kaydı giren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>BUSTW</code></td><td>Kayıt dizisi</td><td>CHAR (4)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Depo yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stok türü (boş veya F: Serbest, X veya 2: Kalite, S veya 3: Bloke)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar (temel birim, işaretsiz)</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>DMBTR</code></td><td>Şirket kodu para biriminde tutar (işaretsiz)</td><td>CURR</td></tr>
+<tr><td><code>WAERS</code></td><td>Şirket kodu para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>MATBF</code></td><td>Stokun izlendiği malzeme</td><td>CHAR (40)</td></tr>
+<tr><td><code>LGORT_SID</code></td><td>Stokun depo yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG_SID</code></td><td>Stokun partisi</td><td>CHAR (10)</td></tr>
+<tr><td><code>LBBSA_SID</code></td><td>Stok türü (01: Serbest, 02: Kalite, 03: İade, 04: Depo yerleri arası nakil, 05: Üretim yerleri arası nakil, 07: Bloke, 08: Kısıtlı kullanım)</td><td>CHAR (2)</td></tr>
+<tr><td><code>STOCK_QTY</code></td><td>Stok miktarı (işaretli)</td><td>QUAN</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım)</td><td>CHAR (12)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Müşteri siparişi</td><td>CHAR (10)</td></tr>
+<tr><td><code>UMWRK</code></td><td>Karşı üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>UMLGO</code></td><td>Karşı depo yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBELN_IM</code></td><td>Teslimat numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRUND</code></td><td>Hareket nedeni</td><td>NUMC (4)</td></tr>
+<tr><td><code>SMBLN</code></td><td>İptal edilen belgenin numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal edilmiş kalem</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası</td><td>CHAR (16)</td></tr>
+<tr><td><code>BKTXT</code></td><td>Belge başlık metni</td><td>CHAR (25)</td></tr>
+<tr><td><code>SAKTO</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATBF</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR = MATBF</td></tr>
+<tr><td><code>BWART</code></td><td><a href="T156T.html"><code>T156T</code></a></td><td>BWART eşit, dil filtreli</td></tr>
+<tr><td><code>WERKS, LGORT</code></td><td><a href="T001L.html"><code>T001L</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+</tbody></table>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_MATERIALDOCUMENTHEADER_2</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#matdoc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

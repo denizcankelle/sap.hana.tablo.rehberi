@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MKPF tablosu: Malzeme belgesi başlığı (ECC) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA MKPF tablosu: Malzeme belgesi başlığı (ECC). 10 alanın Türkçe açıklaması ve tipi: MANDT, MBLNR, MJAHR, BLDAT, BUDAT, CPUDT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MKPF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MKPF", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MKPF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
+<h1><code>MKPF</code> tablosu</h1>
+<p>Malzeme belgesi başlığı (ECC). SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p class="not">S/4HANA&#x27;da veri MATDOC&#x27;tadır. Doğrudan veritabanından okurken <code>NSDM_V_MKPF</code> görünümünü kullanın.</p>
+<p>Birincil anahtar: <code>MANDT, MBLNR, MJAHR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Malzeme belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Malzeme belgesi yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kaydı giren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası</td><td>CHAR (16)</td></tr>
+<tr><td><code>BKTXT</code></td><td>Belge başlık metni</td><td>CHAR (25)</td></tr>
+<tr><td><code>VGART</code></td><td>İşlem türü</td><td>CHAR (2)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MSEG.html"><code>MSEG</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="SER03.html"><code>SER03</code></a>, <a href="LTBK.html"><code>LTBK</code></a></p>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_MATERIALDOCUMENTHEADER_2</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mkpf">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

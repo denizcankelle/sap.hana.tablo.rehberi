@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADRP tablosu: Adres yönetimindeki kişiler | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA ADRP tablosu: Adres yönetimindeki kişiler. 9 alanın Türkçe açıklaması ve tipi: CLIENT, PERSNUMBER, DATE_FROM, NATION, TITLE, NAME_FIRST.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ADRP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ADRP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ADRP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m1">İş Ortağı, Müşteri ve Satıcı</a></nav>
+<h1><code>ADRP</code> tablosu</h1>
+<p>Adres yönetimindeki kişiler. SAP S/4HANA veritabanında, İş Ortağı, Müşteri ve Satıcı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>CLIENT, PERSNUMBER, DATE_FROM, NATION</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>PERSNUMBER</code></td><td>Kişi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>DATE_FROM</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>NATION</code></td><td>Adresin yazım sürümü; boşsa standart</td><td>CHAR (1)</td></tr>
+<tr><td><code>TITLE</code></td><td>Hitap anahtarı</td><td>CHAR (4)</td></tr>
+<tr><td><code>NAME_FIRST</code></td><td>Kişinin adı</td><td>CHAR (40)</td></tr>
+<tr><td><code>NAME_LAST</code></td><td>Kişinin soyadı</td><td>CHAR (40)</td></tr>
+<tr><td><code>SORT1</code></td><td>Arama terimi 1</td><td>-</td></tr>
+<tr><td><code>LANGU</code></td><td>Dil anahtarı (Türkçe: T)</td><td>LANG (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TITLE</code></td><td><a href="TSAD3.html"><code>TSAD3</code></a></td><td>TITLE eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ADR12.html"><code>ADR12</code></a>, <a href="ADR2.html"><code>ADR2</code></a>, <a href="ADR3.html"><code>ADR3</code></a>, <a href="USR21.html"><code>USR21</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#adrp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

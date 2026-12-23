@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MDTB tablosu: MRP listesi satırları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA MDTB tablosu: MRP listesi satırları. 11 alanın Türkçe açıklaması ve tipi: MANDT, DTNUM, DTPOS, DAT00, DELKZ, DELNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MDTB.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MDTB", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MDTB.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m8">Üretim</a></nav>
+<h1><code>MDTB</code> tablosu</h1>
+<p>MRP listesi satırları. SAP S/4HANA veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">MRP Live (MD01N) klasik MRP listesi oluşturmaz; bu tabloyu yalnızca klasik MRP doldurur.</p>
+<p>Birincil anahtar: <code>MANDT, DTNUM, DTPOS</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>DTNUM</code></td><td>MRP listesi numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>DTPOS</code></td><td>MRP listesi satırı</td><td>NUMC (6)</td></tr>
+<tr><td><code>DAT00</code></td><td>İhtiyaç / giriş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DELKZ</code></td><td>MRP öğesi türü (BE: Satınalma siparişi, FE: Üretim siparişi, PA: Planlı sipariş, VC: Müşteri siparişi) *</td><td>CHAR (2)</td></tr>
+<tr><td><code>DELNR</code></td><td>MRP öğesinin belge numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>DELPS</code></td><td>MRP öğesinin kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>MNG01</code></td><td>Giriş veya ihtiyaç miktarı</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PLUMI</code></td><td>Artı mı eksi mi (giriş/çıkış)</td><td>-</td></tr>
+<tr><td><code>BESKZ</code></td><td>Tedarik türü (E: Üretim, F: Dış tedarik, X: İkisi de) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGORT</code></td><td>Depo yeri</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#mdtb">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
