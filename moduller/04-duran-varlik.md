@@ -413,7 +413,7 @@ Duran varlık sigorta verileri
 | `VSART` | CHAR | 2 | Sigorta türü |
 | `VSGES` | CHAR | 2 | Sigorta şirketi |
 | `VRSBA` | CURR |  | Sigorta başlangıç değeri |
-| `VRSBG` | CURR |  | Güncel sigorta değeri |
+| `VRSBG` | DATS | 8 | Sigorta başlangıç tarihi |
 
 **İlişkiler**
 

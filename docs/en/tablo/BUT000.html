@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUT000 table: Business partner general data | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table BUT000: Business partner general data. Descriptions and types of its 15 fields: CLIENT, PARTNER, PARTNER_GUID, TYPE, BU_GROUP, NAME_ORG1.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT000.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BUT000.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT000.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BUT000", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT000.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>BUT000</code> table</h1>
+<p>Business partner general data. Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p class="not">In S/4HANA customer and vendor master records are created through the business partner (BP); KNA1 and LFA1 are filled by synchronization.</p>
+<p>Primary key: <code>CLIENT, PARTNER</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PARTNER</code></td><td>Business partner number</td><td>CHAR (10)</td></tr>
+<tr><td><code>PARTNER_GUID</code></td><td>Business partner GUID (links to the CVI link tables)</td><td>RAW (16)</td></tr>
+<tr><td><code>TYPE</code></td><td>Business partner category (1: Person, 2: Organization, 3: Group) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>BU_GROUP</code></td><td>Business partner group</td><td>CHAR (4)</td></tr>
+<tr><td><code>NAME_ORG1</code></td><td>Organization name 1</td><td>CHAR (40)</td></tr>
+<tr><td><code>NAME_ORG2</code></td><td>Organization name 2</td><td>CHAR (40)</td></tr>
+<tr><td><code>NAME_FIRST</code></td><td>First name of the person</td><td>CHAR (40)</td></tr>
+<tr><td><code>NAME_LAST</code></td><td>Last name of the person</td><td>CHAR (40)</td></tr>
+<tr><td><code>BU_SORT1</code></td><td>Search term 1</td><td>CHAR (20)</td></tr>
+<tr><td><code>BPKIND</code></td><td>Business partner type</td><td>CHAR (4)</td></tr>
+<tr><td><code>XBLCK</code></td><td>Central block</td><td>CHAR (1)</td></tr>
+<tr><td><code>XDELE</code></td><td>Archiving (deletion) flag</td><td>CHAR (1)</td></tr>
+<tr><td><code>CRDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>CRUSR</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BUT020.html"><code>BUT020</code></a>, <a href="BUT050.html"><code>BUT050</code></a>, <a href="BUT100.html"><code>BUT100</code></a>, <a href="BUT0BK.html"><code>BUT0BK</code></a>, <a href="DFKKBPTAXNUM.html"><code>DFKKBPTAXNUM</code></a>, <a href="CVI_CUST_LINK.html"><code>CVI_CUST_LINK</code></a>, <a href="CVI_VEND_LINK.html"><code>CVI_VEND_LINK</code></a>, <a href="UKMBP_CMS_SGM.html"><code>UKMBP_CMS_SGM</code></a>, <a href="BUT021_FS.html"><code>BUT021_FS</code></a>, <a href="BUT0ID.html"><code>BUT0ID</code></a>, <a href="BUT0IS.html"><code>BUT0IS</code></a>, <a href="UKMBP_CMS.html"><code>UKMBP_CMS</code></a>, <a href="UKM_ITEM.html"><code>UKM_ITEM</code></a>, <a href="UKM_TOTALS.html"><code>UKM_TOTALS</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_BUSINESSPARTNER</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#but000">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BUT000.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

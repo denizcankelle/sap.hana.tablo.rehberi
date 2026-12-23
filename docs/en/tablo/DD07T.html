@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DD07T table: Descriptions of fixed values | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table DD07T: Descriptions of fixed values. Descriptions and types of its 7 fields: DOMNAME, DDLANGUAGE, AS4LOCAL, VALPOS, AS4VERS, DOMVALUE_L.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD07T.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DD07T.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD07T.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DD07T", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD07T.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m14">General Settings, Data Dictionary and System</a></nav>
+<h1><code>DD07T</code> table</h1>
+<p>Descriptions of fixed values. Part of the General Settings, Data Dictionary and System module in the SAP S/4HANA database.</p>
+<p class="not">Use it to find the meanings of a code field: first get the field&#x27;s <code>DOMNAME</code> value from DD03L.</p>
+<p>Primary key: <code>DOMNAME, DDLANGUAGE, AS4LOCAL, VALPOS, AS4VERS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>DOMNAME</code></td><td>Domain name</td><td>CHAR (30)</td></tr>
+<tr><td><code>DDLANGUAGE</code></td><td>Language key (Turkish: T)</td><td>LANG (1)</td></tr>
+<tr><td><code>AS4LOCAL</code></td><td>Activation status (A: Active)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALPOS</code></td><td>Value sequence</td><td>NUMC (4)</td></tr>
+<tr><td><code>AS4VERS</code></td><td>Version</td><td>NUMC (4)</td></tr>
+<tr><td><code>DOMVALUE_L</code></td><td>Value</td><td>CHAR (10)</td></tr>
+<tr><td><code>DDTEXT</code></td><td>Short description</td><td>CHAR (60)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DOMNAME, VALPOS</code></td><td><a href="DD07L.html"><code>DD07L</code></a></td><td>Both fields are equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#dd07t">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DD07T.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

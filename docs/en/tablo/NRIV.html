@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NRIV table: Number ranges | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table NRIV: Number ranges. Descriptions and types of its 9 fields: CLIENT, OBJECT, SUBOBJECT, NRRANGENR, TOYEAR, FROMNUMBER.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/NRIV.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/NRIV.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/NRIV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "NRIV", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/NRIV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m16">Authorizations, Integration and Background Jobs</a></nav>
+<h1><code>NRIV</code> table</h1>
+<p>Number ranges. Part of the Authorizations, Integration and Background Jobs module in the SAP S/4HANA database.</p>
+<p class="not"><code>NRLEVEL</code> is the last number assigned. If buffering is used, it may be ahead of the last actual document.</p>
+<p>Primary key: <code>CLIENT, OBJECT, SUBOBJECT, NRRANGENR, TOYEAR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>OBJECT</code></td><td>Number range object (for example RF_BELEG: Accounting document)</td><td>CHAR (10)</td></tr>
+<tr><td><code>SUBOBJECT</code></td><td>Subobject (for example company code)</td><td>CHAR (6)</td></tr>
+<tr><td><code>NRRANGENR</code></td><td>Interval number</td><td>CHAR (2)</td></tr>
+<tr><td><code>TOYEAR</code></td><td>Last fiscal year of validity</td><td>NUMC (4)</td></tr>
+<tr><td><code>FROMNUMBER</code></td><td>First number</td><td>CHAR (20)</td></tr>
+<tr><td><code>TONUMBER</code></td><td>Last number</td><td>CHAR (20)</td></tr>
+<tr><td><code>NRLEVEL</code></td><td>Last number assigned</td><td>NUMC (20)</td></tr>
+<tr><td><code>EXTERNIND</code></td><td>Number is assigned externally (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#nriv">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/NRIV.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T001 table: Company codes | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table T001: Company codes. Descriptions and types of its 14 fields: MANDT, BUKRS, BUTXT, ORT01, LAND1, WAERS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T001.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "T001", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>T001</code> table</h1>
+<p>Company codes. Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BUKRS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUTXT</code></td><td>Company name</td><td>CHAR (25)</td></tr>
+<tr><td><code>ORT01</code></td><td>City</td><td>CHAR (35)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>WAERS</code></td><td>Company code currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language of the company</td><td>LANG (1)</td></tr>
+<tr><td><code>KTOPL</code></td><td>Chart of accounts</td><td>CHAR (4)</td></tr>
+<tr><td><code>KTOP2</code></td><td>Country-specific chart of accounts</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERIV</code></td><td>Fiscal year variant</td><td>CHAR (2)</td></tr>
+<tr><td><code>RCOMP</code></td><td>Company to which it belongs (T880)</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number</td><td>CHAR (20)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>RCOMP</code></td><td><a href="T880.html"><code>T880</code></a></td><td>RCOMP is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BKPF.html"><code>BKPF</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="BSET.html"><code>BSET</code></a>, <a href="SKB1.html"><code>SKB1</code></a>, <a href="FINSC_LD_CMP.html"><code>FINSC_LD_CMP</code></a>, <a href="BKDF.html"><code>BKDF</code></a>, <a href="KBLK.html"><code>KBLK</code></a>, <a href="VBKPF.html"><code>VBKPF</code></a>, <a href="BSAS.html"><code>BSAS</code></a>, <a href="BSEC.html"><code>BSEC</code></a>, <a href="BSEG_ADD.html"><code>BSEG_ADD</code></a>, <a href="BSIS.html"><code>BSIS</code></a>, <a href="FAGLBSAS.html"><code>FAGLBSAS</code></a>, <a href="FAGLBSIS.html"><code>FAGLBSIS</code></a>, <a href="FAGL_SPLINFO.html"><code>FAGL_SPLINFO</code></a>, <a href="T001B.html"><code>T001B</code></a>, <a href="T043T.html"><code>T043T</code></a>, <a href="VBSEGD.html"><code>VBSEGD</code></a>, <a href="VBSEGK.html"><code>VBSEGK</code></a>, <a href="VBSEGS.html"><code>VBSEGS</code></a>, <a href="WITH_ITEM.html"><code>WITH_ITEM</code></a>, <a href="KNB1.html"><code>KNB1</code></a>, <a href="LFB1.html"><code>LFB1</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSAD.html"><code>BSAD</code></a>, <a href="BSIK.html"><code>BSIK</code></a>, <a href="BSAK.html"><code>BSAK</code></a>, <a href="KNB5.html"><code>KNB5</code></a>, <a href="KNBW.html"><code>KNBW</code></a>, <a href="KNC1.html"><code>KNC1</code></a>, <a href="KNC3.html"><code>KNC3</code></a>, <a href="KNZA.html"><code>KNZA</code></a>, <a href="LFB5.html"><code>LFB5</code></a>, <a href="LFBW.html"><code>LFBW</code></a>, <a href="LFC1.html"><code>LFC1</code></a>, <a href="LFC3.html"><code>LFC3</code></a>, <a href="LFZA.html"><code>LFZA</code></a>, <a href="TKA02.html"><code>TKA02</code></a>, <a href="CSKS.html"><code>CSKS</code></a>, <a href="AUFK.html"><code>AUFK</code></a>, <a href="COSP.html"><code>COSP</code></a>, <a href="COSS.html"><code>COSS</code></a>, <a href="TKA3A.html"><code>TKA3A</code></a>, <a href="ANLA.html"><code>ANLA</code></a>, <a href="ANLZ.html"><code>ANLZ</code></a>, <a href="ANLB.html"><code>ANLB</code></a>, <a href="ANLC.html"><code>ANLC</code></a>, <a href="FAAT_DOC_IT.html"><code>FAAT_DOC_IT</code></a>, <a href="FAAT_PLAN_VALUES.html"><code>FAAT_PLAN_VALUES</code></a>, <a href="ANEK.html"><code>ANEK</code></a>, <a href="ANEP.html"><code>ANEP</code></a>, <a href="ANLH.html"><code>ANLH</code></a>, <a href="ANLP.html"><code>ANLP</code></a>, <a href="ANLV.html"><code>ANLV</code></a>, <a href="T012.html"><code>T012</code></a>, <a href="T012K.html"><code>T012K</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="FEBKO.html"><code>FEBKO</code></a>, <a href="BKORM.html"><code>BKORM</code></a>, <a href="PAYRQ.html"><code>PAYRQ</code></a>, <a href="T028B.html"><code>T028B</code></a>, <a href="T042.html"><code>T042</code></a>, <a href="T047.html"><code>T047</code></a>, <a href="T053R.html"><code>T053R</code></a>, <a href="T012T.html"><code>T012T</code></a>, <a href="T053S.html"><code>T053S</code></a>, <a href="VBRK.html"><code>VBRK</code></a>, <a href="TVKO.html"><code>TVKO</code></a>, <a href="EKKO.html"><code>EKKO</code></a>, <a href="RBKP.html"><code>RBKP</code></a>, <a href="T024E.html"><code>T024E</code></a>, <a href="EKAB.html"><code>EKAB</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="RBKP_BLOCKED.html"><code>RBKP_BLOCKED</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="T001K.html"><code>T001K</code></a>, <a href="ILOA.html"><code>ILOA</code></a>, <a href="TCJ41.html"><code>TCJ41</code></a>, <a href="PA0001.html"><code>PA0001</code></a>, <a href="T500P.html"><code>T500P</code></a>, <a href="CATSDB.html"><code>CATSDB</code></a>, <a href="VFKP.html"><code>VFKP</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_COMPANYCODE</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#t001">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T001.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

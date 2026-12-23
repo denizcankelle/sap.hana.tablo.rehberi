@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBUK table: Sales document header status (ECC) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VBUK: Sales document header status (ECC). Descriptions and types of its 8 fields: MANDT, VBELN, GBSTK, LFSTK, FKSTK, WBSTK.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBUK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBUK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBUK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBUK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBUK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>VBUK</code> table</h1>
+<p>Sales document header status (ECC). Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p class="not">Removed in S/4HANA. The same fields are in the headers <code>VBAK</code>, <code>LIKP</code> and <code>VBRK</code>.</p>
+<p>Primary key: <code>MANDT, VBELN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>GBSTK</code></td><td>Overall status (A: Not processed, B: Partially processed, C: Completed) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFSTK</code></td><td>Delivery status (A: Not processed, B: Partially processed, C: Completed) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKSTK</code></td><td>Billing status *</td><td>CHAR (1)</td></tr>
+<tr><td><code>WBSTK</code></td><td>Goods movement status (A: Not processed, B: Partially processed, C: Completed) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABSTK</code></td><td>Rejection status (A: Not rejected, B: Partially rejected, C: Completely rejected) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMGST</code></td><td>Credit check status</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBUP.html"><code>VBUP</code></a></td><td>VBELN is equal</td></tr>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VBUP.html"><code>VBUP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbuk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBUK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

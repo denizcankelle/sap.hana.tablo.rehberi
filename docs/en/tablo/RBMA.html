@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RBMA table: Material items of the vendor invoice | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table RBMA: Material items of the vendor invoice. Descriptions and types of its 12 fields: MANDT, BELNR, GJAHR, BUZEI, MATNR, WRBTR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBMA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RBMA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBMA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RBMA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBMA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m6">Purchasing and Invoice Verification</a></nav>
+<h1><code>RBMA</code> table</h1>
+<p>Material items of the vendor invoice. Part of the Purchasing and Invoice Verification module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BELNR, GJAHR, BUZEI</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Line item number within the document</td><td>NUMC (6)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>WRBTR</code></td><td>Amount in document currency (unsigned)</td><td>CURR</td></tr>
+<tr><td><code>SHKZG</code></td><td>Debit/credit indicator (S: Debit, H: Credit)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>BWKEY</code></td><td>Valuation area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type</td><td>CHAR (10)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code)</td><td>CHAR (2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#rbma">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RBMA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

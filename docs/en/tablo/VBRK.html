@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBRK table: Billing document header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VBRK: Billing document header. Descriptions and types of its 25 fields: MANDT, VBELN, FKART, VBTYP, FKDAT, BUKRS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBRK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBRK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>VBRK</code> table</h1>
+<p>Billing document header. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, VBELN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>FKART</code></td><td>Billing type</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBTYP</code></td><td>Document category (M: Invoice, N: Invoice cancellation, O: Credit memo, P: Debit memo, S: Credit memo cancellation, U: Pro forma, 5 and 6: Intercompany)</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKDAT</code></td><td>Billing date</td><td>DATS (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>KUNAG</code></td><td>Sold-to party</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRG</code></td><td>Payer</td><td>CHAR (10)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency)</td><td>CURR</td></tr>
+<tr><td><code>MWSBK</code></td><td>Tax amount (document currency)</td><td>CURR</td></tr>
+<tr><td><code>WAERK</code></td><td>Document currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>KURRF</code></td><td>Accounting exchange rate; a negative value means indirect quotation</td><td>DEC (9,5)</td></tr>
+<tr><td><code>FKSTO</code></td><td>Billing document is canceled (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SFAKN</code></td><td>In a cancellation document, the number of the billing document canceled</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFBSK</code></td><td>Status of transfer to accounting (C: Transferred) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>BELNR</code></td><td>Accounting document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Payment terms</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Number of the pricing conditions</td><td>CHAR (10)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number</td><td>CHAR (16)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNAG</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR = KUNAG</td></tr>
+<tr><td><code>KNUMV</code></td><td><a href="PRCD_ELEMENTS.html"><code>PRCD_ELEMENTS</code></a></td><td>KNUMV is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VBRP.html"><code>VBRP</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_BILLINGDOCUMENTBASIC</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbrk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBRK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KBKO table: Capacity requirement header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table KBKO: Capacity requirement header. Descriptions and types of its 9 fields: MANDT, BEDID, AUFPL, PLNUM, PLNTY, PLNNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KBKO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KBKO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KBKO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KBKO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KBKO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>KBKO</code> table</h1>
+<p>Capacity requirement header. Part of the Production module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BEDID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BEDID</code></td><td>Capacity requirement number</td><td>NUMC (12)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order</td><td>NUMC (10)</td></tr>
+<tr><td><code>PLNUM</code></td><td>Source planned order</td><td>CHAR (10)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group</td><td>CHAR (8)</td></tr>
+<tr><td><code>GSTRS</code></td><td>Scheduled start</td><td>DATS (8)</td></tr>
+<tr><td><code>GLTRS</code></td><td>Scheduled finish</td><td>DATS (8)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>OBJNR</code></td><td><a href="JSTO.html"><code>JSTO</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#kbko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KBKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

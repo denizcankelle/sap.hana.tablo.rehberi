@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSAD table: Customer cleared items | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table BSAD: Customer cleared items. Descriptions and types of its 27 fields: MANDT, BUKRS, KUNNR, UMSKS, UMSKZ, AUGDT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSAD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BSAD", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>BSAD</code> table</h1>
+<p>Customer cleared items. Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p class="not">In S/4HANA it is not a table but a compatibility view with the same name.</p>
+<p>Primary key: <code>MANDT, BUKRS, KUNNR, UMSKS, UMSKZ, AUGDT, AUGBL, ZUONR, GJAHR, BELNR, BUZEI</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>UMSKS</code></td><td>Special G/L transaction class</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMSKZ</code></td><td>Special G/L indicator; blank means a normal posting</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUGDT</code></td><td>Clearing date; blank if the item is open</td><td>DATS (8)</td></tr>
+<tr><td><code>AUGBL</code></td><td>Number of the clearing document; blank if the item is open</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field</td><td>CHAR (18)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Line item number within the document</td><td>NUMC (3)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type</td><td>CHAR (2)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number</td><td>CHAR (16)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Debit/credit indicator (S: Debit, H: Credit)</td><td>CHAR (1)</td></tr>
+<tr><td><code>DMBTR</code></td><td>Amount in company code currency (unsigned)</td><td>CURR</td></tr>
+<tr><td><code>WRBTR</code></td><td>Amount in document currency (unsigned)</td><td>CURR</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>HKONT</code></td><td>G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZFBDT</code></td><td>Baseline date for the due date calculation</td><td>DATS (8)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Payment terms</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZBD1T</code></td><td>Cash discount period 1 (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2T</code></td><td>Cash discount period 2 (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD3T</code></td><td>Net payment period (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>REBZG</code></td><td>Document number of the invoice to which it refers</td><td>CHAR (10)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#bsad">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BSAD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

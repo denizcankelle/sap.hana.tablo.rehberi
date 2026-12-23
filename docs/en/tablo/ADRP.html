@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADRP table: Persons in address management | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table ADRP: Persons in address management. Descriptions and types of its 9 fields: CLIENT, PERSNUMBER, DATE_FROM, NATION, TITLE, NAME_FIRST.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ADRP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ADRP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ADRP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ADRP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ADRP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>ADRP</code> table</h1>
+<p>Persons in address management. Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>CLIENT, PERSNUMBER, DATE_FROM, NATION</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PERSNUMBER</code></td><td>Person number</td><td>CHAR (10)</td></tr>
+<tr><td><code>DATE_FROM</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>NATION</code></td><td>Address version; default if blank</td><td>CHAR (1)</td></tr>
+<tr><td><code>TITLE</code></td><td>Form of address key</td><td>CHAR (4)</td></tr>
+<tr><td><code>NAME_FIRST</code></td><td>First name of the person</td><td>CHAR (40)</td></tr>
+<tr><td><code>NAME_LAST</code></td><td>Last name of the person</td><td>CHAR (40)</td></tr>
+<tr><td><code>SORT1</code></td><td>Search term 1</td><td>-</td></tr>
+<tr><td><code>LANGU</code></td><td>Language key (Turkish: T)</td><td>LANG (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>TITLE</code></td><td><a href="TSAD3.html"><code>TSAD3</code></a></td><td>TITLE is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ADR12.html"><code>ADR12</code></a>, <a href="ADR2.html"><code>ADR2</code></a>, <a href="ADR3.html"><code>ADR3</code></a>, <a href="USR21.html"><code>USR21</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#adrp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ADRP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

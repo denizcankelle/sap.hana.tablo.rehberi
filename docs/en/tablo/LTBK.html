@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LTBK table: Transfer requirement header (WM) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table LTBK: Transfer requirement header (WM). Descriptions and types of its 9 fields: MANDT, LGNUM, TBNUM, STATU, BWLVS, BENUM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LTBK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LTBK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LTBK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LTBK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LTBK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m12">Warehouse Management (WM and EWM)</a></nav>
+<h1><code>LTBK</code> table</h1>
+<p>Transfer requirement header (WM). Part of the Warehouse Management (WM and EWM) module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, LGNUM, TBNUM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Warehouse number</td><td>CHAR (3)</td></tr>
+<tr><td><code>TBNUM</code></td><td>Transfer requirement number</td><td>NUMC (10)</td></tr>
+<tr><td><code>STATU</code></td><td>Status of the transfer requirement</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWLVS</code></td><td>WM movement type</td><td>NUMC (3)</td></tr>
+<tr><td><code>BENUM</code></td><td>Document number that is the source of the requisition</td><td>CHAR (10)</td></tr>
+<tr><td><code>BETYP</code></td><td>Source document type</td><td>CHAR (1)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Material document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Material document year</td><td>NUMC (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>LGNUM, TBNUM</code></td><td><a href="LTBP.html"><code>LTBP</code></a></td><td>Both fields are equal</td></tr>
+<tr><td><code>LGNUM, BWLVS</code></td><td><a href="T333.html"><code>T333</code></a></td><td>Both fields are equal</td></tr>
+<tr><td><code>MBLNR, MJAHR</code></td><td><a href="MKPF.html"><code>MKPF</code></a></td><td>Both fields are equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LTBP.html"><code>LTBP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/13-depo.md#ltbk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LTBK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

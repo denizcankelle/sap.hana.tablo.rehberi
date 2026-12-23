@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRPS table: WBS elements (work breakdown structure) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PRPS: WBS elements (work breakdown structure). Descriptions and types of its 16 fields: MANDT, PSPNR, POSID, POST1, PSPHI, STUFE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PRPS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PRPS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PRPS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRPS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PRPS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m11">Projects</a></nav>
+<h1><code>PRPS</code> table</h1>
+<p>WBS elements (work breakdown structure). Part of the Projects module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PSPNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PSPNR</code></td><td>Internal number of the WBS element</td><td>NUMC (8)</td></tr>
+<tr><td><code>POSID</code></td><td>WBS element number</td><td>CHAR (24)</td></tr>
+<tr><td><code>POST1</code></td><td>Description</td><td>CHAR (40)</td></tr>
+<tr><td><code>PSPHI</code></td><td>Project to which it belongs (internal number)</td><td>NUMC (8)</td></tr>
+<tr><td><code>STUFE</code></td><td>Hierarchy level</td><td>INT1 (3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>PBUKR</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>PKOKR</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKSTL</code></td><td>Responsible cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>PLAKZ</code></td><td>Planning element</td><td>CHAR (1)</td></tr>
+<tr><td><code>BELKZ</code></td><td>Account assignment element</td><td>CHAR (1)</td></tr>
+<tr><td><code>FAKKZ</code></td><td>Billing element</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Deletion flag</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PSPHI</code></td><td><a href="PROJ.html"><code>PROJ</code></a></td><td>PSPNR = PSPHI</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MSPR.html"><code>MSPR</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="BPGE.html"><code>BPGE</code></a>, <a href="RPSCO.html"><code>RPSCO</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#prps">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PRPS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

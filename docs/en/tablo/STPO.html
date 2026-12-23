@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STPO table: BOM item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table STPO: BOM item. Descriptions and types of its 13 fields: MANDT, STLTY, STLNR, STLKN, STPOZ, IDNRK.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STPO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STPO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STPO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STPO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STPO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>STPO</code> table</h1>
+<p>BOM item. Part of the Production module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, STLTY, STLNR, STLKN, STPOZ</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>STLTY</code></td><td>BOM category</td><td>CHAR (1)</td></tr>
+<tr><td><code>STLNR</code></td><td>BOM number</td><td>CHAR (8)</td></tr>
+<tr><td><code>STLKN</code></td><td>Item node</td><td>NUMC (8)</td></tr>
+<tr><td><code>STPOZ</code></td><td>Counter</td><td>NUMC (8)</td></tr>
+<tr><td><code>IDNRK</code></td><td>Component material</td><td>CHAR (40)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>CHAR (4)</td></tr>
+<tr><td><code>POSTP</code></td><td>Item category (L: Stock, N: Non-stock, T: Text) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Component quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>AUSCH</code></td><td>Component scrap (%)</td><td>DEC (5,2)</td></tr>
+<tr><td><code>DATUV</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>LKENZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>IDNRK</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR = IDNRK</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STAS.html"><code>STAS</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#stpo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STPO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

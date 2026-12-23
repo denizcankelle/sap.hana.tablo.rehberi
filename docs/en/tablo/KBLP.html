@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KBLP table: Earmarked funds document items | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table KBLP: Earmarked funds document items. Descriptions and types of its 13 fields: MANDT, BELNR, BLPOS, PTEXT, WTGES, HWGES.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KBLP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KBLP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KBLP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KBLP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KBLP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>KBLP</code> table</h1>
+<p>Earmarked funds document items. Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BELNR, BLPOS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLPOS</code></td><td>Document item</td><td>NUMC (3)</td></tr>
+<tr><td><code>PTEXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>WTGES</code></td><td>Total (transaction currency)</td><td>CURR</td></tr>
+<tr><td><code>HWGES</code></td><td>Total (company code currency)</td><td>CURR</td></tr>
+<tr><td><code>SAKNR</code></td><td>G/L account number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>FDATK</code></td><td>Due / requirement date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERLKZ</code></td><td>Item completed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="KBLK.html"><code>KBLK</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#kblp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KBLP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

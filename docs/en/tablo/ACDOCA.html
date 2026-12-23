@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACDOCA table: Universal Journal: line items of general ledger, controlling, fixed assets and material ledger | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table ACDOCA: Universal Journal: line items of general ledger, controlling, fixed assets and material ledger. Descriptions and types of its 60 fields: RCLNT, RLDNR, RBUKRS, GJAHR, BELNR, DOCLN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ACDOCA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ACDOCA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ACDOCA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ACDOCA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ACDOCA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>ACDOCA</code> table</h1>
+<p>Universal Journal: line items of general ledger, controlling, fixed assets and material ledger. Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p class="not">The main finance table of S/4HANA; it does not exist in ECC. Filter by <code>RLDNR</code> when adding up, otherwise the same posting is counted once per ledger.</p>
+<p class="not">Amounts are signed: debit is positive, credit is negative.</p>
+<p>Primary key: <code>RCLNT, RLDNR, RBUKRS, GJAHR, BELNR, DOCLN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>RCLNT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Ledger (the leading ledger is usually 0L)</td><td>CHAR (2)</td></tr>
+<tr><td><code>RBUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>DOCLN</code></td><td>Item number in the ledger</td><td>CHAR (6)</td></tr>
+<tr><td><code>RYEAR</code></td><td>Fiscal year of the ledger</td><td>NUMC (4)</td></tr>
+<tr><td><code>POPER</code></td><td>Posting period (000: Balance carried forward)</td><td>NUMC (3)</td></tr>
+<tr><td><code>FISCYEARPER</code></td><td>Year and period (YYYYPPP)</td><td>NUMC (7)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Corresponding item in BSEG</td><td>NUMC (3)</td></tr>
+<tr><td><code>RACCT</code></td><td>G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTOPL</code></td><td>Chart of accounts</td><td>CHAR (4)</td></tr>
+<tr><td><code>GLACCOUNT_TYPE</code></td><td>Account type (X: Balance sheet, N: Nonoperating expense/income, P: Primary cost or revenue, S: Secondary cost) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>DRCRK</code></td><td>Debit/credit indicator (S: Debit, H: Credit)</td><td>CHAR (1)</td></tr>
+<tr><td><code>HSL</code></td><td>Amount in company code currency</td><td>CURR</td></tr>
+<tr><td><code>RHCUR</code></td><td>Company code currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>KSL</code></td><td>Amount in global currency</td><td>CURR</td></tr>
+<tr><td><code>RKCUR</code></td><td>Global currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>WSL</code></td><td>Amount in transaction currency</td><td>CURR</td></tr>
+<tr><td><code>RWCUR</code></td><td>Transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>TSL</code></td><td>Amount in balance transaction currency</td><td>CURR</td></tr>
+<tr><td><code>RTCUR</code></td><td>Balance transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>MSL</code></td><td>Quantity</td><td>QUAN</td></tr>
+<tr><td><code>RUNIT</code></td><td>Unit of measure of the quantity</td><td>UNIT (3)</td></tr>
+<tr><td><code>RCNTR</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Segment</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFAREA</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>RBUSA</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOART</code></td><td>Account type (D: Customer, K: Vendor, S: G/L account, A: Asset, M: Material)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMSKZ</code></td><td>Special G/L indicator; blank means a normal posting</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>PS_POSID</code></td><td>WBS element (external number)</td><td>CHAR (24)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Sales order</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Sales order item</td><td>NUMC (6)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item</td><td>NUMC (5)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Main asset number</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Asset subnumber</td><td>CHAR (4)</td></tr>
+<tr><td><code>AFABE</code></td><td>Depreciation area</td><td>NUMC (2)</td></tr>
+<tr><td><code>NETDT</code></td><td>Net due date</td><td>DATS (8)</td></tr>
+<tr><td><code>AUGDT</code></td><td>Clearing date; blank if the item is open</td><td>DATS (8)</td></tr>
+<tr><td><code>AUGBL</code></td><td>Number of the clearing document; blank if the item is open</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field</td><td>CHAR (18)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Source document type (for example VBRK, RMRP, MKPF, BKPF)</td><td>CHAR (5)</td></tr>
+<tr><td><code>AWREF</code></td><td>Source document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWORG</code></td><td>Organizational unit of the source document (usually the year)</td><td>CHAR (10)</td></tr>
+<tr><td><code>USNAM</code></td><td>User who entered the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>XREVERSING</code></td><td>Reversing item</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREVERSED</code></td><td>Item was reversed</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTAT</code></td><td>Document status</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>RACCT</code></td><td><a href="SKA1.html"><code>SKA1</code></a></td><td>SAKNR = RACCT and KTOPL is equal</td></tr>
+<tr><td><code>RBUKRS, GJAHR, BELNR</code></td><td><a href="BKPF.html"><code>BKPF</code></a></td><td>BUKRS = RBUKRS, GJAHR and BELNR are equal</td></tr>
+<tr><td><code>RCNTR, KOKRS</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL = RCNTR, KOKRS is equal, date within the validity period</td></tr>
+<tr><td><code>RLDNR</code></td><td><a href="FINSC_LEDGER.html"><code>FINSC_LEDGER</code></a></td><td>RLDNR is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+</tbody></table>
+<h2>Released CDS view</h2>
+<p><code>I_GLACCOUNTLINEITEM, I_GLACCOUNTLINEITEMRAWDATA, I_JOURNALENTRYITEM</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#acdoca">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ACDOCA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

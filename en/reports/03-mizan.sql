@@ -1,0 +1,22 @@
+-- Trial balance (by G/L account)
+-- Source: ACDOCA. The RLDNR filter is required; 0L is usually the leading ledger (FINSC_LEDGER.XLEADING = 'X').
+-- HSL is signed: debit is positive, credit is negative. OPENING_BALANCE covers all periods before the first selected period and the balance carryforward (000).
+-- If the balance carryforward was not run at year-end closing, OPENING_BALANCE is incomplete.
+WITH P AS (
+    SELECT '100' AS MANDT, '1000' AS BUKRS, '0L' AS RLDNR,
+           '2026' AS FISCAL_YEAR, '001' AS FIRST_PERIOD, '012' AS LAST_PERIOD, 'E' AS TEXT_LANGUAGE
+    FROM DUMMY
+)
+SELECT a.RACCT AS GL_ACCOUNT, t.TXT50 AS GL_ACCOUNT_NAME,
+       SUM(CASE WHEN a.POPER < P.FIRST_PERIOD THEN a.HSL ELSE 0 END) AS OPENING_BALANCE,
+       SUM(CASE WHEN a.POPER >= P.FIRST_PERIOD AND a.DRCRK = 'S' THEN a.HSL ELSE 0 END) AS DEBIT,
+       -SUM(CASE WHEN a.POPER >= P.FIRST_PERIOD AND a.DRCRK = 'H' THEN a.HSL ELSE 0 END) AS CREDIT,
+       SUM(a.HSL) AS BALANCE,
+       a.RHCUR AS CURRENCY
+FROM SAPHANADB.ACDOCA a
+JOIN P ON P.MANDT = a.RCLNT AND P.BUKRS = a.RBUKRS AND P.RLDNR = a.RLDNR AND P.FISCAL_YEAR = a.GJAHR
+LEFT JOIN SAPHANADB.T001 s ON s.MANDT = a.RCLNT AND s.BUKRS = a.RBUKRS
+LEFT JOIN SAPHANADB.SKAT t ON t.MANDT = a.RCLNT AND t.SPRAS = P.TEXT_LANGUAGE AND t.KTOPL = s.KTOPL AND t.SAKNR = a.RACCT
+WHERE a.POPER <= P.LAST_PERIOD
+GROUP BY a.RACCT, t.TXT50, a.RHCUR
+ORDER BY a.RACCT;

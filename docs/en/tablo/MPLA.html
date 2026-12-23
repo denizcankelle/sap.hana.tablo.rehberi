@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MPLA table: Maintenance plans | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table MPLA: Maintenance plans. Descriptions and types of its 8 fields: MANDT, WARPL, MPTYP, WPTXT, STADT, ABRHO.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MPLA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MPLA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MPLA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MPLA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MPLA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m10">Maintenance</a></nav>
+<h1><code>MPLA</code> table</h1>
+<p>Maintenance plans. Part of the Maintenance module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, WARPL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>WARPL</code></td><td>Maintenance plan number</td><td>CHAR (12)</td></tr>
+<tr><td><code>MPTYP</code></td><td>Plan category (PM: Maintenance order, NO: Notification) *</td><td>CHAR (2)</td></tr>
+<tr><td><code>WPTXT</code></td><td>Plan description</td><td>CHAR (40)</td></tr>
+<tr><td><code>STADT</code></td><td>Start date</td><td>DATS (8)</td></tr>
+<tr><td><code>ABRHO</code></td><td>Call horizon or scheduling period *</td><td>DEC (3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>LVORM</code></td><td>Closed for release orders</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MPOS.html"><code>MPOS</code></a>, <a href="MHIO.html"><code>MHIO</code></a>, <a href="MHIS.html"><code>MHIS</code></a>, <a href="MMPT.html"><code>MMPT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#mpla">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MPLA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

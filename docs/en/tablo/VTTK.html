@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VTTK table: Shipment header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VTTK: Shipment header. Descriptions and types of its 9 fields: MANDT, TKNUM, SHTYP, TPLST, TDLNR, ROUTE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTTK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTTK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTTK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VTTK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTTK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m15">Transportation</a></nav>
+<h1><code>VTTK</code> table</h1>
+<p>Shipment header. Part of the Transportation module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, TKNUM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>TKNUM</code></td><td>Shipment number</td><td>CHAR (10)</td></tr>
+<tr><td><code>SHTYP</code></td><td>Shipment or shipping type</td><td>CHAR (4)</td></tr>
+<tr><td><code>TPLST</code></td><td>Transportation planning point</td><td>CHAR (4)</td></tr>
+<tr><td><code>TDLNR</code></td><td>Forwarding agent number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ROUTE</code></td><td>Route</td><td>CHAR (6)</td></tr>
+<tr><td><code>STTRG</code></td><td>Overall status of the shipment</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>TKNUM</code></td><td><a href="VTTP.html"><code>VTTP</code></a></td><td>TKNUM is equal</td></tr>
+<tr><td><code>TKNUM</code></td><td><a href="VTTS.html"><code>VTTS</code></a></td><td>TKNUM is equal</td></tr>
+<tr><td><code>TDLNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>TDLNR = LIFNR</td></tr>
+<tr><td><code>ROUTE</code></td><td><a href="TVRO.html"><code>TVRO</code></a></td><td>ROUTE is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VTFA.html"><code>VTFA</code></a>, <a href="VTSP.html"><code>VTSP</code></a>, <a href="VTTP.html"><code>VTTP</code></a>, <a href="VTTS.html"><code>VTTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/16-nakliye.md#vttk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VTTK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

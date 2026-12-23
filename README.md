@@ -1,3 +1,5 @@
+[English](en/README.md)
+
 # SAP S/4HANA Tablo Rehberi
 
 SAP S/4HANA'nın en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 642 tablo ve 5.928 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
@@ -52,7 +54,7 @@ On programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https:/
 
 ## Okuma notları
 
-- Sonunda `*` olan alan veya kodlar, aşağıdaki açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin. Alanların yaklaşık %5'sı böyledir.
+- Sonunda `*` olan alan veya kodlar, aşağıdaki açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin. Alanların yaklaşık %5'i böyledir.
 - Alan adları ve anahtarlar açık kaynaklarla karşılaştırıldı. Tiplerin bir kısmı aynı adlı alanın başka tablolardaki tipinden alındı; kesin olmayanlarda tip yerine `-` yazar. [Doğrulama aracı](dogrulama/README.md) hepsini kendi sisteminizle karşılaştırır.
 - Bazı kaynaklar ECC yapısını gösterir. S/4HANA'da uzayan alanlar (`MATNR` 40, `VBTYP` 4 gibi) yeni uzunluğuyla yazıldı, atlanan olabilir.
 - Tutar alanlarında (`CURR`) uzunluk yazılmadı, sürüme göre değişir.

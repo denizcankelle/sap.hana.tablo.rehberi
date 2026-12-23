@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA0009 table: Bank details (infotype 0009) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PA0009: Bank details (infotype 0009). Descriptions and types of its 22 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0009.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0009.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0009.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA0009", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0009.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>PA0009</code> table</h1>
+<p>Bank details (infotype 0009). Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA, BEGDA, SEQNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Subtype</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJPS</code></td><td>Object ID</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPRPS</code></td><td>Lock indicator (X: Locked)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Validity end (9999-12-31 for an open record)</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Sequence of the record under the same key</td><td>NUMC (3)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>BNKSA</code></td><td>Bank details type</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMFTX</code></td><td>Payee name</td><td>CHAR (40)</td></tr>
+<tr><td><code>BANKS</code></td><td>Bank country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>BANKL</code></td><td>Bank key</td><td>CHAR (15)</td></tr>
+<tr><td><code>BANKN</code></td><td>Bank account number</td><td>CHAR (18)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>CHAR (34)</td></tr>
+<tr><td><code>SWIFT</code></td><td>SWIFT / BIC code</td><td>CHAR (11)</td></tr>
+<tr><td><code>BETRG</code></td><td>Fixed amount</td><td>CURR</td></tr>
+<tr><td><code>ANZHL</code></td><td>Percentage</td><td>DEC (5,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ZWECK</code></td><td>Payment note</td><td>CHAR (40)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0009">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0009.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

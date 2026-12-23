@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TIBAN table: IBANs of bank accounts | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table TIBAN: IBANs of bank accounts. Descriptions and types of its 9 fields: MANDT, BANKS, BANKL, BANKN, BKONT, IBAN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TIBAN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TIBAN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TIBAN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TIBAN", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TIBAN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m4">Banking and Payments</a></nav>
+<h1><code>TIBAN</code> table</h1>
+<p>IBANs of bank accounts. Part of the Banking and Payments module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BANKS, BANKL, BANKN, BKONT</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BANKS</code></td><td>Bank country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>BANKL</code></td><td>Bank key</td><td>CHAR (15)</td></tr>
+<tr><td><code>BANKN</code></td><td>Bank account number</td><td>CHAR (35)</td></tr>
+<tr><td><code>BKONT</code></td><td>Bank control key</td><td>CHAR (2)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>CHAR (34)</td></tr>
+<tr><td><code>VALID_FROM</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Date of the record</td><td>DATS (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#tiban">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TIBAN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

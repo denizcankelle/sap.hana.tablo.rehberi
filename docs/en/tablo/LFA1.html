@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LFA1 table: Vendor master (general) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table LFA1: Vendor master (general). Descriptions and types of its 26 fields: MANDT, LIFNR, NAME1, NAME2, SORTL, KTOKK.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFA1.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFA1.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFA1.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LFA1", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFA1.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>LFA1</code> table</h1>
+<p>Vendor master (general). Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, LIFNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2</td><td>CHAR (35)</td></tr>
+<tr><td><code>SORTL</code></td><td>Search term</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTOKK</code></td><td>Vendor account group</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code</td><td>CHAR (3)</td></tr>
+<tr><td><code>ORT01</code></td><td>City</td><td>CHAR (35)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Postal code</td><td>CHAR (10)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number</td><td>CHAR (35)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number</td><td>CHAR (10)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telephone</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD1</code></td><td>Tax number 1</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD2</code></td><td>Tax number 2</td><td>CHAR (11)</td></tr>
+<tr><td><code>STCD3</code></td><td>Tax number 3</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number</td><td>CHAR (20)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number if the vendor is also a customer</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company</td><td>CHAR (6)</td></tr>
+<tr><td><code>BRSCH</code></td><td>Industry key</td><td>CHAR (4)</td></tr>
+<tr><td><code>XCPDK</code></td><td>One-time vendor</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPERR</code></td><td>Central posting block</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPERM</code></td><td>Central purchasing block</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="VBSEGK.html"><code>VBSEGK</code></a>, <a href="CVI_VEND_LINK.html"><code>CVI_VEND_LINK</code></a>, <a href="KNA1.html"><code>KNA1</code></a>, <a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVK.html"><code>KNVK</code></a>, <a href="LFB1.html"><code>LFB1</code></a>, <a href="LFM1.html"><code>LFM1</code></a>, <a href="LFBK.html"><code>LFBK</code></a>, <a href="BSIK.html"><code>BSIK</code></a>, <a href="BSAK.html"><code>BSAK</code></a>, <a href="LFB5.html"><code>LFB5</code></a>, <a href="LFBW.html"><code>LFBW</code></a>, <a href="LFC1.html"><code>LFC1</code></a>, <a href="LFC3.html"><code>LFC3</code></a>, <a href="LFM2.html"><code>LFM2</code></a>, <a href="LFZA.html"><code>LFZA</code></a>, <a href="WYT3.html"><code>WYT3</code></a>, <a href="ANLA.html"><code>ANLA</code></a>, <a href="REGUH.html"><code>REGUH</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="PAYR.html"><code>PAYR</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKKO.html"><code>EKKO</code></a>, <a href="RBKP.html"><code>RBKP</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="ELBK.html"><code>ELBK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="ELBP.html"><code>ELBP</code></a>, <a href="EQUP.html"><code>EQUP</code></a>, <a href="RBKP_BLOCKED.html"><code>RBKP_BLOCKED</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="AFVC.html"><code>AFVC</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="VTTK.html"><code>VTTK</code></a>, <a href="TVRO.html"><code>TVRO</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_SUPPLIER</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#lfa1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LFA1.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

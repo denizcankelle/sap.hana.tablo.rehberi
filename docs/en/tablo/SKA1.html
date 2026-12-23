@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKA1 table: G/L account master (chart of accounts level) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table SKA1: G/L account master (chart of accounts level). Descriptions and types of its 13 fields: MANDT, KTOPL, SAKNR, XBILK, GLACCOUNT_TYPE, GVTYP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SKA1.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/SKA1.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SKA1.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SKA1", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SKA1.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>SKA1</code> table</h1>
+<p>G/L account master (chart of accounts level). Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KTOPL, SAKNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KTOPL</code></td><td>Chart of accounts</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAKNR</code></td><td>G/L account number</td><td>CHAR (10)</td></tr>
+<tr><td><code>XBILK</code></td><td>Balance sheet account (X: Yes)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GLACCOUNT_TYPE</code></td><td>Account type (X: Balance sheet, N: Nonoperating expense/income, P: Primary cost or revenue, S: Secondary cost) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>GVTYP</code></td><td>Type of profit and loss carryforward</td><td>CHAR (2)</td></tr>
+<tr><td><code>KTOKS</code></td><td>G/L account group</td><td>CHAR (4)</td></tr>
+<tr><td><code>BILKT</code></td><td>Group account number</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company</td><td>CHAR (6)</td></tr>
+<tr><td><code>XLOEV</code></td><td>Deletion flag</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPEB</code></td><td>Blocked for posting</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="SKAT.html"><code>SKAT</code></a>, <a href="SKB1.html"><code>SKB1</code></a>, <a href="T004.html"><code>T004</code></a>, <a href="T077S.html"><code>T077S</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_GLACCOUNTINCHARTOFACCOUNTS</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#ska1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SKA1.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

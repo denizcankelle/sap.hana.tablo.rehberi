@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUT0ID table: Business partner identification numbers | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table BUT0ID: Business partner identification numbers. Descriptions and types of its 10 fields: CLIENT, PARTNER, TYPE, IDNUMBER, INSTITUTE, ENTRY_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0ID.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BUT0ID.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0ID.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BUT0ID", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0ID.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>BUT0ID</code> table</h1>
+<p>Business partner identification numbers. Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>CLIENT, PARTNER, TYPE, IDNUMBER</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PARTNER</code></td><td>Business partner number</td><td>CHAR (10)</td></tr>
+<tr><td><code>TYPE</code></td><td>ID type</td><td>-</td></tr>
+<tr><td><code>IDNUMBER</code></td><td>Identification number</td><td>CHAR (60)</td></tr>
+<tr><td><code>INSTITUTE</code></td><td>Issuing authority of the ID</td><td>-</td></tr>
+<tr><td><code>ENTRY_DATE</code></td><td>Date on which the ID was issued</td><td>DATS (8)</td></tr>
+<tr><td><code>VALID_DATE_FROM</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>VALID_DATE_TO</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>REGION</code></td><td>Region / state code</td><td>CHAR (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARTNER</code></td><td><a href="BUT000.html"><code>BUT000</code></a></td><td>PARTNER is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#but0id">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BUT0ID.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

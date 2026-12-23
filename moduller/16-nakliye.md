@@ -14,7 +14,7 @@
 | [`VTSP`](#vtsp) | Nakliye aşaması ve teslimat kalemi bağlantısı | 4 |
 | [`VTTP`](#vttp) | Nakliye belgesi kalemleri (teslimatlar) | 4 |
 | [`VTTS`](#vtts) | Nakliye güzergâh aşamaları | 9 |
-| [`T173T`](#t173t) | Nakliye türü adları | 4 |
+| [`T173T`](#t173t) | Sevkiyat türü adları | 4 |
 | [`TVROT`](#tvrot) | Rota adları | 4 |
 | [`TVTKT`](#tvtkt) | Nakliye belgesi türü adları | 4 |
 
@@ -253,7 +253,7 @@ Nakliye güzergâh aşamaları
 
 ## T173T
 
-Nakliye türü adları
+Sevkiyat türü adları
 
 **Birincil anahtar:** `MANDT`, `SPRAS`, `VSART`
 
@@ -263,7 +263,7 @@ Nakliye türü adları
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
-| `VSART` | CHAR | 2 | Nakliye türü |
+| `VSART` | CHAR | 2 | Sevkiyat türü |
 | `BEZEI` | CHAR | 20 | Tanım |
 
 ## TVROT

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLMK table: Inspection plan characteristics | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PLMK: Inspection plan characteristics. Descriptions and types of its 10 fields: MANDT, PLNTY, PLNNR, PLNKN, KZEINSTELL, MERKNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PLMK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PLMK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PLMK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PLMK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PLMK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m9">Quality Management</a></nav>
+<h1><code>PLMK</code> table</h1>
+<p>Inspection plan characteristics. Part of the Quality Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PLNTY, PLNNR, PLNKN, KZEINSTELL, MERKNR, ZAEHL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNKN</code></td><td>Operation node</td><td>NUMC (8)</td></tr>
+<tr><td><code>KZEINSTELL</code></td><td>Type of the characteristic in the control key</td><td>CHAR (1)</td></tr>
+<tr><td><code>MERKNR</code></td><td>Inspection characteristic number</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Counter</td><td>NUMC (8)</td></tr>
+<tr><td><code>VERWMERKM</code></td><td>Master inspection characteristic</td><td>CHAR (8)</td></tr>
+<tr><td><code>MKVERSION</code></td><td>Version of the master inspection characteristic</td><td>-</td></tr>
+<tr><td><code>STICHPRVER</code></td><td>Sampling procedure</td><td>CHAR (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PLNTY, PLNNR</code></td><td><a href="PLKO.html"><code>PLKO</code></a></td><td>Both fields are equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#plmk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PLMK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBAP table: Sales document item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VBAP: Sales document item. Descriptions and types of its 32 fields: MANDT, VBELN, POSNR, MATNR, ARKTX, MATKL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBAP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBAP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>VBAP</code> table</h1>
+<p>Sales document item. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, VBELN, POSNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>ARKTX</code></td><td>Item description</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group</td><td>CHAR (9)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
+<tr><td><code>PSTYV</code></td><td>Item category</td><td>CHAR (4)</td></tr>
+<tr><td><code>KWMENG</code></td><td>Order quantity (sales unit)</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VRKME</code></td><td>Sales unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMVKZ</code></td><td>Numerator for conversion from sales unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>UMVKN</code></td><td>Denominator for conversion from sales unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency)</td><td>CURR</td></tr>
+<tr><td><code>WAERK</code></td><td>Document currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>NETPR</code></td><td>Net price</td><td>CURR</td></tr>
+<tr><td><code>ABGRU</code></td><td>Rejection reason; if filled, the item is rejected</td><td>CHAR (2)</td></tr>
+<tr><td><code>VSTEL</code></td><td>Shipping point</td><td>CHAR (4)</td></tr>
+<tr><td><code>ROUTE</code></td><td>Route</td><td>CHAR (6)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number)</td><td>NUMC (8)</td></tr>
+<tr><td><code>PRODH</code></td><td>Product hierarchy</td><td>CHAR (18)</td></tr>
+<tr><td><code>VGBEL</code></td><td>Reference document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>VGPOS</code></td><td>Reference document item</td><td>NUMC (6)</td></tr>
+<tr><td><code>UEPOS</code></td><td>Higher-level item (in the BOM)</td><td>NUMC (6)</td></tr>
+<tr><td><code>LFSTA</code></td><td>Delivery status (A: Not processed, B: Partially processed, C: Completed); blank means not relevant to delivery *</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKSAA</code></td><td>Order-related billing status *</td><td>CHAR (1)</td></tr>
+<tr><td><code>GBSTA</code></td><td>Overall status *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN is equal</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VBEP.html"><code>VBEP</code></a>, <a href="VBFA.html"><code>VBFA</code></a>, <a href="LIPS.html"><code>LIPS</code></a>, <a href="VBRP.html"><code>VBRP</code></a>, <a href="VBUP.html"><code>VBUP</code></a>, <a href="MSKA.html"><code>MSKA</code></a>, <a href="EBEW.html"><code>EBEW</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_SALESDOCUMENTITEM</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbap">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBAP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

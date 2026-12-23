@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LIKP table: Delivery header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table LIKP: Delivery header. Descriptions and types of its 22 fields: MANDT, VBELN, LFART, VBTYP, ERDAT, ERNAM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LIKP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LIKP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LIKP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LIKP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LIKP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>LIKP</code> table</h1>
+<p>Delivery header. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, VBELN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFART</code></td><td>Delivery type</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBTYP</code></td><td>Document category (J: Delivery, T: Return delivery, 7: Inbound delivery)</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>VSTEL</code></td><td>Shipping point</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Ship-to party</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNAG</code></td><td>Sold-to party</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFDAT</code></td><td>Delivery date</td><td>DATS (8)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planned goods movement date</td><td>DATS (8)</td></tr>
+<tr><td><code>WADAT_IST</code></td><td>Actual goods movement date</td><td>DATS (8)</td></tr>
+<tr><td><code>BTGEW</code></td><td>Total weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>LIFEX</code></td><td>External delivery number</td><td>CHAR (35)</td></tr>
+<tr><td><code>WBSTK</code></td><td>Goods movement status (A: Not processed, B: Partially processed, C: Completed) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSTK</code></td><td>Picking status *</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKSTK</code></td><td>Billing status *</td><td>CHAR (1)</td></tr>
+<tr><td><code>GBSTK</code></td><td>Overall status *</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LIPS.html"><code>LIPS</code></a>, <a href="VTTP.html"><code>VTTP</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_DELIVERYDOCUMENT</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#likp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LIKP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
