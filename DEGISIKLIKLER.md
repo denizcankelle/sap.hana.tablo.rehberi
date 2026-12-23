@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.3.0 (2026-12-23)
+
+- İngilizce sürüm eklendi: tablo ve alan açıklamaları, rehber sayfaları, 12 hazır rapor ve arama sayfası
+
 ## 1.2.0 (2026-12-23)
 
 - Her tabloya ayrı bir sayfa, bütün tabloların listesi ve site haritası eklendi

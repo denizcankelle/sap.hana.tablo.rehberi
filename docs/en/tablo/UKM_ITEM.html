@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UKM_ITEM table: Credit exposure line items | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table UKM_ITEM: Credit exposure line items. Descriptions and types of its 8 fields: CLIENT, PARTNER, CREDIT_SGMNT, IGUID, COMM_TYP, AMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/UKM_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/UKM_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/UKM_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "UKM_ITEM", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/UKM_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>UKM_ITEM</code> table</h1>
+<p>Credit exposure line items. Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>CLIENT, PARTNER, CREDIT_SGMNT, IGUID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PARTNER</code></td><td>Business partner number</td><td>CHAR (10)</td></tr>
+<tr><td><code>CREDIT_SGMNT</code></td><td>Credit segment</td><td>CHAR (10)</td></tr>
+<tr><td><code>IGUID</code></td><td>Internal key of the record</td><td>-</td></tr>
+<tr><td><code>COMM_TYP</code></td><td>Credit exposure category</td><td>-</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>CURR</td></tr>
+<tr><td><code>CURRENCY</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>TMSTMP</code></td><td>Time stamp</td><td>CHAR (14)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARTNER</code></td><td><a href="BUT000.html"><code>BUT000</code></a></td><td>PARTNER is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#ukm_item">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/UKM_ITEM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUT0BK table: Bank accounts of the business partner | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table BUT0BK: Bank accounts of the business partner. Descriptions and types of its 8 fields: MANDT, PARTNER, BKVID, BANKS, BANKL, BANKN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0BK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BUT0BK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0BK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BUT0BK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0BK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>BUT0BK</code> table</h1>
+<p>Bank accounts of the business partner. Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PARTNER, BKVID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PARTNER</code></td><td>Business partner number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BKVID</code></td><td>Bank details ID</td><td>CHAR (4)</td></tr>
+<tr><td><code>BANKS</code></td><td>Bank country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>BANKL</code></td><td>Bank key</td><td>CHAR (15)</td></tr>
+<tr><td><code>BANKN</code></td><td>Bank account number</td><td>CHAR (18)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>CHAR (34)</td></tr>
+<tr><td><code>KOINH</code></td><td>Account holder</td><td>CHAR (60)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARTNER</code></td><td><a href="BUT000.html"><code>BUT000</code></a></td><td>PARTNER is equal</td></tr>
+<tr><td><code>BANKS, BANKL</code></td><td><a href="BNKA.html"><code>BNKA</code></a></td><td>Both fields are equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#but0bk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BUT0BK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

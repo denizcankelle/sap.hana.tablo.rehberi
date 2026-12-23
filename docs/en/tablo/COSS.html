@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COSS table: Secondary cost totals | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table COSS: Secondary cost totals. Descriptions and types of its 21 fields: MANDT, LEDNR, OBJNR, GJAHR, WRTTP, VERSN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COSS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COSS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COSS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COSS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COSS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>COSS</code> table</h1>
+<p>Secondary cost totals. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p class="not">In S/4HANA it is a compatibility view with the same name; totals are calculated from the line items.</p>
+<p>Primary key: <code>MANDT, LEDNR, OBJNR, GJAHR, WRTTP, VERSN, KSTAR, HRKFT, VRGNG, PAROB, USPOB, BEKNZ, TWAER, PERBL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (cost center, order, WBS element)</td><td>CHAR (22)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Value type (04: Actual, 11: Statistical actual)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version</td><td>CHAR (3)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Cost element</td><td>CHAR (10)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Cost origin</td><td>-</td></tr>
+<tr><td><code>VRGNG</code></td><td>Business transaction</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAROB</code></td><td>Partner object</td><td>CHAR (22)</td></tr>
+<tr><td><code>USPOB</code></td><td>Source object</td><td>CHAR (22)</td></tr>
+<tr><td><code>BEKNZ</code></td><td>Debit/credit indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>TWAER</code></td><td>Transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>PERBL</code></td><td>Period block</td><td>NUMC (3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternative unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Segment</td><td>CHAR (10)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>WTG001</code></td><td>Total of period 1 (transaction currency)</td><td>CURR</td></tr>
+<tr><td><code>WKG001</code></td><td>Total of period 1 (controlling area currency)</td><td>CURR</td></tr>
+<tr><td><code>MEG001</code></td><td>Total quantity of period 1</td><td>QUAN (15,3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>OBJNR</code></td><td><a href="JSTO.html"><code>JSTO</code></a></td><td>OBJNR is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#coss">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COSS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

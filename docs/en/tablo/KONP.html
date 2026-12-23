@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KONP table: Condition (price) record item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table KONP: Condition (price) record item. Descriptions and types of its 9 fields: MANDT, KNUMH, KOPOS, KSCHL, KBETR, KONWA.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KONP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KONP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KONP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KONP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KONP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>KONP</code> table</h1>
+<p>Condition (price) record item. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KNUMH, KOPOS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KNUMH</code></td><td>Condition record number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOPOS</code></td><td>Condition sequence number</td><td>NUMC (2)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Condition type</td><td>CHAR (4)</td></tr>
+<tr><td><code>KBETR</code></td><td>Amount or rate; percentages are stored multiplied by 10</td><td>CURR</td></tr>
+<tr><td><code>KONWA</code></td><td>Currency or %</td><td>CUKY (5)</td></tr>
+<tr><td><code>KPEIN</code></td><td>Price unit</td><td>DEC (5)</td></tr>
+<tr><td><code>KMEIN</code></td><td>Unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>LOEVM_KO</code></td><td>Deletion flag</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KNUMH</code></td><td><a href="KONH.html"><code>KONH</code></a></td><td>KNUMH is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="KONM.html"><code>KONM</code></a>, <a href="A018.html"><code>A018</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_SLSPRCGCONDITIONRECORD</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#konp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KONP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

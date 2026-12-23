@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IFLOT table: Functional locations | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table IFLOT: Functional locations. Descriptions and types of its 10 fields: MANDT, TPLNR, FLTYP, TPLMA, ILOAN, IWERK.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IFLOT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IFLOT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IFLOT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IFLOT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IFLOT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m10">Maintenance</a></nav>
+<h1><code>IFLOT</code> table</h1>
+<p>Functional locations. Part of the Maintenance module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, TPLNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Functional location</td><td>CHAR (30)</td></tr>
+<tr><td><code>FLTYP</code></td><td>Functional location category</td><td>CHAR (1)</td></tr>
+<tr><td><code>TPLMA</code></td><td>Superior functional location</td><td>CHAR (30)</td></tr>
+<tr><td><code>ILOAN</code></td><td>Location and account assignment record</td><td>CHAR (12)</td></tr>
+<tr><td><code>IWERK</code></td><td>Maintenance planning plant *</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records) *</td><td>CHAR (22)</td></tr>
+<tr><td><code>IEQUI</code></td><td>Equipment can be installed</td><td>CHAR (1)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ILOAN</code></td><td><a href="ILOA.html"><code>ILOA</code></a></td><td>ILOAN is equal</td></tr>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="ILOA.html"><code>ILOA</code></a>, <a href="IFLOTX.html"><code>IFLOTX</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#iflot">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IFLOT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

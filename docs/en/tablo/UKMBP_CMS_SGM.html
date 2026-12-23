@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UKMBP_CMS_SGM table: Credit limit of the business partner (credit segment) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table UKMBP_CMS_SGM: Credit limit of the business partner (credit segment). Descriptions and types of its 7 fields: CLIENT, PARTNER, CREDIT_SGMNT, CREDIT_LIMIT, LIMIT_VALID_DATE, XBLOCKED.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/UKMBP_CMS_SGM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/UKMBP_CMS_SGM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/UKMBP_CMS_SGM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "UKMBP_CMS_SGM", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/UKMBP_CMS_SGM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>UKMBP_CMS_SGM</code> table</h1>
+<p>Credit limit of the business partner (credit segment). Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p class="not">In S/4HANA the credit limit is here; KNKK from ECC is not used.</p>
+<p>Primary key: <code>CLIENT, PARTNER, CREDIT_SGMNT</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PARTNER</code></td><td>Business partner number</td><td>CHAR (10)</td></tr>
+<tr><td><code>CREDIT_SGMNT</code></td><td>Credit segment</td><td>CHAR (10)</td></tr>
+<tr><td><code>CREDIT_LIMIT</code></td><td>Credit limit</td><td>CURR</td></tr>
+<tr><td><code>LIMIT_VALID_DATE</code></td><td>Validity end of the limit</td><td>DATS (8)</td></tr>
+<tr><td><code>XBLOCKED</code></td><td>Blocked in credit management</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCRITICAL</code></td><td>Special attention flag</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARTNER</code></td><td><a href="BUT000.html"><code>BUT000</code></a></td><td>PARTNER is equal</td></tr>
+</tbody></table>
+<h2>Released CDS view</h2>
+<p><code>I_CREDITMANAGEMENTACCOUNT</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#ukmbp_cms_sgm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/UKMBP_CMS_SGM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

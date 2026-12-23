@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MHIS table: Maintenance plan call history | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table MHIS: Maintenance plan call history. Descriptions and types of its 7 fields: MANDT, WARPL, ABNUM, ZAEHL, NPLDA, ABRUD.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MHIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MHIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MHIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MHIS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MHIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m10">Maintenance</a></nav>
+<h1><code>MHIS</code> table</h1>
+<p>Maintenance plan call history. Part of the Maintenance module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, WARPL, ABNUM, ZAEHL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>WARPL</code></td><td>Maintenance plan number</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABNUM</code></td><td>Maintenance plan call number</td><td>-</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Counter</td><td>NUMC (2)</td></tr>
+<tr><td><code>NPLDA</code></td><td>Planned maintenance date</td><td>DATS (8)</td></tr>
+<tr><td><code>ABRUD</code></td><td>Call or release date</td><td>DATS (8)</td></tr>
+<tr><td><code>LRMDT</code></td><td>Completion confirmation date</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WARPL</code></td><td><a href="MPLA.html"><code>MPLA</code></a></td><td>WARPL is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#mhis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MHIS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

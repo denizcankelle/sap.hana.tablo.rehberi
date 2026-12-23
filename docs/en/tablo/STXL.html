@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STXL table: Content of long texts | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table STXL: Content of long texts. Descriptions and types of its 8 fields: MANDT, RELID, TDOBJECT, TDNAME, TDID, TDSPRAS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STXL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STXL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STXL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STXL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STXL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m14">General Settings, Data Dictionary and System</a></nav>
+<h1><code>STXL</code> table</h1>
+<p>Content of long texts. Part of the General Settings, Data Dictionary and System module in the SAP S/4HANA database.</p>
+<p class="not">The text is stored in compressed form. Read its content with the ABAP function <code>READ_TEXT</code>, not with SQL; <code>STXH</code> shows which texts exist.</p>
+<p>Primary key: <code>MANDT, RELID, TDOBJECT, TDNAME, TDID, TDSPRAS, SRTF2</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>RELID</code></td><td>Area of the data set</td><td>CHAR (2)</td></tr>
+<tr><td><code>TDOBJECT</code></td><td>Text object (for example VBBK: Sales header, EKKO: Purchasing header) *</td><td>CHAR (10)</td></tr>
+<tr><td><code>TDNAME</code></td><td>Text key (for example document number)</td><td>CHAR (70)</td></tr>
+<tr><td><code>TDID</code></td><td>Text ID</td><td>CHAR (4)</td></tr>
+<tr><td><code>TDSPRAS</code></td><td>Language key</td><td>LANG (1)</td></tr>
+<tr><td><code>SRTF2</code></td><td>Continuation line number</td><td>INT4 (10)</td></tr>
+<tr><td><code>CLUSTD</code></td><td>Compressed content; cannot be read with direct SQL</td><td>-</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#stxl">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STXL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USR21 table: Link between user and address record | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table USR21: Link between user and address record. Descriptions and types of its 5 fields: MANDT, BNAME, PERSNUMBER, ADDRNUMBER, KOSTL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR21.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/USR21.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR21.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "USR21", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR21.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m16">Authorizations, Integration and Background Jobs</a></nav>
+<h1><code>USR21</code> table</h1>
+<p>Link between user and address record. Part of the Authorizations, Integration and Background Jobs module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BNAME</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BNAME</code></td><td>User name</td><td>CHAR (12)</td></tr>
+<tr><td><code>PERSNUMBER</code></td><td>Person number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADDRNUMBER</code></td><td>Address number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERSNUMBER</code></td><td><a href="ADRP.html"><code>ADRP</code></a></td><td>PERSNUMBER is equal</td></tr>
+<tr><td><code>ADDRNUMBER</code></td><td><a href="ADRC.html"><code>ADRC</code></a></td><td>ADDRNUMBER is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#usr21">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/USR21.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

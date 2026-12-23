@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUFK table: Orders: master record of internal, production, maintenance and other orders | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AUFK: Orders: master record of internal, production, maintenance and other orders. Descriptions and types of its 18 fields: MANDT, AUFNR, AUART, AUTYP, ERDAT, ERNAM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUFK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AUFK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>AUFK</code> table</h1>
+<p>Orders: master record of internal, production, maintenance and other orders. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, AUFNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUART</code></td><td>Order type</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUTYP</code></td><td>Order category (01: Internal order, 10: Production, 20: Network, 30: Maintenance, 40: Process) *</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>KTEXT</code></td><td>Order description</td><td>CHAR (40)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOSTV</code></td><td>Responsible cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>WAERS</code></td><td>Order currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator; if not blank, the item is deleted or blocked</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSPEL</code></td><td>WBS element to which it belongs (internal number)</td><td>NUMC (8)</td></tr>
+<tr><td><code>IDAT2</code></td><td>Technical closing date</td><td>DATS (8)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BSEG_ADD.html"><code>BSEG_ADD</code></a>, <a href="FAGL_SPLINFO.html"><code>FAGL_SPLINFO</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="COBRB.html"><code>COBRB</code></a>, <a href="TKA3A.html"><code>TKA3A</code></a>, <a href="ESKN.html"><code>ESKN</code></a>, <a href="RBCO.html"><code>RBCO</code></a>, <a href="RKPF.html"><code>RKPF</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="MHIO.html"><code>MHIO</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_ORDER</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#aufk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AUFK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

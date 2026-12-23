@@ -1055,7 +1055,7 @@ Kota düzenlemesi kalemleri
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `QUNUM` | CHAR | 1 | Kota düzenlemesi numarası |
-| `QUPOS` | CHAR | 1 | Kota kalemi |
+| `QUPOS` | NUMC | 3 | Kota kalemi |
 | `BESKZ` | CHAR | 1 | Tedarik türü (E: Üretim, F: Dış tedarik, X: İkisi de) * |
 | `SOBES` | CHAR | 1 | Özel tedarik göstergesi |
 | `LIFNR` | CHAR | 10 | Satıcı numarası |

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEBKO table: Electronic bank statement header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table FEBKO: Electronic bank statement header. Descriptions and types of its 14 fields: MANDT, KUKEY, ANWND, ABSND, AZIDT, EMKEY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FEBKO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FEBKO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FEBKO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FEBKO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FEBKO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m4">Banking and Payments</a></nav>
+<h1><code>FEBKO</code> table</h1>
+<p>Electronic bank statement header. Part of the Banking and Payments module in the SAP S/4HANA database.</p>
+<p class="not">The items (<code>FEBEP</code>) are linked by <code>KUKEY</code>; this number too is different for every statement.</p>
+<p>Primary key: <code>MANDT, ANWND, ABSND, AZIDT, EMKEY</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KUKEY</code></td><td>Internal key of the statement</td><td>NUMC (8)</td></tr>
+<tr><td><code>ANWND</code></td><td>Application (0001: Bank statement) *</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABSND</code></td><td>Sending bank and account</td><td>CHAR (50)</td></tr>
+<tr><td><code>AZIDT</code></td><td>Statement ID</td><td>CHAR (12)</td></tr>
+<tr><td><code>EMKEY</code></td><td>Recipient key</td><td>CHAR (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>HBKID</code></td><td>Short key of our own bank</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Short key of our own bank account</td><td>CHAR (5)</td></tr>
+<tr><td><code>AZNUM</code></td><td>Statement number</td><td>NUMC (5)</td></tr>
+<tr><td><code>AZDAT</code></td><td>Statement date</td><td>DATS (8)</td></tr>
+<tr><td><code>SSALD</code></td><td>Opening balance *</td><td>CURR</td></tr>
+<tr><td><code>ESALD</code></td><td>Closing balance *</td><td>CURR</td></tr>
+<tr><td><code>WAERS</code></td><td>Account currency</td><td>CUKY (5)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS, HBKID, HKTID</code></td><td><a href="T012K.html"><code>T012K</code></a></td><td>All three fields are equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FEBEP.html"><code>FEBEP</code></a>, <a href="FEBRE.html"><code>FEBRE</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#febko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FEBKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

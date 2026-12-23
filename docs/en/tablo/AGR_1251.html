@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGR_1251 table: Authorization values of roles | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AGR_1251: Authorization values of roles. Descriptions and types of its 10 fields: MANDT, AGR_NAME, COUNTER, OBJECT, AUTH, FIELD.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AGR_1251.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AGR_1251.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AGR_1251.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AGR_1251", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AGR_1251.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m16">Authorizations, Integration and Background Jobs</a></nav>
+<h1><code>AGR_1251</code> table</h1>
+<p>Authorization values of roles. Part of the Authorizations, Integration and Background Jobs module in the SAP S/4HANA database.</p>
+<p class="not">The authorization values of the role. The transaction codes in the role menu are kept in a separate table.</p>
+<p>Primary key: <code>MANDT, AGR_NAME, COUNTER</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AGR_NAME</code></td><td>Role name</td><td>CHAR (30)</td></tr>
+<tr><td><code>COUNTER</code></td><td>Counter</td><td>NUMC (6)</td></tr>
+<tr><td><code>OBJECT</code></td><td>Authorization object (for example S_TCODE)</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUTH</code></td><td>Name of the authorization record</td><td>CHAR (12)</td></tr>
+<tr><td><code>FIELD</code></td><td>Authorization field</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOW</code></td><td>Lower value</td><td>CHAR (40)</td></tr>
+<tr><td><code>HIGH</code></td><td>Upper value</td><td>CHAR (40)</td></tr>
+<tr><td><code>MODIFIED</code></td><td>Change status</td><td>CHAR (1)</td></tr>
+<tr><td><code>DELETED</code></td><td>Not active (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#agr_1251">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AGR_1251.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

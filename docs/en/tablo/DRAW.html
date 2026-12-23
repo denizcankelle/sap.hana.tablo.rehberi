@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DRAW table: Document info record (DMS) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table DRAW: Document info record (DMS). Descriptions and types of its 10 fields: MANDT, DOKAR, DOKNR, DOKVR, DOKTL, DOKST.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DRAW.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DRAW.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DRAW.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DRAW", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DRAW.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m14">General Settings, Data Dictionary and System</a></nav>
+<h1><code>DRAW</code> table</h1>
+<p>Document info record (DMS). Part of the General Settings, Data Dictionary and System module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, DOKAR, DOKNR, DOKVR, DOKTL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>DOKAR</code></td><td>Document type</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKNR</code></td><td>Document number</td><td>CHAR (25)</td></tr>
+<tr><td><code>DOKVR</code></td><td>Document version</td><td>CHAR (2)</td></tr>
+<tr><td><code>DOKTL</code></td><td>Document part</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKST</code></td><td>Document status</td><td>CHAR (2)</td></tr>
+<tr><td><code>DWNAM</code></td><td>Responsible user</td><td>-</td></tr>
+<tr><td><code>ADATUM</code></td><td>Change date</td><td>DATS (8)</td></tr>
+<tr><td><code>LABOR</code></td><td>Laboratory / design office</td><td>CHAR (3)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DOKAR, DOKNR, DOKVR, DOKTL</code></td><td><a href="DRAT.html"><code>DRAT</code></a></td><td>All four fields are equal</td></tr>
+<tr><td><code>DOKAR, DOKNR, DOKVR, DOKTL</code></td><td><a href="DRAD.html"><code>DRAD</code></a></td><td>All four fields are equal</td></tr>
+<tr><td><code>DOKAR</code></td><td><a href="TDWA.html"><code>TDWA</code></a></td><td>DOKAR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="DRAT.html"><code>DRAT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#draw">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DRAW.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

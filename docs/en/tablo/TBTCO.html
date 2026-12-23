@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBTCO table: Background jobs | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table TBTCO: Background jobs. Descriptions and types of its 14 fields: JOBNAME, JOBCOUNT, STATUS, SDLSTRTDT, SDLSTRTTM, STRTDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TBTCO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TBTCO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TBTCO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBTCO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TBTCO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m16">Authorizations, Integration and Background Jobs</a></nav>
+<h1><code>TBTCO</code> table</h1>
+<p>Background jobs. Part of the Authorizations, Integration and Background Jobs module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>JOBNAME, JOBCOUNT</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>JOBNAME</code></td><td>Name of the job</td><td>CHAR (32)</td></tr>
+<tr><td><code>JOBCOUNT</code></td><td>Number of the job</td><td>CHAR (8)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status (S: Released, R: Running, F: Finished, A: Canceled, P: Scheduled) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>SDLSTRTDT</code></td><td>Planned start date</td><td>DATS (8)</td></tr>
+<tr><td><code>SDLSTRTTM</code></td><td>Planned start time</td><td>TIMS (6)</td></tr>
+<tr><td><code>STRTDATE</code></td><td>Actual start date</td><td>DATS (8)</td></tr>
+<tr><td><code>STRTTIME</code></td><td>Actual start time</td><td>TIMS (6)</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>DATS (8)</td></tr>
+<tr><td><code>ENDTIME</code></td><td>End time</td><td>TIMS (6)</td></tr>
+<tr><td><code>SDLUNAME</code></td><td>User who scheduled the job</td><td>CHAR (12)</td></tr>
+<tr><td><code>PERIODIC</code></td><td>Recurring job (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>JOBCLASS</code></td><td>Priority class (A: High, B: Medium, C: Low)</td><td>CHAR (1)</td></tr>
+<tr><td><code>EVENTID</code></td><td>Event that starts the job</td><td>CHAR (32)</td></tr>
+<tr><td><code>JOBLOG</code></td><td>Name of the job log</td><td>CHAR (20)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#tbtco">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBTCO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KNVV table: Customer master (sales area) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table KNVV: Customer master (sales area). Descriptions and types of its 24 fields: MANDT, KUNNR, VKORG, VTWEG, SPART, VKBUR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVV.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNVV.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KNVV", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>KNVV</code> table</h1>
+<p>Customer master (sales area). Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KUNNR, VKORG, VTWEG, SPART</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>VKBUR</code></td><td>Sales office</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKGRP</code></td><td>Sales group</td><td>CHAR (3)</td></tr>
+<tr><td><code>KDGRP</code></td><td>Customer group</td><td>CHAR (2)</td></tr>
+<tr><td><code>BZIRK</code></td><td>Sales district</td><td>CHAR (6)</td></tr>
+<tr><td><code>KONDA</code></td><td>Price group</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLTYP</code></td><td>Price list type</td><td>CHAR (2)</td></tr>
+<tr><td><code>KALKS</code></td><td>Customer pricing procedure</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency of the customer</td><td>CUKY (5)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Payment terms</td><td>CHAR (4)</td></tr>
+<tr><td><code>INCO1</code></td><td>Delivery terms (Incoterms)</td><td>CHAR (3)</td></tr>
+<tr><td><code>INCO2</code></td><td>Place of the delivery terms</td><td>CHAR (28)</td></tr>
+<tr><td><code>VSBED</code></td><td>Shipping condition</td><td>CHAR (2)</td></tr>
+<tr><td><code>VWERK</code></td><td>Delivering plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>KTGRD</code></td><td>Account assignment group</td><td>CHAR (2)</td></tr>
+<tr><td><code>KVGR1</code></td><td>Customer group 1</td><td>CHAR (3)</td></tr>
+<tr><td><code>AUFSD</code></td><td>Order block</td><td>CHAR (2)</td></tr>
+<tr><td><code>LIFSD</code></td><td>Delivery block</td><td>CHAR (2)</td></tr>
+<tr><td><code>FAKSD</code></td><td>Billing block</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVH.html"><code>KNVH</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_CUSTOMERSALESAREA</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#knvv">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KNVV.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

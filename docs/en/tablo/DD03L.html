@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DD03L table: Table fields | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table DD03L: Table fields. Descriptions and types of its 14 fields: TABNAME, FIELDNAME, AS4LOCAL, AS4VERS, POSITION, KEYFLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD03L.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DD03L.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD03L.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DD03L", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD03L.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m14">General Settings, Data Dictionary and System</a></nav>
+<h1><code>DD03L</code> table</h1>
+<p>Table fields. Part of the General Settings, Data Dictionary and System module in the SAP S/4HANA database.</p>
+<p class="not">The best source for seeing the field list of your own system.</p>
+<p>Primary key: <code>TABNAME, FIELDNAME, AS4LOCAL, AS4VERS, POSITION</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TABNAME</code></td><td>Table name</td><td>CHAR (30)</td></tr>
+<tr><td><code>FIELDNAME</code></td><td>Field name</td><td>CHAR (30)</td></tr>
+<tr><td><code>AS4LOCAL</code></td><td>Activation status (A: Active)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AS4VERS</code></td><td>Version</td><td>NUMC (4)</td></tr>
+<tr><td><code>POSITION</code></td><td>Position of the field in the table</td><td>NUMC (4)</td></tr>
+<tr><td><code>KEYFLAG</code></td><td>Key field (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ROLLNAME</code></td><td>Data element name</td><td>CHAR (30)</td></tr>
+<tr><td><code>DOMNAME</code></td><td>Domain name</td><td>CHAR (30)</td></tr>
+<tr><td><code>CHECKTABLE</code></td><td>Check table</td><td>CHAR (30)</td></tr>
+<tr><td><code>DATATYPE</code></td><td>Data type (such as CHAR, DATS, CURR)</td><td>CHAR (4)</td></tr>
+<tr><td><code>LENG</code></td><td>Length</td><td>NUMC (6)</td></tr>
+<tr><td><code>DECIMALS</code></td><td>Decimal places</td><td>NUMC (6)</td></tr>
+<tr><td><code>REFTABLE</code></td><td>Table of the currency or unit of measure</td><td>CHAR (30)</td></tr>
+<tr><td><code>REFFIELD</code></td><td>Field of the currency or unit of measure</td><td>CHAR (30)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ROLLNAME</code></td><td><a href="DD04T.html"><code>DD04T</code></a></td><td>ROLLNAME is equal, filtered by language</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#dd03l">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DD03L.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

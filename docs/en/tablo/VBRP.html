@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBRP table: Billing document item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VBRP: Billing document item. Descriptions and types of its 23 fields: MANDT, VBELN, POSNR, MATNR, ARKTX, MATKL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBRP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBRP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>VBRP</code> table</h1>
+<p>Billing document item. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, VBELN, POSNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>ARKTX</code></td><td>Item description</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group</td><td>CHAR (9)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKIMG</code></td><td>Quantity billed (sales unit)</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VRKME</code></td><td>Sales unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>FKLMG</code></td><td>Quantity billed (base unit)</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency)</td><td>CURR</td></tr>
+<tr><td><code>MWSBP</code></td><td>Tax amount</td><td>CURR</td></tr>
+<tr><td><code>WAVWR</code></td><td>Cost amount</td><td>CURR</td></tr>
+<tr><td><code>AUBEL</code></td><td>Sales order</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUPOS</code></td><td>Sales order item</td><td>NUMC (6)</td></tr>
+<tr><td><code>VGBEL</code></td><td>Reference document (delivery or order)</td><td>CHAR (10)</td></tr>
+<tr><td><code>VGPOS</code></td><td>Reference document item</td><td>NUMC (6)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Returns item indicator (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>VKBUR</code></td><td>Sales office</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKGRP</code></td><td>Sales group</td><td>CHAR (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBRK.html"><code>VBRK</code></a></td><td>VBELN is equal</td></tr>
+<tr><td><code>AUBEL, AUPOS</code></td><td><a href="VBAP.html"><code>VBAP</code></a></td><td>VBELN = AUBEL and POSNR = AUPOS</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+</tbody></table>
+<h2>Released CDS view</h2>
+<p><code>I_BILLINGDOCUMENTITEMBASIC</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbrp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBRP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

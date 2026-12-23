@@ -97,7 +97,7 @@ Kullanım kararları
 | `MANDANT` | CLNT | 3 | Üst birim (client) |
 | `PRUEFLOS` | NUMC | 12 | Kontrol partisi numarası |
 | `KZART` | CHAR | 1 | Kararın düzeyi (parti, kısmi parti) |
-| `ZAEHLER` | NUMC | 6 | Karar sayacı |
+| `ZAEHLER` | CHAR | 6 | Karar sayacı |
 | `VKATART` | CHAR | 1 | Katalog |
 | `VCODEGRP` | CHAR | 8 | Karar kod grubu |
 | `VCODE` | CHAR | 4 | Karar kodu |

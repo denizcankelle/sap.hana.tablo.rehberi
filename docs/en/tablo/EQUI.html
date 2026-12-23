@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQUI table: Equipment master record | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table EQUI: Equipment master record. Descriptions and types of its 15 fields: MANDT, EQUNR, EQTYP, EQART, INBDT, HERST.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EQUI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EQUI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EQUI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EQUI", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EQUI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m10">Maintenance</a></nav>
+<h1><code>EQUI</code> table</h1>
+<p>Equipment master record. Part of the Maintenance module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, EQUNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>EQUNR</code></td><td>Equipment number</td><td>CHAR (18)</td></tr>
+<tr><td><code>EQTYP</code></td><td>Equipment category (M: Machine, S: Serialized) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>EQART</code></td><td>Object type</td><td>CHAR (10)</td></tr>
+<tr><td><code>INBDT</code></td><td>Start-up date</td><td>DATS (8)</td></tr>
+<tr><td><code>HERST</code></td><td>Manufacturer</td><td>CHAR (30)</td></tr>
+<tr><td><code>TYPBZ</code></td><td>Manufacturer&#x27;s model</td><td>CHAR (20)</td></tr>
+<tr><td><code>SERNR</code></td><td>Serial number</td><td>CHAR (18)</td></tr>
+<tr><td><code>GERNR</code></td><td>Serial number (customer or manufacturer)</td><td>CHAR (18)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>WARPL</code></td><td>Maintenance plan number</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records) *</td><td>CHAR (22)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="EQKT.html"><code>EQKT</code></a>, <a href="EQUZ.html"><code>EQUZ</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="QMIH.html"><code>QMIH</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#equi">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EQUI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

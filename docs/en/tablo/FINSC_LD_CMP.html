@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FINSC_LD_CMP table: Company code settings of the ledger | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table FINSC_LD_CMP: Company code settings of the ledger. Descriptions and types of its 9 fields: MANDT, RLDNR, BUKRS, TOYEAR, PERIV, OPVAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FINSC_LD_CMP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FINSC_LD_CMP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FINSC_LD_CMP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FINSC_LD_CMP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FINSC_LD_CMP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>FINSC_LD_CMP</code> table</h1>
+<p>Company code settings of the ledger. Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, RLDNR, BUKRS, TOYEAR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>TOYEAR</code></td><td>Last year for which the setting is valid</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERIV</code></td><td>Fiscal year variant</td><td>CHAR (2)</td></tr>
+<tr><td><code>OPVAR</code></td><td>Posting period variant</td><td>CHAR (4)</td></tr>
+<tr><td><code>CURTPH</code></td><td>Currency type of the HSL amount</td><td>CHAR (2)</td></tr>
+<tr><td><code>CURTPK</code></td><td>Currency type of the KSL amount</td><td>CHAR (2)</td></tr>
+<tr><td><code>ACC_PRINCIPLE</code></td><td>Accounting principle</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>RLDNR</code></td><td><a href="FINSC_LEDGER.html"><code>FINSC_LEDGER</code></a></td><td>RLDNR is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#finsc_ld_cmp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FINSC_LD_CMP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

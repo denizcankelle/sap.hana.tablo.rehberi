@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SETLEAF table: Value ranges linked to hierarchy nodes | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table SETLEAF: Value ranges linked to hierarchy nodes. Descriptions and types of its 9 fields: MANDT, SETCLASS, SUBCLASS, SETNAME, LINEID, VALSIGN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SETLEAF.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/SETLEAF.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SETLEAF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SETLEAF", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SETLEAF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>SETLEAF</code> table</h1>
+<p>Value ranges linked to hierarchy nodes. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, SETCLASS, SUBCLASS, SETNAME, LINEID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>SETCLASS</code></td><td>Set class</td><td>CHAR (4)</td></tr>
+<tr><td><code>SUBCLASS</code></td><td>Organizational unit</td><td>CHAR (12)</td></tr>
+<tr><td><code>SETNAME</code></td><td>Node</td><td>CHAR (34)</td></tr>
+<tr><td><code>LINEID</code></td><td>Line ID</td><td>CHAR (10)</td></tr>
+<tr><td><code>VALSIGN</code></td><td>Included (I) or excluded (E)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALOPTION</code></td><td>Selection type (EQ: Single value, BT: Interval)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VALFROM</code></td><td>Start value</td><td>CHAR (24)</td></tr>
+<tr><td><code>VALTO</code></td><td>End value</td><td>CHAR (24)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SETCLASS, SUBCLASS, SETNAME</code></td><td><a href="SETHEADER.html"><code>SETHEADER</code></a></td><td>All three fields are equal</td></tr>
+</tbody></table>
+<h2>Released CDS view</h2>
+<p><code>I_COSTCENTERHIERARCHYNODE, I_COSTCTRACTIVITYTYPEHIERNODE, I_FUNCTIONALAREAHIERNODE, I_PROFITCENTERHIERARCHYNODE</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#setleaf">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SETLEAF.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

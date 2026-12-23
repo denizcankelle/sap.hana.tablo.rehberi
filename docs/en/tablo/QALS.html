@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QALS table: Inspection lots | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table QALS: Inspection lots. Descriptions and types of its 22 fields: MANDANT, PRUEFLOS, WERK, ART, HERKUNFT, OBJNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QALS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QALS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QALS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "QALS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QALS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m9">Quality Management</a></nav>
+<h1><code>QALS</code> table</h1>
+<p>Inspection lots. Part of the Quality Management module in the SAP S/4HANA database.</p>
+<p class="not">The client field in this table is named <code>MANDANT</code>.</p>
+<p>Primary key: <code>MANDANT, PRUEFLOS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDANT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PRUEFLOS</code></td><td>Inspection lot number</td><td>NUMC (12)</td></tr>
+<tr><td><code>WERK</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>ART</code></td><td>Inspection type</td><td>CHAR (8)</td></tr>
+<tr><td><code>HERKUNFT</code></td><td>Inspection lot origin (01: Goods receipt, 03: Production) *</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LAGORTCHRG</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOSMENGE</code></td><td>Inspection lot quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MENGENEINH</code></td><td>Quantity unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>LMENGE01</code></td><td>Quantity transferred to unrestricted-use stock</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGE02</code></td><td>Quantity transferred to scrap</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGE03</code></td><td>Quantity set aside for the sample</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGE04</code></td><td>Quantity transferred to blocked stock *</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>STAT35</code></td><td>Usage decision was made (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENSTEHDAT</code></td><td>Creation date of the batch</td><td>DATS (8)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) *</td><td>CHAR (12)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item *</td><td>NUMC (5)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Material document *</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="QAVE.html"><code>QAVE</code></a>, <a href="QALT.html"><code>QALT</code></a>, <a href="QAMB.html"><code>QAMB</code></a>, <a href="QAMR.html"><code>QAMR</code></a>, <a href="QAMV.html"><code>QAMV</code></a>, <a href="QAPP.html"><code>QAPP</code></a>, <a href="QASE.html"><code>QASE</code></a>, <a href="QASR.html"><code>QASR</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="MHIO.html"><code>MHIO</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_INSPECTIONLOT</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qals">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QALS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QMEL table: Notifications (quality, maintenance, service) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table QMEL: Notifications (quality, maintenance, service). Descriptions and types of its 18 fields: MANDT, QMNUM, QMART, QMTXT, QMDAT, STRMN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QMEL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QMEL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QMEL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "QMEL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QMEL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m9">Quality Management</a></nav>
+<h1><code>QMEL</code> table</h1>
+<p>Notifications (quality, maintenance, service). Part of the Quality Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, QMNUM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>QMNUM</code></td><td>Notification number</td><td>CHAR (12)</td></tr>
+<tr><td><code>QMART</code></td><td>Notification type (for example Q1: Customer complaint, M1: Maintenance request, M2: Malfunction report) *</td><td>CHAR (2)</td></tr>
+<tr><td><code>QMTXT</code></td><td>Short text</td><td>CHAR (40)</td></tr>
+<tr><td><code>QMDAT</code></td><td>Notification date</td><td>DATS (8)</td></tr>
+<tr><td><code>STRMN</code></td><td>Requested start *</td><td>DATS (8)</td></tr>
+<tr><td><code>LTRMN</code></td><td>Requested finish *</td><td>DATS (8)</td></tr>
+<tr><td><code>PRIOK</code></td><td>Priority</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) *</td><td>CHAR (12)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>MAWERK</code></td><td>Plant of the material</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNUM</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNUM</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRUEFLOS</code></td><td>Inspection lot number</td><td>NUMC (12)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record *</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="QMFE.html"><code>QMFE</code></a>, <a href="QMMA.html"><code>QMMA</code></a>, <a href="QMSM.html"><code>QMSM</code></a>, <a href="QMUR.html"><code>QMUR</code></a>, <a href="QMIH.html"><code>QMIH</code></a>, <a href="MHIO.html"><code>MHIO</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qmel">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QMEL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

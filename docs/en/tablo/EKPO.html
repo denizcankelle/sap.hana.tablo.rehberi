@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EKPO table: Purchasing document item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table EKPO: Purchasing document item. Descriptions and types of its 33 fields: MANDT, EBELN, EBELP, LOEKZ, MATNR, TXZ01.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKPO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKPO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKPO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EKPO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKPO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m6">Purchasing and Invoice Verification</a></nav>
+<h1><code>EKPO</code> table</h1>
+<p>Purchasing document item. Part of the Purchasing and Invoice Verification module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, EBELN, EBELP</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item</td><td>NUMC (5)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator (L: Deleted, S: Blocked) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>TXZ01</code></td><td>Short text</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group</td><td>CHAR (9)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Order unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>BPRME</code></td><td>Order price unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Numerator for conversion from order unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREN</code></td><td>Denominator for conversion from order unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>NETPR</code></td><td>Net price (document currency)</td><td>CURR</td></tr>
+<tr><td><code>PEINH</code></td><td>Price unit (number of units the price is for)</td><td>DEC (5)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency)</td><td>CURR</td></tr>
+<tr><td><code>BRTWR</code></td><td>Gross amount</td><td>CURR</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code)</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSTYP</code></td><td>Item category (0: Standard, 2: Consignment, 3: Subcontracting, 5: Third party, 7: Stock transfer, 9: Service)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Account assignment category (blank: Stock, K: Cost center, F: Order, A: Asset, P: Project) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ELIKZ</code></td><td>Delivery completed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>EREKZ</code></td><td>Final invoice received (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Goods receipt is expected (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REPOS</code></td><td>Invoice is expected (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEBRE</code></td><td>Goods-receipt-based invoice verification (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RETPO</code></td><td>Returns item (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BANFN</code></td><td>Purchase requisition number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BNFPO</code></td><td>Purchase requisition item</td><td>NUMC (5)</td></tr>
+<tr><td><code>KONNR</code></td><td>Linked contract</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTPNR</code></td><td>Linked contract item</td><td>NUMC (5)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Overdelivery tolerance (%)</td><td>DEC (3,1)</td></tr>
+<tr><td><code>AFNAM</code></td><td>Requester</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN is equal</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="EKET.html"><code>EKET</code></a>, <a href="EKKN.html"><code>EKKN</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="EKES.html"><code>EKES</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="ESSR.html"><code>ESSR</code></a></p>
+<h2>Released CDS view</h2>
+<p><code>I_PURCHASEORDERITEMAPI01</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#ekpo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EKPO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

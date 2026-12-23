@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAAT_PLAN_VALUES table: Planned depreciation values | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table FAAT_PLAN_VALUES: Planned depreciation values. Descriptions and types of its 10 fields: MANDT, BUKRS, ANLN1, ANLN2, GJAHR, AFABE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FAAT_PLAN_VALUES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FAAT_PLAN_VALUES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FAAT_PLAN_VALUES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FAAT_PLAN_VALUES", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FAAT_PLAN_VALUES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m3">Fixed Assets</a></nav>
+<h1><code>FAAT_PLAN_VALUES</code> table</h1>
+<p>Planned depreciation values. Part of the Fixed Assets module in the SAP S/4HANA database.</p>
+<p class="not">Exists only in S/4HANA. Check the key in your own system with SE11.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Main asset number</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Asset subnumber</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>AFABE</code></td><td>Depreciation area</td><td>NUMC (2)</td></tr>
+<tr><td><code>POPER</code></td><td>Posting period (3 digits)</td><td>NUMC (3)</td></tr>
+<tr><td><code>SLALITTYPE</code></td><td>Subledger line item type</td><td>NUMC (5)</td></tr>
+<tr><td><code>HSL</code></td><td>Amount in company code currency</td><td>CURR</td></tr>
+<tr><td><code>RHCUR</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS, ANLN1, ANLN2</code></td><td><a href="ANLA.html"><code>ANLA</code></a></td><td>All three fields are equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/04-duran-varlik.md#faat_plan_values">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FAAT_PLAN_VALUES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
