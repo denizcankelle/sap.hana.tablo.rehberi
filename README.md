@@ -48,7 +48,7 @@ Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı deği
 
 Logo kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi), [Netsis Tablo Rehberi](https://github.com/denizcankelle/netsis.tablo.rehberi)
 
-Üç programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
+On programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
 ## Okuma notları
 

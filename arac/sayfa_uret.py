@@ -30,7 +30,7 @@ a{color:var(--ac)}
 code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;overflow-wrap:anywhere}
 .not{border-left:3px solid var(--ac);padding-left:10px}
 table{border-collapse:collapse;width:100%%;font-size:.92rem}
-th,td{text-align:left;padding:6px 10px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+th,td{text-align:left;padding:6px 10px 6px 0;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
 th{color:var(--mut);font-weight:500}
 .al td:nth-child(3){color:var(--mut);white-space:nowrap}
 @media(min-width:601px){td:first-child code{white-space:nowrap}}
@@ -93,7 +93,7 @@ def sayfa(baslik, ozet, yol, govde, kok, veri=None):
 {govde}
 <footer>
 <p>{A['uyari']}</p>
-<p><a href="{kok}">Tablo ve alan ara</a>, <a href="{kok}tablolar.html">bütün tablolar</a>, <a href="{PORTAL}karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="{DEPO}">GitHub deposu</a></p>
+<p><a href="{kok}">Tablo ve alan ara</a>, <a href="{kok}tablolar.html">bütün tablolar</a>, <a href="{PORTAL}karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="{DEPO}">GitHub deposu</a></p>
 </footer>
 </main>
 </body>
@@ -135,7 +135,7 @@ def tablo_sayfasi(t, adlar, gelen):
             g.append("</tbody></table>")
     if t["cds"]:
         g.append(f"<h2>Yayımlanmış CDS görünümü</h2>\n<p><code>{e(t['cds'])}</code></p>")
-    capa = re.sub(r"[^\w-]", "", ad.lower())
+    capa = re.sub(r"[^\w-]", "", ad.lower().replace(" ", "-"))
     g.append(f'<p><a href="{DEPO}/blob/main/moduller/{t["dosya"]}#{capa}">GitHub\'da aç</a>, '
              f'<a href="{DEPO}/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>')
     veri = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
