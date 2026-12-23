@@ -10,6 +10,7 @@ açıklamalar bu rehber için yazıldı, bu kaynaklardan metin alınmadı:
 - GoogleCloudPlatform/cortex-framework (Apache License 2.0)
 - GoogleCloudPlatform/cortex-data-foundation (Apache License 2.0)
 - fivetran/dbt_sap (Apache License 2.0)
+- NYokan/SAPTableHub (Apache License 2.0): alan adları, anahtarlar ve tipler
 - SAP/abap-atc-cr-cv-s4hc (Apache License 2.0): yayımlanmış CDS görünümü adları
 
 SAP, SAP HANA, SAP S/4HANA ve ABAP, SAP SE'nin Almanya'daki ve diğer ülkelerdeki

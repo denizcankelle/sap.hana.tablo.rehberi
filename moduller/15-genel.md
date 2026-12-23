@@ -1,6 +1,6 @@
 # Genel Tanımlar, Veri Sözlüğü ve Sistem Modülü
 
-[← Ana sayfa](../README.md) · 26 tablo
+[← Ana sayfa](../README.md) · 42 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -30,6 +30,22 @@
 | [`CDHDR`](#cdhdr) | Değişiklik belgesi başlığı | 8 |
 | [`CDPOS`](#cdpos) | Değişiklik belgesi kalemi | 10 |
 | [`STXH`](#stxh) | Uzun metin başlıkları | 5 |
+| [`DRAD`](#drad) | Dokümanların bağlı olduğu nesneler | 9 |
+| [`DRAW`](#draw) | Doküman bilgi kaydı (DMS) | 10 |
+| [`T005S`](#t005s) | Bölgeler / iller | 5 |
+| [`TADIR`](#tadir) | Geliştirme nesneleri dizini | 7 |
+| [`TCURN`](#tcurn) | Kur kotasyon ayarı (doğrudan/dolaylı) | 5 |
+| [`TCURV`](#tcurv) | Kur türleri | 5 |
+| [`TDEVC`](#tdevc) | Geliştirme paketleri | 5 |
+| [`TDWA`](#tdwa) | Doküman türleri | 4 |
+| [`TFACD`](#tfacd) | Fabrika takvimleri | 11 |
+| [`TNAPR`](#tnapr) | Çıktı programları ve formları | 8 |
+| [`DRAT`](#drat) | Doküman tanımları | 7 |
+| [`STXL`](#stxl) | Uzun metinlerin içeriği | 8 |
+| [`T002T`](#t002t) | Dil adları | 3 |
+| [`TCURW`](#tcurw) | Kur türü adları | 4 |
+| [`TDWAT`](#tdwat) | Doküman türü adları | 4 |
+| [`TFACT`](#tfact) | Fabrika takvimi adları | 3 |
 
 ## T000
 
@@ -572,3 +588,321 @@ Uzun metin başlıkları
 | `TDNAME` | CHAR | 70 | Metin anahtarı (örneğin belge numarası) |
 | `TDID` | CHAR | 4 | Metin kimliği |
 | `TDSPRAS` | LANG | 1 | Dil anahtarı |
+
+## DRAD
+
+Dokümanların bağlı olduğu nesneler
+
+**Birincil anahtar:** `MANDT`, `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL`, `DOKOB`, `OBZAE`, `OBJKY`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `DOKAR` | CHAR | 3 | Doküman türü |
+| `DOKNR` | CHAR | 25 | Doküman numarası |
+| `DOKVR` | CHAR | 2 | Doküman sürümü |
+| `DOKTL` | CHAR | 3 | Doküman parçası |
+| `DOKOB` | CHAR | 10 | Bağlı SAP nesnesi (örneğin MARA: Malzeme) |
+| `OBZAE` | NUMC | 4 | Nesne bağlantısı sayacı |
+| `OBJKY` | CHAR | 50 | Bağlı nesnenin anahtarı |
+| `DELFLAG` | CHAR | 1 | Silme göstergesi |
+
+## DRAW
+
+Doküman bilgi kaydı (DMS)
+
+**Birincil anahtar:** `MANDT`, `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `DOKAR` | CHAR | 3 | Doküman türü |
+| `DOKNR` | CHAR | 25 | Doküman numarası |
+| `DOKVR` | CHAR | 2 | Doküman sürümü |
+| `DOKTL` | CHAR | 3 | Doküman parçası |
+| `DOKST` | CHAR | 2 | Doküman durumu |
+| `DWNAM` | - |  | Sorumlu kullanıcı |
+| `ADATUM` | DATS | 8 | Değişiklik tarihi |
+| `LABOR` | CHAR | 3 | Laboratuvar / tasarım ofisi |
+| `AENNR` | CHAR | 12 | Değişiklik numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL` | [`DRAT`](#drat) | Dört alan da eşit |
+| `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL` | [`DRAD`](#drad) | Dört alan da eşit |
+| `DOKAR` | [`TDWA`](#tdwa) | DOKAR eşit |
+
+## T005S
+
+Bölgeler / iller
+
+**Birincil anahtar:** `MANDT`, `LAND1`, `BLAND`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LAND1` | CHAR | 3 | Ülke anahtarı |
+| `BLAND` | CHAR | 3 | Bölge / il kodu |
+| `FPRCD` | CHAR | 3 | İl vergi kodu |
+| `HERBL` | CHAR | 2 | Üretici ülkenin bölgesi |
+
+## TADIR
+
+Geliştirme nesneleri dizini
+
+**Birincil anahtar:** `PGMID`, `OBJECT`, `OBJ_NAME`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `PGMID` | - |  | Program kimliği (R3TR gibi) |
+| `OBJECT` | CHAR | 4 | Nesne türü |
+| `OBJ_NAME` | CHAR | 40 | Nesne adı |
+| `DEVCLASS` | CHAR | 30 | Paket |
+| `AUTHOR` | CHAR | 12 | Sorumlu kişi |
+| `SRCSYSTEM` | CHAR | 8 | Nesnenin kaynak sistemi |
+| `MASTERLANG` | LANG | 1 | Nesnenin asıl dili |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DEVCLASS` | [`TDEVC`](#tdevc) | DEVCLASS eşit |
+
+**Yayımlanmış CDS görünümü:** `I_CUSTABAPOBJDIRECTORYENTRY`
+
+## TCURN
+
+Kur kotasyon ayarı (doğrudan/dolaylı)
+
+**Birincil anahtar:** `MANDT`, `FCURR`, `TCURR`, `GDATU`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `FCURR` | CUKY | 5 | Çevrilen para birimi |
+| `TCURR` | CUKY | 5 | Hedef para birimi |
+| `GDATU` | CHAR | 8 | Geçerlilik tarihi (ters çevrilmiş) |
+| `NOTATION` | - |  | Kotasyon türü (1: Doğrudan, 2: Dolaylı) |
+
+**Yayımlanmış CDS görünümü:** `I_EXCHRATEQTANTYPERAWDATA`
+
+## TCURV
+
+Kur türleri
+
+**Birincil anahtar:** `MANDT`, `KURST`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+| `XINVR` | CHAR | 1 | Ters kur kullanılabilir (X) |
+| `BWAER` | CUKY | 5 | Referans para birimi |
+| `XBWRL` | CHAR | 1 | Kur, referans para birimi üzerinden hesaplanır (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KURST` | [`TCURW`](#tcurw) | KURST eşit |
+
+**Yayımlanmış CDS görünümü:** `I_EXCHANGERATETYPE`
+
+## TDEVC
+
+Geliştirme paketleri
+
+**Birincil anahtar:** `DEVCLASS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `DEVCLASS` | CHAR | 30 | Paket |
+| `DLVUNIT` | - |  | Yazılım bileşeni |
+| `COMPONENT` | - |  | Uygulama bileşeni |
+| `PARENTCL` | CHAR | 30 | Üst paket |
+| `AS4USER` | CHAR | 12 | Son değiştiren kullanıcı |
+
+**Yayımlanmış CDS görünümü:** `I_CUSTABAPPACKAGE`
+
+## TDWA
+
+Doküman türleri
+
+**Birincil anahtar:** `MANDT`, `DOKAR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `DOKAR` | CHAR | 3 | Doküman türü |
+| `KLASSE` | - |  | Sınıf numarası |
+| `KLASSENART` | CHAR | 3 | Sınıf türü |
+
+## TFACD
+
+Fabrika takvimleri
+
+**Birincil anahtar:** `IDENT`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `IDENT` | CHAR | 2 | Fabrika takvimi kimliği |
+| `HOCID` | CHAR | 2 | Resmî tatil takvimi kimliği |
+| `VJAHR` | NUMC | 4 | Geçerliliğin ilk yılı |
+| `BJAHR` | NUMC | 4 | Geçerliliğin son yılı |
+| `MOTAG` | CHAR | 1 | Pazartesi iş günü (X) |
+| `DITAG` | CHAR | 1 | Salı iş günü (X) |
+| `MIWCH` | CHAR | 1 | Çarşamba iş günü (X) |
+| `DOTAG` | CHAR | 1 | Perşembe iş günü (X) |
+| `FRTAG` | CHAR | 1 | Cuma iş günü (X) |
+| `SATAG` | CHAR | 1 | Cumartesi iş günü (X) |
+| `SOTAG` | CHAR | 1 | Pazar iş günü (X) |
+
+## TNAPR
+
+Çıktı programları ve formları
+
+**Birincil anahtar:** `MANDT`, `KSCHL`, `NACHA`, `KAPPL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KSCHL` | CHAR | 4 | Çıktı türü |
+| `NACHA` | CHAR | 1 | Gönderim yolu (1: Yazıcı, 5: Harici, 6: EDI) * |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `PGNAM` | CHAR | 40 | Basım programı |
+| `RONAM` | CHAR | 30 | Programdaki giriş noktası (FORM) |
+| `FONAM` | CHAR | 16 | SAPscript formu |
+| `SFORM` | - |  | Smart Form / PDF formu |
+
+## DRAT
+
+Doküman tanımları
+
+**Birincil anahtar:** `MANDT`, `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL`, `LANGU`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `DOKAR` | CHAR | 3 | Doküman türü |
+| `DOKNR` | CHAR | 25 | Doküman numarası |
+| `DOKVR` | CHAR | 2 | Doküman sürümü |
+| `DOKTL` | CHAR | 3 | Doküman parçası |
+| `LANGU` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `DKTXT` | CHAR | 40 | Doküman tanımı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL` | [`DRAW`](#draw) | Dört alan da eşit |
+
+## STXL
+
+Uzun metinlerin içeriği
+
+**Birincil anahtar:** `MANDT`, `RELID`, `TDOBJECT`, `TDNAME`, `TDID`, `TDSPRAS`, `SRTF2`
+
+> Metin sıkıştırılmış saklanır. İçeriği SQL ile değil ABAP `READ_TEXT` işleviyle okuyun; hangi metinlerin olduğunu `STXH` gösterir.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `RELID` | CHAR | 2 | Veri kümesi alanı |
+| `TDOBJECT` | CHAR | 10 | Metin nesnesi (örneğin VBBK: Satış başlığı, EKKO: Satınalma başlığı) * |
+| `TDNAME` | CHAR | 70 | Metin anahtarı (örneğin belge numarası) |
+| `TDID` | CHAR | 4 | Metin kimliği |
+| `TDSPRAS` | LANG | 1 | Dil anahtarı |
+| `SRTF2` | INT4 | 10 | Devam satırı numarası |
+| `CLUSTD` | - |  | Sıkıştırılmış içerik; doğrudan SQL ile okunamaz |
+
+## T002T
+
+Dil adları
+
+**Birincil anahtar:** `SPRAS`, `SPRSL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `SPRSL` | LANG | 1 | Dil anahtarı |
+| `SPTXT` | CHAR | 16 | Dilin adı |
+
+**Yayımlanmış CDS görünümü:** `I_LANGUAGETEXT`
+
+## TCURW
+
+Kur türü adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KURST`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+| `CURVW` | - |  | Kur türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KURST` | [`TCURV`](#tcurv) | KURST eşit |
+
+## TDWAT
+
+Doküman türü adları
+
+**Birincil anahtar:** `MANDT`, `CVLANG`, `DOKAR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CVLANG` | LANG | 1 | Dil anahtarı |
+| `DOKAR` | CHAR | 3 | Doküman türü |
+| `DARTXT` | - |  | Doküman türünün adı |
+
+## TFACT
+
+Fabrika takvimi adları
+
+**Birincil anahtar:** `IDENT`, `SPRAS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `IDENT` | CHAR | 2 | Fabrika takvimi kimliği |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `LTEXT` | CHAR | 60 | Uzun ad |

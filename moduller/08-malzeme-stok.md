@@ -1,6 +1,6 @@
 # Malzeme ve Stok Modülü
 
-[← Ana sayfa](../README.md) · 29 tablo
+[← Ana sayfa](../README.md) · 57 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -33,6 +33,34 @@
 | [`KSSK`](#kssk) | Nesnelerin sınıfları | 7 |
 | [`AUSP`](#ausp) | Nesnelerin özellik değerleri | 10 |
 | [`CABN`](#cabn) | Özellik tanımları | 5 |
+| [`IKPF`](#ikpf) | Stok sayım belgesi başlığı | 8 |
+| [`RKPF`](#rkpf) | Rezervasyon başlığı | 10 |
+| [`CAWN`](#cawn) | Özelliklerin izin verilen değerleri | 9 |
+| [`CHVW`](#chvw) | Parti izleme (nerede kullanıldı) kayıtları | 24 |
+| [`EBEW`](#ebew) | Müşteri siparişi stokunun değeri | 12 |
+| [`INOB`](#inob) | Sınıflandırılan nesnelerin iç numaraları | 5 |
+| [`ISEG`](#iseg) | Stok sayım belgesi kalemleri | 14 |
+| [`KSML`](#ksml) | Sınıfın özellikleri | 9 |
+| [`MEAN`](#mean) | Malzemenin barkodları (EAN/GTIN) | 7 |
+| [`MKOL`](#mkol) | Satıcıya ait konsinye stok | 12 |
+| [`MLAN`](#mlan) | Malzemenin ülke bazında vergi sınıfı | 6 |
+| [`MSPR`](#mspr) | Proje stoku | 12 |
+| [`MVER`](#mver) | Malzemenin dönemsel tüketimi | 16 |
+| [`OBEW`](#obew) | Satıcıdaki özel stokun değeri | 11 |
+| [`QBEW`](#qbew) | Proje stokunun değeri | 11 |
+| [`T134`](#t134) | Malzeme türleri | 6 |
+| [`T141`](#t141) | Malzeme durumları | 10 |
+| [`T149D`](#t149d) | Değerleme türleri (bölünmüş değerleme) | 5 |
+| [`TCLA`](#tcla) | Sınıf türleri | 4 |
+| [`CABNT`](#cabnt) | Sınıflandırma özelliklerinin adları | 5 |
+| [`CAWNT`](#cawnt) | Özellik değerlerinin adları | 6 |
+| [`MAMT`](#mamt) | Ölçü birimine özel malzeme adları | 7 |
+| [`SWOR`](#swor) | Sınıf adları | 5 |
+| [`T025T`](#t025t) | Değerleme sınıfı adları | 4 |
+| [`T141T`](#t141t) | Malzeme durumu adları | 4 |
+| [`T148T`](#t148t) | Özel stok göstergesi adları | 4 |
+| [`T157E`](#t157e) | Hareket nedeni metinleri | 5 |
+| [`TCLAT`](#tclat) | Sınıf türü adları | 4 |
 
 ## MARA
 
@@ -873,7 +901,719 @@ Nesnelerin özellik değerleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) * |
-| `ATINN` | NUMC | 10 | Özelliğin iç numarası * |
-| `ADZHL` | NUMC | 4 | Sayaç * |
-| `ATNAM` | CHAR | 30 | Özellik adı * |
+| `ATINN` | NUMC | 10 | Özelliğin iç numarası |
+| `ADZHL` | NUMC | 4 | Sayaç |
+| `ATNAM` | CHAR | 30 | Özellik adı |
 | `ATFOR` | CHAR | 4 | Veri biçimi (CHAR, NUM, DATE) * |
+
+## IKPF
+
+Stok sayım belgesi başlığı
+
+**Birincil anahtar:** `MANDT`, `IBLNR`, `GJAHR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `IBLNR` | CHAR | 10 | Sayım belgesi numarası |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `WERKS` | CHAR | 4 | Sayılan üretim yeri |
+| `LGORT` | CHAR | 4 | Depo yeri |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
+| `GIDAT` | DATS | 8 | Planlanan sayım tarihi |
+| `ZLDAT` | DATS | 8 | Son sayım tarihi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `IBLNR`, `GJAHR` | [`ISEG`](#iseg) | İki alan da eşit |
+| `WERKS`, `LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
+## RKPF
+
+Rezervasyon başlığı
+
+**Birincil anahtar:** `MANDT`, `RSNUM`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `RSNUM` | NUMC | 10 | Rezervasyon numarası |
+| `RSDAT` | DATS | 8 | Rezervasyonun ana tarihi |
+| `USNAM` | CHAR | 12 | Kullanıcı |
+| `BWART` | CHAR | 3 | Hareket türü |
+| `WEMPF` | CHAR | 12 | Malı teslim alan |
+| `KOSTL` | CHAR | 10 | Masraf yeri |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
+| `UMWRK` | CHAR | 4 | Karşı üretim yeri |
+| `UMLGO` | CHAR | 4 | Karşı depo yeri |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RSNUM` | [`RESB`](#resb) | RSNUM eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BWART` | [`T156`](#t156) | BWART eşit |
+
+## CAWN
+
+Özelliklerin izin verilen değerleri
+
+**Birincil anahtar:** `MANDT`, `ATINN`, `ATZHL`, `ADZHL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `ATINN` | NUMC | 10 | Özelliğin iç numarası |
+| `ATZHL` | NUMC | 3 | Değer sayacı |
+| `ADZHL` | NUMC | 4 | Değişiklik sayacı |
+| `ATWRT` | CHAR | 70 | İzin verilen değer (metin) |
+| `ATFLV` | FLTP | 16 | Özellik değeri (sayı, alt sınır) |
+| `ATFLB` | FLTP | 16 | Özellik değeri (sayı, üst sınır) |
+| `DATUV` | DATS | 8 | Geçerlilik başlangıcı |
+| `LKENZ` | CHAR | 1 | Silme göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ATINN` | [`CABN`](#cabn) | ATINN eşit |
+| `ATINN`, `ATZHL` | [`CAWNT`](#cawnt) | İki alan da eşit |
+
+## CHVW
+
+Parti izleme (nerede kullanıldı) kayıtları
+
+**Birincil anahtar:** `MANDT`, `XZUGA`, `WERKS`, `MATNR`, `CHARG`, `AUFNR`, `AUFPS`, `EBELN`, `EBELP`, `KDAUF`, `KDPOS`, `MBLNR`, `MJAHR`, `ZEILE`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `XZUGA` | CHAR | 1 | Giriş hareketi (X) |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `CHARG` | CHAR | 10 | Parti numarası |
+| `AUFNR` | CHAR | 12 | Sipariş numarası (iç, üretim veya bakım) |
+| `AUFPS` | - |  | Sipariş kalemi |
+| `EBELN` | CHAR | 10 | Satınalma belge numarası |
+| `EBELP` | NUMC | 5 | Satınalma belge kalemi |
+| `KDAUF` | CHAR | 10 | Müşteri siparişi |
+| `KDPOS` | NUMC | 6 | Müşteri siparişi kalemi |
+| `MBLNR` | CHAR | 10 | Malzeme belgesi numarası |
+| `MJAHR` | NUMC | 4 | Malzeme belgesi yılı |
+| `ZEILE` | NUMC | 4 | Malzeme belgesi kalemi |
+| `BUDAT` | DATS | 8 | Kayıt tarihi |
+| `BWART` | CHAR | 3 | Hareket türü |
+| `SHKZG` | CHAR | 1 | Borç/alacak göstergesi (S: Borç, H: Alacak) |
+| `MENGE` | QUAN | 13,3 | Miktar |
+| `MEINS` | UNIT | 3 | Ölçü birimi |
+| `LIFNR` | CHAR | 10 | Satıcı numarası |
+| `KUNNR` | CHAR | 10 | Müşteri numarası |
+| `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+| `POSNR` | NUMC | 6 | Kalem numarası |
+| `UMWRK` | CHAR | 4 | Karşı üretim yeri |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+
+## EBEW
+
+Müşteri siparişi stokunun değeri
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `BWKEY`, `BWTAR`, `SOBKZ`, `VBELN`, `POSNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `BWKEY` | CHAR | 4 | Değerleme alanı |
+| `BWTAR` | CHAR | 10 | Değerleme türü |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
+| `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+| `POSNR` | NUMC | 6 | Kalem numarası |
+| `LBKUM` | QUAN | 13,3 | Değerlenmiş toplam stok |
+| `SALK3` | CURR |  | Değerlenmiş stokun tutarı |
+| `VPRSV` | CHAR | 1 | Fiyat kontrolü (S: Standart fiyat, V: Hareketli ortalama) * |
+| `VERPR` | CURR |  | Hareketli ortalama fiyat |
+| `STPRS` | CURR |  | Standart fiyat |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR`, `BWKEY`, `BWTAR` | [`MBEW`](#mbew) | Üç alan da eşit |
+| `VBELN`, `POSNR` | [`VBAP`](06-satis.md#vbap) | İki alan da eşit |
+| `MATNR`, `VBELN`, `POSNR` | [`MSKA`](#mska) | Üç alan da eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+
+## INOB
+
+Sınıflandırılan nesnelerin iç numaraları
+
+**Birincil anahtar:** `MANDT`, `CUOBJ`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CUOBJ` | NUMC | 18 | Sınıflandırma nesnesinin iç numarası |
+| `KLART` | CHAR | 3 | Sınıf türü |
+| `OBTAB` | CHAR | 30 | Nesnenin tablosu |
+| `OBJEK` | CHAR | 50 | Nesne anahtarı (örneğin malzeme numarası) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KLART` | [`TCLA`](#tcla) | KLART eşit |
+
+## ISEG
+
+Stok sayım belgesi kalemleri
+
+**Birincil anahtar:** `MANDT`, `IBLNR`, `GJAHR`, `ZEILI`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `IBLNR` | CHAR | 10 | Sayım belgesi numarası |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `ZEILI` | NUMC | 3 | Sayım belgesi kalemi |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `LGORT` | CHAR | 4 | Depo yeri |
+| `CHARG` | CHAR | 10 | Parti numarası |
+| `BUCHM` | QUAN | 13,3 | Sayım anındaki kayıtlı stok |
+| `MEINS` | UNIT | 3 | Ölçü birimi |
+| `XZAEL` | CHAR | 1 | Kalem sayıldı (X) |
+| `XDIFF` | CHAR | 1 | Fark kaydedildi (X) |
+| `MBLNR` | CHAR | 10 | Malzeme belgesi numarası |
+| `MJAHR` | NUMC | 4 | Malzeme belgesi yılı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `IBLNR`, `GJAHR` | [`IKPF`](#ikpf) | İki alan da eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `MBLNR`, `MJAHR` | [`MKPF`](#mkpf) | İki alan da eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
+## KSML
+
+Sınıfın özellikleri
+
+**Birincil anahtar:** `MANDT`, `CLINT`, `POSNR`, `ADZHL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CLINT` | NUMC | 10 | Sınıfın iç numarası |
+| `POSNR` | NUMC | 3 | Özelliğin sınıftaki sırası |
+| `ADZHL` | NUMC | 4 | Değişiklik sayacı |
+| `IMERK` | NUMC | 10 | Özelliğin iç numarası |
+| `KLART` | CHAR | 3 | Sınıf türü |
+| `DATUV` | DATS | 8 | Geçerlilik başlangıcı |
+| `AENNR` | CHAR | 12 | Değişiklik numarası |
+| `LKENZ` | CHAR | 1 | Silme göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CLINT` | [`KLAH`](#klah) | CLINT eşit |
+
+## MEAN
+
+Malzemenin barkodları (EAN/GTIN)
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `MEINH`, `LFNUM`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `LFNUM` | CHAR | 5 | Sıra numarası |
+| `EAN11` | CHAR | 18 | Barkod (EAN/UPC) |
+| `EANTP` | CHAR | 2 | Barkod kategorisi |
+| `HPEAN` | CHAR | 1 | Ana barkod (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR`, `MEINH` | [`MARM`](#marm) | İki alan da eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+
+## MKOL
+
+Satıcıya ait konsinye stok
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `WERKS`, `LGORT`, `CHARG`, `SOBKZ`, `LIFNR`
+
+> S/4HANA'da stok miktarları `MATDOC` üzerinden hesaplanır; doğrudan SQL'de `NSDM_V_MKOL` görünümünü kullanın.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `LGORT` | CHAR | 4 | Depo yeri |
+| `CHARG` | CHAR | 10 | Parti numarası |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
+| `LIFNR` | CHAR | 10 | Satıcı numarası |
+| `LFGJA` | NUMC | 4 | Güncel dönemin mali yılı |
+| `LFMON` | NUMC | 2 | Güncel dönem (kayıt dönemi) |
+| `SLABS` | QUAN | 13,3 | Serbest konsinye stok |
+| `SINSM` | QUAN | 13,3 | Kalite kontroldeki konsinye stok |
+| `SSPEM` | QUAN | 13,3 | Bloke konsinye stok |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR`, `WERKS`, `LGORT` | [`MARD`](#mard) | Üç alan da eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
+## MLAN
+
+Malzemenin ülke bazında vergi sınıfı
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `ALAND`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `ALAND` | CHAR | 3 | Ülke anahtarı |
+| `TAXM1` | CHAR | 1 | 1. vergi sınıfı |
+| `TAXM2` | CHAR | 1 | 2. vergi sınıfı |
+| `TAXIM` | CHAR | 1 | Satınalma vergi göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+
+## MSPR
+
+Proje stoku
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `WERKS`, `LGORT`, `CHARG`, `SOBKZ`, `PSPNR`
+
+> S/4HANA'da stok miktarları `MATDOC` üzerinden hesaplanır; doğrudan SQL'de `NSDM_V_MSPR` görünümünü kullanın. *
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `LGORT` | CHAR | 4 | Depo yeri |
+| `CHARG` | CHAR | 10 | Parti numarası |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
+| `PSPNR` | NUMC | 8 | PYP öğesi (iç numara) |
+| `LFGJA` | NUMC | 4 | Güncel dönemin mali yılı |
+| `LFMON` | NUMC | 2 | Güncel dönem (kayıt dönemi) |
+| `PRLAB` | QUAN | 13,3 | Serbest proje stoku |
+| `PRINS` | QUAN | 13,3 | Kalite kontroldeki proje stoku |
+| `PRSPE` | QUAN | 13,3 | Bloke proje stoku |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PSPNR` | [`PRPS`](12-proje.md#prps) | PSPNR eşit |
+| `MATNR`, `WERKS`, `LGORT` | [`MARD`](#mard) | Üç alan da eşit |
+| `MATNR`, `PSPNR` | [`QBEW`](#qbew) | İki alan da eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
+**Yayımlanmış CDS görünümü:** `I_MATERIALSTOCK`
+
+## MVER
+
+Malzemenin dönemsel tüketimi
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `WERKS`, `GJAHR`, `PERKZ`, `ZAHLR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `PERKZ` | CHAR | 1 | Dönem türü (M: Aylık, W: Haftalık) * |
+| `ZAHLR` | NUMC | 2 | Devam kaydı sayacı |
+| `GSV01` | QUAN | 13,3 | 1. dönemin toplam tüketimi |
+| `GSV02` | QUAN | 13,3 | 2. dönemin toplam tüketimi |
+| `GSV03` | QUAN | 13,3 | 3. dönemin toplam tüketimi |
+| `GSV04` | QUAN | 13,3 | 4. dönemin toplam tüketimi |
+| `GSV05` | QUAN | 13,3 | 5. dönemin toplam tüketimi |
+| `GSV06` | QUAN | 13,3 | 6. dönemin toplam tüketimi |
+| `GSV07` | QUAN | 13,3 | 7. dönemin toplam tüketimi |
+| `GSV08` | QUAN | 13,3 | 8. dönemin toplam tüketimi |
+| `GSV09` | QUAN | 13,3 | 9. dönemin toplam tüketimi |
+| `GSV10` | QUAN | 13,3 | 10. dönemin toplam tüketimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
+## OBEW
+
+Satıcıdaki özel stokun değeri
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `BWKEY`, `BWTAR`, `SOBKZ`, `LIFNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `BWKEY` | CHAR | 4 | Değerleme alanı |
+| `BWTAR` | CHAR | 10 | Değerleme türü |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
+| `LIFNR` | CHAR | 10 | Satıcı numarası |
+| `LBKUM` | QUAN | 13,3 | Değerlenmiş toplam stok |
+| `SALK3` | CURR |  | Değerlenmiş stokun tutarı |
+| `VPRSV` | CHAR | 1 | Fiyat kontrolü (S: Standart fiyat, V: Hareketli ortalama) * |
+| `VERPR` | CURR |  | Hareketli ortalama fiyat |
+| `STPRS` | CURR |  | Standart fiyat |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR`, `BWKEY`, `BWTAR` | [`MBEW`](#mbew) | Üç alan da eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+
+## QBEW
+
+Proje stokunun değeri
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `BWKEY`, `BWTAR`, `SOBKZ`, `PSPNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `BWKEY` | CHAR | 4 | Değerleme alanı |
+| `BWTAR` | CHAR | 10 | Değerleme türü |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
+| `PSPNR` | NUMC | 8 | PYP öğesi (iç numara) |
+| `LBKUM` | QUAN | 13,3 | Değerlenmiş toplam stok |
+| `SALK3` | CURR |  | Değerlenmiş stokun tutarı |
+| `VPRSV` | CHAR | 1 | Fiyat kontrolü (S: Standart fiyat, V: Hareketli ortalama) * |
+| `VERPR` | CURR |  | Hareketli ortalama fiyat |
+| `STPRS` | CURR |  | Standart fiyat |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR`, `BWKEY`, `BWTAR` | [`MBEW`](#mbew) | Üç alan da eşit |
+| `PSPNR` | [`PRPS`](12-proje.md#prps) | PSPNR eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+
+## T134
+
+Malzeme türleri
+
+**Birincil anahtar:** `MANDT`, `MTART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MTART` | CHAR | 4 | Malzeme türü (ROH: Hammadde, HALB: Yarı mamul, FERT: Mamul, HIBE: İşletme malzemesi) |
+| `MTREF` | - |  | Referans malzeme türü |
+| `NUMKI` | CHAR | 2 | İç numara aralığı |
+| `NUMKE` | CHAR | 2 | Dış numara aralığı |
+| `KKREF` | CHAR | 4 | Hesap kategorisi referansı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MTART` | [`T134T`](#t134t) | MTART eşit |
+
+## T141
+
+Malzeme durumları
+
+**Birincil anahtar:** `MANDT`, `MMSTA`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MMSTA` | CHAR | 2 | Üretim yerine özgü malzeme durumu |
+| `DEINK` | - |  | Satınalmaya etkisi |
+| `DSTLK` | - |  | Ürün ağacı başlığına etkisi |
+| `DAPLA` | - |  | İş planına etkisi |
+| `DDISP` | - |  | Malzeme ihtiyaç planlamasına etkisi |
+| `DFAKO` | - |  | Üretim siparişi başlığına etkisi |
+| `DBEST` | - |  | Stok yönetimine etkisi |
+| `DPROG` | - |  | Tahmine etkisi |
+| `DERZK` | - |  | Maliyet hesabına etkisi |
+
+## T149D
+
+Değerleme türleri (bölünmüş değerleme)
+
+**Birincil anahtar:** `MANDT`, `BWTAR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BWTAR` | CHAR | 10 | Değerleme türü |
+| `KKREF` | CHAR | 4 | Hesap kategorisi referansı |
+| `BSEXT` | CHAR | 1 | Dış tedarike izin verilir |
+| `BSINT` | CHAR | 1 | Kendi üretimine izin verilir |
+
+## TCLA
+
+Sınıf türleri
+
+**Birincil anahtar:** `MANDT`, `KLART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KLART` | CHAR | 3 | Sınıf türü |
+| `OBTAB` | CHAR | 30 | Nesnenin tablosu |
+| `MULTOBJ` | CHAR | 1 | Birden çok nesne türüne izin verilir (X) |
+
+## CABNT
+
+Sınıflandırma özelliklerinin adları
+
+**Birincil anahtar:** `MANDT`, `ATINN`, `SPRAS`, `ADZHL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `ATINN` | NUMC | 10 | Özelliğin iç numarası |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `ADZHL` | NUMC | 4 | Değişiklik sayacı |
+| `ATBEZ` | CHAR | 30 | Özelliğin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ATINN` | [`CABN`](#cabn) | ATINN eşit |
+
+## CAWNT
+
+Özellik değerlerinin adları
+
+**Birincil anahtar:** `MANDT`, `ATINN`, `ATZHL`, `SPRAS`, `ADZHL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `ATINN` | NUMC | 10 | Özelliğin iç numarası |
+| `ATZHL` | NUMC | 3 | Değer sayacı |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `ADZHL` | NUMC | 4 | Değişiklik sayacı |
+| `ATWTB` | - |  | Özellik değerinin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ATINN`, `ATZHL` | [`CAWN`](#cawn) | İki alan da eşit |
+| `ATINN` | [`CABN`](#cabn) | ATINN eşit |
+
+## MAMT
+
+Ölçü birimine özel malzeme adları
+
+**Birincil anahtar:** `MANDT`, `MATNR`, `SPRAS`, `MEINH`, `MTXID`, `LFDNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
+| `MTXID` | - |  | Metin kimliği |
+| `LFDNR` | NUMC | 2 | Sıra numarası |
+| `MAKTM` | CHAR | 40 | Ölçü birimine özel malzeme adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+
+## SWOR
+
+Sınıf adları
+
+**Birincil anahtar:** `MANDT`, `CLINT`, `SPRAS`, `KLPOS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `CLINT` | NUMC | 10 | Sınıfın iç numarası |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KLPOS` | - |  | Metin sırası |
+| `KSCHL` | CHAR | 40 | Sınıfın adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CLINT` | [`KLAH`](#klah) | CLINT eşit |
+
+## T025T
+
+Değerleme sınıfı adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `BKLAS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `BKLAS` | CHAR | 4 | Değerleme sınıfı |
+| `BKBEZ` | CHAR | 25 | Değerleme sınıfının adı |
+
+## T141T
+
+Malzeme durumu adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `MMSTA`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `MMSTA` | CHAR | 2 | Üretim yerine özgü malzeme durumu |
+| `MTSTB` | CHAR | 25 | Malzeme durumunun adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MMSTA` | [`T141`](#t141) | MMSTA eşit |
+
+## T148T
+
+Özel stok göstergesi adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `SOBKZ`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
+| `SOTXT` | CHAR | 20 | Özel stokun adı |
+
+## T157E
+
+Hareket nedeni metinleri
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `BWART`, `GRUND`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `BWART` | CHAR | 3 | Hareket türü |
+| `GRUND` | NUMC | 4 | Hareket nedeni |
+| `GRTXT` | CHAR | 20 | Hareket nedeninin metni |
+
+## TCLAT
+
+Sınıf türü adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KLART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KLART` | CHAR | 3 | Sınıf türü |
+| `ARTXT` | - |  | Sınıf türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KLART` | [`TCLA`](#tcla) | KLART eşit |
