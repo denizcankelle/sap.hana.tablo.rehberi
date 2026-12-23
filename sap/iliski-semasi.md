@@ -86,6 +86,57 @@ erDiagram
     STAS }o--|| STPO : "STLNR, STLKN"
 ```
 
+## Nakliye
+
+```mermaid
+erDiagram
+    VTTK ||--o{ VTTP : "TKNUM"
+    VTTK ||--o{ VTTS : "TKNUM"
+    VTTS ||--o{ VTSP : "TKNUM, TSNUM"
+    VTTP ||--o{ VTSP : "TKNUM, TPNUM"
+    LIKP ||--o{ VTTP : "VBELN"
+    VFKK ||--o{ VFKP : "FKNUM"
+    VTTK ||--o{ VFKP : "TKNUM, REBEL"
+```
+
+## Kalite ve bakım
+
+```mermaid
+erDiagram
+    QALS ||--o{ QAMV : "PRUEFLOS"
+    QAMV ||--o| QAMR : "PRUEFLOS, VORGLFNR, MERKNR"
+    QAMV ||--o{ QASE : "PRUEFLOS, VORGLFNR, MERKNR"
+    QALS ||--o{ QAVE : "PRUEFLOS"
+    QALS ||--o{ QAMB : "PRUEFLOS"
+    QMEL ||--o{ QMFE : "QMNUM"
+    QMFE ||--o{ QMUR : "QMNUM, FENUM"
+    QMEL ||--o{ QMSM : "QMNUM"
+    EQUI ||--o{ EQUZ : "EQUNR"
+    MPLA ||--o{ MPOS : "WARPL"
+    MPLA ||--o{ MHIS : "WARPL"
+    IMPTT ||--o{ IMRG : "POINT"
+```
+
+## Taşıma birimi ve sayım
+
+```mermaid
+erDiagram
+    VEKP ||--o{ VEPO : "VENUM"
+    LIPS ||--o{ VEPO : "VBELN, POSNR"
+    IKPF ||--o{ ISEG : "IBLNR, GJAHR"
+    ISEG }o--o| MATDOC : "MBLNR, MJAHR"
+```
+
+## Entegrasyon ve yetki
+
+```mermaid
+erDiagram
+    EDIDC ||--o{ EDID4 : "DOCNUM"
+    EDIDC ||--o{ EDIDS : "DOCNUM"
+    AGR_1251 }o--o{ AGR_USERS : "AGR_NAME"
+    USR21 }o--|| ADRP : "PERSNUMBER"
+```
+
 ## İş ortağı
 
 ```mermaid

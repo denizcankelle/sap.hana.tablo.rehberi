@@ -1,6 +1,6 @@
 # Satış, Sevkiyat ve Fatura Modülü
 
-[← Ana sayfa](../README.md) · 25 tablo
+[← Ana sayfa](../README.md) · 65 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -29,6 +29,46 @@
 | [`TVLKT`](#tvlkt) | Teslimat türü adları | 4 |
 | [`TVAGT`](#tvagt) | Ret nedeni adları | 4 |
 | [`TVSTT`](#tvstt) | Sevkiyat yeri adları | 4 |
+| [`FPLA`](#fpla) | Fatura planı başlığı | 6 |
+| [`VBUK`](#vbuk) | Satış belgesi başlık durumu (ECC) | 8 |
+| [`A005`](#a005) | Koşul tablosu: müşteri ve malzeme bazında fiyat | 10 |
+| [`A305`](#a305) | Koşul tablosu: müşteri ve malzeme bazında fiyat (onay durumlu) | 11 |
+| [`FPLT`](#fplt) | Fatura planı tarihleri ve tutarları | 8 |
+| [`KONM`](#konm) | Koşulun miktar kademeleri | 6 |
+| [`KONV`](#konv) | Belge fiyat koşulları (ECC) | 11 |
+| [`T683S`](#t683s) | Fiyatlandırma şeması adımları | 9 |
+| [`T683V`](#t683v) | Fiyatlandırma şeması belirleme | 7 |
+| [`T685A`](#t685a) | Koşul türü fiyatlandırma ayarları | 6 |
+| [`TPAR`](#tpar) | Muhatap rolleri | 3 |
+| [`TVAP`](#tvap) | Satış kalem kategorileri | 4 |
+| [`TVBUR`](#tvbur) | Satış büroları | 3 |
+| [`TVFK`](#tvfk) | Satış faturası türleri | 4 |
+| [`TVKGR`](#tvkgr) | Satış grupları | 2 |
+| [`TVLK`](#tvlk) | Teslimat türleri | 4 |
+| [`TVST`](#tvst) | Sevkiyat yerleri | 5 |
+| [`TVTA`](#tvta) | Satış alanları | 8 |
+| [`VBBE`](#vbbe) | Malzemenin satış ihtiyaçları | 9 |
+| [`VBUP`](#vbup) | Satış belgesi kalem durumu (ECC) | 8 |
+| [`VEDA`](#veda) | Satış sözleşmesi verileri | 8 |
+| [`T151T`](#t151t) | Müşteri grubu adları | 4 |
+| [`T171T`](#t171t) | Satış bölgesi adları | 4 |
+| [`T176T`](#t176t) | Müşteri siparişi türü adları | 4 |
+| [`T178T`](#t178t) | Malzeme fiyatlandırma grubu adları | 4 |
+| [`T188T`](#t188t) | Müşteri fiyat grubu adları | 4 |
+| [`T189T`](#t189t) | Fiyat listesi türü adları | 4 |
+| [`T683T`](#t683t) | Fiyatlandırma adımı metinleri | 8 |
+| [`T683U`](#t683u) | Fiyatlandırma şeması adları | 6 |
+| [`T685T`](#t685t) | Koşul türü adları | 6 |
+| [`TINCT`](#tinct) | Incoterms adları | 4 |
+| [`TPART`](#tpart) | Muhatap rolü adları | 4 |
+| [`TVAPT`](#tvapt) | Satış kalem kategorisi adları | 4 |
+| [`TVAUT`](#tvaut) | Sipariş nedeni adları | 4 |
+| [`TVFST`](#tvfst) | Fatura blokajı nedenleri | 4 |
+| [`TVKBT`](#tvkbt) | Satış bürosu adları | 4 |
+| [`TVKMT`](#tvkmt) | Malzeme hesap tayin grubu adları | 4 |
+| [`TVKTT`](#tvktt) | Müşteri hesap tayin grubu adları | 4 |
+| [`TVLST`](#tvlst) | Teslimat blokajı nedenleri | 4 |
+| [`TVZBT`](#tvzbt) | Müşteri ödeme koşulu metinleri | 4 |
 
 ## VBAK
 
@@ -493,8 +533,8 @@ Koşul (fiyat) ana kaydı başlığı
 | `VAKEY` | CHAR | 100 | Değişken anahtar |
 | `DATAB` | DATS | 8 | Geçerlilik başlangıcı |
 | `DATBI` | DATS | 8 | Geçerlilik bitişi |
-| `ERDAT` | DATS | 8 | Oluşturulma tarihi * |
-| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı * |
+| `ERDAT` | DATS | 8 | Oluşturulma tarihi |
+| `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
 
 **Yayımlanmış CDS görünümü:** `I_SLSPRCGCONDITIONRECORD`
 
@@ -511,8 +551,8 @@ Koşul (fiyat) ana kaydı kalemi
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `KNUMH` | CHAR | 10 | Koşul kaydı numarası |
 | `KOPOS` | NUMC | 2 | Koşul sıra numarası |
-| `KSCHL` | CHAR | 4 | Koşul türü * |
-| `KBETR` | CURR |  | Tutar veya oran; yüzdeler 10 ile çarpılmış tutulur * |
+| `KSCHL` | CHAR | 4 | Koşul türü |
+| `KBETR` | CURR |  | Tutar veya oran; yüzdeler 10 ile çarpılmış tutulur |
 | `KONWA` | CUKY | 5 | Para birimi veya % |
 | `KPEIN` | DEC | 5 | Fiyat birimi |
 | `KMEIN` | UNIT | 3 | Ölçü birimi |
@@ -537,12 +577,12 @@ Müşteri malzeme bilgi kaydı
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) |
-| `VKORG` | CHAR | 4 | Satış organizasyonu * |
-| `VTWEG` | CHAR | 2 | Dağıtım kanalı * |
-| `KUNNR` | CHAR | 10 | Müşteri numarası * |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `KUNNR` | CHAR | 10 | Müşteri numarası |
 | `MATNR` | CHAR | 40 | Malzeme numarası |
-| `KDMAT` | CHAR | 35 | Müşterinin malzeme numarası * |
-| `POSTX` | CHAR | 40 | Müşterinin malzeme tanımı * |
+| `KDMAT` | CHAR | 35 | Müşterinin malzeme numarası |
+| `POSTX` | CHAR | 40 | Müşterinin malzeme tanımı |
 
 **İlişkiler**
 
@@ -662,9 +702,9 @@ Satış belgesi türleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) * |
-| `AUART` | CHAR | 4 | Satış belgesi türü * |
-| `VBTYP` | CHAR | 4 | Belge kategorisi * |
-| `KALVG` | CHAR | 1 | Fiyatlandırma şeması göstergesi * |
+| `AUART` | CHAR | 4 | Satış belgesi türü |
+| `VBTYP` | CHAR | 4 | Belge kategorisi |
+| `KALVG` | CHAR | 1 | Fiyatlandırma şeması göstergesi |
 | `LFARV` | CHAR | 4 | Varsayılan teslimat türü * |
 | `FKARV` | CHAR | 4 | Varsayılan fatura türü * |
 
@@ -682,8 +722,8 @@ Satış belgesi türü adları
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) * |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) * |
-| `AUART` | CHAR | 4 | Satış belgesi türü * |
-| `BEZEI` | CHAR | 20 | Tanım * |
+| `AUART` | CHAR | 4 | Satış belgesi türü |
+| `BEZEI` | CHAR | 20 | Tanım |
 
 **Yayımlanmış CDS görünümü:** `I_SALESDOCUMENTTYPE`
 
@@ -699,8 +739,8 @@ Fatura türü adları
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) * |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) * |
-| `FKART` | CHAR | 4 | Fatura türü * |
-| `VTEXT` | CHAR | 40 | Tanım * |
+| `FKART` | CHAR | 4 | Fatura türü |
+| `VTEXT` | CHAR | 40 | Tanım |
 
 **Yayımlanmış CDS görünümü:** `I_BILLINGDOCUMENTTYPE`
 
@@ -716,8 +756,8 @@ Teslimat türü adları
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Üst birim (client) * |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) * |
-| `LFART` | CHAR | 4 | Teslimat türü * |
-| `VTEXT` | CHAR | 20 | Tanım * |
+| `LFART` | CHAR | 4 | Teslimat türü |
+| `VTEXT` | CHAR | 20 | Tanım |
 
 **Yayımlanmış CDS görünümü:** `I_DELIVERYDOCUMENTTYPETEXT`
 
@@ -754,3 +794,863 @@ Sevkiyat yeri adları
 | `VTEXT` | CHAR | 30 | Tanım |
 
 **Yayımlanmış CDS görünümü:** `I_SHIPPINGPOINT`
+
+## FPLA
+
+Fatura planı başlığı
+
+**Birincil anahtar:** `MANDT`, `FPLNR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `FPLNR` | CHAR | 10 | Fatura planı numarası |
+| `FPART` | CHAR | 2 | Fatura planı türü |
+| `BEDAT` | DATS | 8 | Başlangıç tarihi |
+| `ENDAT` | DATS | 8 | Bitiş tarihi |
+| `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FPLNR` | [`FPLT`](#fplt) | FPLNR eşit |
+| `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+
+## VBUK
+
+Satış belgesi başlık durumu (ECC)
+
+**Birincil anahtar:** `MANDT`, `VBELN`
+
+> S/4HANA'da kaldırıldı. Aynı alanlar `VBAK`, `LIKP` ve `VBRK` başlıklarındadır.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+| `GBSTK` | CHAR | 1 | Genel durum (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı) * |
+| `LFSTK` | CHAR | 1 | Teslimat durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı) * |
+| `FKSTK` | CHAR | 1 | Fatura durumu * |
+| `WBSTK` | CHAR | 1 | Mal hareketi durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı) * |
+| `ABSTK` | CHAR | 1 | Ret durumu (A: Ret yok, B: Kısmen reddedildi, C: Tamamı reddedildi) * |
+| `CMGST` | CHAR | 1 | Kredi kontrol durumu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VBELN` | [`VBUP`](#vbup) | VBELN eşit |
+| `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+
+## A005
+
+Koşul tablosu: müşteri ve malzeme bazında fiyat
+
+**Birincil anahtar:** `MANDT`, `KAPPL`, `KSCHL`, `VKORG`, `VTWEG`, `KUNNR`, `MATNR`, `DATBI`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `KSCHL` | CHAR | 4 | Koşul türü |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `KUNNR` | CHAR | 10 | Müşteri numarası |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `DATBI` | DATS | 8 | Geçerlilik bitişi |
+| `DATAB` | DATS | 8 | Geçerlilik başlangıcı |
+| `KNUMH` | CHAR | 10 | Koşul kaydı numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KNUMH` | [`KONP`](#konp) | KNUMH eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `KNUMH` | [`KONH`](#konh) | KNUMH eşit |
+
+## A305
+
+Koşul tablosu: müşteri ve malzeme bazında fiyat (onay durumlu)
+
+**Birincil anahtar:** `MANDT`, `KAPPL`, `KSCHL`, `VKORG`, `VTWEG`, `KUNNR`, `MATNR`, `KFRST`, `DATBI`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `KSCHL` | CHAR | 4 | Koşul türü |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `KUNNR` | CHAR | 10 | Müşteri numarası |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `KFRST` | CHAR | 1 | Onay durumu (boş: Onaylı) |
+| `DATBI` | DATS | 8 | Geçerlilik bitişi |
+| `DATAB` | DATS | 8 | Geçerlilik başlangıcı |
+| `KNUMH` | CHAR | 10 | Koşul kaydı numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KNUMH` | [`KONP`](#konp) | KNUMH eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `KNUMH` | [`KONH`](#konh) | KNUMH eşit |
+
+## FPLT
+
+Fatura planı tarihleri ve tutarları
+
+**Birincil anahtar:** `MANDT`, `FPLNR`, `FPLTR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `FPLNR` | CHAR | 10 | Fatura planı numarası |
+| `FPLTR` | NUMC | 6 | Fatura planı kalemi |
+| `FKDAT` | DATS | 8 | Fatura tarihi |
+| `FAKWR` | CURR |  | Faturalanacak tutar |
+| `WAERS` | CUKY | 5 | Para birimi |
+| `FKSAF` | CHAR | 1 | Fatura durumu (A: İşlenmedi, C: Tamamlandı) * |
+| `FAKSP` | CHAR | 2 | Fatura blokajı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FPLNR` | [`FPLA`](#fpla) | FPLNR eşit |
+
+## KONM
+
+Koşulun miktar kademeleri
+
+**Birincil anahtar:** `MANDT`, `KNUMH`, `KOPOS`, `KLFN1`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KNUMH` | CHAR | 10 | Koşul kaydı numarası |
+| `KOPOS` | NUMC | 2 | Koşul sıra numarası |
+| `KLFN1` | NUMC | 4 | Kademe sıra numarası |
+| `KSTBM` | QUAN | 15,3 | Kademe miktarı |
+| `KBETR` | CURR |  | Koşul tutarı veya oranı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KNUMH`, `KOPOS` | [`KONP`](#konp) | İki alan da eşit |
+| `KNUMH` | [`KONH`](#konh) | KNUMH eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SLSPRCGCNDNRECORDSCALE`
+
+## KONV
+
+Belge fiyat koşulları (ECC)
+
+**Birincil anahtar:** `MANDT`, `KNUMV`, `KPOSN`, `STUNR`, `ZAEHK`
+
+> S/4HANA'da yeni belgelerin koşulları `PRCD_ELEMENTS` tablosundadır; `KONV` yalnızca ECC'de günceldir.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KNUMV` | CHAR | 10 | Fiyat koşullarının numarası |
+| `KPOSN` | NUMC | 6 | Kalem numarası |
+| `STUNR` | NUMC | 3 | Şemadaki adım numarası |
+| `ZAEHK` | NUMC | 3 | Koşul sayacı |
+| `KSCHL` | CHAR | 4 | Koşul türü |
+| `KBETR` | CURR |  | Koşul tutarı veya oranı |
+| `WAERS` | CUKY | 5 | Para birimi |
+| `KAWRT` | CURR |  | Koşul matrahı |
+| `KWERT` | CURR |  | Koşul değeri (belge para birimi) |
+| `KINAK` | CHAR | 1 | Koşul etkin değil; boş olanlar geçerlidir |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KNUMV` | [`VBAK`](#vbak) | KNUMV eşit |
+
+## T683S
+
+Fiyatlandırma şeması adımları
+
+**Birincil anahtar:** `MANDT`, `KVEWE`, `KAPPL`, `KALSM`, `STUNR`, `ZAEHK`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `STUNR` | NUMC | 3 | Şemadaki adım numarası |
+| `ZAEHK` | NUMC | 3 | Koşul sayacı |
+| `KSCHL` | CHAR | 4 | Koşul türü |
+| `KVSL1` | CHAR | 3 | Hesap anahtarı |
+| `KOFRM` | - |  | Koşul (gereklilik) numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KVEWE`, `KAPPL`, `KALSM`, `STUNR`, `ZAEHK` | [`T683T`](#t683t) | Beş alan da eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SLSPRICINGPROCEDUREITEM`
+
+## T683V
+
+Fiyatlandırma şeması belirleme
+
+**Birincil anahtar:** `MANDT`, `VKORG`, `VTWEG`, `SPART`, `KALVG`, `KALKS`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `SPART` | CHAR | 2 | Bölüm (sektör) |
+| `KALVG` | CHAR | 1 | Fiyatlandırma şeması göstergesi |
+| `KALKS` | CHAR | 1 | Müşteri fiyatlandırma şeması |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+
+## T685A
+
+Koşul türü fiyatlandırma ayarları
+
+**Birincil anahtar:** `MANDT`, `KAPPL`, `KSCHL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `KSCHL` | CHAR | 4 | Koşul türü |
+| `KRECH` | CHAR | 1 | Hesaplama kuralı (A: Yüzde, B: Sabit tutar, C: Miktar) |
+| `KOAID` | CHAR | 1 | Koşul sınıfı (A: İskonto/ilave, B: Fiyat, D: Vergi) |
+| `KMANU` | CHAR | 1 | Elle giriş kuralı |
+
+**Yayımlanmış CDS görünümü:** `I_PRICINGCONDITIONTYPE`
+
+## TPAR
+
+Muhatap rolleri
+
+**Birincil anahtar:** `MANDT`, `PARVW`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `PARVW` | CHAR | 2 | Muhatap rolü (AG: Sipariş veren, WE: Malı teslim alan, RE: Fatura alıcısı, RG: Ödeyen) * |
+| `NRART` | CHAR | 2 | Muhatap türü (KU: Müşteri, LI: Satıcı, PE: Personel, AP: İlgili kişi) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PARVW` | [`TPART`](#tpart) | PARVW eşit |
+
+## TVAP
+
+Satış kalem kategorileri
+
+**Birincil anahtar:** `MANDT`, `PSTYV`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `PSTYV` | CHAR | 4 | Kalem kategorisi |
+| `FKREL` | CHAR | 1 | Faturalamaya esas belge (A: Teslimat, B: Sipariş) * |
+| `PRSFD` | CHAR | 1 | Fiyatlandırma yapılır (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PSTYV` | [`TVAPT`](#tvapt) | PSTYV eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SALESDOCUMENTITEMCATEGORY`
+
+## TVBUR
+
+Satış büroları
+
+**Birincil anahtar:** `MANDT`, `VKBUR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VKBUR` | CHAR | 4 | Satış bürosu |
+| `ADRNR` | CHAR | 10 | Adres numarası |
+
+**Yayımlanmış CDS görünümü:** `I_SALESOFFICE`
+
+## TVFK
+
+Satış faturası türleri
+
+**Birincil anahtar:** `MANDT`, `FKART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `FKART` | CHAR | 4 | Fatura türü |
+| `VBTYP` | CHAR | 4 | Belge kategorisi (A: Talep, B: Teklif, C: Sipariş, G: Sözleşme, H: İade, K: Alacak dekontu talebi, L: Borç dekontu talebi) |
+| `NUMKI` | CHAR | 2 | İç numara aralığı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FKART` | [`TVFKT`](#tvfkt) | FKART eşit |
+
+**Yayımlanmış CDS görünümü:** `I_BILLINGDOCUMENTTYPE`
+
+## TVKGR
+
+Satış grupları
+
+**Birincil anahtar:** `MANDT`, `VKGRP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VKGRP` | CHAR | 3 | Satış grubu |
+
+**Yayımlanmış CDS görünümü:** `I_SALESGROUP`
+
+## TVLK
+
+Teslimat türleri
+
+**Birincil anahtar:** `MANDT`, `LFART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `LFART` | CHAR | 4 | Teslimat türü |
+| `VBTYP` | CHAR | 4 | Belge kategorisi (A: Talep, B: Teklif, C: Sipariş, G: Sözleşme, H: İade, K: Alacak dekontu talebi, L: Borç dekontu talebi) |
+| `NUMKI` | CHAR | 2 | İç numara aralığı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LFART` | [`TVLKT`](#tvlkt) | LFART eşit |
+
+**Yayımlanmış CDS görünümü:** `I_DELIVERYDOCUMENTTYPE`
+
+## TVST
+
+Sevkiyat yerleri
+
+**Birincil anahtar:** `MANDT`, `VSTEL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VSTEL` | CHAR | 4 | Sevkiyat yeri |
+| `ADRNR` | CHAR | 10 | Adres numarası |
+| `ALAND` | CHAR | 3 | Ülke anahtarı |
+| `FABKL` | CHAR | 2 | Fabrika takvimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VSTEL` | [`TVSTT`](#tvstt) | VSTEL eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SHIPPINGPOINT`
+
+## TVTA
+
+Satış alanları
+
+**Birincil anahtar:** `MANDT`, `VKORG`, `VTWEG`, `SPART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VKORG` | CHAR | 4 | Satış organizasyonu |
+| `VTWEG` | CHAR | 2 | Dağıtım kanalı |
+| `SPART` | CHAR | 2 | Bölüm (sektör) |
+| `VTWKO` | CHAR | 2 | Koşullar için referans dağıtım kanalı |
+| `SPAKO` | CHAR | 2 | Koşullar için referans bölüm |
+| `VTWKU` | CHAR | 2 | Müşteriler için referans dağıtım kanalı |
+| `SPAKU` | CHAR | 2 | Müşteriler için referans bölüm |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SALESAREA`
+
+## VBBE
+
+Malzemenin satış ihtiyaçları
+
+**Birincil anahtar:** `MANDT`, `VBELN`, `POSNR`, `ETENR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+| `POSNR` | NUMC | 6 | Kalem numarası |
+| `ETENR` | NUMC | 4 | Termin satırı numarası |
+| `MATNR` | CHAR | 40 | Malzeme numarası |
+| `WERKS` | CHAR | 4 | Üretim yeri |
+| `MBDAT` | DATS | 8 | Malzeme hazır olma tarihi |
+| `OMENG` | QUAN | 15,3 | Açık miktar (stok birimi) |
+| `MEINS` | UNIT | 3 | Ölçü birimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VBELN`, `POSNR`, `ETENR` | [`VBEP`](#vbep) | Üç alan da eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+
+## VBUP
+
+Satış belgesi kalem durumu (ECC)
+
+**Birincil anahtar:** `MANDT`, `VBELN`, `POSNR`
+
+> S/4HANA'da kaldırıldı. Aynı alanlar `VBAP` ve `LIPS` kalemlerindedir.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+| `POSNR` | NUMC | 6 | Kalem numarası |
+| `GBSTA` | CHAR | 1 | Genel durum * |
+| `LFSTA` | CHAR | 1 | Teslimat durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı); boşsa teslimatla ilgisiz * |
+| `FKSTA` | CHAR | 1 | Fatura durumu * |
+| `WBSTA` | CHAR | 1 | Mal hareketi durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı) * |
+| `ABSTA` | CHAR | 1 | Kalemin ret durumu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VBELN` | [`VBUK`](#vbuk) | VBELN eşit |
+| `VBELN`, `POSNR` | [`VBAP`](#vbap) | İki alan da eşit |
+
+## VEDA
+
+Satış sözleşmesi verileri
+
+**Birincil anahtar:** `MANDT`, `VBELN`, `VPOSN`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
+| `VPOSN` | NUMC | 6 | Sözleşme kalemi; başlık verisinde 000000 |
+| `VBEGDAT` | DATS | 8 | Sözleşme başlangıcı |
+| `VENDDAT` | DATS | 8 | Sözleşme bitişi |
+| `VLAUFZ` | NUMC | 3 | Sözleşme süresi |
+| `VLAUFK` | CHAR | 2 | Süre kategorisi |
+| `VKUESCH` | CHAR | 4 | İptal prosedürü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SALESDOCUMENT`
+
+## T151T
+
+Müşteri grubu adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KDGRP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KDGRP` | CHAR | 2 | Müşteri grubu |
+| `KTEXT` | - |  | Kısa ad |
+
+**Yayımlanmış CDS görünümü:** `I_CUSTOMERGROUP`
+
+## T171T
+
+Satış bölgesi adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `BZIRK`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `BZIRK` | CHAR | 6 | Satış bölgesi |
+| `BZTXT` | - |  | Satış bölgesinin adı |
+
+**Yayımlanmış CDS görünümü:** `I_SALESDISTRICT`
+
+## T176T
+
+Müşteri siparişi türü adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `BSARK`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `BSARK` | CHAR | 4 | Müşteri siparişi türü |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+## T178T
+
+Malzeme fiyatlandırma grubu adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KONDM`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KONDM` | CHAR | 2 | Malzeme fiyatlandırma grubu |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+## T188T
+
+Müşteri fiyat grubu adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KONDA`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KONDA` | CHAR | 2 | Fiyat grubu |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+## T189T
+
+Fiyat listesi türü adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `PLTYP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `PLTYP` | CHAR | 2 | Fiyat listesi türü |
+| `PTEXT` | CHAR | 20 | Fiyat listesi türünün adı |
+
+## T683T
+
+Fiyatlandırma adımı metinleri
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KVEWE`, `KAPPL`, `KALSM`, `STUNR`, `ZAEHK`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `STUNR` | NUMC | 3 | Şemadaki adım numarası |
+| `ZAEHK` | NUMC | 3 | Koşul sayacı |
+| `VTEXT` | CHAR | 30 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KVEWE`, `KAPPL`, `KALSM`, `STUNR`, `ZAEHK` | [`T683S`](#t683s) | Beş alan da eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SLSPRICINGPROCEDUREITEM`
+
+## T683U
+
+Fiyatlandırma şeması adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KVEWE`, `KAPPL`, `KALSM`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+| `VTEXT` | CHAR | 30 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KVEWE`, `KAPPL`, `KALSM` | [`T683T`](#t683t) | Üç alan da eşit |
+
+## T685T
+
+Koşul türü adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KVEWE`, `KAPPL`, `KSCHL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KVEWE` | CHAR | 1 | Koşul tablosu kullanımı (A: Fiyatlandırma) |
+| `KAPPL` | CHAR | 2 | Uygulama (V: Satış, M: Satınalma) * |
+| `KSCHL` | CHAR | 4 | Koşul türü |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+**Yayımlanmış CDS görünümü:** `I_CONDITIONTYPE`
+
+## TINCT
+
+Incoterms adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `INCO1`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `INCO1` | CHAR | 3 | Teslim koşulu (Incoterms) |
+| `BEZEI` | CHAR | 20 | Tanım |
+
+**Yayımlanmış CDS görünümü:** `I_INCOTERMSCLASSIFICATION`
+
+## TPART
+
+Muhatap rolü adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `PARVW`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `PARVW` | CHAR | 2 | Muhatap rolü (AG: Sipariş veren, WE: Malı teslim alan, RE: Fatura alıcısı, RG: Ödeyen) * |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PARVW` | [`TPAR`](#tpar) | PARVW eşit |
+
+**Yayımlanmış CDS görünümü:** `I_PARTNERFUNCTIONTEXT`
+
+## TVAPT
+
+Satış kalem kategorisi adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `PSTYV`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `PSTYV` | CHAR | 4 | Kalem kategorisi |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PSTYV` | [`TVAP`](#tvap) | PSTYV eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SALESDOCUMENTITEMCATEGORY`
+
+## TVAUT
+
+Sipariş nedeni adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `AUGRU`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `AUGRU` | CHAR | 3 | Sipariş nedeni |
+| `BEZEI` | CHAR | 20 | Tanım |
+
+**Yayımlanmış CDS görünümü:** `I_SDDOCUMENTREASONTEXT`
+
+## TVFST
+
+Fatura blokajı nedenleri
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `FAKSP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `FAKSP` | CHAR | 2 | Fatura blokajı |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+**Yayımlanmış CDS görünümü:** `I_BILLINGBLOCKREASON`
+
+## TVKBT
+
+Satış bürosu adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `VKBUR`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `VKBUR` | CHAR | 4 | Satış bürosu |
+| `BEZEI` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
+
+**Yayımlanmış CDS görünümü:** `I_SALESOFFICE`
+
+## TVKMT
+
+Malzeme hesap tayin grubu adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KTGRM`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KTGRM` | CHAR | 2 | Hesap tayin grubu |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+## TVKTT
+
+Müşteri hesap tayin grubu adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `KTGRD`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `KTGRD` | CHAR | 2 | Hesap tayin grubu |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+## TVLST
+
+Teslimat blokajı nedenleri
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `LIFSP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `LIFSP` | CHAR | 2 | Teslimat blokajı |
+| `VTEXT` | CHAR | 20 | Tanım |
+
+**Yayımlanmış CDS görünümü:** `I_DELIVERYBLOCKREASONTEXT`
+
+## TVZBT
+
+Müşteri ödeme koşulu metinleri
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `ZTERM`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `ZTERM` | CHAR | 4 | Ödeme koşulu |
+| `VTEXT` | CHAR | 30 | Tanım |
+
+**Yayımlanmış CDS görünümü:** `I_CUSTOMERPAYMENTTERMS`

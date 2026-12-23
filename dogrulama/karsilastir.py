@@ -59,7 +59,7 @@ def main():
         tip = []
         for a, r_tip, r_uz, _ in alanlar:
             g = sizde[t].get(a)
-            if not g or not g["TIP"]:
+            if not g or not g["TIP"] or r_tip == "-":
                 continue
             g_uz = uzunluk(g["UZUNLUK"], g["ONDALIK"])
             if g["TIP"].upper() != r_tip or (r_uz and g_uz and r_uz != g_uz):

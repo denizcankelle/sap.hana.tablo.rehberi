@@ -23,6 +23,18 @@
 | Stok ve malzeme hareketleri | [`MATDOC`](../moduller/08-malzeme-stok.md#matdoc) |
 | Üretim siparişi | [`AUFK`](../moduller/03-kontrol.md#aufk), [`AFKO`](../moduller/09-uretim.md#afko), [`AFPO`](../moduller/09-uretim.md#afpo) |
 | Ürün ağacı | [`MAST`](../moduller/09-uretim.md#mast), [`STKO`](../moduller/09-uretim.md#stko), [`STPO`](../moduller/09-uretim.md#stpo) |
+| Barkod | [`MEAN`](../moduller/08-malzeme-stok.md#mean), ana barkod [`MARA`](../moduller/08-malzeme-stok.md#mara)`.EAN11` |
+| Stok sayımı | [`IKPF`](../moduller/08-malzeme-stok.md#ikpf), [`ISEG`](../moduller/08-malzeme-stok.md#iseg) |
+| Üretim versiyonu | [`MKAL`](../moduller/09-uretim.md#mkal) |
+| Kalite kontrol sonuçları | [`QALS`](../moduller/10-kalite.md#qals), [`QAMR`](../moduller/10-kalite.md#qamr), [`QASE`](../moduller/10-kalite.md#qase) |
+| Nakliye | [`VTTK`](../moduller/16-nakliye.md#vttk), [`VTTP`](../moduller/16-nakliye.md#vttp) |
+| Hizmet girişi | [`ESSR`](../moduller/07-satinalma.md#essr), [`ESLL`](../moduller/07-satinalma.md#esll) |
+| Kredi limiti | [`UKMBP_CMS_SGM`](../moduller/02-is-ortagi.md#ukmbp_cms_sgm) |
+| İzin ve devamsızlık | [`PA2001`](../moduller/14-insan-kaynaklari.md#pa2001), haklar [`PA2006`](../moduller/14-insan-kaynaklari.md#pa2006) |
+| Entegrasyon mesajları (IDoc) | [`EDIDC`](../moduller/17-yetki-ve-entegrasyon.md#edidc), [`EDIDS`](../moduller/17-yetki-ve-entegrasyon.md#edids) |
+| Kullanıcı rolleri | [`AGR_USERS`](../moduller/17-yetki-ve-entegrasyon.md#agr_users) |
+| Arka plan işleri | [`TBTCO`](../moduller/17-yetki-ve-entegrasyon.md#tbtco) |
+| Numara aralıkları | [`NRIV`](../moduller/17-yetki-ve-entegrasyon.md#nriv) |
 | Çalışan | [`PA0001`](../moduller/14-insan-kaynaklari.md#pa0001), [`PA0002`](../moduller/14-insan-kaynaklari.md#pa0002) |
 | Kod anlamları | [`DD07T`](../moduller/15-genel.md#dd07t) |
 

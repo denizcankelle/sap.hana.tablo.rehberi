@@ -1,6 +1,6 @@
 # SAP S/4HANA Tablo Rehberi
 
-SAP S/4HANA'nın en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 226 tablo ve 2.582 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
+SAP S/4HANA'nın en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 642 tablo ve 5.928 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje SAP'nin resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve kuruluma göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -14,21 +14,23 @@ SAP HANA bir veritabanıdır. SAP S/4HANA ise onun üzerinde çalışan kurumsal
 
 | Modül | Tablo sayısı |
 |---|---|
-| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 20 |
-| [İş Ortağı, Müşteri ve Satıcı](moduller/02-is-ortagi.md) | 24 |
-| [Kontrol (Maliyet Muhasebesi)](moduller/03-kontrol.md) | 17 |
-| [Duran Varlık](moduller/04-duran-varlik.md) | 8 |
-| [Banka ve Ödeme](moduller/05-banka-odeme.md) | 7 |
-| [Satış, Sevkiyat ve Fatura](moduller/06-satis.md) | 25 |
-| [Satınalma ve Fatura Kontrolü](moduller/07-satinalma.md) | 17 |
-| [Malzeme ve Stok](moduller/08-malzeme-stok.md) | 29 |
-| [Üretim](moduller/09-uretim.md) | 15 |
-| [Kalite Yönetimi](moduller/10-kalite.md) | 4 |
-| [Bakım](moduller/11-bakim.md) | 10 |
-| [Proje](moduller/12-proje.md) | 4 |
-| [Depo Yönetimi (WM ve EWM)](moduller/13-depo.md) | 8 |
-| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 12 |
-| [Genel Tanımlar, Veri Sözlüğü ve Sistem](moduller/15-genel.md) | 26 |
+| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 58 |
+| [İş Ortağı, Müşteri ve Satıcı](moduller/02-is-ortagi.md) | 65 |
+| [Kontrol (Maliyet Muhasebesi)](moduller/03-kontrol.md) | 42 |
+| [Duran Varlık](moduller/04-duran-varlik.md) | 20 |
+| [Banka ve Ödeme](moduller/05-banka-odeme.md) | 35 |
+| [Satış, Sevkiyat ve Fatura](moduller/06-satis.md) | 65 |
+| [Satınalma ve Fatura Kontrolü](moduller/07-satinalma.md) | 54 |
+| [Malzeme ve Stok](moduller/08-malzeme-stok.md) | 57 |
+| [Üretim](moduller/09-uretim.md) | 59 |
+| [Kalite Yönetimi](moduller/10-kalite.md) | 32 |
+| [Bakım](moduller/11-bakim.md) | 32 |
+| [Proje](moduller/12-proje.md) | 11 |
+| [Depo Yönetimi (WM ve EWM)](moduller/13-depo.md) | 20 |
+| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 27 |
+| [Genel Tanımlar, Veri Sözlüğü ve Sistem](moduller/15-genel.md) | 42 |
+| [Nakliye](moduller/16-nakliye.md) | 13 |
+| [Yetki, Entegrasyon ve Arka Plan İşleri](moduller/17-yetki-ve-entegrasyon.md) | 10 |
 
 Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı değil. `ACDOCA` ve `VBAP` gibi tablolarda yüzlerce alan vardır; tam liste için SE11'e veya `DD03L` tablosuna bakın.
 
@@ -36,7 +38,8 @@ Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı deği
 
 - [Hızlı başlangıç: en çok kullanılan tablolar ve kod listeleri](sap/tablolar.md)
 - [ECC'den S/4HANA'ya neler değişti?](sap/ecc-farklari.md)
-- [Hazır raporlar](sap/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış
+- [Hazır raporlar](sap/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, mal girişi/fatura farkı, izin bakiyesi, IDoc hataları
+- [Türkiye'ye özel bilgiler](sap/turkiye.md): e-Fatura tabloları, KDV, stopaj, vergi numarası, çek ve kasa
 - [Tablo ilişki şeması](sap/iliski-semasi.md)
 - [Sık yapılan hatalar](sap/sik-yapilan-hatalar.md): üst birim, dil, baştaki sıfırlar, boş tarih, küsurat
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
@@ -45,8 +48,9 @@ Logo kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcankelle/t
 
 ## Okuma notları
 
-- Sonunda `*` olan alan veya kodlar, aşağıdaki açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin. Alanların yaklaşık %16'sı böyledir.
-- Kaynaklar alan adlarını doğrular. Tip, uzunluk ve anahtarların çoğu bu kaynaklarda bulunmadığı için ayrıca işaretlenmedi; [doğrulama aracı](dogrulama/README.md) bunları kendi sisteminizle karşılaştırır.
+- Sonunda `*` olan alan veya kodlar, aşağıdaki açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin. Alanların yaklaşık %5'sı böyledir.
+- Alan adları ve anahtarlar açık kaynaklarla karşılaştırıldı. Tiplerin bir kısmı aynı adlı alanın başka tablolardaki tipinden alındı; kesin olmayanlarda tip yerine `-` yazar. [Doğrulama aracı](dogrulama/README.md) hepsini kendi sisteminizle karşılaştırır.
+- Bazı kaynaklar ECC yapısını gösterir. S/4HANA'da uzayan alanlar (`MATNR` 40, `VBTYP` 4 gibi) yeni uzunluğuyla yazıldı, atlanan olabilir.
 - Tutar alanlarında (`CURR`) uzunluk yazılmadı, sürüme göre değişir.
 - Üst birim (client) SAP kurulumundaki bağımsız veri alanıdır. `MANDT` koşulu ilişkilerde tekrar yazılmadı, her birleştirmeye ekleyin.
 - "Yayımlanmış CDS görünümü", SAP'nin ABAP Cloud geliştirmelerinde tablo yerine önerdiği görünümdür.
@@ -71,6 +75,7 @@ Tablo ve alan adları şu açık lisanslı projelerle karşılaştırıldı. Aç
 
 - [GoogleCloudPlatform/cortex-framework](https://github.com/GoogleCloudPlatform/cortex-framework) ve [cortex-data-foundation](https://github.com/GoogleCloudPlatform/cortex-data-foundation), Apache 2.0
 - [fivetran/dbt_sap](https://github.com/fivetran/dbt_sap), Apache 2.0
+- [NYokan/SAPTableHub](https://github.com/NYokan/SAPTableHub), Apache 2.0: alan adları, anahtarlar ve tipler
 - [SAP/abap-atc-cr-cv-s4hc](https://github.com/SAP/abap-atc-cr-cv-s4hc), Apache 2.0: yayımlanmış CDS görünümleri
 - Bu projelerde bulunmayan tablolar için SAP Help, SAP Community ve genel web araması
 

@@ -1,6 +1,6 @@
 # Duran Varlık Modülü
 
-[← Ana sayfa](../README.md) · 8 tablo
+[← Ana sayfa](../README.md) · 20 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -12,6 +12,18 @@
 | [`FAAT_PLAN_VALUES`](#faat_plan_values) | Planlanan amortisman değerleri | 10 |
 | [`ANKT`](#ankt) | Varlık sınıfı adları | 5 |
 | [`T093T`](#t093t) | Amortisman alanı adları | 6 |
+| [`ANEK`](#anek) | Duran varlık hareketi başlığı (eski) | 10 |
+| [`ANEP`](#anep) | Duran varlık hareketi kalemleri (eski) | 17 |
+| [`ANKA`](#anka) | Varlık sınıfları | 3 |
+| [`ANLH`](#anlh) | Ana varlık numarası metinleri | 4 |
+| [`ANLP`](#anlp) | Dönemsel amortisman kayıtları (eski) | 16 |
+| [`ANLV`](#anlv) | Duran varlık sigorta verileri | 9 |
+| [`T090NA`](#t090na) | Amortisman anahtarları | 4 |
+| [`T093`](#t093) | Amortisman alanları | 6 |
+| [`T095`](#t095) | Varlık bilanço hesapları | 5 |
+| [`TABW`](#tabw) | Varlık hareket türleri | 3 |
+| [`T096T`](#t096t) | Değerleme planı adları | 4 |
+| [`TABWT`](#tabwt) | Varlık hareket türü adları | 4 |
 
 ## ANLA
 
@@ -239,3 +251,282 @@ Amortisman alanı adları
 | `AFABER` | NUMC | 2 | Amortisman alanı |
 | `AFBTXT` | CHAR | 50 | Amortisman alanı adı |
 | `AFBKTX` | CHAR | 15 | Kısa ad |
+
+## ANEK
+
+Duran varlık hareketi başlığı (eski)
+
+**Birincil anahtar:** `MANDT`, `BUKRS`, `ANLN1`, `ANLN2`, `GJAHR`, `LNRAN`
+
+> S/4HANA'da güncellenmez. Varlık hareketleri `ACDOCA` tablosundadır.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `ANLN1` | CHAR | 12 | Ana varlık numarası |
+| `ANLN2` | CHAR | 4 | Varlık alt numarası |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `LNRAN` | NUMC | 5 | Varlık hareketi sıra numarası |
+| `BUDAT` | DATS | 8 | Kayıt tarihi |
+| `BLDAT` | DATS | 8 | Belge tarihi |
+| `BZDAT` | DATS | 8 | Varlık değer tarihi |
+| `SGTXT` | CHAR | 50 | Kalem metni |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BUKRS`, `ANLN1`, `ANLN2`, `GJAHR`, `LNRAN` | [`ANEP`](#anep) | Beş alan da eşit |
+| `BUKRS`, `ANLN1`, `ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+
+## ANEP
+
+Duran varlık hareketi kalemleri (eski)
+
+**Birincil anahtar:** `MANDT`, `BUKRS`, `ANLN1`, `ANLN2`, `GJAHR`, `LNRAN`, `AFABE`, `ZUJHR`, `ZUCOD`
+
+> S/4HANA'da güncellenmez. Varlık hareketleri `ACDOCA` tablosundadır.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `ANLN1` | CHAR | 12 | Ana varlık numarası |
+| `ANLN2` | CHAR | 4 | Varlık alt numarası |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `LNRAN` | NUMC | 5 | Varlık hareketi sıra numarası |
+| `AFABE` | NUMC | 2 | Amortisman alanı |
+| `ZUJHR` | NUMC | 4 | Giriş yılı |
+| `ZUCOD` | NUMC | 4 | Giriş alt kodu |
+| `PERAF` | NUMC | 3 | Amortisman dönemi |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `BUZEI` | NUMC | 3 | Belge içindeki kalem numarası |
+| `BZDAT` | DATS | 8 | Varlık değer tarihi |
+| `BWASL` | CHAR | 3 | Hareket türü |
+| `ANBTR` | CURR |  | Hareket tutarı |
+| `NAFAB` | CURR |  | Harekete ait normal amortisman |
+| `SAFAB` | CURR |  | Harekete ait özel amortisman |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+
+## ANKA
+
+Varlık sınıfları
+
+**Birincil anahtar:** `MANDT`, `ANLKL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `ANLKL` | CHAR | 8 | Varlık sınıfı |
+| `KTOGR` | CHAR | 8 | Hesap belirleme |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ANLKL` | [`ANKT`](#ankt) | ANLKL eşit |
+
+## ANLH
+
+Ana varlık numarası metinleri
+
+**Birincil anahtar:** `MANDT`, `BUKRS`, `ANLN1`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `ANLN1` | CHAR | 12 | Ana varlık numarası |
+| `ANLHTXT` | - |  | Ana varlık metni |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+
+## ANLP
+
+Dönemsel amortisman kayıtları (eski)
+
+**Birincil anahtar:** `MANDT`, `BUKRS`, `GJAHR`, `PERAF`, `AFBNR`, `ANLN1`, `ANLN2`, `AFABER`, `ZUJHR`, `ZUCOD`
+
+> S/4HANA'da güncellenmez. Varlık hareketleri `ACDOCA` tablosundadır.
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `GJAHR` | NUMC | 4 | Mali yıl |
+| `PERAF` | NUMC | 3 | Amortisman dönemi |
+| `AFBNR` | NUMC | 2 | Amortisman kaydının sıra numarası |
+| `ANLN1` | CHAR | 12 | Ana varlık numarası |
+| `ANLN2` | CHAR | 4 | Varlık alt numarası |
+| `AFABER` | NUMC | 2 | Amortisman alanı |
+| `ZUJHR` | NUMC | 4 | Giriş yılı |
+| `ZUCOD` | NUMC | 4 | Giriş alt kodu |
+| `NAFAZ` | CURR |  | Kaydedilecek normal amortisman |
+| `KTOGR` | CHAR | 8 | Hesap belirleme |
+| `AFASL` | CHAR | 4 | Amortisman anahtarı |
+| `KOSTL` | CHAR | 10 | Masraf yeri |
+| `BELNR` | CHAR | 10 | Belge numarası |
+| `PRCTR` | CHAR | 10 | Kâr merkezi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+
+## ANLV
+
+Duran varlık sigorta verileri
+
+**Birincil anahtar:** `MANDT`, `BUKRS`, `ANLN1`, `ANLN2`, `VRSLFD`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+| `ANLN1` | CHAR | 12 | Ana varlık numarası |
+| `ANLN2` | CHAR | 4 | Varlık alt numarası |
+| `VRSLFD` | NUMC | 2 | Sigorta sıra numarası |
+| `VSART` | CHAR | 2 | Sigorta türü |
+| `VSGES` | CHAR | 2 | Sigorta şirketi |
+| `VRSBA` | CURR |  | Sigorta başlangıç değeri |
+| `VRSBG` | CURR |  | Güncel sigorta değeri |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+
+## T090NA
+
+Amortisman anahtarları
+
+**Birincil anahtar:** `MANDT`, `AFAPL`, `AFASL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `AFAPL` | CHAR | 4 | Değerleme planı |
+| `AFASL` | CHAR | 4 | Amortisman anahtarı |
+| `XAKTIV` | CHAR | 1 | Etkin (X) |
+
+## T093
+
+Amortisman alanları
+
+**Birincil anahtar:** `MANDT`, `AFAPL`, `AFABER`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `AFAPL` | CHAR | 4 | Değerleme planı |
+| `AFABER` | NUMC | 2 | Amortisman alanı |
+| `XSTORE` | CHAR | 1 | Değerler tabloda saklanır (X) |
+| `BUHBKT` | - |  | Defter-i kebire kayıt biçimi |
+| `LDGRP_GL` | - |  | Defter grubu |
+
+## T095
+
+Varlık bilanço hesapları
+
+**Birincil anahtar:** `MANDT`, `KTOPL`, `KTOGR`, `AFABE`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `KTOPL` | CHAR | 4 | Hesap planı |
+| `KTOGR` | CHAR | 8 | Hesap belirleme |
+| `AFABE` | NUMC | 2 | Amortisman alanı |
+| `KTANSW` | CHAR | 10 | Edinim ve üretim maliyeti hesabı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL eşit |
+
+## TABW
+
+Varlık hareket türleri
+
+**Birincil anahtar:** `MANDT`, `BWASL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `BWASL` | CHAR | 3 | Hareket türü |
+| `BWAGRP` | CHAR | 2 | Hareket türü grubu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWASL` | [`TABWT`](#tabwt) | BWASL eşit |
+
+## T096T
+
+Değerleme planı adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `AFAPL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `AFAPL` | CHAR | 4 | Değerleme planı |
+| `KTEXT` | CHAR | 50 | Kısa ad |
+
+## TABWT
+
+Varlık hareket türü adları
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `BWASL`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `BWASL` | CHAR | 3 | Hareket türü |
+| `BWATXT` | - |  | Hareket türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWASL` | [`TABW`](#tabw) | BWASL eşit |
