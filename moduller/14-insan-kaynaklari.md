@@ -378,7 +378,7 @@ Banka bilgileri (bilgi tipi 0009)
 | `IBAN` | CHAR | 34 | IBAN |
 | `SWIFT` | CHAR | 11 | SWIFT / BIC kodu |
 | `BETRG` | CURR |  | Sabit tutar |
-| `ANZHL` | - |  | Yüzde |
+| `ANZHL` | DEC | 5,2 | Yüzde |
 | `WAERS` | CUKY | 5 | Para birimi |
 | `ZWECK` | CHAR | 40 | Ödeme açıklaması |
 
@@ -412,7 +412,7 @@ Tekrarlanan ödeme ve kesintiler (bilgi tipi 0014)
 | `OPKEN` | CHAR | 1 | İşlem göstergesi |
 | `BETRG` | CURR |  | Tutar |
 | `WAERS` | CUKY | 5 | Para birimi |
-| `ANZHL` | - |  | Miktar |
+| `ANZHL` | DEC | 7,2 | Miktar |
 | `ZEINH` | CHAR | 3 | Miktar birimi |
 | `ZDATE` | DATS | 8 | İlk ödeme tarihi |
 | `ZFPER` | NUMC | 2 | İlk ödeme dönemi |
@@ -449,7 +449,7 @@ Ek ödemeler (bilgi tipi 0015)
 | `OPKEN` | CHAR | 1 | İşlem göstergesi |
 | `BETRG` | CURR |  | Tutar |
 | `WAERS` | CUKY | 5 | Para birimi |
-| `ANZHL` | - |  | Miktar |
+| `ANZHL` | DEC | 7,2 | Miktar |
 | `ZEINH` | CHAR | 3 | Miktar birimi |
 | `PABRJ` | NUMC | 4 | Ödemenin ait olduğu bordro yılı |
 | `PABRP` | NUMC | 2 | Ödemenin ait olduğu bordro dönemi |
@@ -757,7 +757,7 @@ Devam kayıtları (bilgi tipi 2002)
 | `AEDTM` | DATS | 8 | Son değişiklik tarihi |
 | `UNAME` | CHAR | 12 | Son değiştiren kullanıcı |
 | `KTART` | NUMC | 2 | İzin hakkı türü |
-| `ANZHL` | - |  | Hak edilen miktar |
+| `ANZHL` | DEC | 10,5 | Hak edilen miktar |
 | `KVERB` | DEC | 10,5 | Kullanılan miktar |
 | `QUONR` | NUMC | 20 | Hak kaydının sayacı |
 | `DESTA` | DATS | 8 | Kullanıma başlama tarihi |
@@ -791,7 +791,7 @@ Devam kayıtları (bilgi tipi 2002)
 | `UNAME` | CHAR | 12 | Son değiştiren kullanıcı |
 | `LGART` | CHAR | 4 | Ücret türü |
 | `STDAZ` | DEC | 7,2 | Saat |
-| `ANZHL` | - |  | Miktar |
+| `ANZHL` | DEC | 7,2 | Miktar |
 | `ZEINH` | CHAR | 3 | Miktar birimi |
 | `BETRG` | CURR |  | Tutar |
 | `WAERS` | CUKY | 5 | Para birimi |
