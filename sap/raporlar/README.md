@@ -16,6 +16,10 @@
 | [İzin bakiyesi](10-izin-bakiyesi.sql) | Çalışanların hak ettiği, kullandığı ve kalan izin |
 | [IDoc hataları](11-idoc-hatalari.sql) | Hatalı veya bekleyen entegrasyon mesajları |
 | [Kritik yetkiler](12-kritik-yetkiler.sql) | Bir işlem kodunu çalıştırabilen kullanıcılar |
+| [Ürün kârlılığı](13-urun-karliligi.sql) | Ürün bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Stok devir hızı](14-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](15-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](16-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 ## Çalıştırmadan önce
 

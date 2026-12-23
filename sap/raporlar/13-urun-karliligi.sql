@@ -1,0 +1,26 @@
+-- Ürün kârlılığı: net satış, maliyet, kâr ve kâr yüzdesi
+-- Maliyet, fatura kaleminin maliyetidir (WAVWR). Alacak dekontu (O) düşülür; iptal edilen faturalar, proforma ve şirketler arası faturalar alınmaz.
+-- Tutarlar muhasebe kuruyla şirket kodu para birimine çevrilir.
+WITH P AS (
+    SELECT '100' AS MANDT, '1000' AS VKORG, '20260101' AS BAS, '20261231' AS BIT
+    FROM DUMMY
+), KALEM AS (
+    SELECT i.MATNR, CASE WHEN h.VBTYP = 'O' THEN -1 ELSE 1 END AS YON, i.FKLMG, i.NETWR, i.WAVWR,
+           CASE WHEN h.KURRF < 0 THEN 1.0 / ABS(h.KURRF) WHEN h.KURRF > 0 THEN h.KURRF ELSE 1 END AS KUR
+    FROM SAPHANADB.VBRK h
+    JOIN P ON P.MANDT = h.MANDT AND P.VKORG = h.VKORG
+    JOIN SAPHANADB.VBRP i ON i.MANDT = h.MANDT AND i.VBELN = h.VBELN
+    WHERE h.FKDAT BETWEEN P.BAS AND P.BIT AND h.FKSTO = '' AND h.VBTYP IN ('M', 'O', 'P')
+), KARLILIK AS (
+    SELECT MATNR AS STOK, SUM(YON * FKLMG) AS MIKTAR, ROUND(SUM(YON * NETWR * KUR), 2) AS SATIS, ROUND(SUM(YON * WAVWR * KUR), 2) AS MALIYET
+    FROM KALEM
+    GROUP BY MATNR
+)
+SELECT k.STOK AS STOK_KODU, m.MAKTX AS STOK_ADI,
+       k.MIKTAR AS NET_MIKTAR, k.SATIS AS NET_SATIS, k.MALIYET AS MALIYET,
+       k.SATIS - k.MALIYET AS KAR,
+       ROUND(100.0 * (k.SATIS - k.MALIYET) / NULLIF(k.SATIS, 0), 1) AS KAR_YUZDESI
+FROM KARLILIK k
+CROSS JOIN P
+LEFT JOIN SAPHANADB.MAKT m ON m.MANDT = P.MANDT AND m.MATNR = k.STOK AND m.SPRAS = 'T'
+ORDER BY KAR DESC, STOK_KODU;
