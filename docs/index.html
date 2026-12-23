@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SAP S/4HANA Tablo Rehberi: tablo, alan ve hazır sorgu arama</title>
-<meta name="description" content="SAP S/4HANA'nın en çok kullanılan 226 tablosunu Türkçe açıklamalarıyla arayın, hazır HANA SQL sorgularını kendi şema ve üst birim (MANDT) değerinizle kopyalayın. Resmî olmayan, ücretsiz rehber.">
+<meta name="description" content="SAP S/4HANA'nın en çok kullanılan 642 tablosunu Türkçe açıklamalarıyla arayın, hazır HANA SQL sorgularını kendi şema ve üst birim (MANDT) değerinizle kopyalayın. Resmî olmayan, ücretsiz rehber.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">
 <link rel="icon" href="data:,">
 <style>
@@ -66,7 +66,8 @@ td:nth-child(3){color:var(--mut);white-space:nowrap}
 <p id="d" role="status">Yükleniyor…</p>
 <div id="s"></div>
 <p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir; kendi sisteminizde doğrulayın.</p>
-<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/sap/tablolar.md">kod listeleri</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger tablo rehberi</a>, <a href="https://denizcankelle.github.io/netsis.tablo.rehberi/">Netsis tablo rehberi</a></p>
+<p><a href="tablolar.html">Bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/">üç programda birden ara</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/sap/tablolar.md">kod listeleri</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger tablo rehberi</a>, <a href="https://denizcankelle.github.io/netsis.tablo.rehberi/">Netsis tablo rehberi</a></p>
+<p><a id="sur" href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/DEGISIKLIKLER.md">Sürüm ve değişiklikler</a></p>
 <p>SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 </main>
 <script>
@@ -82,9 +83,11 @@ const sorgu=s=>s.replace(/SAPHANADB\./g,`${sema()||'SAPHANADB'}.`).replace(/'100
 // Aynı uygunluktaki sonuçlarda önce ana tablolar gösterilir.
 const ANA=new Set('KNA1 LFA1 BUT000 MARA MAKT MARC MARD MATDOC VBAK VBAP LIKP LIPS VBRK VBRP EKKO EKPO EKET EKBE EBAN RBKP RSEG BKPF BSEG ACDOCA BSID BSIK BSAD BSAK BSET SKA1 T001 CSKS CEPC AUFK AFKO AFPO AFRU MAST STKO STPO PLAF RESB QALS QMEL EQUI IFLOT AFIH PROJ PRPS ANLA LTAK LTAP LQUA PA0001 PA0002 PA0008 T001W T001L TCURR VTTK VEKP EDIDC AGR_USERS REGUH FEBKO KNB1 KNVV LFB1 MBEW KONV PRCD_ELEMENTS KONP'.split(' '));
 const ES=[['personel','calisan','isci'],['urun','malzeme','stok'],['musteri','cari','alici'],['tedarikci','satici'],['demirbas','sabit kiymet','duran varlik'],['kur','doviz'],['recete','urun agaci','bom'],['kargo','nakliye','sevkiyat','teslimat'],['irsaliye','teslimat'],['tc','kimlik'],['vkn','vergi numarasi'],['mizan','ana hesap'],['kdv','vergi'],['iskonto','indirim'],['no','numara'],['tesis','fabrika','uretim yeri'],['ambar','depo'],['raf','depo adresi'],['bom','urun agaci'],['is emri','uretim siparisi'],['client','ust birim'],['sirket','bukrs'],['yevmiye','muhasebe belgesi'],['fis','belge'],['maliyet','masraf'],['bordro','ucret'],['maas','ucret'],['iptal','ters kayit'],['lot','parti'],['barkod','ean'],['fiyat','kosul'],['vade','odeme kosulu'],['bp','is ortagi'],['proje','pyp','wbs'],['ariza','bildirim']];
+// "ürün ağacı" gibi iki kelimelik eş anlamlılar aramada bölünmesin.
+const CIFT=ES.flat().filter(x=>x.includes(' ')),ifade=s=>CIFT.reduce((a,x)=>a.replaceAll(x,x.replace(/ /g,'_')),s);
 const kok=w=>w.length>4&&/[iu]$/.test(w)?w.replace(/(s[iu]|[iu])$/,''):w;
 // Eş anlamlılar yalnızca kelime başında aranır ("cari", "ticari" içinde bulunmasın).
-const kars=w=>[...new Set([w,kok(w),...ES.filter(g=>g.includes(w)||g.includes(kok(w))).flat().map(x=>' '+x)])];
+const kars=v=>{const w=CIFT.find(x=>v.startsWith(x.replace(/ /g,'_')))?v.replace(/_/g,' '):v;return [...new Set([w,kok(w),...ES.filter(g=>g.includes(w)||g.includes(kok(w))).flat().map(x=>' '+x)])]};
 const ara_=s=>' '+sade(s).replace(/[(:,;/]/g,' ');
 const var_=(k,s)=>k.every(a=>a.some(w=>s.includes(w)));
 function vurgu(s,k){const n=[...s].map(sade);if(n.some(x=>x.length!==1)||!k.length)return kac(s);
@@ -99,7 +102,7 @@ function git(t){tekil=t;$('q').value=t;$('m').value='';ara();scrollTo(0,0)}
 function tabloKart(t,a,k,p){
  const ek=a.length&&(p===.5||p>=1.5)?`<span>Eşleşen alanlar: ${a.slice(0,6).map(x=>'<code>'+vurgu(x.v[0],k)+'</code>').join(', ')}${a.length>6?` ve ${a.length-6} alan daha`:''}</span>`:'';
  return kart(`<code>${vurgu(t.t,k)}</code><span>${vurgu(t.d,k)} (${kac(V.m[t.m][0])})</span>${ek}`,c=>{
-  c.innerHTML=`<div class="ust"><button type="button" class="kp">Tablo adını kopyala</button><a href="${DEPO}/blob/main/moduller/${V.m[t.m][1]}#${t.t.toLowerCase().replace(/\//g,'')}">GitHub'da aç</a></div>`
+  c.innerHTML=`<div class="ust"><button type="button" class="kp">Tablo adını kopyala</button><a href="${'tablo/'+t.t.replace(/^\/|\/$/g,'').replace(/\W+/g,'_')+'.html'}">Tablonun sayfası</a><a href="${DEPO}/blob/main/moduller/${V.m[t.m][1]}#${t.t.toLowerCase().replace(/\//g,'')}">GitHub'da aç</a></div>`
   +t.n.map(x=>`<p class="not">${kac(x).replace(/`(.+?)`/g,'<code>$1</code>')}</p>`).join('')+(t.x?`<p>Anahtar: <code>${kac(t.x)}</code></p>`:'')
   +`<table><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[3],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}</td></tr>`).join('')}</tbody></table>`
   +(t.i.length?`<h2>Bağlandığı tablolar</h2><table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>${t.i.map(x=>`<tr><td><code>${kac(x[0])}</code></td><td><button type="button" class="bag" data-t="${x[1]}"><code>${x[1]}</code></button></td><td style="white-space:normal">${kac(x[2])}</td></tr>`).join('')}</tbody></table>`:'')
@@ -107,7 +110,7 @@ function tabloKart(t,a,k,p){
   c.querySelector('.kp').onclick=e=>kopya(e.target,tad(t.t));
   c.querySelectorAll('.bag').forEach(b=>b.onclick=()=>git(b.dataset.t))})}
 function ara(){
- const ham=$('q').value.trim(),k=sade(ham).split(/[\s.~"-]+/).filter(w=>w&&w!==sade(sema()||'SAPHANADB')),m=$('m').value;
+ const ham=$('q').value.trim(),k=ifade(sade(ham)).split(/[\s.~"-]+/).filter(w=>w&&w!==sade(sema()||'SAPHANADB')),m=$('m').value;
  $('m').hidden=gor==='r';$('gt').setAttribute('aria-pressed',gor==='t');$('gr').setAttribute('aria-pressed',gor==='r');
  $('q').placeholder=gor==='t'?'Tablo veya alan ara':'Sorgu ara';
  const u=new URLSearchParams({...(gor==='r'&&{g:'sorgular'}),...(ham&&{q:ham}),...(m&&gor==='t'&&{m:V.m[m][0]})}).toString();
@@ -134,7 +137,7 @@ function ara(){
  tekil='';
 }
 fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
- V=v;T=v.t.map(([t,m,d,c,i,x,n,y])=>{const a=c.map(x=>({v:x,s:ara_(x[0]+' '+x[3])}));return{t,m,d,a,i,x,n,y,ad:sade(t),s:ara_(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ V=v;if(v.s)$('sur').textContent=`Sürüm ${v.s} ve değişiklikler`;T=v.t.map(([t,m,d,c,i,x,n,y])=>{const a=c.map(x=>({v:x,s:ara_(x[0]+' '+x[3])}));return{t,m,d,a,i,x,n,y,ad:sade(t),s:ara_(t+' '+d),h:a.map(x=>x.s).join(' ')}});
  R=v.r.map(x=>({v:x,s:ara_(x.join(' '))}));
  v.m.forEach((x,i)=>$('m').add(new Option(x[0],i)));
  const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.findIndex(x=>x[0]===u.get('m'));if(i>=0)$('m').value=i;if(u.get('g')==='sorgular')gor='r';

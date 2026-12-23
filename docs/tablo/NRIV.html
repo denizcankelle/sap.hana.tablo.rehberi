@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NRIV tablosu: Numara aralıkları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA NRIV tablosu: Numara aralıkları. 9 alanın Türkçe açıklaması ve tipi: CLIENT, OBJECT, SUBOBJECT, NRRANGENR, TOYEAR, FROMNUMBER.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/NRIV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "NRIV", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/NRIV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m16">Yetki, Entegrasyon ve Arka Plan İşleri</a></nav>
+<h1><code>NRIV</code> tablosu</h1>
+<p>Numara aralıkları. SAP S/4HANA veritabanında, Yetki, Entegrasyon ve Arka Plan İşleri modülünde yer alır.</p>
+<p class="not"><code>NRLEVEL</code> son verilen numaradır. Bellek arabelleği kullanılıyorsa gerçek son belgeden ileride olabilir.</p>
+<p>Birincil anahtar: <code>CLIENT, OBJECT, SUBOBJECT, NRRANGENR, TOYEAR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>OBJECT</code></td><td>Numara aralığı nesnesi (örneğin RF_BELEG: Muhasebe belgesi)</td><td>CHAR (10)</td></tr>
+<tr><td><code>SUBOBJECT</code></td><td>Alt nesne (örneğin şirket kodu)</td><td>CHAR (6)</td></tr>
+<tr><td><code>NRRANGENR</code></td><td>Aralık numarası</td><td>CHAR (2)</td></tr>
+<tr><td><code>TOYEAR</code></td><td>Geçerli olduğu son mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>FROMNUMBER</code></td><td>İlk numara</td><td>CHAR (20)</td></tr>
+<tr><td><code>TONUMBER</code></td><td>Son numara</td><td>CHAR (20)</td></tr>
+<tr><td><code>NRLEVEL</code></td><td>Son verilen numara</td><td>NUMC (20)</td></tr>
+<tr><td><code>EXTERNIND</code></td><td>Dışarıdan numara verilir (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/17-yetki-ve-entegrasyon.md#nriv">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

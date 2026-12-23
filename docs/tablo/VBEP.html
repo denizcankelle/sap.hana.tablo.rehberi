@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBEP tablosu: Satış belgesi termin satırları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VBEP tablosu: Satış belgesi termin satırları. 13 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, ETENR, ETTYP, EDATU.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBEP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBEP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBEP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>VBEP</code> tablosu</h1>
+<p>Satış belgesi termin satırları. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, VBELN, POSNR, ETENR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>ETENR</code></td><td>Termin satırı numarası</td><td>NUMC (4)</td></tr>
+<tr><td><code>ETTYP</code></td><td>Termin satırı kategorisi</td><td>CHAR (2)</td></tr>
+<tr><td><code>EDATU</code></td><td>Termin (teslim) tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>WMENG</code></td><td>Müşterinin istediği miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BMENG</code></td><td>Teyit edilen miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VRKME</code></td><td>Satış ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>LIFSP</code></td><td>Teslimat blokajı</td><td>CHAR (2)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planlanan mal çıkış tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>MBDAT</code></td><td>Malzeme hazır olma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BANFN</code></td><td>Satınalma talebi numarası</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VBELN, POSNR</code></td><td><a href="VBAP.html"><code>VBAP</code></a></td><td>İki alan da eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="VBBE.html"><code>VBBE</code></a></p>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_SALESDOCUMENTSCHEDULELINE</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbep">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

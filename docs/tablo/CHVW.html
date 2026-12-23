@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHVW tablosu: Parti izleme (nerede kullanıldı) kayıtları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA CHVW tablosu: Parti izleme (nerede kullanıldı) kayıtları. 24 alanın Türkçe açıklaması ve tipi: MANDT, XZUGA, WERKS, MATNR, CHARG, AUFNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CHVW.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CHVW", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CHVW.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
+<h1><code>CHVW</code> tablosu</h1>
+<p>Parti izleme (nerede kullanıldı) kayıtları. SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, XZUGA, WERKS, MATNR, CHARG, AUFNR, AUFPS, EBELN, EBELP, KDAUF, KDPOS, MBLNR, MJAHR, ZEILE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>XZUGA</code></td><td>Giriş hareketi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım)</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPS</code></td><td>Sipariş kalemi</td><td>-</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Müşteri siparişi</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Müşteri siparişi kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Malzeme belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Malzeme belgesi yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Malzeme belgesi kalemi</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>UMWRK</code></td><td>Karşı üretim yeri</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR eşit</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#chvw">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

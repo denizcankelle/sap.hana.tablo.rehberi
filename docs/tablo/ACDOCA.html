@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACDOCA tablosu: Evrensel yevmiye (Universal Journal): genel muhasebe, kontrol, duran varlık ve malzeme defteri kalemleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA ACDOCA tablosu: Evrensel yevmiye (Universal Journal): genel muhasebe, kontrol, duran varlık ve malzeme defteri kalemleri. 60 alanın Türkçe açıklaması ve tipi: RCLNT, RLDNR, RBUKRS, GJAHR, BELNR, DOCLN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ACDOCA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ACDOCA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ACDOCA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>ACDOCA</code> tablosu</h1>
+<p>Evrensel yevmiye (Universal Journal): genel muhasebe, kontrol, duran varlık ve malzeme defteri kalemleri. SAP S/4HANA veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">S/4HANA&#x27;nın ana finans tablosudur, ECC&#x27;de yoktur. Toplam alırken <code>RLDNR</code> filtresi koyun; yoksa aynı kayıt her defter için tekrar toplanır.</p>
+<p class="not">Tutarlar işaretlidir: borç artı, alacak eksi.</p>
+<p>Birincil anahtar: <code>RCLNT, RLDNR, RBUKRS, GJAHR, BELNR, DOCLN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>RCLNT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Defter (öndeki defter genellikle 0L)</td><td>CHAR (2)</td></tr>
+<tr><td><code>RBUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>DOCLN</code></td><td>Defterdeki kalem numarası</td><td>CHAR (6)</td></tr>
+<tr><td><code>RYEAR</code></td><td>Defterin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>POPER</code></td><td>Kayıt dönemi (000: devir)</td><td>NUMC (3)</td></tr>
+<tr><td><code>FISCYEARPER</code></td><td>Yıl ve dönem (YYYYPPP)</td><td>NUMC (7)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BLART</code></td><td>Belge türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUZEI</code></td><td>BSEG&#x27;deki karşılık kalem</td><td>NUMC (3)</td></tr>
+<tr><td><code>RACCT</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTOPL</code></td><td>Hesap planı</td><td>CHAR (4)</td></tr>
+<tr><td><code>GLACCOUNT_TYPE</code></td><td>Hesap türü (X: Bilanço, N: İşletme dışı gelir/gider, P: Birincil masraf veya gelir, S: İkincil masraf) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>DRCRK</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
+<tr><td><code>HSL</code></td><td>Şirket kodu para biriminde tutar</td><td>CURR</td></tr>
+<tr><td><code>RHCUR</code></td><td>Şirket kodu para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KSL</code></td><td>Global para biriminde tutar</td><td>CURR</td></tr>
+<tr><td><code>RKCUR</code></td><td>Global para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>WSL</code></td><td>İşlem para biriminde tutar</td><td>CURR</td></tr>
+<tr><td><code>RWCUR</code></td><td>İşlem para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>TSL</code></td><td>Bakiye işlem para biriminde tutar</td><td>CURR</td></tr>
+<tr><td><code>RTCUR</code></td><td>Bakiye işlem para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>MSL</code></td><td>Miktar</td><td>QUAN</td></tr>
+<tr><td><code>RUNIT</code></td><td>Miktarın ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>RCNTR</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Bölüm (segment)</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFAREA</code></td><td>Fonksiyonel alan</td><td>CHAR (16)</td></tr>
+<tr><td><code>RBUSA</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOART</code></td><td>Hesap türü (D: Müşteri, K: Satıcı, S: Ana hesap, A: Duran varlık, M: Malzeme)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMSKZ</code></td><td>Özel defter-i kebir göstergesi; boşsa normal kayıt</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım)</td><td>CHAR (12)</td></tr>
+<tr><td><code>PS_POSID</code></td><td>PYP öğesi (dış numara)</td><td>CHAR (24)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Müşteri siparişi</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Müşteri siparişi kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Ana varlık numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Varlık alt numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>AFABE</code></td><td>Amortisman alanı</td><td>NUMC (2)</td></tr>
+<tr><td><code>NETDT</code></td><td>Net vade tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AUGDT</code></td><td>Kapatma tarihi; kalem açıksa boş</td><td>DATS (8)</td></tr>
+<tr><td><code>AUGBL</code></td><td>Kapatan belgenin numarası; kalem açıksa boş</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı</td><td>CHAR (18)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Kaynak belge türü (örneğin VBRK, RMRP, MKPF, BKPF)</td><td>CHAR (5)</td></tr>
+<tr><td><code>AWREF</code></td><td>Kaynak belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWORG</code></td><td>Kaynak belgenin organizasyon birimi (çoğunlukla yıl)</td><td>CHAR (10)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kaydı giren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>XREVERSING</code></td><td>Ters kayıt yapan kalem</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREVERSED</code></td><td>Ters kaydı yapılmış kalem</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTAT</code></td><td>Belge durumu</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>RACCT</code></td><td><a href="SKA1.html"><code>SKA1</code></a></td><td>SAKNR = RACCT ve KTOPL eşit</td></tr>
+<tr><td><code>RBUKRS, GJAHR, BELNR</code></td><td><a href="BKPF.html"><code>BKPF</code></a></td><td>BUKRS = RBUKRS, GJAHR ve BELNR eşit</td></tr>
+<tr><td><code>RCNTR, KOKRS</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL = RCNTR, KOKRS eşit, tarih geçerlilik aralığında</td></tr>
+<tr><td><code>RLDNR</code></td><td><a href="FINSC_LEDGER.html"><code>FINSC_LEDGER</code></a></td><td>RLDNR eşit</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+</tbody></table>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_GLACCOUNTLINEITEM, I_GLACCOUNTLINEITEMRAWDATA, I_JOURNALENTRYITEM</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#acdoca">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

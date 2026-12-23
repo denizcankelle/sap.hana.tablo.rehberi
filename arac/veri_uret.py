@@ -62,7 +62,8 @@ def main():
         r"^\| \[(.+?)\]\((.+?\.sql)\) \| (.+?) \|$",
         (dizin / "README.md").read_text(encoding="utf-8"), flags=re.M):
         raporlar.append([ad, ozet, (dizin / dosya).read_text(encoding="utf-8").strip()])
-    veri = {"m": moduller, "t": tablolar, "r": raporlar}
+    surum = re.search(r"^## (\d+\.\d+\.\d+)", (KOK / "DEGISIKLIKLER.md").read_text(encoding="utf-8"), re.M).group(1)
+    veri = {"s": surum, "m": moduller, "t": tablolar, "r": raporlar}
     (KOK / "docs" / "veri.json").write_text(
         json.dumps(veri, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{len(moduller)} modül, {len(tablolar)} tablo, {len(raporlar)} rapor yazıldı.")

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CDPOS tablosu: Değişiklik belgesi kalemi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA CDPOS tablosu: Değişiklik belgesi kalemi. 10 alanın Türkçe açıklaması ve tipi: MANDANT, OBJECTCLAS, OBJECTID, CHANGENR, TABNAME, TABKEY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CDPOS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CDPOS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CDPOS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m14">Genel Tanımlar, Veri Sözlüğü ve Sistem</a></nav>
+<h1><code>CDPOS</code> tablosu</h1>
+<p>Değişiklik belgesi kalemi. SAP S/4HANA veritabanında, Genel Tanımlar, Veri Sözlüğü ve Sistem modülünde yer alır.</p>
+<p class="not">Üst birim alanının adı <code>MANDANT</code>tır.</p>
+<p>Birincil anahtar: <code>MANDANT, OBJECTCLAS, OBJECTID, CHANGENR, TABNAME, TABKEY, FNAME, CHNGIND</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDANT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>OBJECTCLAS</code></td><td>Nesne sınıfı</td><td>CHAR (15)</td></tr>
+<tr><td><code>OBJECTID</code></td><td>Nesne anahtarı</td><td>CHAR (90)</td></tr>
+<tr><td><code>CHANGENR</code></td><td>Değişiklik belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>TABNAME</code></td><td>Değişen tablo</td><td>CHAR (30)</td></tr>
+<tr><td><code>TABKEY</code></td><td>Değişen kaydın anahtarı</td><td>CHAR (70)</td></tr>
+<tr><td><code>FNAME</code></td><td>Değişen alan</td><td>CHAR (30)</td></tr>
+<tr><td><code>CHNGIND</code></td><td>Değişiklik türü (U: Güncelleme, I: Ekleme, D: Silme)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALUE_OLD</code></td><td>Eski değer</td><td>CHAR (254)</td></tr>
+<tr><td><code>VALUE_NEW</code></td><td>Yeni değer</td><td>CHAR (254)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>OBJECTCLAS, OBJECTID, CHANGENR</code></td><td><a href="CDHDR.html"><code>CDHDR</code></a></td><td>Üç alan da eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/15-genel.md#cdpos">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

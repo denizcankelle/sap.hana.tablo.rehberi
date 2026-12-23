@@ -1,0 +1,12 @@
+{
+  "tur": "sap",
+  "program": "SAP S/4HANA",
+  "ad": "SAP S/4HANA Tablo Rehberi",
+  "site": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/sap.hana.tablo.rehberi",
+  "renk": [
+    "#8a3b12",
+    "#f0a878"
+  ],
+  "uyari": "* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır."
+}

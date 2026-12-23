@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EKPO tablosu: Satınalma belgesi kalemi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA EKPO tablosu: Satınalma belgesi kalemi. 33 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, EBELP, LOEKZ, MATNR, TXZ01.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKPO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EKPO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKPO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m6">Satınalma ve Fatura Kontrolü</a></nav>
+<h1><code>EKPO</code> tablosu</h1>
+<p>Satınalma belgesi kalemi. SAP S/4HANA veritabanında, Satınalma ve Fatura Kontrolü modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, EBELN, EBELP</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Silme göstergesi (L: Silinmiş, S: Bloke) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>TXZ01</code></td><td>Kısa metin</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Mal grubu</td><td>CHAR (9)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Depo yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Sipariş ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>BPRME</code></td><td>Sipariş fiyat birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Sipariş biriminden temel birime çevrim payı</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREN</code></td><td>Sipariş biriminden temel birime çevrim paydası</td><td>DEC (5)</td></tr>
+<tr><td><code>NETPR</code></td><td>Net fiyat (belge para birimi)</td><td>CURR</td></tr>
+<tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için)</td><td>DEC (5)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net tutar (belge para birimi)</td><td>CURR</td></tr>
+<tr><td><code>BRTWR</code></td><td>Brüt tutar</td><td>CURR</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSTYP</code></td><td>Kalem kategorisi (0: Standart, 2: Konsinye, 3: Fason, 5: Üçüncü taraf, 7: Stok nakli, 9: Hizmet)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Hesap tayin kategorisi (boş: Stok, K: Masraf yeri, F: Sipariş, A: Varlık, P: Proje) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ELIKZ</code></td><td>Teslimat tamamlandı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>EREKZ</code></td><td>Son fatura alındı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Mal girişi beklenir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REPOS</code></td><td>Fatura beklenir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEBRE</code></td><td>Mal girişine dayalı fatura kontrolü (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RETPO</code></td><td>İade kalemi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BANFN</code></td><td>Satınalma talebi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BNFPO</code></td><td>Satınalma talebi kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>KONNR</code></td><td>Bağlı sözleşme</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTPNR</code></td><td>Bağlı sözleşme kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Fazla teslim toleransı (%)</td><td>DEC (3,1)</td></tr>
+<tr><td><code>AFNAM</code></td><td>Talep eden kişi</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN eşit</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="EKET.html"><code>EKET</code></a>, <a href="EKKN.html"><code>EKKN</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="EKES.html"><code>EKES</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="ESSR.html"><code>ESSR</code></a></p>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_PURCHASEORDERITEMAPI01</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#ekpo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

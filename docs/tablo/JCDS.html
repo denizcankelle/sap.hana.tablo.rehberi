@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JCDS tablosu: Durum değişiklik geçmişi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA JCDS tablosu: Durum değişiklik geçmişi. 9 alanın Türkçe açıklaması ve tipi: MANDT, OBJNR, STAT, CHGNR, USNAM, UDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/JCDS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "JCDS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/JCDS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m2">Kontrol (Maliyet Muhasebesi)</a></nav>
+<h1><code>JCDS</code> tablosu</h1>
+<p>Durum değişiklik geçmişi. SAP S/4HANA veritabanında, Kontrol (Maliyet Muhasebesi) modülünde yer alır.</p>
+<p class="not">Bir siparişin hangi tarihte serbest bırakıldığını veya kapatıldığını buradan bulabilirsiniz.</p>
+<p>Birincil anahtar: <code>MANDT, OBJNR, STAT, CHGNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>STAT</code></td><td>Durum kodu (I ile başlayan sistem, E ile başlayan kullanıcı durumu)</td><td>CHAR (5)</td></tr>
+<tr><td><code>CHGNR</code></td><td>Değişiklik numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>USNAM</code></td><td>Değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>UDATE</code></td><td>Değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>UTIME</code></td><td>Değişiklik saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>INACT</code></td><td>Durum etkin değil (X); güncel durum için boş olanları alın</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHIND</code></td><td>Değişiklik türü (I: Ekleme, U: Güncelleme)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>OBJNR, STAT</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>OBJNR</code></td><td><a href="JSTO.html"><code>JSTO</code></a></td><td>OBJNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#jcds">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

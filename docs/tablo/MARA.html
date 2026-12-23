@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MARA tablosu: Malzeme ana verileri (genel) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA MARA tablosu: Malzeme ana verileri (genel). 20 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, MTART, MBRSH, MATKL, MEINS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MARA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
+<h1><code>MARA</code> tablosu</h1>
+<p>Malzeme ana verileri (genel). SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, MATNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>MTART</code></td><td>Malzeme türü (ROH: Hammadde, HALB: Yarı mamul, FERT: Mamul, HIBE: İşletme malzemesi)</td><td>CHAR (4)</td></tr>
+<tr><td><code>MBRSH</code></td><td>Sektör</td><td>CHAR (1)</td></tr>
+<tr><td><code>MATKL</code></td><td>Mal grubu</td><td>CHAR (9)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>BISMT</code></td><td>Eski malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>PRDHA</code></td><td>Ürün hiyerarşisi</td><td>CHAR (18)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
+<tr><td><code>EAN11</code></td><td>Barkod (EAN/UPC)</td><td>CHAR (18)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Brüt ağırlık</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net ağırlık</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Ağırlık birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>XCHPF</code></td><td>Parti yönetimi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSTAE</code></td><td>Üretim yerleri arası malzeme durumu</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSTME</code></td><td>Sipariş ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MTART</code></td><td><a href="T134T.html"><code>T134T</code></a></td><td>MTART eşit, dil filtreli</td></tr>
+<tr><td><code>MATKL</code></td><td><a href="T023T.html"><code>T023T</code></a></td><td>MATKL eşit, dil filtreli</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="KEKO.html"><code>KEKO</code></a>, <a href="CKIS.html"><code>CKIS</code></a>, <a href="VBAP.html"><code>VBAP</code></a>, <a href="VBFA.html"><code>VBFA</code></a>, <a href="LIPS.html"><code>LIPS</code></a>, <a href="VBRP.html"><code>VBRP</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="VBBE.html"><code>VBBE</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="EQUK.html"><code>EQUK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="RBMA.html"><code>RBMA</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="MAKT.html"><code>MAKT</code></a>, <a href="MARC.html"><code>MARC</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MBEW.html"><code>MBEW</code></a>, <a href="MARM.html"><code>MARM</code></a>, <a href="MVKE.html"><code>MVKE</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MCHB.html"><code>MCHB</code></a>, <a href="MSKA.html"><code>MSKA</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="RESB.html"><code>RESB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="MEAN.html"><code>MEAN</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="MLAN.html"><code>MLAN</code></a>, <a href="MSPR.html"><code>MSPR</code></a>, <a href="MVER.html"><code>MVER</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="MAMT.html"><code>MAMT</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="AFPO.html"><code>AFPO</code></a>, <a href="MAST.html"><code>MAST</code></a>, <a href="STPO.html"><code>STPO</code></a>, <a href="MAPL.html"><code>MAPL</code></a>, <a href="PLAF.html"><code>PLAF</code></a>, <a href="MDKP.html"><code>MDKP</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QMEL.html"><code>QMEL</code></a>, <a href="QALT.html"><code>QALT</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="QINF.html"><code>QINF</code></a>, <a href="QMAT.html"><code>QMAT</code></a>, <a href="EQUI.html"><code>EQUI</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="LTAP.html"><code>LTAP</code></a>, <a href="LQUA.html"><code>LQUA</code></a>, <a href="LTBP.html"><code>LTBP</code></a>, <a href="MLGN.html"><code>MLGN</code></a>, <a href="MLGT.html"><code>MLGT</code></a>, <a href="PACKPO.html"><code>PACKPO</code></a>, <a href="VEPO.html"><code>VEPO</code></a></p>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_PRODUCT, I_PRODUCTPROCUREMENT, I_PRODUCTQM, I_PRODUCTSALES</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mara">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LFBK tablosu: Satıcının banka hesapları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA LFBK tablosu: Satıcının banka hesapları. 8 alanın Türkçe açıklaması ve tipi: MANDT, LIFNR, BANKS, BANKL, BANKN, BKONT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFBK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LFBK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFBK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m1">İş Ortağı, Müşteri ve Satıcı</a></nav>
+<h1><code>LFBK</code> tablosu</h1>
+<p>Satıcının banka hesapları. SAP S/4HANA veritabanında, İş Ortağı, Müşteri ve Satıcı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, LIFNR, BANKS, BANKL, BANKN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BANKS</code></td><td>Banka ülke anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>BANKL</code></td><td>Banka anahtarı</td><td>CHAR (15)</td></tr>
+<tr><td><code>BANKN</code></td><td>Banka hesap numarası</td><td>CHAR (18)</td></tr>
+<tr><td><code>BKONT</code></td><td>Banka kontrol anahtarı</td><td>CHAR (2)</td></tr>
+<tr><td><code>BVTYP</code></td><td>Muhatap banka türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOINH</code></td><td>Hesap sahibi</td><td>CHAR (60)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+<tr><td><code>BANKS, BANKL</code></td><td><a href="BNKA.html"><code>BNKA</code></a></td><td>İki alan da eşit</td></tr>
+</tbody></table>
+<h2>Yayımlanmış CDS görünümü</h2>
+<p><code>I_BUSINESSPARTNERBANK</code></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#lfbk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

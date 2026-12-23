@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDIDC tablosu: IDoc kontrol kayıtları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA EDIDC tablosu: IDoc kontrol kayıtları. 21 alanın Türkçe açıklaması ve tipi: MANDT, DOCNUM, STATUS, DIRECT, MESTYP, IDOCTP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDIDC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EDIDC", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDIDC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m16">Yetki, Entegrasyon ve Arka Plan İşleri</a></nav>
+<h1><code>EDIDC</code> tablosu</h1>
+<p>IDoc kontrol kayıtları. SAP S/4HANA veritabanında, Yetki, Entegrasyon ve Arka Plan İşleri modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, DOCNUM</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>DOCNUM</code></td><td>IDoc numarası</td><td>NUMC (16)</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum (53: Kaydedildi, 51: Hata, 64: İşlenmeyi bekliyor, 03: Porta iletildi)</td><td>CHAR (2)</td></tr>
+<tr><td><code>DIRECT</code></td><td>Yön (1: Giden, 2: Gelen)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MESTYP</code></td><td>Mesaj türü (örneğin ORDERS, INVOIC)</td><td>CHAR (30)</td></tr>
+<tr><td><code>IDOCTP</code></td><td>Temel IDoc türü</td><td>CHAR (30)</td></tr>
+<tr><td><code>CIMTYP</code></td><td>Genişletme türü</td><td>CHAR (30)</td></tr>
+<tr><td><code>MESCOD</code></td><td>Mesaj varyantı</td><td>CHAR (3)</td></tr>
+<tr><td><code>MESFCT</code></td><td>Mesaj işlevi</td><td>CHAR (3)</td></tr>
+<tr><td><code>SNDPRT</code></td><td>Gönderenin türü (LS: Mantıksal sistem, KU: Müşteri, LI: Satıcı)</td><td>CHAR (2)</td></tr>
+<tr><td><code>SNDPRN</code></td><td>Gönderenin numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>SNDPOR</code></td><td>Gönderenin portu</td><td>CHAR (10)</td></tr>
+<tr><td><code>RCVPRT</code></td><td>Alıcının türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>RCVPRN</code></td><td>Alıcının numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>RCVPOR</code></td><td>Alıcının portu</td><td>CHAR (10)</td></tr>
+<tr><td><code>CREDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CRETIM</code></td><td>Oluşturulma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>UPDDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>UPDTIM</code></td><td>Son değişiklik saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>TEST</code></td><td>Test IDoc&#x27;u (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ARCKEY</code></td><td>Karşı sistemdeki kimlik</td><td>CHAR (70)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="EDID4.html"><code>EDID4</code></a>, <a href="EDIDS.html"><code>EDIDS</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/17-yetki-ve-entegrasyon.md#edidc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

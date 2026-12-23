@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDIDS tablosu: IDoc durum geçmişi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA EDIDS tablosu: IDoc durum geçmişi. 15 alanın Türkçe açıklaması ve tipi: MANDT, DOCNUM, LOGDAT, LOGTIM, COUNTR, STATUS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDIDS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EDIDS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDIDS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m16">Yetki, Entegrasyon ve Arka Plan İşleri</a></nav>
+<h1><code>EDIDS</code> tablosu</h1>
+<p>IDoc durum geçmişi. SAP S/4HANA veritabanında, Yetki, Entegrasyon ve Arka Plan İşleri modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, DOCNUM, LOGDAT, LOGTIM, COUNTR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>DOCNUM</code></td><td>IDoc numarası</td><td>NUMC (16)</td></tr>
+<tr><td><code>LOGDAT</code></td><td>Durum tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LOGTIM</code></td><td>Durum saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>COUNTR</code></td><td>Durum sayacı</td><td>NUMC (16)</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum</td><td>CHAR (2)</td></tr>
+<tr><td><code>STATXT</code></td><td>Durum metni</td><td>CHAR (70)</td></tr>
+<tr><td><code>STATYP</code></td><td>Mesaj türü (E: Hata, W: Uyarı, S: Başarılı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STAMID</code></td><td>Mesaj sınıfı</td><td>CHAR (20)</td></tr>
+<tr><td><code>STAMNO</code></td><td>Mesaj numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>STAPA1</code></td><td>1. mesaj değişkeni</td><td>CHAR (50)</td></tr>
+<tr><td><code>STAPA2</code></td><td>2. mesaj değişkeni</td><td>CHAR (50)</td></tr>
+<tr><td><code>SEGNUM</code></td><td>Hatalı bölüm</td><td>NUMC (6)</td></tr>
+<tr><td><code>SEGFLD</code></td><td>Hatalı alan</td><td>CHAR (30)</td></tr>
+<tr><td><code>UNAME</code></td><td>Kullanıcı</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DOCNUM</code></td><td><a href="EDIDC.html"><code>EDIDC</code></a></td><td>DOCNUM eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/17-yetki-ve-entegrasyon.md#edids">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
