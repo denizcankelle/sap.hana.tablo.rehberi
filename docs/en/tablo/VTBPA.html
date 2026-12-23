@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VTBPA table: Additional partners of the treasury transaction | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VTBPA: Additional partners of the treasury transaction. Descriptions and types of its 12 fields: MANDT, BUKRS, RFHA, PARTNER, RLTYP, TRDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBPA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTBPA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBPA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VTBPA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBPA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m19">Treasury and Financial Transactions</a></nav>
+<h1><code>VTBPA</code> table</h1>
+<p>Additional partners of the treasury transaction ‡. Part of the Treasury and Financial Transactions module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BUKRS, RFHA, PARTNER, RLTYP, TRDATE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>RFHA</code></td><td>Financial transaction number</td><td>CHAR (13)</td></tr>
+<tr><td><code>PARTNER</code></td><td>Business partner number</td><td>CHAR (10)</td></tr>
+<tr><td><code>RLTYP</code></td><td>Role (for example FLCU00: Customer accounting, FLCU01: Customer sales, FLVN00: Vendor accounting, FLVN01: Vendor purchasing)</td><td>CHAR (6)</td></tr>
+<tr><td><code>TRDATE</code></td><td>Sequence date of the relationship</td><td>DATS (8)</td></tr>
+<tr><td><code>APPL</code></td><td>Application area</td><td>CHAR (4)</td></tr>
+<tr><td><code>DATE_FROM</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>DATE_TO</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>NODE_KEY</code></td><td>Node key</td><td>CHAR (12)</td></tr>
+<tr><td><code>ADR_KIND</code></td><td>Address type (for example XXDEFAULT)</td><td>CHAR (10)</td></tr>
+<tr><td><code>TEXT</code></td><td>Description</td><td>CHAR (50)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>RFHA</code></td><td><a href="VTBFHA.html"><code>VTBFHA</code></a></td><td>RFHA is equal</td></tr>
+<tr><td><code>PARTNER</code></td><td><a href="BUT000.html"><code>BUT000</code></a></td><td>PARTNER is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/20-hazine.md#vtbpa">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VTBPA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

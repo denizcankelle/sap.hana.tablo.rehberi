@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBKD table: Sales document business data | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table VBKD: Sales document business data. Descriptions and types of its 11 fields: MANDT, VBELN, POSNR, ZTERM, INCO1, FKDAT.">
+<meta name="description" content="SAP S/4HANA table VBKD: Sales document business data. Descriptions and types of its 79 fields: MANDT, VBELN, POSNR, ZTERM, INCO1, FKDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBKD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBKD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBKD.html">
@@ -32,6 +32,74 @@
 <tr><td><code>BSTKD</code></td><td>Customer&#x27;s purchase order number</td><td>CHAR (35)</td></tr>
 <tr><td><code>KDGRP</code></td><td>Customer group</td><td>CHAR (2)</td></tr>
 <tr><td><code>BZIRK</code></td><td>Sales district</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Payment guarantee procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABTNR</code></td><td>Department ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ACDATV</code></td><td>Accrual period start rule ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AKKUR</code></td><td>Letter of credit rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortization percentage (financial document) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AKWAE</code></td><td>Letter of credit currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Accounting indicator (such as warranty, goodwill) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSARK</code></td><td>Customer purchase order type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSARK_E</code></td><td>Ship-to party&#x27;s purchase order type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Customer purchase order date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTDK_E</code></td><td>Ship-to party&#x27;s purchase order date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTKD_E</code></td><td>Ship-to party&#x27;s purchase order number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>BSTKD_M</code></td><td>Customer purchase order number (search term) ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>DELCO</code></td><td>Delivery time key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EMPST</code></td><td>Receiving point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>FAKTF</code></td><td>Billing form ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FBUDA</code></td><td>Date on which the service was rendered ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FFPRF</code></td><td>Dynamic item processor profile (DIP, resource-related billing) ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FPLNR</code></td><td>Billing plan number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Reference of the counterparty ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>IHREZ_E</code></td><td>Ship-to party&#x27;s reference ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>INCO2</code></td><td>Place of the delivery terms ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Incoterms location 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Incoterms location 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Incoterms version ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KDKG1</code></td><td>Customer condition group 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG2</code></td><td>Customer condition group 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG3</code></td><td>Customer condition group 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG4</code></td><td>Customer condition group 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG5</code></td><td>Customer condition group 5 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KONDA</code></td><td>Price group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KTGRD</code></td><td>Account assignment group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KURRF_DAT</code></td><td>Date of the accounting exchange rate ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KURSK_DAT</code></td><td>Date of the exchange rate for pricing ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Orders can be combined in one delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Financial document (letter of credit) number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MANSP</code></td><td>Dunning block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MNDID</code></td><td>SEPA mandate number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>MRNKZ</code></td><td>Invoice is post-processed manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSCHL</code></td><td>Dunning key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERFK</code></td><td>Billing dates calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERRL</code></td><td>Invoice list calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLTYP</code></td><td>Price list type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PODKZ</code></td><td>Proof of delivery (POD) is required ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POPER</code></td><td>Posting period (3 digits) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>POSEX_E</code></td><td>Item number in the ship-to party&#x27;s purchase order ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PRSDT</code></td><td>Pricing and exchange rate date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>REVEVTYP</code></td><td>Revenue event type ‡</td><td>-</td></tr>
+<tr><td><code>REVSP</code></td><td>Revenue distribution type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RRREL</code></td><td>Revenue recognition category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SDABW</code></td><td>Special processing indicator for shipping ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SEPON</code></td><td>SEPA-relevant (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCUR</code></td><td>Statistics exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STEUC</code></td><td>Customs tariff (commodity) code ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TRATY</code></td><td>Type of the means of transport ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TRMTYP</code></td><td>Means of transport ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>VALDT</code></td><td>Fixed value date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VALTG</code></td><td>Additional value days ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VKONT</code></td><td>First account of the interval ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VSART</code></td><td>Insurance type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VTREF</code></td><td>Partner contract number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>WAKTION</code></td><td>Promotion number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WKKUR</code></td><td>Exchange rate of the value contract ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>WKWAE</code></td><td>Currency of the value contract ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WMINR</code></td><td>Product catalog number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -41,7 +109,7 @@
 <p><code>I_SALESDOCUMENT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbkd">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBKD.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CSKB table: Cost elements (controlling area level) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table CSKB: Cost elements (controlling area level). Descriptions and types of its 6 fields: MANDT, KOKRS, KSTAR, DATBI, DATAB, KATYP.">
+<meta name="description" content="SAP S/4HANA table CSKB: Cost elements (controlling area level). Descriptions and types of its 14 fields: MANDT, KOKRS, KSTAR, DATBI, DATAB, KATYP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSKB.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSKB.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSKB.html">
@@ -27,12 +27,22 @@
 <tr><td><code>DATBI</code></td><td>Validity end</td><td>DATS (8)</td></tr>
 <tr><td><code>DATAB</code></td><td>Validity start</td><td>DATS (8)</td></tr>
 <tr><td><code>KATYP</code></td><td>Cost element category (01: Primary cost, 11: Revenue, 21: Internal settlement, 42: Assessment, 43: Internal activity allocation) *</td><td>NUMC (2)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>DEAKT</code></td><td>Deactivation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MGEFL</code></td><td>Quantity is also recorded (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSEHI</code></td><td>Unit of measure (internal display) ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>USNAM</code></td><td>User ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="COEJ.html"><code>COEJ</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_GLACCOUNTINCOMPANYCODE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#cskb">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CSKB.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

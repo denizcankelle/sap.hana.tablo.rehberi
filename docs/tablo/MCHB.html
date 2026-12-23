@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MCHB tablosu: Parti stoku | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MCHB tablosu: Parti stoku. 9 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, CLABS.">
+<meta name="description" content="SAP S/4HANA MCHB tablosu: Parti stoku. 36 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, CLABS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCHB.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCHB.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCHB.html">
@@ -30,6 +30,33 @@
 <tr><td><code>CINSM</code></td><td>Kalite kontrol stoku</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CSPEM</code></td><td>Bloke stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CEINM</code></td><td>Kısıtlı kullanım stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Stok verisinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Stok verisinin dönemi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPERC</code></td><td>Sayım blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CUMLM</code></td><td>Depo yerleri arası nakildeki parti stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CRETM</code></td><td>Partinin iade stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMLA</code></td><td>Önceki dönem: serbest stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMIN</code></td><td>Önceki dönem: kalite stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMSP</code></td><td>Önceki dönem: bloke stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>HERKL</code></td><td>Menşe ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CHDLL</code></td><td>Partinin son sayım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CHJIN</code></td><td>Cari sayım göstergesinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>CVMEI</code></td><td>Önceki dönemde kısıtlı kullanım stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMRE</code></td><td>Önceki dönemde iade stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMUM</code></td><td>Önceki dönemde transferdeki stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KZICE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICS</code></td><td>Bloke stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCS</code></td><td>Bloke stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -37,9 +64,11 @@
 <tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MCHA.html"><code>MCHA</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mchb">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MCHB.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

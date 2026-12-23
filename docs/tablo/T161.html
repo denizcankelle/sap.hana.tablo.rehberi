@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T161 tablosu: Satınalma belge türleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA T161 tablosu: Satınalma belge türleri. 3 alanın Türkçe açıklaması ve tipi: MANDT, BSTYP, BSART.">
+<meta name="description" content="SAP S/4HANA T161 tablosu: Satınalma belge türleri. 29 alanın Türkçe açıklaması ve tipi: MANDT, BSTYP, BSART, ABGEBOT, ABVOR, AR_OBJECT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T161.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T161.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T161.html">
@@ -23,12 +23,40 @@
 <tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
 <tr><td><code>BSTYP</code></td><td>Belge kategorisi</td><td>CHAR (1)</td></tr>
 <tr><td><code>BSART</code></td><td>Belge türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABGEBOT</code></td><td>Toplu yüzde teklif (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABVOR</code></td><td>Standart çağrı miktarı zorunlu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AR_OBJECT</code></td><td>Belge türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BREFN</code></td><td>Alan seçim anahtarı ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>BSAKZ</code></td><td>Belge kontrol göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSFRG</code></td><td>Talep bir bütün olarak onaylanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HITYP</code></td><td>Hiyerarşi türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOAKO</code></td><td>Koşul kontrolü göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KORNR</code></td><td>Düzeltme numarası (çeşitli karşılıklar) ‡</td><td>-</td></tr>
+<tr><td><code>KZALE</code></td><td>Sözleşme ALE ile dağıtılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPHIS</code></td><td>Teslimat planı dökümü tutulur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NUMKA</code></td><td>ALE için numara aralığı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NUMKE</code></td><td>Dış numara aralığı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NUMKI</code></td><td>İç numara aralığı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARGR</code></td><td>Muhatap belirleme şeması ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PINCR</code></td><td>Kalem numarası artışı ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>REFBA</code></td><td>Referans belge türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SHENQ</code></td><td>Yalnızca paylaşımlı kilit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STAFO</code></td><td>İstatistik güncelleme grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STAKO</code></td><td>Koşullar zamana bağlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TOLSL</code></td><td>Tolerans anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UMLIF</code></td><td>Stok naklinde satıcı verisi alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UPINC</code></td><td>Alt kalem numarası artışı ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>VARIANTE</code></td><td>Ekran yerleşimi ‡</td><td>-</td></tr>
+<tr><td><code>WVVKZ</code></td><td>Toplu belge sonraki işleme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLOKZ</code></td><td>Sistemler arası transit göstergesi ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="T166K.html"><code>T166K</code></a>, <a href="T166P.html"><code>T166P</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PURCHASINGDOCUMENTTYPE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#t161">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/T161.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

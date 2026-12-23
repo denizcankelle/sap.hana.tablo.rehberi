@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PPDIT tablosu: Bordro muhasebe aktarımı: belge kalemi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA PPDIT tablosu: Bordro muhasebe aktarımı: belge kalemi. 46 alanın Türkçe açıklaması ve tipi: CLIENT, DOCNUM, DOCLIN, ITTYP, BUKRS, SGTXT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PPDIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PPDIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PPDIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PPDIT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PPDIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m13">İnsan Kaynakları</a></nav>
+<h1><code>PPDIT</code> tablosu</h1>
+<p>Bordro muhasebe aktarımı: belge kalemi ‡. SAP S/4HANA veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>CLIENT, DOCNUM, DOCLIN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>DOCNUM</code></td><td>IDoc numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>DOCLIN</code></td><td>Belge satırı</td><td>NUMC (10)</td></tr>
+<tr><td><code>ITTYP</code></td><td>Kalem kategorisi (aktif, pasif, gelir, gider)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>KTOSL</code></td><td>Hesap belirleme işlem anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>HKONT</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu</td><td>CHAR (15)</td></tr>
+<tr><td><code>ABPER</code></td><td>Hesaplaşma dönemi</td><td>ACCP (6)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı</td><td>CHAR (18)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım)</td><td>CHAR (12)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Maliyet nesnesi</td><td>CHAR (12)</td></tr>
+<tr><td><code>POSNR</code></td><td>PYP öğesi</td><td>NUMC (8)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Ağ planı numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operasyon numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Müşteri siparişi</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Müşteri siparişi kalemi</td><td>NUMC (6)</td></tr>
+<tr><td><code>FISTL</code></td><td>Mali merkez</td><td>CHAR (16)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Bütçe kalemi (taahhüt kalemi)</td><td>CHAR (14)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fon</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZFBDT</code></td><td>Vade hesabının başlangıç tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Ödeme yöntemi eki</td><td>CHAR (2)</td></tr>
+<tr><td><code>SUBST</code></td><td>Hesap tayin nesnesi başka nesneyle değiştirildi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar (saat, gün)</td><td>DEC (15,2)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>CURTP</code></td><td>Para birimi türü (10: Şirket kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>WRBTR</code></td><td>Belge para biriminde tutar (işaretsiz)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>FWBAS</code></td><td>Matrah (belge para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>LTLST</code></td><td>Faaliyet türü</td><td>CHAR (6)</td></tr>
+<tr><td><code>FIPEX</code></td><td>Bütçe kalemi (taahhüt kalemi)</td><td>CHAR (24)</td></tr>
+<tr><td><code>RCOMP</code></td><td>Bağlı olduğu şirket (T880)</td><td>CHAR (6)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Koşul türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTAT</code></td><td>İstatistiksel koşul (X); tutara girmez</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan</td><td>CHAR (16)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe</td><td>CHAR (20)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Bölüm (segment)</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR eşit</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL eşit</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR eşit</td></tr>
+<tr><td><code>DOCNUM</code></td><td><a href="PPDHD.html"><code>PPDHD</code></a></td><td>DOCNUM eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#ppdit">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PPDIT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

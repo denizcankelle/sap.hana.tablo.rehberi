@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFVV table: Quantities and times of order operations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table AFVV: Quantities and times of order operations. Descriptions and types of its 13 fields: MANDT, AUFPL, APLZL, MGVRG, LMNGA, XMNGA.">
+<meta name="description" content="SAP S/4HANA table AFVV: Quantities and times of order operations. Descriptions and types of its 146 fields: MANDT, AUFPL, APLZL, MGVRG, LMNGA, XMNGA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFVV.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFVV.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFVV.html">
@@ -33,6 +33,139 @@
 <tr><td><code>FSEDD</code></td><td>Earliest finish</td><td>DATS (8)</td></tr>
 <tr><td><code>ISDD</code></td><td>Actual start</td><td>DATS (8)</td></tr>
 <tr><td><code>IEDD</code></td><td>Actual finish</td><td>DATS (8)</td></tr>
+<tr><td><code>ABRUE</code></td><td>Teardown time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ARBEH</code></td><td>Unit of the workload ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ARBEI</code></td><td>Workload ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>ARUZE</code></td><td>Unit of the teardown time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ASVRG</code></td><td>Planned scrap of the operation ‡</td><td>-</td></tr>
+<tr><td><code>AUFKT</code></td><td>Execution factor of the maintenance operation ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>BEARP</code></td><td>Processing time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>BEAZE</code></td><td>Unit of the processing time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>BMSCH</code></td><td>Base quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BZOFFB</code></td><td>Reference date of the start offset ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BZOFFE</code></td><td>Reference date of the finish offset ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DAUME</code></td><td>Unit of the minimum duration ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>DAUMI</code></td><td>Minimum duration ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>DAUNE</code></td><td>Unit of the duration ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>DAUNO</code></td><td>Normal duration ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>EHOFFB</code></td><td>Unit of the start offset ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>EHOFFE</code></td><td>Unit of the finish offset ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>EINSA</code></td><td>Start constraint ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EINSE</code></td><td>Finish constraint ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EPANF</code></td><td>Start date dispatched to capacity ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EPANZ</code></td><td>Start time dispatched to capacity ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EPEND</code></td><td>Finish date dispatched to capacity ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EPENZ</code></td><td>Finish time dispatched to capacity ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EWDAM</code></td><td>Forecast minimum duration ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>EWDAN</code></td><td>Forecast normal duration ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>EWEND</code></td><td>Forecast finish date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EWENZ</code></td><td>Forecast finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EWSTA</code></td><td>Start constraint for the forecast ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EWSTD</code></td><td>Forecast start date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EWSTE</code></td><td>Finish constraint for the forecast ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EWSTZ</code></td><td>Forecast start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FPAVD</code></td><td>Forecast: earliest start date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FPAVZ</code></td><td>Forecast: earliest start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FPEDD</code></td><td>Forecast: earliest finish date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FPEDZ</code></td><td>Forecast: earliest finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSAVZ</code></td><td>Planned start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSEDZ</code></td><td>Earliest finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSELD</code></td><td>Earliest date for the end of waiting ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSELZ</code></td><td>Earliest time for the end of waiting ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSSAD</code></td><td>Earliest date for the start of teardown ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSSAZ</code></td><td>Earliest time for the start of teardown ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSSBD</code></td><td>Earliest date for the start of processing ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSSBZ</code></td><td>Earliest time for the start of processing ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSSLD</code></td><td>Earliest date for the start of waiting ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSSLZ</code></td><td>Earliest time for the start of waiting ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GMNGA</code></td><td>Confirmed yield quantity (base unit) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>IEAVD</code></td><td>Actual finish date of the operation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEBD</code></td><td>Actual finish date of processing ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEBZ</code></td><td>Actual finish time of processing ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IEDZ</code></td><td>Actual finish time of the operation ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IERD</code></td><td>Actual finish date of the setup ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IERZ</code></td><td>Actual finish time of the setup ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ILE01</code></td><td>Unit of activity 1 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISAD</code></td><td>Actual start date of teardown ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISAVD</code></td><td>Actual start date of the operation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISAZ</code></td><td>Actual start time of teardown ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISBD</code></td><td>Actual start date of processing ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISBZ</code></td><td>Actual start time of processing ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISDZ</code></td><td>Actual start time of the operation ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISERH</code></td><td>Confirmed break time ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ISMNW</code></td><td>Actual work ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>KNOTE</code></td><td>Break points ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIEGZ</code></td><td>Wait time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>LIGZE</code></td><td>Unit of the wait time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternative unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MINWE</code></td><td>Minimum send-ahead quantity for overlapping ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>NTANF</code></td><td>Date of the start constraint ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NTANZ</code></td><td>Time of the start constraint ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>NTEND</code></td><td>Date of the finish constraint ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NTENZ</code></td><td>Time of the finish constraint ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>OFFSTB</code></td><td>Offset to the start ‡</td><td>QUAN (5)</td></tr>
+<tr><td><code>OFFSTE</code></td><td>Offset to the finish ‡</td><td>QUAN (5)</td></tr>
+<tr><td><code>OFM01</code></td><td>Estimated remaining value for the first activity ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>OFMNW</code></td><td>Estimated remaining work ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>PDAE</code></td><td>Unit of the forecast remaining duration ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PDAU</code></td><td>Forecast remaining duration from the confirmation ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>PEDD</code></td><td>Forecast finish date from the confirmation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PEDZ</code></td><td>Forecast finish time from the confirmation ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planned delivery time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>PUFFP</code></td><td>Previous tolerance ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PUFFR</code></td><td>Free float ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PUFGP</code></td><td>Total float for the forecast ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PUFGS</code></td><td>Total float ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>QRASTEREH</code></td><td>Unit of the inspection point quantity interval ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>QRASTMENG</code></td><td>Quantity between two inspection points ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>QRASTZEHT</code></td><td>Unit of the inspection point time interval ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>QRASTZFAK</code></td><td>Time between two inspection points ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>RMNGA</code></td><td>Quantity to be reworked ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RSTZE</code></td><td>Unit of the setup time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>RUEST</code></td><td>Setup time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>SPAVD</code></td><td>Forecast: latest start date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SPAVZ</code></td><td>Forecast: latest start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SPEDD</code></td><td>Forecast: latest finish date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SPEDZ</code></td><td>Forecast: latest finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSAVD</code></td><td>Planned operation start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSAVZ</code></td><td>Latest start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSEDD</code></td><td>Planned operation finish ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSEDZ</code></td><td>Latest finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSELD</code></td><td>Latest date for the end of waiting ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSELZ</code></td><td>Latest time for the end of waiting ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSSAD</code></td><td>Latest date for the start of teardown ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSSAZ</code></td><td>Latest time for the start of teardown ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSSBD</code></td><td>Latest date for the start of processing ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSSBZ</code></td><td>Latest time for the start of processing ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSSLD</code></td><td>Latest date for the start of waiting ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSSLZ</code></td><td>Latest time for the start of waiting ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>TAKT</code></td><td>Number of takts in the production line ‡</td><td>QUAN (5)</td></tr>
+<tr><td><code>TRANZ</code></td><td>Time between operations ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>TRAZE</code></td><td>Unit of the transit time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMREN</code></td><td>Denominator for conversion from order unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Numerator for conversion from order unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VSTGA</code></td><td>Reason for deviation ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSTZW</code></td><td>Date stamp function ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WARTZ</code></td><td>Queue time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>WRTZE</code></td><td>Unit of the queue time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIER</code></td><td>Unit of the break time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEILM</code></td><td>Unit of the maximum wait time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEILP</code></td><td>Unit of the mandatory wait time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIMB</code></td><td>Unit of the minimum processing time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIMU</code></td><td>Unit of the minimum overlap time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEITM</code></td><td>Unit of the minimum move time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEITN</code></td><td>Unit of the standard move time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIWM</code></td><td>Unit of the minimum queue time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIWN</code></td><td>Unit of the standard queue time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZLMAX</code></td><td>Maximum wait time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZLPRO</code></td><td>Minimum wait time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZMERH</code></td><td>Break time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZMINB</code></td><td>Minimum processing time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZMINU</code></td><td>Minimum overlap time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZTMIN</code></td><td>Minimum move time ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ZTNOR</code></td><td>Standard move time ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ZWMIN</code></td><td>Minimum queue time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZWNOR</code></td><td>Standard queue time ‡</td><td>DEC (9,3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -42,7 +175,7 @@
 <p><code>I_MANUFACTURINGORDEROPERATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#afvv">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFVV.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

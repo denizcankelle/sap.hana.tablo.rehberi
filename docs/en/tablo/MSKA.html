@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MSKA table: Sales order stock | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MSKA: Sales order stock. Descriptions and types of its 11 fields: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
+<meta name="description" content="SAP S/4HANA table MSKA: Sales order stock. Descriptions and types of its 31 fields: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MSKA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MSKA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MSKA.html">
@@ -32,6 +32,26 @@
 <tr><td><code>KALAB</code></td><td>Unrestricted-use stock</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KAINS</code></td><td>Stock in quality inspection</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KASPE</code></td><td>Blocked stock</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Fiscal year of the stock data ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Period of the stock data ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KAEIN</code></td><td>Restricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KASPR</code></td><td>Physical inventory block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLA</code></td><td>Previous period: unrestricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAVIN</code></td><td>Previous period: stock in quality inspection ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAVSP</code></td><td>Previous period: blocked stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KADLL</code></td><td>Date of the last count ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KAFLL</code></td><td>Physical inventory indicator for unrestricted-use stock (following year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAFLQ</code></td><td>Physical inventory indicator for stock in quality inspection (following year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAFLS</code></td><td>Physical inventory indicator for blocked stock (following year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILL</code></td><td>Physical inventory indicator for unrestricted-use stock (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILQ</code></td><td>Physical inventory indicator for stock in quality inspection (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILS</code></td><td>Physical inventory indicator for blocked stock (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAJIN</code></td><td>Fiscal year of the current physical inventory indicator ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KAVEI</code></td><td>Restricted-use stock in the previous period ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAVLL</code></td><td>Physical inventory indicator for unrestricted-use stock (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLQ</code></td><td>Physical inventory indicator for stock in quality inspection (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLS</code></td><td>Physical inventory indicator for blocked stock (previous period) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -45,7 +65,7 @@
 <p><code>I_MATERIALSTOCK</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mska">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MSKA.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

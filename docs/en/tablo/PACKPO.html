@@ -21,18 +21,18 @@
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
-<tr><td><code>PACKITEMID</code></td><td>Internal number of the instruction item</td><td>-</td></tr>
-<tr><td><code>ITCOUNT</code></td><td>Item counter</td><td>-</td></tr>
+<tr><td><code>PACKITEMID</code></td><td>Internal number of the instruction item</td><td>CHAR (22)</td></tr>
+<tr><td><code>ITCOUNT</code></td><td>Item counter</td><td>NUMC (8)</td></tr>
 <tr><td><code>PACKNR</code></td><td>Internal number of the packing instruction</td><td>CHAR (22)</td></tr>
-<tr><td><code>PACKITEM</code></td><td>Item number</td><td>-</td></tr>
-<tr><td><code>PAITEMTYPE</code></td><td>Item type (M: Material, P: Packaging material) *</td><td>-</td></tr>
+<tr><td><code>PACKITEM</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>PAITEMTYPE</code></td><td>Item type (M: Material, P: Packaging material) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
-<tr><td><code>SUBPACKNR</code></td><td>Sub packing instruction</td><td>-</td></tr>
-<tr><td><code>TRGQTY</code></td><td>Target quantity</td><td>-</td></tr>
-<tr><td><code>MINQTY</code></td><td>Minimum quantity</td><td>-</td></tr>
-<tr><td><code>RNDQTY</code></td><td>Rounding quantity</td><td>-</td></tr>
+<tr><td><code>SUBPACKNR</code></td><td>Sub packing instruction</td><td>CHAR (22)</td></tr>
+<tr><td><code>TRGQTY</code></td><td>Target quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MINQTY</code></td><td>Minimum quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>RNDQTY</code></td><td>Rounding quantity</td><td>QUAN (15,3)</td></tr>
 <tr><td><code>BASEUNIT</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
-<tr><td><code>UNITQTY</code></td><td>Quantity unit</td><td>-</td></tr>
+<tr><td><code>UNITQTY</code></td><td>Quantity unit</td><td>UNIT (3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -42,7 +42,7 @@
 <p><code>I_PACKINGINSTRUCTIONCOMPONENT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/13-depo.md#packpo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PACKPO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

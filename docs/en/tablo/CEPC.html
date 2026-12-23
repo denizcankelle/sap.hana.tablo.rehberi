@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CEPC table: Profit centers | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table CEPC: Profit centers. Descriptions and types of its 9 fields: MANDT, PRCTR, DATBI, KOKRS, DATAB, SEGMENT.">
+<meta name="description" content="SAP S/4HANA table CEPC: Profit centers. Descriptions and types of its 45 fields: MANDT, PRCTR, DATBI, KOKRS, DATAB, SEGMENT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CEPC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CEPC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CEPC.html">
@@ -29,14 +29,50 @@
 <tr><td><code>VERAK</code></td><td>Person responsible</td><td>CHAR (20)</td></tr>
 <tr><td><code>KHINR</code></td><td>Hierarchy area</td><td>CHAR (12)</td></tr>
 <tr><td><code>LOCK_IND</code></td><td>Lock indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABTEI</code></td><td>Department or division ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DATLT</code></td><td>Data communication line number ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>DRNAM</code></td><td>Report printer ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Usage of the condition table (A: Pricing) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MERKMAL</code></td><td>Profitability analysis characteristic ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NPRCTR</code></td><td>Replacement profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT01</code></td><td>City ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>ORT02</code></td><td>District ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PCA_TEMPLATE</code></td><td>Formula planning template ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Postal code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>TELBX</code></td><td>Telebox number ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telephone ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELF2</code></td><td>Second telephone number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELFX</code></td><td>Fax number ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teletex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Telex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>USNAM</code></td><td>User ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VERAK_USER</code></td><td>User name of the person responsible ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency ‡</td><td>CUKY (5)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="CEPCT.html"><code>CEPCT</code></a></p>
+<p><a href="BFOD_A.html"><code>BFOD_A</code></a>, <a href="BFOK_A.html"><code>BFOK_A</code></a>, <a href="BFIT_A.html"><code>BFIT_A</code></a>, <a href="BSIX.html"><code>BSIX</code></a>, <a href="CEPCT.html"><code>CEPCT</code></a>, <a href="CE1XXXX.html"><code>CE1XXXX</code></a>, <a href="CE4XXXX.html"><code>CE4XXXX</code></a>, <a href="AUAA.html"><code>AUAA</code></a>, <a href="CBPR.html"><code>CBPR</code></a>, <a href="CEPC_BUKRS.html"><code>CEPC_BUKRS</code></a>, <a href="CKPH.html"><code>CKPH</code></a>, <a href="VBREVE.html"><code>VBREVE</code></a>, <a href="WBRP.html"><code>WBRP</code></a>, <a href="IMPR.html"><code>IMPR</code></a>, <a href="CKBS.html"><code>CKBS</code></a>, <a href="KALM.html"><code>KALM</code></a>, <a href="KALO.html"><code>KALO</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="VITMOA.html"><code>VITMOA</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_PROFITCENTER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#cepc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CEPC.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

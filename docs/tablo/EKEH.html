@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EKEH tablosu: Teslimat planı çağrılarının belgesi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA EKEH tablosu: Teslimat planı çağrılarının belgesi. 12 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, EBELP, ABART, ABRUF, ETENR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKEH.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKEH.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKEH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EKEH", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKEH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m6">Satınalma ve Fatura Kontrolü</a></nav>
+<h1><code>EKEH</code> tablosu</h1>
+<p>Teslimat planı çağrılarının belgesi ‡. SAP S/4HANA veritabanında, Satınalma ve Fatura Kontrolü modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, EBELN, EBELP, ABART, ABRUF, ETENR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>ABART</code></td><td>Çağrı türü (1: Tahmin, 2: Kesin)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABRUF</code></td><td>Çağrı numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>ETENR</code></td><td>Termin satırı numarası</td><td>NUMC (4)</td></tr>
+<tr><td><code>EINDT</code></td><td>Teslim tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>UZEIT</code></td><td>Saat</td><td>TIMS (6)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AMENG</code></td><td>Önceki miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WEMNG</code></td><td>Teslim alınan miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ETART</code></td><td>Termin satırı kategorisi</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#ekeh">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EKEH.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

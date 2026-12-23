@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CRHD tablosu: İş yerleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA CRHD tablosu: İş yerleri. 9 alanın Türkçe açıklaması ve tipi: MANDT, OBJTY, OBJID, ARBPL, WERKS, VERWE.">
+<meta name="description" content="SAP S/4HANA CRHD tablosu: İş yerleri. 106 alanın Türkçe açıklaması ve tipi: MANDT, OBJTY, OBJID, ARBPL, WERKS, VERWE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CRHD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CRHD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CRHD.html">
@@ -29,6 +29,103 @@
 <tr><td><code>VERAN</code></td><td>Sorumlu</td><td>CHAR (3)</td></tr>
 <tr><td><code>KAPID</code></td><td>Kapasite numarası</td><td>NUMC (8)</td></tr>
 <tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT_GRND</code></td><td>Temel verinin değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT_TECH</code></td><td>Teknolojik verinin değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT_TERM</code></td><td>Çizelgeleme verisinin değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT_VORA</code></td><td>Varsayılan değerlerin değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM_GRND</code></td><td>Temel veriyi değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM_TECH</code></td><td>Teknolojik veriyi değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM_TERM</code></td><td>Çizelgeleme verisini değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM_VORA</code></td><td>Varsayılan değerleri değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BDEGR</code></td><td>Üretim veri toplama alt sistem grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CPLGR</code></td><td>Bilgisayar destekli planlama (CAPP) grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Geçerlilik bitişi (açık kayıtta 31.12.9999) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FORMR</code></td><td>Diğer kapasite ihtiyacı formülü ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORT1</code></td><td>Hazırlık süresi formülü ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORT2</code></td><td>İşleme süresi formülü ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORT3</code></td><td>Söküm süresi formülü ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORTN</code></td><td>Diğer süre türü formülü ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>HR</code></td><td>İş yeri insan kaynaklarında tutulur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HROID</code></td><td>Bağlı organizasyon nesnesi ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>HRPLVAR</code></td><td>Organizasyon plan sürümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HRTYP</code></td><td>Bağlı organizasyon nesnesinin türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ISTBED_KZ</code></td><td>Fiili kapasite ihtiyacı hesaplanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KTSCH</code></td><td>Standart metin anahtarı ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>KTSCH_REF</code></td><td>Standart metin anahtarı iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGORT_RES</code></td><td>Kaynağın depo yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR_REF</code></td><td>Satıcı iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOANZ</code></td><td>Basılacak ücret fişi sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LOANZ_REF</code></td><td>Ücret fişi sayısı iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOART</code></td><td>Ücret türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOART_REF</code></td><td>Ücret türü iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Ücret grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOGRP_REF</code></td><td>Ücret grubu iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MATYP</code></td><td>Makine türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MIXMAT</code></td><td>Kaynakta karışık malzemeye izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORTGR</code></td><td>Taşıma süresi için konum grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAR01</code></td><td>1. standart değerin parametresi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PARU1</code></td><td>Parametre 1 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU2</code></td><td>Parametre 2 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU3</code></td><td>Parametre 3 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU4</code></td><td>Parametre 4 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU5</code></td><td>Parametre 5 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU6</code></td><td>Parametre 6 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARV1</code></td><td>Parametre 1 değeri ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV2</code></td><td>Parametre 2 değeri ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV3</code></td><td>Parametre 3 değeri ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV4</code></td><td>Parametre 4 değeri ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV5</code></td><td>Parametre 5 değeri ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV6</code></td><td>Parametre 6 değeri ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PDEST</code></td><td>Atölye belgelerinin yazıcısı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PLANV</code></td><td>İş yerinin kullanılabildiği iş planı türleri ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PPSKZ</code></td><td>İleri planlama (APS) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRVBE</code></td><td>Üretim besleme alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QUALF</code></td><td>Gereken nitelik ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>QUALF_REF</code></td><td>Nitelik iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RASCH</code></td><td>Hazırlık türü anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RASCH_REF</code></td><td>Hazırlık türü iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RESGR</code></td><td>Kurulum (geçiş) matrisi ‡</td><td>-</td></tr>
+<tr><td><code>RGEKZ</code></td><td>Geriye dönük malzeme düşme (backflush) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RSANZ</code></td><td>Basılacak teyit fişi sayısı ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>RSANZ_REF</code></td><td>Teyit fişi sayısı iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RUZUS</code></td><td>Yuvarlama ve ek değer anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SLWID</code></td><td>Kullanıcı alanları anahtarı ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>SLWID_REF</code></td><td>Kullanıcı alanı anahtarı iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SNTYPE</code></td><td>Vardiya notu türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SORTB</code></td><td>Sıralama metni ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>SRTYPE</code></td><td>Ek alacak türü ‡</td><td>-</td></tr>
+<tr><td><code>STAND</code></td><td>Yerleşim ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>STEUS</code></td><td>Kontrol anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_C</code></td><td>Süreç iş planı için kontrol anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_I</code></td><td>Bakım için kontrol anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_N</code></td><td>Ağ için kontrol anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_Q</code></td><td>Kalite kontrol için kontrol anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_REF</code></td><td>Kontrol anahtarı iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STOBJ</code></td><td>Durum nesnesi numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SUBSYS</code></td><td>Kalite verisi alt sistemi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VGARB</code></td><td>İş birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VGDAU</code></td><td>Normal süre birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VGDIM</code></td><td>İşin boyutu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VGE01</code></td><td>Standart değer 1 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VGM01</code></td><td>Birinci standart değerin giriş kuralı (zorunlu, isteğe bağlı) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGWTS</code></td><td>Standart değer anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XDEFA</code></td><td>Varsayılan değerler bakımlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKOST</code></td><td>Maliyetlendirme verisi bakımlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPRR</code></td><td>İş yeri kilitli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XTERM</code></td><td>Çizelgeleme verisi bakımlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEIWM</code></td><td>Asgari kuyruk süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIWN</code></td><td>Standart kuyruk süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZGR01</code></td><td>Birinci standart değerin verimlilik oranı anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ZGR01_REF</code></td><td>Verimlilik oranı 1 iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR02_REF</code></td><td>Verimlilik oranı 2 iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR03_REF</code></td><td>Verimlilik oranı 3 iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR04_REF</code></td><td>Verimlilik oranı 4 iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR05_REF</code></td><td>Verimlilik oranı 5 iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR06_REF</code></td><td>Verimlilik oranı 6 iş yerinden referans alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZWMIN</code></td><td>Asgari kuyruk süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZWNOR</code></td><td>Standart kuyruk süresi ‡</td><td>DEC (9,3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -40,7 +137,7 @@
 <p><code>I_WORKCENTER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#crhd">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CRHD.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

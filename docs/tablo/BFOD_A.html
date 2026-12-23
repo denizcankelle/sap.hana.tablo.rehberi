@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFOD_A tablosu: Müşteri açık kalemlerinin iş alanı ve kâr merkezine dağıtımı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA BFOD_A tablosu: Müşteri açık kalemlerinin iş alanı ve kâr merkezine dağıtımı. 24 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, BELNR, GJAHR, BUZEI, OPZEI.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BFOD_A.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BFOD_A.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BFOD_A.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BFOD_A", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BFOD_A.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>BFOD_A</code> tablosu</h1>
+<p>Müşteri açık kalemlerinin iş alanı ve kâr merkezine dağıtımı ‡. SAP S/4HANA veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, BUKRS, BELNR, GJAHR, BUZEI, OPZEI, TLZEI, AUZEI</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Belge içindeki kalem numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>OPZEI</code></td><td>Açık kalemin sıra numarası</td><td>NUMC (2)</td></tr>
+<tr><td><code>TLZEI</code></td><td>Kapatma kaleminin sıra numarası</td><td>NUMC (2)</td></tr>
+<tr><td><code>AUZEI</code></td><td>Hesap tayini dağılımının sıra numarası</td><td>NUMC (5)</td></tr>
+<tr><td><code>LAIDOP</code></td><td>Açık kalem dağıtım çalışması</td><td>NUMC (4)</td></tr>
+<tr><td><code>LAIDAP</code></td><td>Kapatılan kalem dağıtım çalışması</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AUGDT</code></td><td>Kapatma tarihi; kalem açıksa boş</td><td>DATS (8)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket</td><td>CHAR (6)</td></tr>
+<tr><td><code>HKONT</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KORRK</code></td><td>Düzeltme hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
+<tr><td><code>DMBTR</code></td><td>Şirket kodu para biriminde tutar (işaretsiz)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBE2</code></td><td>İkinci yerel para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBE3</code></td><td>Üçüncü yerel para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PARGB</code></td><td>Karşı iş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>PPRCT</code></td><td>Karşı kâr merkezi</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#bfod_a">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BFOD_A.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

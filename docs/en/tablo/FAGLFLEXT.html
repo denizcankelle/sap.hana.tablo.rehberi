@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FAGLFLEXT table: New general ledger: period totals | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table FAGLFLEXT: New general ledger: period totals. Descriptions and types of its 23 fields: RCLNT, RYEAR, OBJNR00, OBJNR01, OBJNR02, OBJNR03.">
+<meta name="description" content="SAP S/4HANA table FAGLFLEXT: New general ledger: period totals. Descriptions and types of its 62 fields: RCLNT, RYEAR, OBJNR00, OBJNR01, OBJNR02, OBJNR03.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FAGLFLEXT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FAGLFLEXT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FAGLFLEXT.html">
@@ -23,15 +23,15 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>RCLNT</code></td><td>Client</td><td>CLNT (3)</td></tr>
 <tr><td><code>RYEAR</code></td><td>Fiscal year of the ledger</td><td>NUMC (4)</td></tr>
-<tr><td><code>OBJNR00</code></td><td>Technical object key 0</td><td>-</td></tr>
-<tr><td><code>OBJNR01</code></td><td>Technical object key 1</td><td>-</td></tr>
-<tr><td><code>OBJNR02</code></td><td>Technical object key 2</td><td>-</td></tr>
-<tr><td><code>OBJNR03</code></td><td>Technical object key 3</td><td>-</td></tr>
-<tr><td><code>OBJNR04</code></td><td>Technical object key 4</td><td>-</td></tr>
-<tr><td><code>OBJNR05</code></td><td>Technical object key 5</td><td>-</td></tr>
-<tr><td><code>OBJNR06</code></td><td>Technical object key 6</td><td>-</td></tr>
-<tr><td><code>OBJNR07</code></td><td>Technical object key 7</td><td>-</td></tr>
-<tr><td><code>OBJNR08</code></td><td>Technical object key 8</td><td>-</td></tr>
+<tr><td><code>OBJNR00</code></td><td>Technical object key 0</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR01</code></td><td>Technical object key 1</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR02</code></td><td>Technical object key 2</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR03</code></td><td>Technical object key 3</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR04</code></td><td>Technical object key 4</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR05</code></td><td>Technical object key 5</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR06</code></td><td>Technical object key 6</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR07</code></td><td>Technical object key 7</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR08</code></td><td>Technical object key 8</td><td>INT4 (10)</td></tr>
 <tr><td><code>DRCRK</code></td><td>Debit/credit indicator (S: Debit, H: Credit)</td><td>CHAR (1)</td></tr>
 <tr><td><code>RPMAX</code></td><td>Period block (last period)</td><td>NUMC (3)</td></tr>
 <tr><td><code>RLDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
@@ -44,10 +44,49 @@
 <tr><td><code>RFAREA</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
 <tr><td><code>HSLVT</code></td><td>Balance carried forward (company code currency)</td><td>CURR</td></tr>
 <tr><td><code>HSL01</code></td><td>Total of period 1 (company code currency)</td><td>CURR</td></tr>
+<tr><td><code>RRCTY</code></td><td>Record type (0: Actual, 1: Plan) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RVERS</code></td><td>Version (001: Actual) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RBUSA</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TSLVT</code></td><td>Balance carried forward (transaction currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>TSL01</code></td><td>Total of period 1 (transaction currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL02</code></td><td>Total of period 2 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL03</code></td><td>Total of period 3 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL04</code></td><td>Total of period 4 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL05</code></td><td>Total of period 5 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL06</code></td><td>Total of period 6 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL07</code></td><td>Total of period 7 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL08</code></td><td>Total of period 8 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL09</code></td><td>Total of period 9 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL10</code></td><td>Total of period 10 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL11</code></td><td>Total of period 11 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL12</code></td><td>Total of period 12 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL13</code></td><td>Total of period 13 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL14</code></td><td>Total of period 14 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL15</code></td><td>Total of period 15 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL16</code></td><td>Total of period 16 (company code currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>ACTIV</code></td><td>Business transaction ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Reference transaction (transaction type that created the document) ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>COST_ELEM</code></td><td>Cost element ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSL01</code></td><td>Total of period 1 (global currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>KSLVT</code></td><td>Balance carried forward (global currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MSL01</code></td><td>Period 1 total quantity ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MSLVT</code></td><td>Quantity carried forward ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>OSL01</code></td><td>Period 1 total amount (fourth currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>OSLVT</code></td><td>Amount carried forward (fourth currency) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>PPRCTR</code></td><td>Partner profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSEGMENT</code></td><td>Partner segment ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RASSC</code></td><td>Trading partner company ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>RMVCT</code></td><td>Transaction type (consolidation) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RUNIT</code></td><td>Unit of measure of the quantity ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>SBUSA</code></td><td>Partner business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SCNTR</code></td><td>Sender cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TIMESTAMP</code></td><td>Time stamp of the record ‡</td><td>DEC (15)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#faglflext">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FAGLFLEXT.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

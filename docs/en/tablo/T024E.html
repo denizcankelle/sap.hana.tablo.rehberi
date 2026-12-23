@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T024E table: Purchasing organizations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table T024E: Purchasing organizations. Descriptions and types of its 4 fields: MANDT, EKORG, EKOTX, BUKRS.">
+<meta name="description" content="SAP S/4HANA table T024E: Purchasing organizations. Descriptions and types of its 12 fields: MANDT, EKORG, EKOTX, BUKRS, BPEFF, BUKRS_NTR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T024E.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T024E.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T024E.html">
@@ -24,16 +24,26 @@
 <tr><td><code>EKORG</code></td><td>Purchasing organization</td><td>CHAR (4)</td></tr>
 <tr><td><code>EKOTX</code></td><td>Purchasing organization name</td><td>CHAR (20)</td></tr>
 <tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>BPEFF</code></td><td>Effective price shown in the info record ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS_NTR</code></td><td>Volume rebate settlement company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSE</code></td><td>Procedure group of the purchasing organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MKALS</code></td><td>Market price procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>TXADR</code></td><td>Name of the sender address text ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXFUS</code></td><td>Name of the footer text ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXGRU</code></td><td>Name of the closing text ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXKOP</code></td><td>Name of the letter header text ‡</td><td>CHAR (70)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LFMH.html"><code>LFMH</code></a>, <a href="WBRK.html"><code>WBRK</code></a>, <a href="AUKO.html"><code>AUKO</code></a>, <a href="AUFI.html"><code>AUFI</code></a>, <a href="WAKH.html"><code>WAKH</code></a>, <a href="WAKP.html"><code>WAKP</code></a>, <a href="WALE.html"><code>WALE</code></a>, <a href="T024Z.html"><code>T024Z</code></a>, <a href="MOFF.html"><code>MOFF</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_PURCHASINGORGANIZATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#t024e">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T024E.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

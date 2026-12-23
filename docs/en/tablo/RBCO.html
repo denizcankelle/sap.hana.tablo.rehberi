@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RBCO table: Vendor invoice account assignment | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table RBCO: Vendor invoice account assignment. Descriptions and types of its 9 fields: MANDT, BELNR, GJAHR, BUZEI, COBL_NR, KOSTL.">
+<meta name="description" content="SAP S/4HANA table RBCO: Vendor invoice account assignment. Descriptions and types of its 65 fields: MANDT, BELNR, GJAHR, BUZEI, COBL_NR, KOSTL.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBCO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RBCO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBCO.html">
@@ -29,6 +29,62 @@
 <tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
 <tr><td><code>WRBTR</code></td><td>Amount in document currency (unsigned)</td><td>CURR</td></tr>
 <tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ABPER</code></td><td>Settlement period ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Main asset number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Asset subnumber ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>BNKAN_FW</code></td><td>Share of unplanned delivery costs (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BPMNG</code></td><td>Quantity in order price unit ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BZDAT</code></td><td>Asset value date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Reconciliation reference date (receiver) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERLKZ</code></td><td>Item completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Financial management area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FWBAS</code></td><td>Tax base (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HWBAS</code></td><td>Tax base (company code currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Earmarked funds (commitment) document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KBLPOS</code></td><td>Item of the earmarked funds document ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KOART</code></td><td>Account type (D: Customer, K: Vendor, S: G/L account, A: Asset, M: Material) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Cost object ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>LEDAT</code></td><td>Date on which the delivery is to be created ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>MEASURE</code></td><td>Funded program ‡</td><td>CHAR (24)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MWART</code></td><td>Tax type (A: Output tax, V: Input tax) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PARGB</code></td><td>Partner business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PARKED_QTY</code></td><td>Quantity in the parked invoice ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRZNR</code></td><td>Business process (activity-based costing) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>SAKNR</code></td><td>G/L account number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Debit/credit indicator (S: Debit, H: Credit) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRS</code></td><td>Blocking reason: item amount ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBELP</code></td><td>Sales document item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operation number ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPTNR</code></td><td>Partner (joint venture) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XNEGP</code></td><td>Negative posting (reduces debit or credit) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSKRL</code></td><td>Not subject to cash discount (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUNPL</code></td><td>Unplanned account assignment in invoice verification (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Account assignment sequence number ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -40,7 +96,7 @@
 <p><code>I_SUPLRINVOICEITEMGLACCTAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#rbco">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RBCO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

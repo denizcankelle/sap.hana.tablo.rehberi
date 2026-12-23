@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA0302 table: Additional personnel actions (infotype 0302) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PA0302: Additional personnel actions (infotype 0302). Descriptions and types of its 19 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0302.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0302.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0302.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA0302", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0302.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>PA0302</code> table</h1>
+<p>Additional personnel actions (infotype 0302) ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA, BEGDA, SEQNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Subtype</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJPS</code></td><td>Object ID</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPRPS</code></td><td>Lock indicator (X: Locked)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Validity end (9999-12-31 for an open record)</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Sequence of the record under the same key</td><td>NUMC (3)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments</td><td>CHAR (4)</td></tr>
+<tr><td><code>MASSN</code></td><td>Action type (such as hiring, leaving)</td><td>CHAR (2)</td></tr>
+<tr><td><code>MASSG</code></td><td>Reason for action</td><td>CHAR (2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0302">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0302.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

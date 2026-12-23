@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QCPR table: Quality certificates required in purchasing | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table QCPR: Quality certificates required in purchasing. Descriptions and types of its 26 fields: MANDT, CERTNO, ZGTYP, EBELN, EBELP, MATNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QCPR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QCPR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QCPR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "QCPR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QCPR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m9">Quality Management</a></nav>
+<h1><code>QCPR</code> table</h1>
+<p>Quality certificates required in purchasing ‡. Part of the Quality Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, CERTNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>CERTNO</code></td><td>Certificate number</td><td>NUMC (12)</td></tr>
+<tr><td><code>ZGTYP</code></td><td>Certificate type</td><td>CHAR (4)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item</td><td>NUMC (5)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LICHN</code></td><td>Vendor&#x27;s batch number</td><td>CHAR (15)</td></tr>
+<tr><td><code>LFSNR</code></td><td>Delivery note number</td><td>CHAR (16)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Material document year</td><td>NUMC (4)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Material document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Material document item</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status of the certificate</td><td>CHAR (1)</td></tr>
+<tr><td><code>REMDAT</code></td><td>Reminder date</td><td>DATS (8)</td></tr>
+<tr><td><code>CERTDAT</code></td><td>Certificate date</td><td>DATS (8)</td></tr>
+<tr><td><code>CERTREC</code></td><td>Certificate has been received (X)</td><td>CHAR (12)</td></tr>
+<tr><td><code>HERSTELLER</code></td><td>Manufacturer</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERSTELLER</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERSTELDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERSTELZEIT</code></td><td>Creation time of the record</td><td>TIMS (6)</td></tr>
+<tr><td><code>AENDERER</code></td><td>Last changed by</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENDERDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AENDERZEIT</code></td><td>Time of the last change</td><td>TIMS (6)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN is equal</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qcpr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QCPR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

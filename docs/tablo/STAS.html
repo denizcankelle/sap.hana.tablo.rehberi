@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STAS tablosu: Alternatif ile ürün ağacı kalemi bağlantısı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA STAS tablosu: Alternatif ile ürün ağacı kalemi bağlantısı. 8 alanın Türkçe açıklaması ve tipi: MANDT, STLTY, STLNR, STLAL, STLKN, STASZ.">
+<meta name="description" content="SAP S/4HANA STAS tablosu: Alternatif ile ürün ağacı kalemi bağlantısı. 19 alanın Türkçe açıklaması ve tipi: MANDT, STLTY, STLNR, STLAL, STLKN, STASZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STAS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STAS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STAS.html">
@@ -28,6 +28,17 @@
 <tr><td><code>STASZ</code></td><td>Sayaç</td><td>NUMC (8)</td></tr>
 <tr><td><code>DATUV</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
 <tr><td><code>LKENZ</code></td><td>Silme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENNR</code></td><td>Değişiklik numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>DVDAT</code></td><td>Tarih kaydırmasının yapıldığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DVNAM</code></td><td>Tarih kaydırmasını yapan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>IDPOS</code></td><td>Kalem grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>IDVAR</code></td><td>Bileşen varyantı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>STVKN</code></td><td>Ürün ağacı kalem düğümü (miras) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>TECHV</code></td><td>Teknik durumun başlangıcı ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -35,7 +46,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#stas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/STAS.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

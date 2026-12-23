@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBAK table: Sales document header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table VBAK: Sales document header. Descriptions and types of its 28 fields: MANDT, VBELN, AUART, VBTYP, AUDAT, VDATU.">
+<meta name="description" content="SAP S/4HANA table VBAK: Sales document header. Descriptions and types of its 119 fields: MANDT, VBELN, AUART, VBTYP, AUDAT, VDATU.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBAK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAK.html">
@@ -48,6 +48,97 @@
 <tr><td><code>LFSTK</code></td><td>Delivery status (A: Not processed, B: Partially processed, C: Completed) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>ABSTK</code></td><td>Rejection status (A: Not rejected, B: Partially rejected, C: Completely rejected) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>CMGST</code></td><td>Credit check status</td><td>CHAR (1)</td></tr>
+<tr><td><code>GUEBG</code></td><td>Contract start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GUEEN</code></td><td>Contract end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Credit account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BSARK</code></td><td>How the order was received ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Customer purchase order date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VSBED</code></td><td>Shipping condition ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABDIS</code></td><td>MRP relevance by scheduling agreement type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABHOB</code></td><td>Time of pickup by the customer (start) ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ABHOD</code></td><td>Date of pickup by the customer ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ABHOV</code></td><td>Time of pickup by the customer (earliest) ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ABRUF_PART</code></td><td>Check of partners authorized to release against the contract ‡</td><td>-</td></tr>
+<tr><td><code>AGRZR</code></td><td>Accrual period ‡</td><td>-</td></tr>
+<tr><td><code>AMTBL</code></td><td>Credit amount released ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ANGDT</code></td><td>Quotation validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Order is delivered completely in one delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWAHR</code></td><td>Probability that the order will be realized (percent) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BNAME</code></td><td>User name ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BNDDT</code></td><td>Quotation validity end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTZD</code></td><td>Supplement to the customer purchase order number ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CMFRE</code></td><td>Date of release from the credit check ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNGV</code></td><td>Next date in the credit check ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNUP</code></td><td>Latest date for repeating the credit check ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMWAE</code></td><td>Credit control area currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CONT_DG</code></td><td>Contains dangerous goods (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk category ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DAT_FZAU</code></td><td>Cumulative delivered quantity date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FKARA</code></td><td>Order-related billing type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FMBDAT</code></td><td>Earliest date on which the material will be available ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Cash planning group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSKST</code></td><td>Cost center business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GWLDT</code></td><td>Start date of the customer warranty ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Internal ID of the handling unit ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Physical place of handover ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HITYP_PR</code></td><td>Hierarchy type used in pricing ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Reference of the counterparty ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KALCD</code></td><td>Campaign determination procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSM_CH</code></td><td>Batch search procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KNUMA</code></td><td>Agreement number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTEXT</code></td><td>Short name ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KVGR1</code></td><td>Customer group 1 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR2</code></td><td>Customer group 2 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR3</code></td><td>Customer group 3 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR4</code></td><td>Customer group 4 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR5</code></td><td>Customer group 5 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDTX</code></td><td>Tax reporting country ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MAHDT</code></td><td>Date of the last contact with the customer ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MAHZA</code></td><td>Number of contacts with the customer ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MOD_ALLOW</code></td><td>Document can be changed ‡</td><td>-</td></tr>
+<tr><td><code>MULTI</code></td><td>There are several campaigns (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHASE</code></td><td>Sales phase ‡</td><td>-</td></tr>
+<tr><td><code>PROLI</code></td><td>Dangerous goods management profile ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>QMNUM</code></td><td>Notification number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>RPLNR</code></td><td>Payment card plan number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SBGRP</code></td><td>Credit representative group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SMENR</code></td><td>Rental object (unit) number ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCEG_L</code></td><td>Tax destination country ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>STWAE</code></td><td>Statistics currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>SUBMI</code></td><td>Collective number (tender or campaign) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SWENR</code></td><td>Business entity number ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>TAXK1</code></td><td>Alternative tax classification 1 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK2</code></td><td>Alternative tax classification 2 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK3</code></td><td>Alternative tax classification 3 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK4</code></td><td>Alternative tax classification 4 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK5</code></td><td>Alternative tax classification 5 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK6</code></td><td>Alternative tax classification 6 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK7</code></td><td>Alternative tax classification 7 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK8</code></td><td>Alternative tax classification 8 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK9</code></td><td>Alternative tax classification 9 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telephone ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TRVOG</code></td><td>Transaction group ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VBELN_GRP</code></td><td>Master contract to which it belongs ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBKLA</code></td><td>Source system of the document ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBKLT</code></td><td>Indicator of the system in which the document is processed ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGTYP</code></td><td>Statement transaction type group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPRGR</code></td><td>Proposed type of the delivery date (day, week, month) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSNMR_V</code></td><td>Sales document version number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VZEIT</code></td><td>Requested delivery time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XEGDR</code></td><td>EU triangular deal (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -55,12 +146,12 @@
 <tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="VBAP.html"><code>VBAP</code></a>, <a href="VBKD.html"><code>VBKD</code></a>, <a href="FPLA.html"><code>FPLA</code></a>, <a href="VBUK.html"><code>VBUK</code></a>, <a href="KONV.html"><code>KONV</code></a>, <a href="VEDA.html"><code>VEDA</code></a></p>
+<p><a href="VKMI.html"><code>VKMI</code></a>, <a href="VBAP.html"><code>VBAP</code></a>, <a href="VBKD.html"><code>VBKD</code></a>, <a href="FPLA.html"><code>FPLA</code></a>, <a href="VBUK.html"><code>VBUK</code></a>, <a href="KONV.html"><code>KONV</code></a>, <a href="VEDA.html"><code>VEDA</code></a>, <a href="VBUV.html"><code>VBUV</code></a>, <a href="VBPA2.html"><code>VBPA2</code></a>, <a href="VBPA3.html"><code>VBPA3</code></a>, <a href="VBSN.html"><code>VBSN</code></a>, <a href="VBKPA.html"><code>VBKPA</code></a>, <a href="VBKFZ.html"><code>VBKFZ</code></a>, <a href="VKAOF.html"><code>VKAOF</code></a>, <a href="AUPO.html"><code>AUPO</code></a>, <a href="EBOX.html"><code>EBOX</code></a>, <a href="MSCA.html"><code>MSCA</code></a>, <a href="AFWD.html"><code>AFWD</code></a>, <a href="BLPP.html"><code>BLPP</code></a>, <a href="KALM.html"><code>KALM</code></a>, <a href="KALO.html"><code>KALO</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_SALESDOCUMENT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbak">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBAK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

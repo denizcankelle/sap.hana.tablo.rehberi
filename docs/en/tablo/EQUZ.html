@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EQUZ table: Time segments of the equipment | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EQUZ: Time segments of the equipment. Descriptions and types of its 10 fields: MANDT, EQUNR, DATBI, EQLFN, DATAB, ILOAN.">
+<meta name="description" content="SAP S/4HANA table EQUZ: Time segments of the equipment. Descriptions and types of its 36 fields: MANDT, EQUNR, DATBI, EQLFN, DATAB, ILOAN.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EQUZ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EQUZ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EQUZ.html">
@@ -30,6 +30,32 @@
 <tr><td><code>INGRP</code></td><td>Planner group</td><td>CHAR (3)</td></tr>
 <tr><td><code>GEWRK</code></td><td>Responsible work center (internal number) *</td><td>NUMC (8)</td></tr>
 <tr><td><code>HEQUI</code></td><td>Superior equipment</td><td>CHAR (18)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EQUZN</code></td><td>Order of usage records on the same day ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FUNCID</code></td><td>Function ID ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>GEWRKI</code></td><td>Origin of the main work center (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HEQNR</code></td><td>Position in the superior equipment ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>IBLNR</code></td><td>Physical inventory document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>INGRPI</code></td><td>Origin of the planner group (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IWERKI</code></td><td>Origin of the planning plant (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUND1</code></td><td>Customer ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUND2</code></td><td>Final customer ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUND3</code></td><td>Operator ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIZNR</code></td><td>License number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAPAR</code></td><td>Manufacturer part number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>PM_OBJTY</code></td><td>Object type of the work center ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RBNR</code></td><td>Catalog profile ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>RBNR_I</code></td><td>Origin of the catalog profile (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUBMT</code></td><td>Construction type ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standard variant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TIDNR</code></td><td>Technical identification number ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>TIDNRI</code></td><td>Origin of the technical ID (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TIMBI</code></td><td>End time of the record ‡</td><td>TIMS (6)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -38,7 +64,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#equz">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EQUZ.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARD table: Storage location stock of the material | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MARD: Storage location stock of the material. Descriptions and types of its 12 fields: MANDT, MATNR, WERKS, LGORT, LABST, INSME.">
+<meta name="description" content="SAP S/4HANA table MARD: Storage location stock of the material. Descriptions and types of its 48 fields: MANDT, MATNR, WERKS, LGORT, LABST, INSME.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARD.html">
@@ -33,6 +33,42 @@
 <tr><td><code>RETME</code></td><td>Returns stock</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>LGPBE</code></td><td>Storage bin</td><td>CHAR (10)</td></tr>
 <tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Fiscal year of the stock data ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Period of the stock data ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Maintained views ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>KLABS</code></td><td>Vendor consignment: unrestricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KINSM</code></td><td>Vendor consignment: stock in quality inspection ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KEINM</code></td><td>Vendor consignment: restricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KSPEM</code></td><td>Vendor consignment: blocked stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMLAB</code></td><td>Previous period: unrestricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMINS</code></td><td>Previous period: stock in quality inspection ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMEIN</code></td><td>Previous period: restricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMSPE</code></td><td>Previous period: blocked stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMUML</code></td><td>Previous period: stock in transfer ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMRET</code></td><td>Previous period: returns stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPERR</code></td><td>Physical inventory block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DISKZ</code></td><td>MRP indicator of the storage location ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LMINB</code></td><td>Reorder point of the storage location ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LBSTF</code></td><td>Replenishment quantity of the storage location ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>DLINL</code></td><td>Date of the last count (unrestricted-use stock) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSKRF</code></td><td>Stock correction factor ‡</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>EXPPG</code></td><td>Preferential origin indicator (no longer maintained) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXVER</code></td><td>Export indicator (no longer maintained) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HERKL</code></td><td>Country of origin ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILE</code></td><td>Physical inventory indicator for restricted-use stock (current year) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILL</code></td><td>Physical inventory indicator for unrestricted-use stock (current year) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILQ</code></td><td>Physical inventory indicator for stock in quality inspection (current year) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILS</code></td><td>Physical inventory indicator for blocked stock (current year) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLE</code></td><td>Physical inventory indicator for restricted-use stock (previous period) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLL</code></td><td>Physical inventory indicator for unrestricted-use stock (previous period) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLQ</code></td><td>Physical inventory indicator for stock in quality inspection (previous period) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLS</code></td><td>Physical inventory indicator for blocked stock (previous period) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LSOBS</code></td><td>Special procurement type at storage location level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LWMKB</code></td><td>Picking area in lean warehouse management ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MDJIN</code></td><td>Fiscal year of the current physical inventory indicator ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>VKLAB</code></td><td>Stock value at sales price ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VKUML</code></td><td>Sales value of the stock in storage location transfer ‡</td><td>CURR (13,2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -47,7 +83,7 @@
 <p><code>I_PRODUCTSTORAGELOCATIONBASIC</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mard">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MARD.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

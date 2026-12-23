@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TVKO tablosu: Satış organizasyonları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA TVKO tablosu: Satış organizasyonları. 5 alanın Türkçe açıklaması ve tipi: MANDT, VKORG, WAERS, BUKRS, ADRNR.">
+<meta name="description" content="SAP S/4HANA TVKO tablosu: Satış organizasyonları. 25 alanın Türkçe açıklaması ve tipi: MANDT, VKORG, WAERS, BUKRS, ADRNR, BOAVO.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TVKO.html">
@@ -25,18 +25,38 @@
 <tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
 <tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
 <tr><td><code>ADRNR</code></td><td>Adres numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BOAVO</code></td><td>Bonus (ciro primi) işlemi etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSART</code></td><td>Belge türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Belge kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LGORT</code></td><td>Depo yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MAXBI</code></td><td>Faturadaki azami kalem sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TXNAM_ADR</code></td><td>Adres metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_FUS</code></td><td>Alt bilgi metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_GRU</code></td><td>Kapanış (selamlama) metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_KOP</code></td><td>Mektup başlığı metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_SDB</code></td><td>Güvenlik bilgi formunda gönderen metni ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>VKOAU</code></td><td>Satış belgesi türleri için referans satış organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKOKL</code></td><td>Satış organizasyonunun takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XSTCEG</code></td><td>KDV numarası belirleme kuralı ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="TVTA.html"><code>TVTA</code></a></p>
+<p><a href="KNVD.html"><code>KNVD</code></a>, <a href="CE1XXXX.html"><code>CE1XXXX</code></a>, <a href="CE4XXXX.html"><code>CE4XXXX</code></a>, <a href="TVTA.html"><code>TVTA</code></a>, <a href="KNMTK.html"><code>KNMTK</code></a>, <a href="TVAKZ.html"><code>TVAKZ</code></a>, <a href="TVKBZ.html"><code>TVKBZ</code></a>, <a href="TVKOS.html"><code>TVKOS</code></a>, <a href="TVKOV.html"><code>TVKOV</code></a>, <a href="TVKWZ.html"><code>TVKWZ</code></a>, <a href="VEPVG.html"><code>VEPVG</code></a>, <a href="VKDFS.html"><code>VKDFS</code></a>, <a href="VBPK.html"><code>VBPK</code></a>, <a href="VBKPA.html"><code>VBKPA</code></a>, <a href="VKAOF.html"><code>VKAOF</code></a>, <a href="WBRK.html"><code>WBRK</code></a>, <a href="AUFI.html"><code>AUFI</code></a>, <a href="WAKH.html"><code>WAKH</code></a>, <a href="WAKP.html"><code>WAKP</code></a>, <a href="WALE.html"><code>WALE</code></a>, <a href="MOFF.html"><code>MOFF</code></a>, <a href="SER02.html"><code>SER02</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_SALESORGANIZATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#tvko">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TVKO.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

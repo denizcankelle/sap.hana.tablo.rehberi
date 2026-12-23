@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA2010 table: Employee remuneration info (infotype 2010) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA2010: Employee remuneration info (infotype 2010). Descriptions and types of its 16 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA2010: Employee remuneration info (infotype 2010). Descriptions and types of its 43 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA2010.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA2010.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA2010.html">
@@ -36,6 +36,33 @@
 <tr><td><code>ZEINH</code></td><td>Quantity unit</td><td>CHAR (3)</td></tr>
 <tr><td><code>BETRG</code></td><td>Amount</td><td>CURR</td></tr>
 <tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEGUZ</code></td><td>Start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ENDUZ</code></td><td>End time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VTKEN</code></td><td>Belongs to the previous day (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWGRL</code></td><td>Different valuation basis for payment ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>AUFKZ</code></td><td>Quantity structure control ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TRFGR</code></td><td>Pay scale group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>TRFST</code></td><td>Pay scale level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRAKN</code></td><td>Premium number ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRAKZ</code></td><td>Premium indicator ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLANS</code></td><td>Position ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>VERSL</code></td><td>Overtime compensation type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXBEL</code></td><td>External document number ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Reference transaction (transaction type that created the document) ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>AWREF</code></td><td>Source document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWORG</code></td><td>Reference organizational units ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WTART</code></td><td>Work tax area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TDLANGU</code></td><td>Definition set for IDs ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TDSUBLA</code></td><td>Definition subset for IDs ‡</td><td>CHAR (3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -43,7 +70,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa2010">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA2010.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

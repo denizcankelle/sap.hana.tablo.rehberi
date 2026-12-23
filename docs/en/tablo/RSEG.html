@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RSEG table: Vendor invoice item | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table RSEG: Vendor invoice item. Descriptions and types of its 16 fields: MANDT, BELNR, GJAHR, BUZEI, EBELN, EBELP.">
+<meta name="description" content="SAP S/4HANA table RSEG: Vendor invoice item. Descriptions and types of its 82 fields: MANDT, BELNR, GJAHR, BUZEI, EBELN, EBELP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RSEG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RSEG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RSEG.html">
@@ -36,6 +36,72 @@
 <tr><td><code>LFBNR</code></td><td>Reference goods receipt document</td><td>CHAR (10)</td></tr>
 <tr><td><code>SPGRP</code></td><td>Price difference block</td><td>CHAR (1)</td></tr>
 <tr><td><code>SPGRM</code></td><td>Quantity difference block</td><td>CHAR (1)</td></tr>
+<tr><td><code>BKLAS</code></td><td>Valuation class ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BNKAN</code></td><td>Share of unplanned delivery costs ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BPMNG</code></td><td>Quantity in order price unit ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPRBM</code></td><td>Quantity in the vendor invoice (price unit) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPRME</code></td><td>Order price unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUSTW</code></td><td>Value update rule ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWKEY</code></td><td>Valuation area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>COMPLAINT_REASON</code></td><td>Complaint reason ‡</td><td>-</td></tr>
+<tr><td><code>DIFF_AMOUNT</code></td><td>Difference amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EREKZ</code></td><td>Final invoice received (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXKBE</code></td><td>Order history is updated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRBNR</code></td><td>Bill of lading number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GITYP</code></td><td>Gross income tax distribution type (Argentina) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRICD</code></td><td>Gross income tax activity code (Argentina) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRIRG</code></td><td>Gross income tax region (Argentina) ‡</td><td>-</td></tr>
+<tr><td><code>HSN_SAC</code></td><td>Indian goods or services tax code (HSN, SAC) ‡</td><td>-</td></tr>
+<tr><td><code>INTROW</code></td><td>Internal number of the row ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Account assignment category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Condition type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZMEK</code></td><td>Correction indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBKUM</code></td><td>Total valuated stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFEHL</code></td><td>Vendor error indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Fiscal year of the current period ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFPOS</code></td><td>Reference document item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LICNO</code></td><td>Number of the tax exemption certificate ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATBF</code></td><td>Material under which the stock is managed ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Service package number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PSTYP</code></td><td>Item category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RBMNG</code></td><td>Quantity in the vendor invoice (order unit) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RBWWR</code></td><td>Amount in the vendor invoice ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>RETDUEDT</code></td><td>Due date of the retention ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RETPC</code></td><td>Retention percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>SALK3</code></td><td>Value of valuated stock ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>SPGRC</code></td><td>Blocking reason: quality ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGREXT</code></td><td>Blocking reason: additional check ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRG</code></td><td>Blocking reason: order price quantity ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRQ</code></td><td>Blocking reason: manual ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRS</code></td><td>Blocking reason: item amount ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRT</code></td><td>Blocking reason: date ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRV</code></td><td>Blocking reason: project ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SRM_CONTRACT_ID</code></td><td>Central (SRM) contract number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SRM_CONTRACT_ITM</code></td><td>Central (SRM) contract item ‡</td><td>-</td></tr>
+<tr><td><code>STOCK_POSTING</code></td><td>Amount posted to the stock account ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>STOCK_POSTING_PP</code></td><td>Amount posted to previous period stock ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>STOCK_POSTING_PY</code></td><td>Amount posted to previous year stock ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>STUNR</code></td><td>Step number in the procedure ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>TBTKZ</code></td><td>Subsequent debit or credit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VMSAL</code></td><td>Previous period stock value ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VRKUM</code></td><td>Valuated stock in the previous period ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WEREC</code></td><td>GR/IR account maintenance indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XDINV</code></td><td>Differential invoice indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEKBZ</code></td><td>Delivery costs are updated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLIFO</code></td><td>Included in LIFO or FIFO valuation (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRUEB</code></td><td>Posted to the previous period (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSKRL</code></td><td>Not subject to cash discount (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAEHK</code></td><td>Condition counter ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Material document item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Account assignment sequence number ‡</td><td>NUMC (2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -50,7 +116,7 @@
 <p><code>I_SUPLRINVCITEMPURORDREFAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#rseg">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RSEG.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T001L tablosu: Depo yerleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA T001L tablosu: Depo yerleri. 4 alanın Türkçe açıklaması ve tipi: MANDT, WERKS, LGORT, LGOBE.">
+<meta name="description" content="SAP S/4HANA T001L tablosu: Depo yerleri. 19 alanın Türkçe açıklaması ve tipi: MANDT, WERKS, LGORT, LGOBE, DISKZ, KUNNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T001L.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T001L.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001L.html">
@@ -24,6 +24,21 @@
 <tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
 <tr><td><code>LGORT</code></td><td>Depo yeri</td><td>CHAR (4)</td></tr>
 <tr><td><code>LGOBE</code></td><td>Depo yeri adı</td><td>CHAR (16)</td></tr>
+<tr><td><code>DISKZ</code></td><td>Depo yerinin MRP göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MESBS</code></td><td>Üretim yürütme sistemi (MES) iş sistemi ‡</td><td>-</td></tr>
+<tr><td><code>MESST</code></td><td>MES stok yönetim türü ‡</td><td>-</td></tr>
+<tr><td><code>PARLG</code></td><td>Karşı depo yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSTEL</code></td><td>Sevkiyat yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XBLGO</code></td><td>Depo yerinde yetki kontrolü yapılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBUFX</code></td><td>Sayımda defter stoku dondurulabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XHUPF</code></td><td>Taşıma birimi yönetimi zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLONG</code></td><td>Depo yerinde eksi stoka izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRESS</code></td><td>Depo yeri kaynak olarak planlanır (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -33,7 +48,7 @@
 <p><a href="MARD.html"><code>MARD</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="IKPF.html"><code>IKPF</code></a>, <a href="PVBE.html"><code>PVBE</code></a>, <a href="T320.html"><code>T320</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#t001l">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/T001L.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

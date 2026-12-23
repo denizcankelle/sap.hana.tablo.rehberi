@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CKPH table: Cost object master record | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CKPH: Cost object master record. Descriptions and types of its 28 fields: MANDT, KSTRG, DATBI, DATAB, KOKRS, BUKRS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKPH.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKPH.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKPH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CKPH", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKPH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>CKPH</code> table</h1>
+<p>Cost object master record ‡. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KSTRG, DATBI</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Cost object</td><td>CHAR (12)</td></tr>
+<tr><td><code>DATBI</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>DATAB</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>UEKTR</code></td><td>Superior cost object</td><td>CHAR (12)</td></tr>
+<tr><td><code>KTRTY</code></td><td>Cost object type</td><td>NUMC (2)</td></tr>
+<tr><td><code>VAKTR</code></td><td>Person responsible for the cost object</td><td>CHAR (20)</td></tr>
+<tr><td><code>LTEXT</code></td><td>Long name</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>KSTAT</code></td><td>Status of the cost object</td><td>NUMC (2)</td></tr>
+<tr><td><code>STDAT</code></td><td>Date of the last status change</td><td>DATS (8)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Usage of the condition table (A: Pricing)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure</td><td>CHAR (6)</td></tr>
+<tr><td><code>AWSLS</code></td><td>Variance key</td><td>CHAR (6)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number</td><td>NUMC (12)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Costing variant</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CKPHT.html"><code>CKPHT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#ckph">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CKPH.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

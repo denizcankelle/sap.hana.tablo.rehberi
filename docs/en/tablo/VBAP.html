@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBAP table: Sales document item | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table VBAP: Sales document item. Descriptions and types of its 32 fields: MANDT, VBELN, POSNR, MATNR, ARKTX, MATKL.">
+<meta name="description" content="SAP S/4HANA table VBAP: Sales document item. Descriptions and types of its 216 fields: MANDT, VBELN, POSNR, MATNR, ARKTX, MATKL.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBAP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAP.html">
@@ -52,6 +52,190 @@
 <tr><td><code>GBSTA</code></td><td>Overall status *</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABDAT</code></td><td>Cumulative quantity reconciliation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ABFOR</code></td><td>Payment guarantee type ‡</td><td>-</td></tr>
+<tr><td><code>ABGES</code></td><td>Guaranteed percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ABGRS</code></td><td>Results analysis key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABLFZ</code></td><td>Rounding multiple for the delivery quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ABSFZ</code></td><td>Allowed absolute quantity deviation ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANTLF</code></td><td>Maximum number of partial deliveries allowed per item ‡</td><td>DEC (1)</td></tr>
+<tr><td><code>ANZSN</code></td><td>Number of serial numbers ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>ARSNUM</code></td><td>Number of the component reservation ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ARSPOS</code></td><td>Item of the component reservation ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ATPKZ</code></td><td>Is a spare part (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWAHR</code></td><td>Probability that the order will be realized (percent) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BEDAE</code></td><td>Requirements type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BERID</code></td><td>MRP area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BONUS</code></td><td>Volume rebate group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Gross weight ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTEX</code></td><td>Valuated separately (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CEPOK</code></td><td>Status of the price expected by the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CHMVS</code></td><td>Quantity proposal in batch determination ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>CHSPL</code></td><td>Batch split is allowed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLINT</code></td><td>Internal number of the class ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>CMETH</code></td><td>Quantity calculation method ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMKUA</code></td><td>Exchange rate for credit data ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>CMPNT</code></td><td>Item is included in the credit check (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPRE</code></td><td>Item price used in the credit check ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>CMTFG</code></td><td>Partial release in the credit check ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Internal number of the classification object ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>EAN11</code></td><td>Bar code (EAN/UPC) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>EANNR</code></td><td>Old bar code number (replaced by EAN11) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>ERLRE</code></td><td>Completion rule for the quotation or contract item ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXART</code></td><td>Transaction type (foreign trade statistics) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FAKSP</code></td><td>Billing block ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FIXMG</code></td><td>Date and quantity are fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKREL</code></td><td>Document on which billing is based (A: Delivery, B: Order) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FMENG</code></td><td>Quantity is fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FONDS</code></td><td>Fund ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>GRKOR</code></td><td>Group of items to be delivered together ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GRPOS</code></td><td>Item to which this item is an alternative ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Physical place of handover ‡</td><td>-</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>KALSM_K</code></td><td>Costing sheet ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALVAR</code></td><td>Costing variant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KANNR</code></td><td>Kanban or sequence number ‡</td><td>-</td></tr>
+<tr><td><code>KBMENG</code></td><td>Cumulative confirmed quantity in sales units ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>KBVER</code></td><td>Allowed quantity deviation (percent) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>KDMAT</code></td><td>Customer&#x27;s material number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>KEVER</code></td><td>Allowed deviation in days ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>KLMENG</code></td><td>Cumulative confirmed quantity in base unit ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Costing variant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KMEIN</code></td><td>Unit of measure of the condition ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>KMPMG</code></td><td>Component quantity per unit of the higher-level item ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Account assignment category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNUMA_AG</code></td><td>Sales deal number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMA_PI</code></td><td>Promotion number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMH</code></td><td>Condition record number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONDM</code></td><td>Material pricing group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOSCH</code></td><td>Product allocation determination procedure ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOUPD</code></td><td>Condition update (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOWRR</code></td><td>Item amount is not included in the total (statistical) indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KPEIN</code></td><td>Price unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>KTGRM</code></td><td>Account assignment group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KZBWS</code></td><td>Special stock valuation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZFME</code></td><td>Leading unit of measure in the product group ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZTLF</code></td><td>Partial delivery at item level (blank: Allowed, C: Only complete) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Consumption indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWI1</code></td><td>Subtotal 1 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI2</code></td><td>Subtotal 2 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI3</code></td><td>Subtotal 3 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI4</code></td><td>Subtotal 4 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI5</code></td><td>Subtotal 5 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI6</code></td><td>Subtotal 6 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LFMNG</code></td><td>Minimum delivery quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFREL</code></td><td>Item is relevant to delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYS_EXT</code></td><td>Logical name of the external source system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LPRIO</code></td><td>Delivery priority ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LSMENG</code></td><td>Cumulative quantity to be delivered ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>LSTANR</code></td><td>Free goods delivery control ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAGRV</code></td><td>Packaging material group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATWA</code></td><td>Material entered by the user (before determination) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MFRGR</code></td><td>Material freight group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MOD_ALLOW</code></td><td>Document can be changed ‡</td><td>-</td></tr>
+<tr><td><code>MPROK</code></td><td>Price was changed manually indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MTVFP</code></td><td>Availability check ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MVGR1</code></td><td>Material group 1 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR2</code></td><td>Material group 2 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR3</code></td><td>Material group 3 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR4</code></td><td>Material group 4 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR5</code></td><td>Material group 5 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MWSBP</code></td><td>Tax amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NACHL</code></td><td>Customer has not yet posted the goods receipt ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NRAB_KNUMH</code></td><td>Record number of the free goods condition ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net weight ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records) ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PARGB</code></td><td>Partner business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PCTRF</code></td><td>Profit center for billing ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PLAVO</code></td><td>Delivery scheduling instruction for scheduling agreements ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PMATN</code></td><td>Material on which pricing is based ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>POSAR</code></td><td>Item type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POSEX</code></td><td>Item number of the customer purchase order ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>POSNV</code></td><td>Item of the preceding document ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>PRBME</code></td><td>Unit of measure of the product group ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PREFE</code></td><td>Preference indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROSA</code></td><td>Material determination is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROVG</code></td><td>Commission group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRSOK</code></td><td>Pricing is complete (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RKFKF</code></td><td>Billing method for production cost ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERAIL</code></td><td>Serial number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERNR</code></td><td>Serial number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Debit/credit indicator (S: Debit, H: Credit) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SKOPF</code></td><td>Package type or set indicator ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SKTOF</code></td><td>Cash discount can be applied (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SMENG</code></td><td>Scale quantity for pricing ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPART</code></td><td>Division ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPOSN</code></td><td>Item number within the set ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>STADAT</code></td><td>Statistics date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCUR</code></td><td>Statistics exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STDAT</code></td><td>Validity date of the BOM ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>STKEY</code></td><td>Origin of the BOM ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STLKN</code></td><td>Item node ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>STLNR</code></td><td>BOM number ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STLTY</code></td><td>BOM category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STMAN</code></td><td>Configuration is inconsistent (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STPOS</code></td><td>BOM item number ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>STPOZ</code></td><td>Counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>SUGRD</code></td><td>Reason for material substitution ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SUMBD</code></td><td>How requirements are summarized ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM1</code></td><td>Tax classification 1 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM2</code></td><td>Tax classification 2 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM3</code></td><td>Tax classification 3 of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM4</code></td><td>Tax classification 4 of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM5</code></td><td>Tax classification 5 of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM6</code></td><td>Tax classification 6 of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM7</code></td><td>Tax classification 7 of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM8</code></td><td>Tax classification 8 of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM9</code></td><td>Tax classification 9 of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standard variant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>UEBTK</code></td><td>Unlimited overdelivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Overdelivery tolerance (%) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UEPVW</code></td><td>Usage of the higher-level item ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UKONM</code></td><td>Material pricing group of the main item ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>UMREF</code></td><td>Statistics conversion factor ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>UMZIN</code></td><td>Numerator for conversion of the target quantity to the base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMZIZ</code></td><td>Numerator for conversion of the target quantity to the base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UNTTO</code></td><td>Underdelivery tolerance (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UPFLU</code></td><td>Document flow is updated indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UPMAT</code></td><td>Pricing reference material of the main item ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>VBEAF</code></td><td>Fixed shipping processing time ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VBEAV</code></td><td>Variable shipping processing time ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VBELV</code></td><td>Preceding document ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VGREF</code></td><td>Preceding document was created with reference (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGTYP</code></td><td>Statement transaction type group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKAUS</code></td><td>Usage of the material at the customer ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VKGRU</code></td><td>Class of the item in the repair process ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VOREF</code></td><td>Reference document was copied completely (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VPMAT</code></td><td>Planning material ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>VPWRK</code></td><td>Planning plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPZUO</code></td><td>Assignment to planned requirements indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAVWR</code></td><td>Cost amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WGRU1</code></td><td>Material group hierarchy 1 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>WGRU2</code></td><td>Material group hierarchy 2 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>WKTNR</code></td><td>Value contract number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WKTPS</code></td><td>Value contract item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>XCHAR</code></td><td>Managed in batches (internal indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCHPF</code></td><td>Batch management (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZIEME</code></td><td>Unit of the target quantity ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZMENG</code></td><td>Target quantity (in contracts) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ZSCHL_K</code></td><td>Overhead key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZWERT</code></td><td>Target value of the contract ‡</td><td>CURR (15,2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -65,7 +249,7 @@
 <p><code>I_SALESDOCUMENTITEM</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbap">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBAP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

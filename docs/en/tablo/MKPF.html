@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MKPF table: Material document header (ECC) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MKPF: Material document header (ECC). Descriptions and types of its 10 fields: MANDT, MBLNR, MJAHR, BLDAT, BUDAT, CPUDT.">
+<meta name="description" content="SAP S/4HANA table MKPF: Material document header (ECC). Descriptions and types of its 26 fields: MANDT, MBLNR, MJAHR, BLDAT, BUDAT, CPUDT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MKPF.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MKPF.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MKPF.html">
@@ -31,6 +31,22 @@
 <tr><td><code>XBLNR</code></td><td>Reference document number</td><td>CHAR (16)</td></tr>
 <tr><td><code>BKTXT</code></td><td>Document header text</td><td>CHAR (25)</td></tr>
 <tr><td><code>VGART</code></td><td>Transaction type</td><td>CHAR (2)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CPUTM</code></td><td>System entry time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>TCODE</code></td><td>Transaction code that created the document ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TCODE2</code></td><td>Transaction code (detailed) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>FRBNR</code></td><td>Bill of lading number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FRATH</code></td><td>Delivery costs ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XABLN</code></td><td>Goods receipt/issue slip number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LE_VBELN</code></td><td>Delivery number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWSYS</code></td><td>Source logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Foreign trade data number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Number of the pricing conditions ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WEVER</code></td><td>Slip printing version ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BFWMS</code></td><td>Document came from an external warehouse management system ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BLA2D</code></td><td>Document type of the additional document ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BLAUM</code></td><td>Document type of the revaluation document ‡</td><td>CHAR (2)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MSEG.html"><code>MSEG</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="SER03.html"><code>SER03</code></a>, <a href="LTBK.html"><code>LTBK</code></a></p>
@@ -38,7 +54,7 @@
 <p><code>I_MATERIALDOCUMENTHEADER_2</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mkpf">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MKPF.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

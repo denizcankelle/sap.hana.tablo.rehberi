@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BSAK table: Vendor cleared items | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table BSAK: Vendor cleared items. Descriptions and types of its 28 fields: MANDT, BUKRS, LIFNR, UMSKS, UMSKZ, AUGDT.">
+<meta name="description" content="SAP S/4HANA table BSAK: Vendor cleared items. Descriptions and types of its 169 fields: MANDT, BUKRS, LIFNR, UMSKS, UMSKZ, AUGDT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSAK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAK.html">
@@ -49,6 +49,147 @@
 <tr><td><code>REBZG</code></td><td>Document number of the invoice to which it refers</td><td>CHAR (10)</td></tr>
 <tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
 <tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>ANFBJ</code></td><td>Year of the bill of exchange payment request document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ANFBN</code></td><td>Bill of exchange payment request document ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFBU</code></td><td>Company code of the bill of exchange payment request ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Main asset number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Asset subnumber ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUGGJ</code></td><td>Fiscal year of the clearing document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>BDIF2</code></td><td>Foreign currency valuation difference (second currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BDIF3</code></td><td>Foreign currency valuation difference (third currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BDIFF</code></td><td>Foreign currency valuation difference (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BSCHL</code></td><td>Posting key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSTAT</code></td><td>Document status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUPLA</code></td><td>Business place (for tax) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUZID</code></td><td>Line item ID ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BVTYP</code></td><td>Partner bank type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CPUDT</code></td><td>System entry date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Reconciliation reference date (receiver) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DIEKZ</code></td><td>Service indicator (balance of payments) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DMB21</code></td><td>Tax breakdown, second currency ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBE2</code></td><td>Amount in second local currency ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBE3</code></td><td>Amount in third local currency ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBT1</code></td><td>Tax breakdown 1 (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBT2</code></td><td>Tax breakdown 2 (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBT3</code></td><td>Tax breakdown 3 (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DTWS1</code></td><td>Payment instruction 1 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DTWS2</code></td><td>Payment instruction 2 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DTWS3</code></td><td>Payment instruction 3 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DTWS4</code></td><td>Payment instruction 4 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>EGBLD</code></td><td>Country of destination of the goods ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EGLLD</code></td><td>Country from which the goods are sent ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EMPFB</code></td><td>Alternative payee ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FILKD</code></td><td>Branch account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKONT</code></td><td>Commitment item ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GMVKZ</code></td><td>Item is in legal collection (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HBKID</code></td><td>Short key of our own bank ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Short key of our own bank account ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>INTRENO</code></td><td>Internal code of the real estate object ‡</td><td>CHAR (13)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Earmarked funds (commitment) document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KBLPOS</code></td><td>Item of the earmarked funds document ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KIDNO</code></td><td>Payment reference ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>KONTL</code></td><td>Account assignment for the investment down payment ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>KONTT</code></td><td>Account assignment category for the investment down payment ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZBTR</code></td><td>Original reduction amount (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LANDL</code></td><td>Country that supplies the goods or service ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LNRAN</code></td><td>Asset transaction sequence number ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>LOTKZ</code></td><td>Lot number that groups the documents ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Central bank reporting indicator ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MABER</code></td><td>Dunning area ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MADAT</code></td><td>Date of the last dunning notice ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MANSP</code></td><td>Dunning block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANST</code></td><td>Dunning level ‡</td><td>NUMC (1)</td></tr>
+<tr><td><code>MONAT</code></td><td>Posting period ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>MSCHL</code></td><td>Dunning key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSK1</code></td><td>Tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Withholding tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK3</code></td><td>Tax code (breakdown 3) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWST2</code></td><td>Tax amount (second currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWST3</code></td><td>Tax amount (third currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWSTS</code></td><td>Tax amount (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PENDAYS</code></td><td>Number of days in arrears ‡</td><td>-</td></tr>
+<tr><td><code>PENFC</code></td><td>Penalty charge (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENLC1</code></td><td>Penalty charge (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENLC2</code></td><td>Penalty charge (second currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENLC3</code></td><td>Penalty charge (third currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENRC</code></td><td>Reason for late payment ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PPDIF2</code></td><td>Realized exchange rate difference, down payment (second currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PPDIF3</code></td><td>Realized exchange rate difference, down payment (third currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PPDIFF</code></td><td>Realized exchange rate difference, down payment (local currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PPRCT</code></td><td>Partner profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PROJK</code></td><td>WBS element (internal number) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PSWBT</code></td><td>Amount updated in the G/L account ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PSWSL</code></td><td>Update currency for the G/L account ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>PYAMT</code></td><td>Amount in payment currency ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PYCUR</code></td><td>Currency of the automatic payment ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>QBSHB</code></td><td>Withholding tax amount (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSFBT</code></td><td>Amount exempt from withholding tax ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSHB</code></td><td>Withholding tax base ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSKZ</code></td><td>Withholding tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>QSZNR</code></td><td>Withholding tax exemption certificate number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REBZJ</code></td><td>Year of the linked invoice ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>REBZT</code></td><td>Type of the linked document ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REBZZ</code></td><td>Item number of the related invoice ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>RSTGR</code></td><td>Difference reason code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SAKNR</code></td><td>G/L account number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAMNR</code></td><td>Invoice list (collective invoice) number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SECCO</code></td><td>Section code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SKFBT</code></td><td>Amount eligible for cash discount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SKNT2</code></td><td>Cash discount amount (second currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SKNT3</code></td><td>Cash discount amount (third currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SKNTO</code></td><td>Cash discount amount (company code currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SRTYPE</code></td><td>Additional receivables type ‡</td><td>-</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Payment method supplement ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VBEWA</code></td><td>Flow type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VERTN</code></td><td>Contract number ‡</td><td>CHAR (13)</td></tr>
+<tr><td><code>VERTT</code></td><td>Contract type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WMWST</code></td><td>Tax amount (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WRBT1</code></td><td>Tax breakdown 1 (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WRBT2</code></td><td>Tax breakdown 2 (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WRBT3</code></td><td>Tax breakdown 3 (document currency) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WSKTO</code></td><td>Cash discount amount in document currency ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XANET</code></td><td>Down payment was posted using the net method (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XARCH</code></td><td>Archived (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCPDD</code></td><td>Address and bank details were entered manually in the document (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEGDR</code></td><td>EU triangular deal (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XINVE</code></td><td>Capital goods indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNEGP</code></td><td>Negative posting (reduces debit or credit) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNETB</code></td><td>Document was posted net (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPYPR</code></td><td>Payment was sent (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRAGL</code></td><td>Clearing was reset (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREF1</code></td><td>Reference key 1 ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>XREF2</code></td><td>Reference key 2 ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>XREF3</code></td><td>Reference key 3 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XSTOV</code></td><td>Flagged for reversal (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZAHL</code></td><td>Payment transaction (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>Cash discount percentage 1 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>Cash discount percentage 2 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBFIX</code></td><td>Fixed payment terms indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Account assignment sequence number ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZINKZ</code></td><td>Excluded from interest calculation (X) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZLSPR</code></td><td>Payment block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZOLLD</code></td><td>Customs date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZOLLT</code></td><td>Customs tariff number ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>ZUMSK</code></td><td>Target special G/L indicator (in a down payment request) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -57,7 +198,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#bsak">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BSAK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

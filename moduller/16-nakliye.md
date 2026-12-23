@@ -1,6 +1,6 @@
 # Nakliye Modülü
 
-[← Ana sayfa](../README.md) · 13 tablo
+[← Ana sayfa](../README.md) · 17 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -17,6 +17,10 @@
 | [`T173T`](#t173t) | Sevkiyat türü adları | 4 |
 | [`TVROT`](#tvrot) | Rota adları | 4 |
 | [`TVTKT`](#tvtkt) | Nakliye belgesi türü adları | 4 |
+| [`T173`](#t173) | Sevkiyat türleri (taşıma biçimleri) ‡ | 4 |
+| [`TTDS`](#ttds) | Nakliye planlama yerleri ‡ | 3 |
+| [`TTDST`](#ttdst) | Nakliye planlama yeri adları ‡ | 4 |
+| [`TVTK`](#tvtk) | Nakliye türleri ‡ | 5 |
 
 ## /SCMTMS/D_TORROT
 
@@ -301,3 +305,76 @@ Nakliye belgesi türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `SHTYP` | CHAR | 4 | Nakliye türü |
 | `BEZEI` | CHAR | 20 | Tanım |
+
+## T173
+
+Sevkiyat türleri (taşıma biçimleri) ‡
+
+**Birincil anahtar:** `MANDT`, `VSART`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `VSART` | CHAR | 2 | Sevkiyat türü |
+| `VKTRA` | CHAR | 2 | Taşıma şekli |
+| `VSGRP` | CHAR | 4 | Sevkiyat türü grubu |
+
+## TTDS
+
+Nakliye planlama yerleri ‡
+
+**Birincil anahtar:** `MANDT`, `TPLST`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `TPLST` | CHAR | 4 | Nakliye planlama yeri |
+| `BUKRS` | CHAR | 4 | Şirket kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TPLST` | [`TTDST`](#ttdst) | TPLST eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+
+## TTDST
+
+Nakliye planlama yeri adları ‡
+
+**Birincil anahtar:** `MANDT`, `SPRAS`, `TPLST`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+| `TPLST` | CHAR | 4 | Nakliye planlama yeri |
+| `BEZEI` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TPLST` | [`TTDS`](#ttds) | TPLST eşit |
+
+## TVTK
+
+Nakliye türleri ‡
+
+**Birincil anahtar:** `MANDT`, `SHTYP`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Üst birim (client) |
+| `SHTYP` | CHAR | 4 | Nakliye türü |
+| `VSART` | CHAR | 2 | Sevkiyat türü |
+| `LAUFK` | CHAR | 1 | Güzergâh bölümü göstergesi (ön, ana, son taşıma) |
+| `ABFER` | CHAR | 1 | Nakliyenin işlenme biçimi |

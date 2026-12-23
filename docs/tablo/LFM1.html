@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LFM1 tablosu: Satıcı ana verileri (satınalma organizasyonu) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA LFM1 tablosu: Satıcı ana verileri (satınalma organizasyonu). 12 alanın Türkçe açıklaması ve tipi: MANDT, LIFNR, EKORG, WAERS, ZTERM, EKGRP.">
+<meta name="description" content="SAP S/4HANA LFM1 tablosu: Satıcı ana verileri (satınalma organizasyonu). 39 alanın Türkçe açıklaması ve tipi: MANDT, LIFNR, EKORG, WAERS, ZTERM, EKGRP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFM1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFM1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFM1.html">
@@ -32,6 +32,33 @@
 <tr><td><code>PLIFZ</code></td><td>Planlanan teslim süresi (gün) *</td><td>DEC (3)</td></tr>
 <tr><td><code>SPERM</code></td><td>Satınalma blokajı</td><td>CHAR (1)</td></tr>
 <tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>AGREL</code></td><td>Komisyonculuk (acente) iş akışıyla ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BOLRE</code></td><td>Prim hesaplaşmasına girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTAE</code></td><td>Teslimat onay kontrol anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EIKTO</code></td><td>Şirketin müşteri veya satıcıdaki hesap numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EXPVZ</code></td><td>Sınırdaki taşıma şekli ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INCO2</code></td><td>Teslim koşulu yeri ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>KALSK</code></td><td>Satıcının hesaplama şeması grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KZABS</code></td><td>Sipariş teyidi istenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZAUT</code></td><td>Otomatik sipariş oluşturulabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZRET</code></td><td>İade satıcısı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEBRE</code></td><td>Hizmet girişine dayalı fatura kontrolü (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFABC</code></td><td>Satıcının ABC sınıfı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFRHY</code></td><td>MRP planlama döngüsü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Ölçü birimi grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MEPRF</code></td><td>Fiyatlandırma tarihi kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MINBW</code></td><td>Asgari sipariş tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NRGEW</code></td><td>Satıcı mal indirimi verir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PAPRF</code></td><td>Stok ve satış verisi aktarım profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRFRE</code></td><td>Fiyatlandırmaya girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RDPRF</code></td><td>Yuvarlama profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telefon ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>UMSAE</code></td><td>Satıcıyla ciro karşılaştırması gerekir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSBED</code></td><td>Sevkiyat koşulu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XERSR</code></td><td>İadelerde otomatik mal giriş mutabakatı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XERSY</code></td><td>Mal girişine dayalı otomatik fatura (ERS) etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNBWY</code></td><td>Yeniden değerlemeye izin var (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -43,7 +70,7 @@
 <p><code>I_SUPPLIERPURCHASINGORG</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#lfm1">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/LFM1.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

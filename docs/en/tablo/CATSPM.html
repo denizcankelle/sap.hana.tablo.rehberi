@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CATSPM table: CATS: records to be transferred to maintenance | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CATSPM: CATS: records to be transferred to maintenance. Descriptions and types of its 32 fields: MANDT, COUNTER, STOKZ, PERNR, WORKDATE, RAUFNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CATSPM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CATSPM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CATSPM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CATSPM", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CATSPM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>CATSPM</code> table</h1>
+<p>CATS: records to be transferred to maintenance ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, COUNTER, STOKZ</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>COUNTER</code></td><td>Counter</td><td>CHAR (12)</td></tr>
+<tr><td><code>STOKZ</code></td><td>Was reversed</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>WORKDATE</code></td><td>Day worked</td><td>DATS (8)</td></tr>
+<tr><td><code>RAUFNR</code></td><td>Receiver order</td><td>CHAR (12)</td></tr>
+<tr><td><code>RAUFPL</code></td><td>Routing number of the receiver order</td><td>NUMC (10)</td></tr>
+<tr><td><code>RAPLZL</code></td><td>Operation counter of the receiver order</td><td>NUMC (8)</td></tr>
+<tr><td><code>KAPID</code></td><td>Capacity number</td><td>NUMC (8)</td></tr>
+<tr><td><code>SPLIT</code></td><td>Split number</td><td>INT1 (3)</td></tr>
+<tr><td><code>ARBID</code></td><td>Internal number of the work center</td><td>NUMC (8)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>CATSHOURS</code></td><td>Hours recorded</td><td>QUAN (4,2)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternative unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>OFMNW</code></td><td>Estimated remaining work</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>PEDD</code></td><td>Forecast finish date from the confirmation</td><td>DATS (8)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>BEGUZ</code></td><td>Start time</td><td>TIMS (6)</td></tr>
+<tr><td><code>ENDUZ</code></td><td>End time</td><td>TIMS (6)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operation description</td><td>CHAR (40)</td></tr>
+<tr><td><code>AUERU</code></td><td>Partial or final confirmation</td><td>CHAR (1)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>TRANSFER</code></td><td>Transferred to the target module (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGART</code></td><td>Wage type</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRICE</code></td><td>Price in transaction currency</td><td>CURR (11,2)</td></tr>
+<tr><td><code>TCURR</code></td><td>Target currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ERUZU</code></td><td>Partial confirmation indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERSTM</code></td><td>Entry time</td><td>TIMS (6)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Accounting indicator (such as warranty, goodwill)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>SKOSTL</code></td><td>Sender cost center</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#catspm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CATSPM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

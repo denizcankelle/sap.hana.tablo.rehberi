@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKES table: Vendor confirmations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EKES: Vendor confirmations. Descriptions and types of its 9 fields: MANDT, EBELN, EBELP, ETENS, EBTYP, EINDT.">
+<meta name="description" content="SAP S/4HANA table EKES: Vendor confirmations. Descriptions and types of its 27 fields: MANDT, EBELN, EBELP, ETENS, EBTYP, EINDT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKES.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKES.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKES.html">
@@ -29,6 +29,24 @@
 <tr><td><code>MENGE</code></td><td>Confirmed quantity</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>VBELN</code></td><td>Inbound delivery number</td><td>CHAR (10)</td></tr>
 <tr><td><code>XBLNR</code></td><td>Vendor&#x27;s reference</td><td>CHAR (35)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DABMG</code></td><td>Quantity regarded as received for MRP ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>EMATN</code></td><td>Manufacturer part material (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ESTKZ</code></td><td>Creation indicator (B: MRP, F: Production order, R: Manual) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EZEIT</code></td><td>Time / hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IMWRK</code></td><td>Delivery is in the plant (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDIS</code></td><td>Confirmation is considered in MRP (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPEIN</code></td><td>Delivery date type (day, week, month) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAHNZ</code></td><td>Number of reminders sent ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MPROF</code></td><td>Manufacturer part number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REF_ETENS</code></td><td>Sequence number of the reference confirmation ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>UECHA</code></td><td>Higher-level item in the batch split ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>UZEIT</code></td><td>Time / hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VBELN_ST</code></td><td>Delivery of the stock transfer ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBELP</code></td><td>Sales document item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>VBELP_ST</code></td><td>Delivery item of the stock transfer ‡</td><td>NUMC (6)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -38,7 +56,7 @@
 <p><code>I_POSUPPLIERCONFIRMATIONAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#ekes">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EKES.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

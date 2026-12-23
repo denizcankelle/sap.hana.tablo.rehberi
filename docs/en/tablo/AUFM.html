@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUFM table: Goods movements of the order | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AUFM: Goods movements of the order. Descriptions and types of its 41 fields: MANDT, MBLNR, MJAHR, ZEILE, BLDAT, BUDAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUFM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AUFM", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>AUFM</code> table</h1>
+<p>Goods movements of the order ‡. Part of the Production module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, MBLNR, MJAHR, ZEILE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Material document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Material document year</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Material document item</td><td>NUMC (4)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>BWART</code></td><td>Movement or transaction type</td><td>CHAR (3)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number</td><td>CHAR (10)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Sales order</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Sales order item</td><td>NUMC (6)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Debit/credit indicator (S: Debit, H: Credit)</td><td>CHAR (1)</td></tr>
+<tr><td><code>DMBTR</code></td><td>Amount in company code currency (unsigned)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type</td><td>CHAR (10)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>ERFMG</code></td><td>Quantity in unit of entry</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERFME</code></td><td>Unit of entry</td><td>UNIT (3)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item</td><td>NUMC (5)</td></tr>
+<tr><td><code>ELIKZ</code></td><td>Delivery completed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Person receiving the goods</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point</td><td>CHAR (25)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>RSNUM</code></td><td>Reservation number</td><td>NUMC (10)</td></tr>
+<tr><td><code>RSPOS</code></td><td>Reservation item</td><td>NUMC (4)</td></tr>
+<tr><td><code>RSART</code></td><td>Record type</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZEAR</code></td><td>Reservation completed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBEW</code></td><td>Movement indicator (B: Purchase order, F: Production order, L: Delivery)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEUNB</code></td><td>Goods receipt is not valuated (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number)</td><td>NUMC (8)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order</td><td>NUMC (10)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter</td><td>NUMC (8)</td></tr>
+<tr><td><code>SAKTO</code></td><td>G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN is equal</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#aufm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AUFM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

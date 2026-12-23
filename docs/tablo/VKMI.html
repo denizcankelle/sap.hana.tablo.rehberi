@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VKMI tablosu: Açık kredi değerlerinin güncelleme günlüğü | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VKMI tablosu: Açık kredi değerlerinin güncelleme günlüğü. 13 alanın Türkçe açıklaması ve tipi: MANDT, RELID, VBELN, DATUM, UZEIT, KKBER.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VKMI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VKMI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VKMI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VKMI", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VKMI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m1">İş Ortağı, Müşteri ve Satıcı</a></nav>
+<h1><code>VKMI</code> tablosu</h1>
+<p>Açık kredi değerlerinin güncelleme günlüğü ‡. SAP S/4HANA veritabanında, İş Ortağı, Müşteri ve Satıcı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, RELID, VBELN, DATUM, UZEIT, KKBER, KNKLI, VBTYP, ERDAT, AEDAT, SRTF2</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>RELID</code></td><td>Küme kimliği (örneğin B2: Zaman sonuçları, TE: Seyahat)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>DATUM</code></td><td>Tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>UZEIT</code></td><td>Saat</td><td>TIMS (6)</td></tr>
+<tr><td><code>KKBER</code></td><td>Kredi kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Limitin izlendiği müşteri hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBTYP</code></td><td>Belge kategorisi</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>SRTF2</code></td><td>Devam satırının sırası</td><td>INT4 (10)</td></tr>
+<tr><td><code>CLUSTR</code></td><td>Dolu veri uzunluğu</td><td>INT2 (5)</td></tr>
+<tr><td><code>CLUSTD</code></td><td>Sıkıştırılmış veri</td><td>LRAW (2886)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#vkmi">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VKMI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

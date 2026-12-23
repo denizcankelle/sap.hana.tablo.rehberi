@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNC1 tablosu: Müşterinin dönem toplamları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA KNC1 tablosu: Müşterinin dönem toplamları. 8 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, BUKRS, GJAHR, UMSAV, UM01S.">
+<meta name="description" content="SAP S/4HANA KNC1 tablosu: Müşterinin dönem toplamları. 14 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, BUKRS, GJAHR, UMSAV, UM01S.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNC1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNC1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNC1.html">
@@ -29,6 +29,12 @@
 <tr><td><code>UM01S</code></td><td>1. dönem borç toplamı</td><td>CURR</td></tr>
 <tr><td><code>UM01H</code></td><td>1. dönem alacak toplamı</td><td>CURR</td></tr>
 <tr><td><code>UM01U</code></td><td>1. dönem satış/alış tutarı</td><td>CURR</td></tr>
+<tr><td><code>KUMAG</code></td><td>Yılın cirosu ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>BABZG</code></td><td>Alınan toplam iskonto ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>UABZG</code></td><td>Hak edilmeden alınan iskonto ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KZINS</code></td><td>Hesaplanan faiz ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>USNAM</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -38,7 +44,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#knc1">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KNC1.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

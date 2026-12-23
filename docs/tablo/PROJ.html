@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PROJ tablosu: Proje tanımı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PROJ tablosu: Proje tanımı. 16 alanın Türkçe açıklaması ve tipi: MANDT, PSPNR, PSPID, POST1, OBJNR, VBUKR.">
+<meta name="description" content="SAP S/4HANA PROJ tablosu: Proje tanımı. 29 alanın Türkçe açıklaması ve tipi: MANDT, PSPNR, PSPID, POST1, OBJNR, VBUKR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PROJ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PROJ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PROJ.html">
@@ -36,6 +36,19 @@
 <tr><td><code>LOEVM</code></td><td>Silme işareti</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ASTNA</code></td><td>Proje durum özeti ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ASTNR</code></td><td>Sipariş durumu ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>BPROF</code></td><td>Bütçe profili ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERNA</code></td><td>Sorumlunun adı ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>VGSBR</code></td><td>Projenin iş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XSTAT</code></td><td>Projede istatistiki öğeler (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -46,7 +59,7 @@
 <p><a href="PRPS.html"><code>PRPS</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/12-proje.md#proj">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PROJ.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

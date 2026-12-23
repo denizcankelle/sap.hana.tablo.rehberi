@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STPO tablosu: Ürün ağacı kalemi | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA STPO tablosu: Ürün ağacı kalemi. 13 alanın Türkçe açıklaması ve tipi: MANDT, STLTY, STLNR, STLKN, STPOZ, IDNRK.">
+<meta name="description" content="SAP S/4HANA STPO tablosu: Ürün ağacı kalemi. 115 alanın Türkçe açıklaması ve tipi: MANDT, STLTY, STLNR, STLKN, STPOZ, IDNRK.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STPO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STPO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STPO.html">
@@ -33,6 +33,108 @@
 <tr><td><code>AUSCH</code></td><td>Bileşen firesi (%)</td><td>DEC (5,2)</td></tr>
 <tr><td><code>DATUV</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
 <tr><td><code>LKENZ</code></td><td>Silme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Boşaltma noktası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENNR</code></td><td>Değişiklik numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ALEKZ</code></td><td>ALE ile dağıtım göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALPGR</code></td><td>Alternatif kalem grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ALPOS</code></td><td>Alternatif kalem (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALPRF</code></td><td>Alternatif kalem grubundaki öncelik ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ALPST</code></td><td>Alternatif kalem seçim stratejisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AVOAU</code></td><td>Operasyon firesi (yüzde) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AWAKZ</code></td><td>Seçim göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEIKZ</code></td><td>Malzeme sağlama göstergesi (satıcıya veya müşteriden) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CADPO</code></td><td>Kalem CAD sisteminden geldi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLALT</code></td><td>Sınıf kaleminde alternatif gösterilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLASS</code></td><td>Kullanıcı grubu ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>CLMUL</code></td><td>Birden çok nesne seçilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLOBK</code></td><td>Bileşen seçimi zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLSZU</code></td><td>Sınıf ataması göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CSSTR</code></td><td>Malzeme saflığı (yüzde) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>CVIEW</code></td><td>Sınıf için organizasyon alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DOKAR</code></td><td>Doküman türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKNR</code></td><td>Doküman numarası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>DOKTL</code></td><td>Doküman parçası ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKVR</code></td><td>Doküman sürümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DSPST</code></td><td>Açılım türü (hayalet montaj, planlama) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DVDAT</code></td><td>Tarih kaydırmasının yapıldığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DVNAM</code></td><td>Tarih kaydırmasını yapan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ECN_TO</code></td><td>Geçerliliği bitiren değişiklik numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERSKZ</code></td><td>Yedek parça göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EWAHR</code></td><td>Alternatif kalemin kullanım olasılığı (yüzde) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>FMENG</code></td><td>Miktar sabit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FUNCID</code></td><td>İşlev kimliği ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>IDHIS</code></td><td>Kalem değişiklik geçmişi sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>IDPOS</code></td><td>Kalem grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>IDVAR</code></td><td>Bileşen varyantı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>INSKZ</code></td><td>Örnekleme (instance) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INTRM</code></td><td>Süreç içi ara malzeme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITMID</code></td><td>Kalem kimliği ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>ITSOB</code></td><td>Kalem için özel tedarik türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KLART</code></td><td>Sınıf türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KNDBZ</code></td><td>Nesne bağımlılığı değişti göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNDVB</code></td><td>Elle değişiklik göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNOBJ</code></td><td>Bağımlılık atanan nesnenin numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>KSTKN</code></td><td>Kopyalanan kalemin düğümü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KSTNR</code></td><td>Kopyalanan kalemin ürün ağacı ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KSTPZ</code></td><td>Kopyalanan kalemin sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KSTTY</code></td><td>Faaliyet türünün geçerli olduğu masraf yeri kategorileri ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KZCLB</code></td><td>Sınıf seçim koşulu olarak kullanılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Eş ürün olabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZNFP</code></td><td>Yerine geçen kalem (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGORT</code></td><td>Depo yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFZT</code></td><td>Teslim süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LTXSP</code></td><td>Uzun metnin dili ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>MATKL</code></td><td>Mal grubu ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>NETAU</code></td><td>Fire net hesaplanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NFEAG</code></td><td>Üretimden kaldırma grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NFGRP</code></td><td>Yerine geçme grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NLFMV</code></td><td>Operasyon kaydırma süresinin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>NLFZT</code></td><td>Temin süresi kaydırması (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>NLFZV</code></td><td>Operasyona göre kaydırma süresi ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>OBJTY</code></td><td>Nesne türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>POTPR</code></td><td>Sınıf kaleminde ortaya çıkan kalem kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POTX1</code></td><td>Kalem metni, satır 1 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>POTX2</code></td><td>Kalem metni, satır 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PREIS</code></td><td>Değerleme fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>PRVBE</code></td><td>Üretim besleme alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSWRK</code></td><td>Bileşenin çıkış üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REKRI</code></td><td>Özyinelemeli ürün ağacı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REKRS</code></td><td>Özyinelemeye izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFORM</code></td><td>Değişken boyutlu kalemin formül anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RFPNT</code></td><td>Referans nokta ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>ROANZ</code></td><td>Değişken boyutlu parça sayısı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMEI</code></td><td>Boyutların ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ROMEN</code></td><td>Değişken boyutlu parçanın miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS1</code></td><td>Boyut 1 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS2</code></td><td>Boyut 2 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS3</code></td><td>Boyut 3 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RVREL</code></td><td>Satışla ilgili kalem göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAKTO</code></td><td>Ana hesap ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SANFE</code></td><td>Üretimle ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANIN</code></td><td>Bakımla ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANKA</code></td><td>Maliyetlendirmeye girme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANKO</code></td><td>Mühendislik veya tasarımla ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANVS</code></td><td>Üst düzey konfigürasyonla ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SCHGT</code></td><td>Dökme malzeme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SORTF</code></td><td>Sıralama numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>STKKZ</code></td><td>Bakım montaj grubu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STVKN</code></td><td>Ürün ağacı kalem düğümü (miras) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>TECHV</code></td><td>Teknik durumun başlangıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>UPSKZ</code></td><td>Alt kalemleri var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALID_TO</code></td><td>Geçerlilik bitişi (zaman damgası) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VGKNT</code></td><td>Önceki kalem düğümü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>VGPZL</code></td><td>Önceki kalem sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Mal girişi işlem süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Malı teslim alan kişi ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -42,7 +144,7 @@
 <p><a href="STAS.html"><code>STAS</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#stpo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/STPO.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

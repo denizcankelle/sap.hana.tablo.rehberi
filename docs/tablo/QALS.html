@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>QALS tablosu: Kontrol partileri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA QALS tablosu: Kontrol partileri. 22 alanın Türkçe açıklaması ve tipi: MANDANT, PRUEFLOS, WERK, ART, HERKUNFT, OBJNR.">
+<meta name="description" content="SAP S/4HANA QALS tablosu: Kontrol partileri. 145 alanın Türkçe açıklaması ve tipi: MANDANT, PRUEFLOS, WERK, ART, HERKUNFT, OBJNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QALS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QALS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QALS.html">
@@ -43,6 +43,129 @@
 <tr><td><code>EBELN</code></td><td>Satınalma belge numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>EBELP</code></td><td>Satınalma belge kalemi *</td><td>NUMC (5)</td></tr>
 <tr><td><code>MBLNR</code></td><td>Malzeme belgesi *</td><td>CHAR (10)</td></tr>
+<tr><td><code>AENDERDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENDERER</code></td><td>Son değiştiren ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENDERZEIT</code></td><td>Son değişiklik saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Ana varlık numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Varlık alt numarası ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANTEIL</code></td><td>Partideki hatalı oranı ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>ANZGEB</code></td><td>Kap (ambalaj) sayısı ‡</td><td>-</td></tr>
+<tr><td><code>ANZSN</code></td><td>Seri numarası sayısı ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operasyon sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFNR_CO</code></td><td>Kalite maliyetlerini toplayan sipariş ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Siparişteki operasyon planı numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUFPS</code></td><td>Sipariş kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>BLART</code></td><td>Belge türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>CHARGNEU</code></td><td>Stokun aktarıldığı yeni parti ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DYNHEAD</code></td><td>Kontrol dinamikleştirme düzeyi ‡</td><td>-</td></tr>
+<tr><td><code>DYNREGEL</code></td><td>Dinamik değiştirme kuralı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EIN</code></td><td>Partide seri numarası olabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EINHPROBE</code></td><td>Örnek miktarının birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EMATNR</code></td><td>Üretici parça numarası ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ENTSTEZEIT</code></td><td>Partinin oluştuğu saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERSTELDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERSTELLER</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERSTELZEIT</code></td><td>Kaydın oluşturma saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ETENR</code></td><td>Termin satırı numarası ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>GEBEH</code></td><td>Kap birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GESSTICHPR</code></td><td>Toplam örnek miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GUELTIGAB</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HERSTELLER</code></td><td>Üretici ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HPZ</code></td><td>Yüzde yüz kontrol (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stok türü (boş veya F: Serbest, X veya 2: Kalite, S veya 3: Bloke) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INSP_DOC_NUMBER</code></td><td>Dış kontrol belgesi numarası ‡</td><td>-</td></tr>
+<tr><td><code>KDAUF</code></td><td>Müşteri siparişi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Müşteri siparişi kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Hesap tayin kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KONTO</code></td><td>Müşteri veya satıcı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONT_KDAUF</code></td><td>Maliyet için müşteri siparişi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONT_KDPOS</code></td><td>Maliyet için müşteri siparişi kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KONT_PSPNR</code></td><td>Maliyet için PYP öğesi ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTEXTLOS</code></td><td>Kontrol partisi kısa metni ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KTEXTMAT</code></td><td>Kontrol nesnesinin kısa metni ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZSKIPLOT</code></td><td>Parti atlandı, kontrol yapılmadı (skip lot, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Tüketim göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAGORTVORG</code></td><td>Önerilen depo yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Depo (ambar) numarası ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGPLA</code></td><td>Depo adresi (raf) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LGTYP</code></td><td>Depo tipi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LICHN</code></td><td>Satıcının parti numarası ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>LMENGEIST</code></td><td>Fiili parti miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGELZ</code></td><td>Uzun süreli özellikler için örnek miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGEPR</code></td><td>Fiilen kontrol edilen miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGESCH</code></td><td>Hatalı bulunan miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGEZER</code></td><td>Kontrolde tahrip edilen miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGEZUB</code></td><td>Stoka kaydedilecek miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LS_ABRVW</code></td><td>Teslimatın kullanım göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LS_KDAUF</code></td><td>Müşteri siparişi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LS_KDMAT</code></td><td>Müşterinin malzeme numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>LS_KDPOS</code></td><td>Müşteri siparişi kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>LS_KUNAG</code></td><td>Siparişi veren müşteri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LS_LLAND</code></td><td>Varış ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LS_POSNR</code></td><td>Teslimat kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>LS_ROUTE</code></td><td>Rota ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LS_VBELN</code></td><td>Teslimat numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LS_VKORG</code></td><td>Satış organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATNRNEU</code></td><td>Stokun aktarıldığı yeni malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Malzeme belgesi yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Ağ planı numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBTYP</code></td><td>Nesne kategorisi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>OFFENNLZMK</code></td><td>Açık kısa süreli özellik sayısı ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>OFFEN_LZMK</code></td><td>Açık uzun süreli özellik sayısı ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>PAENDTERM</code></td><td>Kontrolün bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PAENDZEIT</code></td><td>Kontrolün bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PASTRTERM</code></td><td>Kontrolün başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PASTRZEIT</code></td><td>Kontrolün başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Grup sayacı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLNNR</code></td><td>İş planı grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>İş planı türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPLVERW</code></td><td>Kontrol planının kullanımı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PRBNAVERF</code></td><td>Örnek alma yöntemi ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PRBNAVV</code></td><td>Örnek alma yönteminin sürümü ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRIO_PUNKTE</code></td><td>Kontrol öncelik puanı ‡</td><td>-</td></tr>
+<tr><td><code>PRSCHAERFE</code></td><td>Kontrol sıklığı düzeyi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PRSTUFE</code></td><td>Kontrol aşaması ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PSTYP</code></td><td>Kalem kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>PYP öğesi (iç numara) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>QMATAUTH</code></td><td>Malzemenin kalite yetki grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>QPMATLOS</code></td><td>Partide izin verilen hatalı oranı ‡</td><td>-</td></tr>
+<tr><td><code>REVLV</code></td><td>Malzeme revizyon düzeyi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SA_AUFNR</code></td><td>Seri üretim (run schedule) siparişi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>SELHERST</code></td><td>Plan seçiminde üretici ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SELKUNNR</code></td><td>Plan seçiminde müşteri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SELLIFNR</code></td><td>Plan seçiminde satıcı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SELMATNR</code></td><td>Plan seçiminde malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>SELPPLVERW</code></td><td>Plan seçiminde kullanım ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SELREVLV</code></td><td>Plan seçiminde revizyon düzeyi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SELWERK</code></td><td>Plan seçiminde üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERNP</code></td><td>Seri numarası profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SIGNSTRAT_UD</code></td><td>Kullanım kararı için imza stratejisi ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>SIGN_TYPE_UD</code></td><td>Kullanım kararı için imza türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SLWBEZ</code></td><td>Kontrol noktası tanımlayıcısı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRACHE</code></td><td>Dil anahtarı ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STAT01</code></td><td>Parti kendiliğinden oluşturuldu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STPRVER</code></td><td>Örnekleme yöntemi ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STRAT</code></td><td>Bakım stratejisi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STSMA</code></td><td>Durum profili ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VERID</code></td><td>Üretim versiyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WAPOS</code></td><td>Bakım kalemi ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>WARPL</code></td><td>Bakım planı numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WERKVORG</code></td><td>Önerilen üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XCHPF</code></td><td>Parti yönetimi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Sayaç ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Malzeme belgesi kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZUSMKZAEHL</code></td><td>Kaydedilen ek özellik sayısı ‡</td><td>INT2 (5)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -56,7 +179,7 @@
 <p><code>I_INSPECTIONLOT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/10-kalite.md#qals">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/QALS.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

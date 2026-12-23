@@ -22,12 +22,12 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
 <tr><td><code>PARTNER</code></td><td>Business partner number</td><td>CHAR (10)</td></tr>
-<tr><td><code>OWN_RATING</code></td><td>Credit score</td><td>-</td></tr>
-<tr><td><code>RISK_CLASS</code></td><td>Risk class</td><td>-</td></tr>
-<tr><td><code>CHECK_RULE</code></td><td>Credit check rule</td><td>-</td></tr>
-<tr><td><code>LIMIT_RULE</code></td><td>Score and limit calculation rule</td><td>-</td></tr>
+<tr><td><code>OWN_RATING</code></td><td>Credit score</td><td>CHAR (10)</td></tr>
+<tr><td><code>RISK_CLASS</code></td><td>Risk class</td><td>CHAR (3)</td></tr>
+<tr><td><code>CHECK_RULE</code></td><td>Credit check rule</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIMIT_RULE</code></td><td>Score and limit calculation rule</td><td>CHAR (10)</td></tr>
 <tr><td><code>RATING_VAL_DATE</code></td><td>Validity end of the score</td><td>DATS (8)</td></tr>
-<tr><td><code>CREDIT_GROUP</code></td><td>Customer credit group</td><td>-</td></tr>
+<tr><td><code>CREDIT_GROUP</code></td><td>Customer credit group</td><td>NUMC (4)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -35,7 +35,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#ukmbp_cms">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/UKMBP_CMS.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AFFL table: Operation sequences of the order | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AFFL: Operation sequences of the order. Descriptions and types of its 12 fields: MANDT, AUFPL, APLZL, PLNTY, PLNNR, PLNAL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFFL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFFL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFFL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AFFL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFFL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>AFFL</code> table</h1>
+<p>Operation sequences of the order ‡. Part of the Production module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, AUFPL, APLZL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order</td><td>NUMC (10)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter</td><td>NUMC (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Group counter</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLNFL</code></td><td>Operation sequence</td><td>CHAR (6)</td></tr>
+<tr><td><code>FLGAT</code></td><td>Sequence category (standard, parallel or alternative sequence)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEZFL</code></td><td>Sequence to which it refers</td><td>CHAR (6)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operation description</td><td>CHAR (40)</td></tr>
+<tr><td><code>LOSVN</code></td><td>Start of the lot size interval</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LOSBS</code></td><td>End of the lot size interval</td><td>QUAN (13,3)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#affl">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFFL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

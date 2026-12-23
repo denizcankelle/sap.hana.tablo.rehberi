@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AFRV table: Confirmation pool | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AFRV: Confirmation pool. Descriptions and types of its 60 fields: CLIENT, AFORI, AFRUV, COUNTER, PDSNR, PERNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRV.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFRV.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AFRV", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>AFRV</code> table</h1>
+<p>Confirmation pool ‡. Part of the Production module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>CLIENT, AFORI, AFRUV, COUNTER</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AFORI</code></td><td>Origin indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>AFRUV</code></td><td>Pool record number</td><td>CHAR (20)</td></tr>
+<tr><td><code>COUNTER</code></td><td>Counter</td><td>NUMC (8)</td></tr>
+<tr><td><code>PDSNR</code></td><td>Time record number</td><td>NUMC (12)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operation number</td><td>CHAR (4)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item</td><td>NUMC (5)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>LDATE</code></td><td>Event date</td><td>DATS (8)</td></tr>
+<tr><td><code>LTIME</code></td><td>Event time</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERTIM</code></td><td>Entry time</td><td>TIMS (6)</td></tr>
+<tr><td><code>SATZA</code></td><td>Event type (such as arrival, departure)</td><td>CHAR (3)</td></tr>
+<tr><td><code>TERID</code></td><td>Terminal number</td><td>CHAR (4)</td></tr>
+<tr><td><code>RUECK</code></td><td>Confirmation number</td><td>NUMC (10)</td></tr>
+<tr><td><code>SPLIT</code></td><td>Split number</td><td>INT1 (3)</td></tr>
+<tr><td><code>VTEXT</code></td><td>Description</td><td>CHAR (40)</td></tr>
+<tr><td><code>INFTY</code></td><td>Infotype</td><td>CHAR (4)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Subtype</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJPS</code></td><td>Object ID</td><td>CHAR (2)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Validity end (9999-12-31 for an open record)</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Sequence of the record under the same key</td><td>NUMC (3)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Cost object</td><td>CHAR (12)</td></tr>
+<tr><td><code>POSNR</code></td><td>WBS element</td><td>NUMC (8)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number</td><td>CHAR (12)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Sales order</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Sales order item</td><td>NUMC (6)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number</td><td>NUMC (10)</td></tr>
+<tr><td><code>PRZNR</code></td><td>Business process (activity-based costing)</td><td>CHAR (12)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center</td><td>CHAR (16)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item</td><td>CHAR (14)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>LSTNR</code></td><td>Service or material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>LTLST</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>SKOST</code></td><td>Sender cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXBEL</code></td><td>External document number</td><td>CHAR (18)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code)</td><td>CHAR (2)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person)</td><td>CHAR (2)</td></tr>
+<tr><td><code>STELL</code></td><td>Job</td><td>NUMC (8)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code</td><td>CHAR (15)</td></tr>
+<tr><td><code>ABWGR</code></td><td>Absence reason</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZEINH</code></td><td>Quantity unit</td><td>CHAR (3)</td></tr>
+<tr><td><code>ORIGF</code></td><td>Origin of the record</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAUSW</code></td><td>Time card number</td><td>NUMC (8)</td></tr>
+<tr><td><code>ORIND</code></td><td>Application from which the confirmation came</td><td>CHAR (1)</td></tr>
+<tr><td><code>RMZHL</code></td><td>Confirmation counter</td><td>NUMC (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>ARBPL</code></td><td>Work center</td><td>CHAR (8)</td></tr>
+<tr><td><code>KAPAR</code></td><td>Capacity category</td><td>CHAR (3)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operation description</td><td>CHAR (40)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#afrv">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFRV.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

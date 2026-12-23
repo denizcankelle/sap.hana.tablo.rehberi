@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COEJT table: Price items (fiscal year) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table COEJT: Price items (fiscal year). Descriptions and types of its 20 fields: MANDT, KOKRS, BELNR, BUZEI, PERBL, TKG001.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COEJT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COEJT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COEJT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COEJT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COEJT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>COEJT</code> table</h1>
+<p>Price items (fiscal year) ‡. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KOKRS, BELNR, BUZEI, PERBL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Line item number within the document</td><td>NUMC (3)</td></tr>
+<tr><td><code>PERBL</code></td><td>Period block</td><td>NUMC (3)</td></tr>
+<tr><td><code>TKG001</code></td><td>Total price of period 1</td><td>CURR (11,2)</td></tr>
+<tr><td><code>TKF001</code></td><td>Fixed part of the price in period 1</td><td>CURR (11,2)</td></tr>
+<tr><td><code>TKE001</code></td><td>Period 1 price unit</td><td>NUMC (5)</td></tr>
+<tr><td><code>TOG001</code></td><td>Period 1 total price (object currency)</td><td>CURR (11,2)</td></tr>
+<tr><td><code>TOF001</code></td><td>Period 1 fixed price (object currency)</td><td>CURR (11,2)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Value type (04: Actual, 11: Statistical actual)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version</td><td>CHAR (3)</td></tr>
+<tr><td><code>TARKZ</code></td><td>Price indicator</td><td>CHAR (3)</td></tr>
+<tr><td><code>VRGNG</code></td><td>Business transaction</td><td>CHAR (4)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>REFBZ</code></td><td>Item of the reference document</td><td>NUMC (3)</td></tr>
+<tr><td><code>ZLENR</code></td><td>Item of the source document</td><td>NUMC (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KOKRS, BELNR, BUZEI, PERBL</code></td><td><a href="COEJ.html"><code>COEJ</code></a></td><td>All fields are equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#coejt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COEJT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

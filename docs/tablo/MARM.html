@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARM tablosu: Malzemenin alternatif ölçü birimleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MARM tablosu: Malzemenin alternatif ölçü birimleri. 7 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, MEINH, UMREZ, UMREN, EAN11.">
+<meta name="description" content="SAP S/4HANA MARM tablosu: Malzemenin alternatif ölçü birimleri. 28 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, MEINH, UMREZ, UMREN, EAN11.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARM.html">
@@ -27,6 +27,27 @@
 <tr><td><code>UMREN</code></td><td>Temel birime çevrim paydası</td><td>DEC (5)</td></tr>
 <tr><td><code>EAN11</code></td><td>Barkod (EAN/UPC)</td><td>CHAR (18)</td></tr>
 <tr><td><code>BRGEW</code></td><td>Brüt ağırlık</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ATINN</code></td><td>Özelliğin iç numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>BREIT</code></td><td>Genişlik ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CAPAUSE</code></td><td>Kapasite kullanımı ‡</td><td>DEC (15,3)</td></tr>
+<tr><td><code>EANNR</code></td><td>Eski barkod numarası (yerini EAN11 aldı) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Ağırlık birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GTIN_VARIANT</code></td><td>Küresel ürün numarası (GTIN) varyantı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HOEHE</code></td><td>Yükseklik ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KZWSO</code></td><td>Etken madde birimi kullanım göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAENG</code></td><td>Uzunluk ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MAX_STACK</code></td><td>Azami istifleme katsayısı ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>MEABM</code></td><td>Uzunluk, genişlik ve yüksekliğin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MESRT</code></td><td>Birimin sıra numarası ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>MESUB</code></td><td>Ambalaj hiyerarşisinde bir alt ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MSEHI</code></td><td>Ölçü birimi (iç gösterim) ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>NEST_FTR</code></td><td>İç içe geçirildikten sonra kalan hacim (yüzde) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>NUMTP</code></td><td>Barkod (EAN) numara kategorisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TY2TQ</code></td><td>Ölçü birimi kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Hacim birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Hacim ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>XBEWW</code></td><td>Parti özelliğine göre değerlenen ölçü birimi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XFHDW</code></td><td>Parti yönetiminde öndeki ölçü birimi (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -38,7 +59,7 @@
 <p><code>I_PRODUCTUNITSOFMEASURE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#marm">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MARM.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

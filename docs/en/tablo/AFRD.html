@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AFRD table: Default values for collective confirmation | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AFRD: Default values for collective confirmation. Descriptions and types of its 70 fields: MANDT, AUTYP, UNAME, RUECK, BUDAT, ARBID.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFRD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AFRD", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>AFRD</code> table</h1>
+<p>Default values for collective confirmation ‡. Part of the Production module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, AUTYP, UNAME</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AUTYP</code></td><td>Order category (01: Internal order, 10: Production, 20: Network, 30: Maintenance, 40: Process)</td><td>NUMC (2)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>RUECK</code></td><td>Confirmation number</td><td>NUMC (10)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>ARBID</code></td><td>Internal number of the work center</td><td>NUMC (8)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operation description</td><td>CHAR (40)</td></tr>
+<tr><td><code>ISERH</code></td><td>Confirmed break time</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ZEIER</code></td><td>Unit of the break time</td><td>UNIT (3)</td></tr>
+<tr><td><code>ILE01</code></td><td>Unit of activity 1</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISM01</code></td><td>Confirmed activity 1</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ABARB</code></td><td>Degree of processing (percent)</td><td>NUMC (3)</td></tr>
+<tr><td><code>ISMNW</code></td><td>Actual work</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>ISMNE</code></td><td>Unit of the work</td><td>UNIT (3)</td></tr>
+<tr><td><code>LEARR</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>IDAUR</code></td><td>Actual duration</td><td>QUAN (5,1)</td></tr>
+<tr><td><code>IDAUE</code></td><td>Unit of the actual duration</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZCODE</code></td><td>Reference of the standard value code</td><td>CHAR (6)</td></tr>
+<tr><td><code>LOART</code></td><td>Wage type</td><td>CHAR (4)</td></tr>
+<tr><td><code>QUALF</code></td><td>Required qualification</td><td>CHAR (2)</td></tr>
+<tr><td><code>ANZMA</code></td><td>Number of employees</td><td>DEC (5,2)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Pay scale group</td><td>CHAR (3)</td></tr>
+<tr><td><code>GMNGA</code></td><td>Confirmed yield quantity (base unit)</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMNGA</code></td><td>Confirmed yield quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>XMNGA</code></td><td>Confirmed scrap quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GMEIN</code></td><td>Order unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternative unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>GRUND</code></td><td>Movement reason</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>ISDD</code></td><td>Actual start</td><td>DATS (8)</td></tr>
+<tr><td><code>ISDZ</code></td><td>Actual start time of the operation</td><td>TIMS (6)</td></tr>
+<tr><td><code>IERD</code></td><td>Actual finish date of the setup</td><td>DATS (8)</td></tr>
+<tr><td><code>IERZ</code></td><td>Actual finish time of the setup</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISBD</code></td><td>Actual start date of processing</td><td>DATS (8)</td></tr>
+<tr><td><code>ISBZ</code></td><td>Actual start time of processing</td><td>TIMS (6)</td></tr>
+<tr><td><code>IEBD</code></td><td>Actual finish date of processing</td><td>DATS (8)</td></tr>
+<tr><td><code>IEBZ</code></td><td>Actual finish time of processing</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISAD</code></td><td>Actual start date of teardown</td><td>DATS (8)</td></tr>
+<tr><td><code>ISAZ</code></td><td>Actual start time of teardown</td><td>TIMS (6)</td></tr>
+<tr><td><code>IEDD</code></td><td>Actual finish</td><td>DATS (8)</td></tr>
+<tr><td><code>IEDZ</code></td><td>Actual finish time of the operation</td><td>TIMS (6)</td></tr>
+<tr><td><code>PEDD</code></td><td>Forecast finish date from the confirmation</td><td>DATS (8)</td></tr>
+<tr><td><code>PEDZ</code></td><td>Forecast finish time from the confirmation</td><td>TIMS (6)</td></tr>
+<tr><td><code>AUERU</code></td><td>Partial or final confirmation</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUSOR</code></td><td>Open reservations are closed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STNDR</code></td><td>Standard confirmation (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANUR</code></td><td>How the confirmation was made</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEILR</code></td><td>Milestone confirmation (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>APLFL</code></td><td>Operation sequence (serial, parallel, alternative)</td><td>CHAR (6)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operation number</td><td>CHAR (4)</td></tr>
+<tr><td><code>OFM01</code></td><td>Estimated remaining value for the first activity</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>OFE01</code></td><td>Unit of the remaining standard value</td><td>UNIT (3)</td></tr>
+<tr><td><code>LEK01</code></td><td>No remaining work for the first activity (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>OFMNW</code></td><td>Estimated remaining work</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>OFMNE</code></td><td>Unit of the remaining work</td><td>UNIT (3)</td></tr>
+<tr><td><code>LEKNW</code></td><td>No remaining work (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ODAUR</code></td><td>Remaining duration</td><td>QUAN (5,1)</td></tr>
+<tr><td><code>ODAUE</code></td><td>Unit of the remaining duration</td><td>UNIT (3)</td></tr>
+<tr><td><code>SMENG</code></td><td>Scale quantity for pricing</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPLIT</code></td><td>Split number</td><td>INT1 (3)</td></tr>
+<tr><td><code>ZAUSW</code></td><td>Time card number</td><td>NUMC (8)</td></tr>
+<tr><td><code>KAPAR</code></td><td>Capacity category</td><td>CHAR (3)</td></tr>
+<tr><td><code>UVORN</code></td><td>Suboperation</td><td>CHAR (4)</td></tr>
+<tr><td><code>CATSBELNR</code></td><td>Time sheet (CATS) document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>CATSPRICE</code></td><td>CATS price</td><td>CURR (11,2)</td></tr>
+<tr><td><code>CATSTCURR</code></td><td>CATS transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>CATSPEINH</code></td><td>CATS price unit</td><td>DEC (5)</td></tr>
+<tr><td><code>RMNGA</code></td><td>Quantity to be reworked</td><td>QUAN (13,3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#afrd">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFRD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

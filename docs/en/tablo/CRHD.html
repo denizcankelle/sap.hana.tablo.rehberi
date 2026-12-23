@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CRHD table: Work centers | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table CRHD: Work centers. Descriptions and types of its 9 fields: MANDT, OBJTY, OBJID, ARBPL, WERKS, VERWE.">
+<meta name="description" content="SAP S/4HANA table CRHD: Work centers. Descriptions and types of its 106 fields: MANDT, OBJTY, OBJID, ARBPL, WERKS, VERWE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CRHD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CRHD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CRHD.html">
@@ -29,6 +29,103 @@
 <tr><td><code>VERAN</code></td><td>Person responsible</td><td>CHAR (3)</td></tr>
 <tr><td><code>KAPID</code></td><td>Capacity number</td><td>NUMC (8)</td></tr>
 <tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT_GRND</code></td><td>Change date of the basic data ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT_TECH</code></td><td>Change date of the technological data ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT_TERM</code></td><td>Change date of the scheduling data ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT_VORA</code></td><td>Change date of the default values ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM_GRND</code></td><td>User who changed the basic data ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM_TECH</code></td><td>User who changed the technological data ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM_TERM</code></td><td>User who changed the scheduling data ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM_VORA</code></td><td>User who changed the default values ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BDEGR</code></td><td>Plant data collection subsystem group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CPLGR</code></td><td>Computer-aided process planning (CAPP) group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Validity end (9999-12-31 for an open record) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FORMR</code></td><td>Formula for other capacity requirements ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORT1</code></td><td>Setup time formula ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORT2</code></td><td>Processing time formula ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORT3</code></td><td>Teardown time formula ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FORTN</code></td><td>Formula for other time types ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>HR</code></td><td>Work center is maintained in human resources (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HROID</code></td><td>Linked organizational object ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>HRPLVAR</code></td><td>Organizational plan version ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HRTYP</code></td><td>Type of the linked organizational object ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ISTBED_KZ</code></td><td>Actual capacity requirements are calculated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KTSCH</code></td><td>Standard text key ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>KTSCH_REF</code></td><td>Standard text key is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGORT_RES</code></td><td>Storage location of the resource ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR_REF</code></td><td>Vendor is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOANZ</code></td><td>Number of time tickets to print ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LOANZ_REF</code></td><td>Number of time tickets is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOART</code></td><td>Wage type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOART_REF</code></td><td>Wage type is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Pay scale group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOGRP_REF</code></td><td>Wage group is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MATYP</code></td><td>Machine type ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MIXMAT</code></td><td>Mixed material is allowed at the source (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORTGR</code></td><td>Location group for the transit time ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAR01</code></td><td>Parameter of standard value 1 ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PARU1</code></td><td>Unit of parameter 1 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU2</code></td><td>Unit of parameter 2 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU3</code></td><td>Unit of parameter 3 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU4</code></td><td>Unit of parameter 4 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU5</code></td><td>Unit of parameter 5 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARU6</code></td><td>Unit of parameter 6 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PARV1</code></td><td>Value of parameter 1 ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV2</code></td><td>Value of parameter 2 ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV3</code></td><td>Value of parameter 3 ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV4</code></td><td>Value of parameter 4 ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV5</code></td><td>Value of parameter 5 ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PARV6</code></td><td>Value of parameter 6 ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>PDEST</code></td><td>Printer for shop floor papers ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PLANV</code></td><td>Task list types for which the work center can be used ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PPSKZ</code></td><td>Advanced planning (APS) indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRVBE</code></td><td>Production supply area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QUALF</code></td><td>Required qualification ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>QUALF_REF</code></td><td>Qualification is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RASCH</code></td><td>Setup type key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RASCH_REF</code></td><td>Setup type is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RESGR</code></td><td>Setup (transition) matrix ‡</td><td>-</td></tr>
+<tr><td><code>RGEKZ</code></td><td>Backflush indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RSANZ</code></td><td>Number of confirmation slips to print ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>RSANZ_REF</code></td><td>Number of confirmation slips is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RUZUS</code></td><td>Rounding and additional value key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SLWID</code></td><td>User fields key ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>SLWID_REF</code></td><td>User field key is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SNTYPE</code></td><td>Shift note type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SORTB</code></td><td>Sort text ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>SRTYPE</code></td><td>Additional receivables type ‡</td><td>-</td></tr>
+<tr><td><code>STAND</code></td><td>Location ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>STEUS</code></td><td>Control key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_C</code></td><td>Control key for the process routing ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_I</code></td><td>Control key for maintenance ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_N</code></td><td>Control key for the network ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_Q</code></td><td>Control key for quality inspection ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STEUS_REF</code></td><td>Control key is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STOBJ</code></td><td>Status object number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SUBSYS</code></td><td>Quality data subsystem ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VGARB</code></td><td>Work unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VGDAU</code></td><td>Unit of the normal duration ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VGDIM</code></td><td>Dimension of the work ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VGE01</code></td><td>Unit of standard value 1 ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VGM01</code></td><td>Entry rule of the first standard value (required, optional) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGWTS</code></td><td>Standard value key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XDEFA</code></td><td>Default values are maintained (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKOST</code></td><td>Costing data is maintained (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPRR</code></td><td>Work center is locked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XTERM</code></td><td>Scheduling data is maintained (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEIWM</code></td><td>Unit of the minimum queue time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIWN</code></td><td>Unit of the standard queue time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZGR01</code></td><td>Performance efficiency rate key of the first standard value ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ZGR01_REF</code></td><td>Efficiency rate 1 is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR02_REF</code></td><td>Efficiency rate 2 is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR03_REF</code></td><td>Efficiency rate 3 is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR04_REF</code></td><td>Efficiency rate 4 is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR05_REF</code></td><td>Efficiency rate 5 is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGR06_REF</code></td><td>Efficiency rate 6 is referenced from the work center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZWMIN</code></td><td>Minimum queue time ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZWNOR</code></td><td>Standard queue time ‡</td><td>DEC (9,3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -40,7 +137,7 @@
 <p><code>I_WORKCENTER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#crhd">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CRHD.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

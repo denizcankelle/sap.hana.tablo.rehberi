@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HRP1001 tablosu: Organizasyon nesneleri arasındaki ilişkiler | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA HRP1001 tablosu: Organizasyon nesneleri arasındaki ilişkiler. 14 alanın Türkçe açıklaması ve tipi: MANDT, OTYPE, OBJID, PLVAR, RSIGN, RELAT.">
+<meta name="description" content="SAP S/4HANA HRP1001 tablosu: Organizasyon nesneleri arasındaki ilişkiler. 24 alanın Türkçe açıklaması ve tipi: MANDT, OTYPE, OBJID, PLVAR, RSIGN, RELAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HRP1001.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HRP1001.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1001.html">
@@ -34,6 +34,16 @@
 <tr><td><code>SEQNR</code></td><td>Aynı anahtarlı kayıt sıra numarası *</td><td>NUMC (3)</td></tr>
 <tr><td><code>SCLAS</code></td><td>Bağlı nesnenin türü</td><td>CHAR (2)</td></tr>
 <tr><td><code>SOBID</code></td><td>Bağlı nesnenin numarası</td><td>CHAR (45)</td></tr>
+<tr><td><code>ADATANR</code></td><td>Ek ilişki verisinin tablo numarası ‡</td><td>-</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFTY</code></td><td>Bilgi tipi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ITXNR</code></td><td>Bilgi tipinün metin modülü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>OTJID</code></td><td>Nesne türü ile kimliğinin birleşimi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PROZT</code></td><td>İlişkinin ağırlık yüzdesi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>REASN</code></td><td>Kayıt nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Alt tür ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -41,7 +51,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#hrp1001">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HRP1001.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

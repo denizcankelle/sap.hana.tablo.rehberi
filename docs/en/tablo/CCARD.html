@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CCARD table: Payment card master record | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CCARD: Payment card master record. Descriptions and types of its 10 fields: MANDT, CCINS, CCNUM, CCNAME, ISSBANK, CCTYP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CCARD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CCARD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CCARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CCARD", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CCARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m4">Banking and Payments</a></nav>
+<h1><code>CCARD</code> table</h1>
+<p>Payment card master record ‡. Part of the Banking and Payments module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, CCINS, CCNUM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>CCINS</code></td><td>Payment card type</td><td>CHAR (4)</td></tr>
+<tr><td><code>CCNUM</code></td><td>Payment card number</td><td>CHAR (25)</td></tr>
+<tr><td><code>CCNAME</code></td><td>Name of the cardholder</td><td>CHAR (40)</td></tr>
+<tr><td><code>ISSBANK</code></td><td>Card-issuing bank</td><td>CHAR (40)</td></tr>
+<tr><td><code>CCTYP</code></td><td>Card category</td><td>CHAR (2)</td></tr>
+<tr><td><code>CCLOCK</code></td><td>Card block reason</td><td>CHAR (2)</td></tr>
+<tr><td><code>DATAB</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>DATBI</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>AUSGDAT</code></td><td>Issue date of the card</td><td>DATS (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#ccard">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CCARD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

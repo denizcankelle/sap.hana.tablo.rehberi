@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBAK tablosu: Satış belgesi başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA VBAK tablosu: Satış belgesi başlığı. 28 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, AUART, VBTYP, AUDAT, VDATU.">
+<meta name="description" content="SAP S/4HANA VBAK tablosu: Satış belgesi başlığı. 119 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, AUART, VBTYP, AUDAT, VDATU.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBAK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBAK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAK.html">
@@ -48,6 +48,97 @@
 <tr><td><code>LFSTK</code></td><td>Teslimat durumu (A: İşlenmedi, B: Kısmen işlendi, C: Tamamlandı) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>ABSTK</code></td><td>Ret durumu (A: Ret yok, B: Kısmen reddedildi, C: Tamamı reddedildi) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>CMGST</code></td><td>Kredi kontrol durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>GUEBG</code></td><td>Sözleşme başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GUEEN</code></td><td>Sözleşme bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>KKBER</code></td><td>Kredi kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Kredi hesabı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BSARK</code></td><td>Siparişin geliş türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Müşteri sipariş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VSBED</code></td><td>Sevkiyat koşulu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABDIS</code></td><td>Teslimat planı türüne göre MRP kapsamı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABHOB</code></td><td>Müşterinin malı alacağı saat (başlangıç) ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ABHOD</code></td><td>Müşterinin malı alacağı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ABHOV</code></td><td>Müşterinin malı alacağı saat (en erken) ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ABRUF_PART</code></td><td>Sözleşmeden sipariş açmaya yetkili muhatap kontrolü ‡</td><td>-</td></tr>
+<tr><td><code>AGRZR</code></td><td>Tahakkuk dönemi ‡</td><td>-</td></tr>
+<tr><td><code>AMTBL</code></td><td>Serbest bırakılan kredi tutarı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ANGDT</code></td><td>Teklif geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Sipariş tek seferde tam teslim edilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWAHR</code></td><td>Siparişin gerçekleşme olasılığı (yüzde) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BNAME</code></td><td>Kullanıcı adı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BNDDT</code></td><td>Teklif geçerlilik bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTZD</code></td><td>Müşteri siparişi numarasının eki ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CMFRE</code></td><td>Kredi kontrolünden serbest bırakma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNGV</code></td><td>Kredi kontrolünde bir sonraki tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNUP</code></td><td>Kredi kontrolünün en geç yenileneceği tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMWAE</code></td><td>Kredi kontrol alanı para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CONT_DG</code></td><td>Tehlikeli madde içerir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk kategorisi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DAT_FZAU</code></td><td>Kümülatif teslim miktarı tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FKARA</code></td><td>Siparişe bağlı fatura türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FMBDAT</code></td><td>Malzemenin hazır olacağı en erken tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Nakit planlama grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSKST</code></td><td>Masraf yeri iş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GWLDT</code></td><td>Müşteri garantisinin başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Taşıma biriminin iç kimliği ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Fiziksel teslim yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HITYP_PR</code></td><td>Fiyatlandırmada kullanılan hiyerarşi türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Karşı tarafın referansı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KALCD</code></td><td>Kampanya belirleme şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSM_CH</code></td><td>Parti arama şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KNUMA</code></td><td>Anlaşma numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTEXT</code></td><td>Kısa ad ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KURST</code></td><td>Kur türü (M: Ortalama) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KVGR1</code></td><td>Müşteri grubu 1 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR2</code></td><td>Müşteri grubu 2 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR3</code></td><td>Müşteri grubu 3 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR4</code></td><td>Müşteri grubu 4 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR5</code></td><td>Müşteri grubu 5 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDTX</code></td><td>Vergi beyan ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MAHDT</code></td><td>Müşteriyle son temas tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MAHZA</code></td><td>Müşteriyle temas sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MOD_ALLOW</code></td><td>Belge değiştirilebilir ‡</td><td>-</td></tr>
+<tr><td><code>MULTI</code></td><td>Birden çok kampanya var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHASE</code></td><td>Satış aşaması ‡</td><td>-</td></tr>
+<tr><td><code>PROLI</code></td><td>Tehlikeli madde yönetim profili ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>PYP öğesi (iç numara) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>QMNUM</code></td><td>Bildirim numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>RPLNR</code></td><td>Ödeme kartı plan numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SBGRP</code></td><td>Kredi temsilcisi grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SMENR</code></td><td>Kiralama nesnesi (birim) numarası ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STAFO</code></td><td>İstatistik güncelleme grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCEG_L</code></td><td>Vergi hedef ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>STWAE</code></td><td>İstatistik para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>SUBMI</code></td><td>Toplu numara (ihale veya kampanya) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SWENR</code></td><td>İşletme birimi (yerleşke) numarası ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>TAXK1</code></td><td>Müşterinin alternatif vergi sınıfı 1 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK2</code></td><td>Müşterinin alternatif vergi sınıfı 2 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK3</code></td><td>Müşterinin alternatif vergi sınıfı 3 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK4</code></td><td>Müşterinin alternatif vergi sınıfı 4 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK5</code></td><td>Müşterinin alternatif vergi sınıfı 5 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK6</code></td><td>Müşterinin alternatif vergi sınıfı 6 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK7</code></td><td>Müşterinin alternatif vergi sınıfı 7 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK8</code></td><td>Müşterinin alternatif vergi sınıfı 8 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK9</code></td><td>Müşterinin alternatif vergi sınıfı 9 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telefon ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TRVOG</code></td><td>İşlem grubu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VBELN_GRP</code></td><td>Bağlı olduğu grup (ana) sözleşme ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBKLA</code></td><td>Belgenin kaynak sistemi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBKLT</code></td><td>Belgenin hangi sistemde işlendiği göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGTYP</code></td><td>Ekstre işlem türü grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPRGR</code></td><td>Önerilen termin tarihinin türü (gün, hafta, ay) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSNMR_V</code></td><td>Satış belgesi sürüm numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VZEIT</code></td><td>İstenen teslim saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XEGDR</code></td><td>AB üçgen ticareti (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -55,12 +146,12 @@
 <tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="VBAP.html"><code>VBAP</code></a>, <a href="VBKD.html"><code>VBKD</code></a>, <a href="FPLA.html"><code>FPLA</code></a>, <a href="VBUK.html"><code>VBUK</code></a>, <a href="KONV.html"><code>KONV</code></a>, <a href="VEDA.html"><code>VEDA</code></a></p>
+<p><a href="VKMI.html"><code>VKMI</code></a>, <a href="VBAP.html"><code>VBAP</code></a>, <a href="VBKD.html"><code>VBKD</code></a>, <a href="FPLA.html"><code>FPLA</code></a>, <a href="VBUK.html"><code>VBUK</code></a>, <a href="KONV.html"><code>KONV</code></a>, <a href="VEDA.html"><code>VEDA</code></a>, <a href="VBUV.html"><code>VBUV</code></a>, <a href="VBPA2.html"><code>VBPA2</code></a>, <a href="VBPA3.html"><code>VBPA3</code></a>, <a href="VBSN.html"><code>VBSN</code></a>, <a href="VBKPA.html"><code>VBKPA</code></a>, <a href="VBKFZ.html"><code>VBKFZ</code></a>, <a href="VKAOF.html"><code>VKAOF</code></a>, <a href="AUPO.html"><code>AUPO</code></a>, <a href="EBOX.html"><code>EBOX</code></a>, <a href="MSCA.html"><code>MSCA</code></a>, <a href="AFWD.html"><code>AFWD</code></a>, <a href="BLPP.html"><code>BLPP</code></a>, <a href="KALM.html"><code>KALM</code></a>, <a href="KALO.html"><code>KALO</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_SALESDOCUMENT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbak">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VBAK.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

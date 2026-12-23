@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0008 tablosu: Temel ücret (bilgi tipi 0008) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PA0008 tablosu: Temel ücret (bilgi tipi 0008). 16 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA PA0008 tablosu: Temel ücret (bilgi tipi 0008). 43 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0008.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0008.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0008.html">
@@ -36,10 +36,37 @@
 <tr><td><code>ANSAL</code></td><td>Yıllık ücret</td><td>CURR</td></tr>
 <tr><td><code>LGA01</code></td><td>1. ücret türü (40. satıra kadar LGA02...LGA40)</td><td>CHAR (4)</td></tr>
 <tr><td><code>BET01</code></td><td>1. ücret türünün tutarı (BET02...BET40)</td><td>CURR</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STVOR</code></td><td>Sonraki kademe artışı tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ORZST</code></td><td>Yer zammı kademesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARTN</code></td><td>Ortaklık göstergesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLTA</code></td><td>Karşılaştırma ücret tarifesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLGB</code></td><td>Karşılaştırma ücret bölgesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLGR</code></td><td>Karşılaştırma ücret grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VGLST</code></td><td>Karşılaştırma ücret kademesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLSV</code></td><td>Karşılaştırma kademe artışı tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSGRD</code></td><td>Çalışma oranı (yüzde) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>DIVGV</code></td><td>Bordro dönemindeki çalışma saati ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>FALGK</code></td><td>Vaka grubu kataloğu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FALGR</code></td><td>Vaka grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ANZ01</code></td><td>1. dönemdeki tahsilat sayısı ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>EIN01</code></td><td>Birinci ücret türünün birimi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>OPK01</code></td><td>Birinci ücret türünün işlem göstergesi (A: Kesinti) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IND01</code></td><td>Birinci ücret türü dolaylı hesaplanır göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANCUR</code></td><td>Yıllık ücretin para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CPIND</code></td><td>Planlanan ücret türü ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa0008">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA0008.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

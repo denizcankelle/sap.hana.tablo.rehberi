@@ -28,7 +28,7 @@
 <tr><td><code>PLNAL</code></td><td>Group counter</td><td>CHAR (2)</td></tr>
 <tr><td><code>PLNFL</code></td><td>Operation sequence</td><td>CHAR (6)</td></tr>
 <tr><td><code>PLNKN</code></td><td>Operation node</td><td>NUMC (8)</td></tr>
-<tr><td><code>ZAEHLERQL</code></td><td>Quality level counter</td><td>-</td></tr>
+<tr><td><code>ZAEHLERQL</code></td><td>Quality level counter</td><td>INT4 (10)</td></tr>
 <tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
 <tr><td><code>HERSTELLER</code></td><td>Manufacturer</td><td>CHAR (10)</td></tr>
 <tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
@@ -36,7 +36,7 @@
 <tr><td><code>PRUEFLOS</code></td><td>Inspection lot number</td><td>NUMC (12)</td></tr>
 <tr><td><code>STICHPRVER</code></td><td>Sampling procedure</td><td>CHAR (8)</td></tr>
 <tr><td><code>DYNREGEL</code></td><td>Dynamic modification rule</td><td>CHAR (3)</td></tr>
-<tr><td><code>PRSTUFENAE</code></td><td>Next inspection stage</td><td>-</td></tr>
+<tr><td><code>PRSTUFENAE</code></td><td>Next inspection stage</td><td>NUMC (4)</td></tr>
 <tr><td><code>MBEWERTG</code></td><td>Result (A: Accepted, R: Rejected) *</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
@@ -49,7 +49,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qdql">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QDQL.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

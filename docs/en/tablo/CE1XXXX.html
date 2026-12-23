@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CE1XXXX table: Profitability analysis: actual line items | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CE1XXXX: Profitability analysis: actual line items. Descriptions and types of its 41 fields: PALEDGER, VRGAR, VERSI, PERIO, PAOBJNR, PASUBNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CE1XXXX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CE1XXXX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CE1XXXX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CE1XXXX", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CE1XXXX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>CE1XXXX</code> table</h1>
+<p>Profitability analysis: actual line items ‡. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p class="not"><code>XXXX</code> is the operating concern code; in your system the table name is, for example, <code>CE1</code> + the code. Characteristic and value fields differ in every company.</p>
+<p>Primary key: <code>PALEDGER, VRGAR, VERSI, PERIO, PAOBJNR, PASUBNR, BELNR, POSNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PALEDGER</code></td><td>Currency type</td><td>CHAR (2)</td></tr>
+<tr><td><code>VRGAR</code></td><td>Record type (A: Incoming order, F: Billing document)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERSI</code></td><td>Plan version; blank for actual postings</td><td>CHAR (3)</td></tr>
+<tr><td><code>PERIO</code></td><td>Period</td><td>NUMC (3)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number</td><td>NUMC (10)</td></tr>
+<tr><td><code>PASUBNR</code></td><td>Change sequence of the profitability segment</td><td>NUMC (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>HZDAT</code></td><td>Creation date of the record</td><td>DATS (8)</td></tr>
+<tr><td><code>USNAM</code></td><td>User</td><td>CHAR (12)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERDE</code></td><td>Period (without year)</td><td>NUMC (3)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planned goods issue date</td><td>DATS (8)</td></tr>
+<tr><td><code>FADAT</code></td><td>Billing date</td><td>DATS (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>KNDNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ARTNR</code></td><td>Material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>FKART</code></td><td>Billing type</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSPNR</code></td><td>WBS element (internal number)</td><td>NUMC (8)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Cost object</td><td>CHAR (12)</td></tr>
+<tr><td><code>RBELN</code></td><td>Reference document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPOSN</code></td><td>Reference document item</td><td>CHAR (6)</td></tr>
+<tr><td><code>STO_BELNR</code></td><td>Canceled document</td><td>CHAR (10)</td></tr>
+<tr><td><code>STO_POSNR</code></td><td>Canceled document item</td><td>CHAR (6)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>PPRCTR</code></td><td>Partner profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKOST</code></td><td>Sender cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Cost element</td><td>CHAR (10)</td></tr>
+<tr><td><code>FRWAE</code></td><td>Document currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>KURSF</code></td><td>Exchange rate</td><td>DEC (9,5)</td></tr>
+<tr><td><code>REC_WAERS</code></td><td>Currency of the record</td><td>CUKY (5)</td></tr>
+<tr><td><code>ABSMG</code></td><td>Sales quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>ERLOS</code></td><td>Revenue</td><td>CURR (15,2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+<tr><td><code>PAOBJNR</code></td><td><a href="CE4XXXX.html"><code>CE4XXXX</code></a></td><td>PAOBJNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#ce1xxxx">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CE1XXXX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

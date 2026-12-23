@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CSLA tablosu: Faaliyet türleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA CSLA tablosu: Faaliyet türleri. 8 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, LSTAR, DATBI, DATAB, LEINH.">
+<meta name="description" content="SAP S/4HANA CSLA tablosu: Faaliyet türleri. 22 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, LSTAR, DATBI, DATAB, LEINH.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSLA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSLA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSLA.html">
@@ -28,6 +28,20 @@
 <tr><td><code>LEINH</code></td><td>Faaliyet ölçü birimi</td><td>UNIT (3)</td></tr>
 <tr><td><code>LATYP</code></td><td>Faaliyet türü kategorisi</td><td>CHAR (1)</td></tr>
 <tr><td><code>VKSTA</code></td><td>Faaliyetin dağıtıldığı ikincil masraf çeşidi</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUSEH</code></td><td>Çıktı ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>AUSFK</code></td><td>Çıktı çarpanı ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FIXVO</code></td><td>Sabit maliyet önceden dağıtılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Maliyet kökeni ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>KSTTY</code></td><td>Faaliyet türünün geçerli olduğu masraf yeri kategorileri ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>LATYPI</code></td><td>Fiili kayıtta faaliyet türü kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANIST</code></td><td>Fiili miktar elle girilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANPLAN</code></td><td>Planlanan miktar elle girilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRKZ</code></td><td>Faaliyet türü bloke (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TARKZ</code></td><td>Tarife (fiyat) göstergesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TARKZ_I</code></td><td>Fiili dağıtım fiyatının belirlenme yöntemi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>YRATE</code></td><td>Yıl içinde ortalama fiyat kullanılır (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -40,7 +54,7 @@
 <p><code>I_COSTCENTERACTIVITYTYPE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#csla">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CSLA.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

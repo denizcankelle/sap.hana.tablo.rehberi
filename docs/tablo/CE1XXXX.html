@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CE1XXXX tablosu: Kârlılık analizi: fiili kalemler | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA CE1XXXX tablosu: Kârlılık analizi: fiili kalemler. 41 alanın Türkçe açıklaması ve tipi: PALEDGER, VRGAR, VERSI, PERIO, PAOBJNR, PASUBNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CE1XXXX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CE1XXXX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CE1XXXX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CE1XXXX", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CE1XXXX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m2">Kontrol (Maliyet Muhasebesi)</a></nav>
+<h1><code>CE1XXXX</code> tablosu</h1>
+<p>Kârlılık analizi: fiili kalemler ‡. SAP S/4HANA veritabanında, Kontrol (Maliyet Muhasebesi) modülünde yer alır.</p>
+<p class="not"><code>XXXX</code> işletme alanının (operating concern) kodudur; tablo sizde örneğin <code>CE1</code> + kod adını taşır. Özellik ve değer alanları her şirkette farklıdır.</p>
+<p>Birincil anahtar: <code>PALEDGER, VRGAR, VERSI, PERIO, PAOBJNR, PASUBNR, BELNR, POSNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PALEDGER</code></td><td>Para birimi türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>VRGAR</code></td><td>Kayıt türü (A: Gelen sipariş, F: Fatura)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERSI</code></td><td>Plan sürümü; fiili kayıtta boş</td><td>CHAR (3)</td></tr>
+<tr><td><code>PERIO</code></td><td>Dönem</td><td>NUMC (3)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>PASUBNR</code></td><td>Kârlılık segmentinin değişiklik sırası</td><td>NUMC (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>HZDAT</code></td><td>Kaydın oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERDE</code></td><td>Dönem (yıl olmadan)</td><td>NUMC (3)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planlanan mal çıkış tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>FADAT</code></td><td>Fatura tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KNDNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ARTNR</code></td><td>Malzeme numarası</td><td>CHAR (18)</td></tr>
+<tr><td><code>FKART</code></td><td>Fatura türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSPNR</code></td><td>PYP öğesi (iç numara)</td><td>NUMC (8)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Maliyet nesnesi</td><td>CHAR (12)</td></tr>
+<tr><td><code>RBELN</code></td><td>Referans belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPOSN</code></td><td>Referans belge kalemi</td><td>CHAR (6)</td></tr>
+<tr><td><code>STO_BELNR</code></td><td>İptal edilen belge</td><td>CHAR (10)</td></tr>
+<tr><td><code>STO_POSNR</code></td><td>İptal edilen belge kalemi</td><td>CHAR (6)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>PPRCTR</code></td><td>Karşı kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKOST</code></td><td>Gönderen masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Masraf çeşidi</td><td>CHAR (10)</td></tr>
+<tr><td><code>FRWAE</code></td><td>Belge para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KURSF</code></td><td>Döviz kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>REC_WAERS</code></td><td>Kaydın para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>ABSMG</code></td><td>Satış miktarı</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>ERLOS</code></td><td>Gelir</td><td>CURR (15,2)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+<tr><td><code>PAOBJNR</code></td><td><a href="CE4XXXX.html"><code>CE4XXXX</code></a></td><td>PAOBJNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#ce1xxxx">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CE1XXXX.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

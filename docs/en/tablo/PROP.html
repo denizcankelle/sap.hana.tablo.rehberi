@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROP table: Forecast parameters of the material | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PROP: Forecast parameters of the material. Descriptions and types of its 17 fields: MANDT, PNUM1, HSNUM, VERSP, PNUM2, PROPR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PROP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PROP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PROP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PROP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PROP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m7">Materials and Inventory</a></nav>
+<h1><code>PROP</code> table</h1>
+<p>Forecast parameters of the material ‡. Part of the Materials and Inventory module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PNUM1, HSNUM, VERSP</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PNUM1</code></td><td>Internal number of the forecast parameters</td><td>NUMC (10)</td></tr>
+<tr><td><code>HSNUM</code></td><td>Internal number of the historical values</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERSP</code></td><td>Version of the forecast parameters</td><td>CHAR (2)</td></tr>
+<tr><td><code>PNUM2</code></td><td>Internal number of the forecast values</td><td>NUMC (10)</td></tr>
+<tr><td><code>PROPR</code></td><td>Forecast profile</td><td>CHAR (4)</td></tr>
+<tr><td><code>MODAW</code></td><td>Model selection indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>MODAV</code></td><td>Model selection procedure</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPAR</code></td><td>Carry out parameter optimization (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>OPGRA</code></td><td>Optimization level</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZINI</code></td><td>Initial value calculation indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRMOD</code></td><td>Forecast model</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALPHA</code></td><td>Alpha smoothing factor (basic value)</td><td>DEC (3,2)</td></tr>
+<tr><td><code>BETA1</code></td><td>Beta smoothing factor (trend)</td><td>DEC (3,2)</td></tr>
+<tr><td><code>PRDAT</code></td><td>Validity end of the price</td><td>DATS (8)</td></tr>
+<tr><td><code>PERIO</code></td><td>Number of periods in the seasonal cycle</td><td>DEC (3)</td></tr>
+<tr><td><code>STATU</code></td><td>Classification status</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#prop">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PROP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

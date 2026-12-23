@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DD08L table: Foreign key definitions | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table DD08L: Foreign key definitions. Descriptions and types of its 8 fields: TABNAME, FIELDNAME, AS4LOCAL, AS4VERS, CHECKTABLE, FRKART.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD08L.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DD08L.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD08L.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DD08L", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD08L.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m18">System, Data Dictionary and Workflow</a></nav>
+<h1><code>DD08L</code> table</h1>
+<p>Foreign key definitions ‡. Part of the System, Data Dictionary and Workflow module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>TABNAME, FIELDNAME, AS4LOCAL, AS4VERS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TABNAME</code></td><td>Table name</td><td>CHAR (30)</td></tr>
+<tr><td><code>FIELDNAME</code></td><td>Foreign key field</td><td>CHAR (30)</td></tr>
+<tr><td><code>AS4LOCAL</code></td><td>Activation status (A: Active)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AS4VERS</code></td><td>Version</td><td>NUMC (4)</td></tr>
+<tr><td><code>CHECKTABLE</code></td><td>Check table</td><td>CHAR (30)</td></tr>
+<tr><td><code>FRKART</code></td><td>Foreign key type (KEY, REF, TEXT)</td><td>CHAR (4)</td></tr>
+<tr><td><code>ARBGB</code></td><td>Class of the error message</td><td>CHAR (20)</td></tr>
+<tr><td><code>MSGNR</code></td><td>Number of the error message</td><td>CHAR (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>TABNAME</code></td><td><a href="DD02L.html"><code>DD02L</code></a></td><td>TABNAME is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="DD05S.html"><code>DD05S</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/19-sistem.md#dd08l">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DD08L.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

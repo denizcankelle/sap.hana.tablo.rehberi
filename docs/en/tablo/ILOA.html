@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ILOA table: Location and account assignment of the technical object | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table ILOA: Location and account assignment of the technical object. Descriptions and types of its 9 fields: MANDT, ILOAN, TPLNR, SWERK, STORT, ABCKZ.">
+<meta name="description" content="SAP S/4HANA table ILOA: Location and account assignment of the technical object. Descriptions and types of its 46 fields: MANDT, ILOAN, TPLNR, SWERK, STORT, ABCKZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ILOA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ILOA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ILOA.html">
@@ -29,6 +29,43 @@
 <tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
 <tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
 <tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABCKZI</code></td><td>Source of the ABC indicator (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNRI</code></td><td>Origin of the address (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANLNR</code></td><td>Asset number of the company car ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLNRI</code></td><td>Origin of the asset (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANLUN</code></td><td>Asset subnumber ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFNRI</code></td><td>Origin of the settlement order (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEBER</code></td><td>Plant section ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BEBERI</code></td><td>Origin of the plant section (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRSI</code></td><td>Origin of the company code (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CR_OBJTY</code></td><td>Object type of the work center ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DAUFN</code></td><td>Standing order ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>DAUFNI</code></td><td>Origin of the standing order (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EQFNR</code></td><td>Sort field ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>EQFNRI</code></td><td>Origin of the sort field (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBERI</code></td><td>Origin of the business area (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOKRSI</code></td><td>Origin of the controlling area (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSTLI</code></td><td>Origin of the cost center (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSGRP</code></td><td>Room ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MSGRPI</code></td><td>Origin of the room (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OWNER</code></td><td>Usage that owns the address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPSID</code></td><td>Object number of the production work center ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PPSIDI</code></td><td>Origin of the production work center (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROID</code></td><td>WBS element to which it belongs ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PROIDI</code></td><td>Origin of the WBS element (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPART</code></td><td>Division ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPARTI</code></td><td>Origin of the division (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SWERKI</code></td><td>Origin of the maintenance plant (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TPLNRI</code></td><td>Origin of the functional location (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VKBUR</code></td><td>Sales office ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKGRP</code></td><td>Sales group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORGI</code></td><td>Origin of the sales organization (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VTWEGI</code></td><td>Origin of the distribution channel (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -39,7 +76,7 @@
 <p><a href="EQUZ.html"><code>EQUZ</code></a>, <a href="IFLOT.html"><code>IFLOT</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#iloa">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ILOA.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

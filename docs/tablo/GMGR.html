@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GMGR tablosu: Hibe ana kaydı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA GMGR tablosu: Hibe ana kaydı. 34 alanın Türkçe açıklaması ve tipi: CLIENT, GRANT_NBR, REVISION_NBR, INT_REFERENCE, EXT_REFERENCE, VALID_FROM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/GMGR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/GMGR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/GMGR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GMGR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/GMGR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m20">Bütçe ve Fon Yönetimi</a></nav>
+<h1><code>GMGR</code> tablosu</h1>
+<p>Hibe ana kaydı ‡. SAP S/4HANA veritabanında, Bütçe ve Fon Yönetimi modülünde yer alır.</p>
+<p>Birincil anahtar: <code>CLIENT, GRANT_NBR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe</td><td>CHAR (20)</td></tr>
+<tr><td><code>REVISION_NBR</code></td><td>Revizyon numarası</td><td>CHAR (3)</td></tr>
+<tr><td><code>INT_REFERENCE</code></td><td>İç referans</td><td>CHAR (24)</td></tr>
+<tr><td><code>EXT_REFERENCE</code></td><td>Dış referans (hibe veren kurumdaki numara)</td><td>CHAR (24)</td></tr>
+<tr><td><code>VALID_FROM</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>VALID_TO</code></td><td>Geçerlilik bitişi (zaman damgası)</td><td>DATS (8)</td></tr>
+<tr><td><code>GRANT_TYPE</code></td><td>Hibe türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>COMPANY_CODE</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>AWARD_TYPE</code></td><td>Ödül türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>AWARD_START</code></td><td>Hibe geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>AWARD_END</code></td><td>Hibe geçerlilik bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>FINAL_BILL_DATE</code></td><td>Son fatura tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LETTER_OF_CREDIT</code></td><td>Akreditif</td><td>CHAR (20)</td></tr>
+<tr><td><code>BLOCKING_IND</code></td><td>Hibe bloke göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRANT_FY_VARIANT</code></td><td>Hibenin mali yıl varyantı</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRANT_CURRENCY</code></td><td>Hibenin para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>GRANT_TOTAL</code></td><td>Hibenin toplam tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EXCHANGE_RATE</code></td><td>Hibe kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>EXCHANGE_DATE</code></td><td>Kur tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>FROM_FACTOR</code></td><td>Kaynak para birimi katsayısı</td><td>DEC (9)</td></tr>
+<tr><td><code>TO_FACTOR</code></td><td>Hedef para birimi katsayısı</td><td>DEC (9)</td></tr>
+<tr><td><code>CFDA</code></td><td>Federal yardım katalogu numarası (ABD)</td><td>CHAR (10)</td></tr>
+<tr><td><code>FUNDING_ORIGIN</code></td><td>Hibe kaynağının kökeni</td><td>CHAR (30)</td></tr>
+<tr><td><code>PARTNER</code></td><td>Hibeyi veren kurum (iş ortağı)</td><td>CHAR (10)</td></tr>
+<tr><td><code>SALES_ORDER</code></td><td>Satış belgesi</td><td>CHAR (10)</td></tr>
+<tr><td><code>SALESORG</code></td><td>Satış organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>DISTR_CHAN</code></td><td>Dağıtım kanalı</td><td>CHAR (2)</td></tr>
+<tr><td><code>DIVISION</code></td><td>Bölüm</td><td>CHAR (2)</td></tr>
+<tr><td><code>WBS_ELEMENT</code></td><td>PYP öğesi</td><td>NUMC (8)</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>CREATED_ON</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>XDELE</code></td><td>Silme göstergesi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJECTID</code></td><td>Benzersiz kimlik (GUID)</td><td>CHAR (32)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTNER</code></td><td><a href="BUT000.html"><code>BUT000</code></a></td><td>PARTNER eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CATSCO.html"><code>CATSCO</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="FMIT.html"><code>FMIT</code></a>, <a href="FMIA.html"><code>FMIA</code></a>, <a href="FMBL.html"><code>FMBL</code></a>, <a href="FMZUOB.html"><code>FMZUOB</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/21-butce-fon.md#gmgr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GMGR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

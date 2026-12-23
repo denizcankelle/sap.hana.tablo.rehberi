@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBPA3 tablosu: Tek seferlik müşterinin vergi numaraları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VBPA3 tablosu: Tek seferlik müşterinin vergi numaraları. 10 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, PARVW, STCD1, STCD2.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBPA3.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBPA3.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBPA3.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBPA3", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBPA3.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>VBPA3</code> tablosu</h1>
+<p>Tek seferlik müşterinin vergi numaraları ‡. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, VBELN, POSNR, PARVW</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>PARVW</code></td><td>Muhatap rolü (AG: Sipariş veren, WE: Malı teslim alan, RE: Fatura alıcısı, RG: Ödeyen)</td><td>CHAR (2)</td></tr>
+<tr><td><code>STCD1</code></td><td>Vergi numarası 1</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD2</code></td><td>Vergi numarası 2</td><td>CHAR (11)</td></tr>
+<tr><td><code>STCD3</code></td><td>Vergi numarası 3</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD4</code></td><td>Vergi numarası 4</td><td>CHAR (18)</td></tr>
+<tr><td><code>STKZN</code></td><td>Gerçek kişi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCDT</code></td><td>Vergi numarası türü</td><td>CHAR (2)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbpa3">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VBPA3.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

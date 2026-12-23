@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBEP table: Sales document schedule lines | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table VBEP: Sales document schedule lines. Descriptions and types of its 13 fields: MANDT, VBELN, POSNR, ETENR, ETTYP, EDATU.">
+<meta name="description" content="SAP S/4HANA table VBEP: Sales document schedule lines. Descriptions and types of its 57 fields: MANDT, VBELN, POSNR, ETENR, ETTYP, EDATU.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBEP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBEP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBEP.html">
@@ -33,6 +33,50 @@
 <tr><td><code>WADAT</code></td><td>Planned goods issue date</td><td>DATS (8)</td></tr>
 <tr><td><code>MBDAT</code></td><td>Material availability date</td><td>DATS (8)</td></tr>
 <tr><td><code>BANFN</code></td><td>Purchase requisition number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABART</code></td><td>Release type (1: Forecast, 2: Just-in-time) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABGES</code></td><td>Guaranteed percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ABRUF</code></td><td>Release number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AESKD</code></td><td>Customer&#x27;s engineering change status ‡</td><td>CHAR (17)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AULWE</code></td><td>Route schedule ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BDART</code></td><td>Requirements type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BDDAT</code></td><td>Date on which the requirement is needed ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BNFPO</code></td><td>Purchase requisition item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>BSART</code></td><td>Document type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Document category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWART</code></td><td>Movement or transaction type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>CMENG</code></td><td>Quantity corrected for the confirmation ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ETART</code></td><td>Schedule line category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ETENE</code></td><td>Schedule line in the partner document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>EZEIT</code></td><td>Time / hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GRSTR</code></td><td>Group definition of the structure data ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>IDNNR</code></td><td>Maintenance request ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>LDDAT</code></td><td>Loading date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDUHR</code></td><td>Loading time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LFREL</code></td><td>Item is relevant to delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LMENG</code></td><td>Quantity required in stockkeeping unit ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MBUHR</code></td><td>Time at which the material will be available ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PLART</code></td><td>Planning type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNUM</code></td><td>Source planned order ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNE</code></td><td>Item of the partner document ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>PRGRS</code></td><td>Date type of the schedule line (day, week, month) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REPOS</code></td><td>Invoice is expected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFORM</code></td><td>Formula key of the variable-size item ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ROMEI</code></td><td>Unit of measure of the dimensions ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ROMS1</code></td><td>Dimension 1 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS2</code></td><td>Dimension 2 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS3</code></td><td>Dimension 3 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RSDAT</code></td><td>Base date of the reservation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SERNR</code></td><td>Serial number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TDDAT</code></td><td>Transportation planning date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDUHR</code></td><td>Transportation planning time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UMVKN</code></td><td>Denominator for conversion from sales unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMVKZ</code></td><td>Numerator for conversion from sales unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VBELE</code></td><td>Partner document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VERFP</code></td><td>Availability was confirmed automatically ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAUHR</code></td><td>Goods issue time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Goods receipt is expected (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -44,7 +88,7 @@
 <p><code>I_SALESDOCUMENTSCHEDULELINE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbep">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBEP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMPR table: Investment program items | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table IMPR: Investment program items. Descriptions and types of its 30 fields: MANDT, POSNR, GJAHR, POSID, ABJHR, BIJHR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMPR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IMPR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMPR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IMPR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMPR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m11">Projects</a></nav>
+<h1><code>IMPR</code> table</h1>
+<p>Investment program items ‡. Part of the Projects module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, POSNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>POSNR</code></td><td>Internal number of the program item</td><td>NUMC (8)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>POSID</code></td><td>Number of the program item</td><td>CHAR (24)</td></tr>
+<tr><td><code>ABJHR</code></td><td>Start year</td><td>NUMC (4)</td></tr>
+<tr><td><code>BIJHR</code></td><td>End year</td><td>NUMC (4)</td></tr>
+<tr><td><code>PRNAM</code></td><td>Program name</td><td>CHAR (8)</td></tr>
+<tr><td><code>PPRIO</code></td><td>Priority</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>VERNR</code></td><td>Number of the person responsible</td><td>NUMC (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>PARNR</code></td><td>Superior program item</td><td>NUMC (8)</td></tr>
+<tr><td><code>IZWEK</code></td><td>Investment reason</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERNA</code></td><td>Name of the person responsible</td><td>CHAR (25)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEBER</code></td><td>Plant section</td><td>CHAR (3)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Functional location</td><td>CHAR (30)</td></tr>
+<tr><td><code>LEFNR</code></td><td>Left sibling position in the hierarchy</td><td>NUMC (8)</td></tr>
+<tr><td><code>RCOMP</code></td><td>Company to which it belongs (T880)</td><td>CHAR (6)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>OWAERS</code></td><td>Object currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>USR00</code></td><td>User field: text 1</td><td>CHAR (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#impr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IMPR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

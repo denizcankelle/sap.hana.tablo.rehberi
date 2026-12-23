@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T169G tablosu: Fatura kontrol tolerans sınırları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA T169G tablosu: Fatura kontrol tolerans sınırları. 14 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, TOLSL, WERT1, XW1JA, XW1NE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T169G.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T169G.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T169G.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "T169G", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T169G.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m6">Satınalma ve Fatura Kontrolü</a></nav>
+<h1><code>T169G</code> tablosu</h1>
+<p>Fatura kontrol tolerans sınırları ‡. SAP S/4HANA veritabanında, Satınalma ve Fatura Kontrolü modülünde yer alır.</p>
+<p class="not">Havuz tablosudur: satırları veritabanında bir havuz tablosunun içinde durur. Doğrudan SQL ile bu adla okunamaz; ABAP Open SQL veya SE16 kullanın.</p>
+<p>Birincil anahtar: <code>MANDT, BUKRS, TOLSL</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>TOLSL</code></td><td>Tolerans anahtarı</td><td>CHAR (2)</td></tr>
+<tr><td><code>WERT1</code></td><td>Alt sınır değeri</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XW1JA</code></td><td>Alt mutlak sınır kontrol edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XW1NE</code></td><td>Alt mutlak sınır kontrol edilmez (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WERT2</code></td><td>Üst sınır değeri</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XW2JA</code></td><td>Üst mutlak sınır kontrol edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XW2NE</code></td><td>Üst mutlak sınır kontrol edilmez (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROZ1</code></td><td>Karşılık yüzdesi 1</td><td>DEC (4,2)</td></tr>
+<tr><td><code>XP1JA</code></td><td>Alt yüzde sınırı kontrol edilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>XP1NE</code></td><td>Alt yüzde sınırı kontrol edilmez (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROZ2</code></td><td>Karşılık yüzdesi 2</td><td>DEC (4,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#t169g">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/T169G.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

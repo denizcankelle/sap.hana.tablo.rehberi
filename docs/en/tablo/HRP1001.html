@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HRP1001 table: Relationships between organizational objects | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table HRP1001: Relationships between organizational objects. Descriptions and types of its 14 fields: MANDT, OTYPE, OBJID, PLVAR, RSIGN, RELAT.">
+<meta name="description" content="SAP S/4HANA table HRP1001: Relationships between organizational objects. Descriptions and types of its 24 fields: MANDT, OTYPE, OBJID, PLVAR, RSIGN, RELAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1001.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HRP1001.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1001.html">
@@ -34,6 +34,16 @@
 <tr><td><code>SEQNR</code></td><td>Sequence number of the record with the same key *</td><td>NUMC (3)</td></tr>
 <tr><td><code>SCLAS</code></td><td>Type of the linked object</td><td>CHAR (2)</td></tr>
 <tr><td><code>SOBID</code></td><td>Number of the linked object</td><td>CHAR (45)</td></tr>
+<tr><td><code>ADATANR</code></td><td>Table number of the additional relationship data ‡</td><td>-</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFTY</code></td><td>Infotype ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ITXNR</code></td><td>Text module of the infotype ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>OTJID</code></td><td>Combination of object type and ID ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PROZT</code></td><td>Weighting percentage of the relationship ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>REASN</code></td><td>Reason for the posting ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Subtype ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -41,7 +51,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#hrp1001">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HRP1001.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

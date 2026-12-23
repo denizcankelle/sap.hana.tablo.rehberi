@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VITMOA table: Contract term: organizational assignment | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VITMOA: Contract term: organizational assignment. Descriptions and types of its 17 fields: MANDT, INTRENO, TERMTYPE, TERMNO, VALIDFROM, VALIDTO.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VITMOA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VITMOA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VITMOA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VITMOA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VITMOA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m21">Real Estate Management</a></nav>
+<h1><code>VITMOA</code> table</h1>
+<p>Contract term: organizational assignment ‡. Part of the Real Estate Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, INTRENO, TERMTYPE, TERMNO, VALIDFROM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>INTRENO</code></td><td>Internal code of the real estate object</td><td>CHAR (13)</td></tr>
+<tr><td><code>TERMTYPE</code></td><td>Condition category</td><td>CHAR (4)</td></tr>
+<tr><td><code>TERMNO</code></td><td>Condition number</td><td>CHAR (4)</td></tr>
+<tr><td><code>VALIDFROM</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>VALIDTO</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADDOBJNR</code></td><td>Additional account assignment object number</td><td>CHAR (22)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code</td><td>CHAR (15)</td></tr>
+<tr><td><code>FUND</code></td><td>Fund</td><td>CHAR (24)</td></tr>
+<tr><td><code>FUNDSCENTER</code></td><td>Funds center</td><td>CHAR (24)</td></tr>
+<tr><td><code>COMMITMENTITEM</code></td><td>Commitment item</td><td>CHAR (24)</td></tr>
+<tr><td><code>FUNCTIONALAREA</code></td><td>Functional area</td><td>CHAR (24)</td></tr>
+<tr><td><code>GRANTNUMBER</code></td><td>Grant</td><td>CHAR (24)</td></tr>
+<tr><td><code>MEASURE</code></td><td>Funded program</td><td>CHAR (24)</td></tr>
+<tr><td><code>BUDGETPERIOD</code></td><td>Budget period</td><td>CHAR (24)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+<tr><td><code>INTRENO</code></td><td><a href="VICNCN.html"><code>VICNCN</code></a></td><td>INTRENO is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/22-gayrimenkul.md#vitmoa">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VITMOA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EORD table: Source list | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EORD: Source list. Descriptions and types of its 12 fields: MANDT, MATNR, WERKS, ZEORD, VDATU, BDATU.">
+<meta name="description" content="SAP S/4HANA table EORD: Source list. Descriptions and types of its 24 fields: MANDT, MATNR, WERKS, ZEORD, VDATU, BDATU.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EORD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EORD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EORD.html">
@@ -32,6 +32,18 @@
 <tr><td><code>EBELP</code></td><td>Purchasing document item</td><td>NUMC (5)</td></tr>
 <tr><td><code>FLIFN</code></td><td>Fixed vendor (X) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>NOTKZ</code></td><td>Blocked source (X) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUTET</code></td><td>Use of the source in MRP (1: In the requisition, 2: In the schedule line) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMATN</code></td><td>Manufacturer part material (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EORTP</code></td><td>Category of the source list record ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FEBEL</code></td><td>Firm outline agreement (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRESW</code></td><td>Fixed supplying plant (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSY</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>RESWK</code></td><td>Supplying plant in the stock transport order ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRTYP</code></td><td>Agreement type of the source of supply (K: Contract, L: Scheduling agreement) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -43,7 +55,7 @@
 <p><code>I_MPPURCHASINGSOURCEITEM</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#eord">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EORD.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

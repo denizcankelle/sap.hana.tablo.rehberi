@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CATSCO table: CATS: records to be transferred to controlling | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CATSCO: CATS: records to be transferred to controlling. Descriptions and types of its 44 fields: MANDT, COUNTER, STOKZ, PERNR, WORKDATE, CATSHOURS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CATSCO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CATSCO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CATSCO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CATSCO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CATSCO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>CATSCO</code> table</h1>
+<p>CATS: records to be transferred to controlling ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, COUNTER, STOKZ</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>COUNTER</code></td><td>Counter</td><td>CHAR (12)</td></tr>
+<tr><td><code>STOKZ</code></td><td>Was reversed</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>WORKDATE</code></td><td>Day worked</td><td>DATS (8)</td></tr>
+<tr><td><code>CATSHOURS</code></td><td>Hours recorded</td><td>QUAN (4,2)</td></tr>
+<tr><td><code>SKOSTL</code></td><td>Sender cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>SPRZNR</code></td><td>Sender business process</td><td>CHAR (12)</td></tr>
+<tr><td><code>RKOSTL</code></td><td>Receiver cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPROJ</code></td><td>Receiver WBS element</td><td>NUMC (8)</td></tr>
+<tr><td><code>RAUFNR</code></td><td>Receiver order</td><td>CHAR (12)</td></tr>
+<tr><td><code>RAUFPL</code></td><td>Routing number of the receiver order</td><td>NUMC (10)</td></tr>
+<tr><td><code>RAPLZL</code></td><td>Operation counter of the receiver order</td><td>NUMC (8)</td></tr>
+<tr><td><code>RKDAUF</code></td><td>Receiver sales order</td><td>CHAR (10)</td></tr>
+<tr><td><code>RKDPOS</code></td><td>Receiver sales order item</td><td>NUMC (6)</td></tr>
+<tr><td><code>RKSTR</code></td><td>Receiver cost object</td><td>CHAR (12)</td></tr>
+<tr><td><code>RNPLNR</code></td><td>Receiver network</td><td>CHAR (12)</td></tr>
+<tr><td><code>RPRZNR</code></td><td>Receiver business process</td><td>CHAR (12)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number</td><td>NUMC (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operation description</td><td>CHAR (40)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>REFCOUNTER</code></td><td>Counter of the corrected record</td><td>CHAR (12)</td></tr>
+<tr><td><code>TRANSFER</code></td><td>Transferred to the target module (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternative unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>PRICE</code></td><td>Price in transaction currency</td><td>CURR (11,2)</td></tr>
+<tr><td><code>TCURR</code></td><td>Target currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>HRKOSTL</code></td><td>Cost center from the master record</td><td>CHAR (10)</td></tr>
+<tr><td><code>HRLSTAR</code></td><td>Activity type from the master record</td><td>CHAR (6)</td></tr>
+<tr><td><code>HRCOSTASG</code></td><td>Cost assignment variant</td><td>CHAR (1)</td></tr>
+<tr><td><code>STATKEYFIG</code></td><td>Statistical key figure</td><td>CHAR (6)</td></tr>
+<tr><td><code>CATSQUANTITY</code></td><td>Quantity recorded</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>UNIT</code></td><td>Unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Accounting indicator (such as warranty, goodwill)</td><td>CHAR (2)</td></tr>
+<tr><td><code>FUND</code></td><td>Fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant</td><td>CHAR (20)</td></tr>
+<tr><td><code>S_FUND</code></td><td>Sender fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>S_FUNC_AREA</code></td><td>Sender functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>HRFUND</code></td><td>Fund from the master record</td><td>CHAR (10)</td></tr>
+<tr><td><code>HRFUNC_AREA</code></td><td>Functional area from the master record</td><td>CHAR (16)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td><a href="GMGR.html"><code>GMGR</code></a></td><td>GRANT_NBR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#catsco">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CATSCO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

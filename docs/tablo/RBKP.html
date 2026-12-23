@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RBKP tablosu: Satıcı faturası başlığı (lojistik fatura kontrolü) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA RBKP tablosu: Satıcı faturası başlığı (lojistik fatura kontrolü). 20 alanın Türkçe açıklaması ve tipi: MANDT, BELNR, GJAHR, BLART, BLDAT, BUDAT.">
+<meta name="description" content="SAP S/4HANA RBKP tablosu: Satıcı faturası başlığı (lojistik fatura kontrolü). 136 alanın Türkçe açıklaması ve tipi: MANDT, BELNR, GJAHR, BLART, BLDAT, BUDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RBKP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RBKP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBKP.html">
@@ -40,6 +40,122 @@
 <tr><td><code>RBSTAT</code></td><td>Fatura durumu (5: Kaydedildi, A: Ön kayıt) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>USNAM</code></td><td>Kaydı giren kullanıcı</td><td>CHAR (12)</td></tr>
 <tr><td><code>ZLSPR</code></td><td>Ödeme blokajı</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANRED</code></td><td>Hitap (Bay, Bayan, Firma) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>ARKUEMW</code></td><td>Otomatik fatura indiriminin vergisi ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>ARKUEN</code></td><td>Otomatik fatura indirimi (net) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BANKL</code></td><td>Banka anahtarı ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BANKN</code></td><td>Banka hesap numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>BANKS</code></td><td>Banka ülke anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BEZNK</code></td><td>Plansız teslimat masrafları ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BKONT</code></td><td>Banka kontrol anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BKREF</code></td><td>Banka hesabı için referans metni ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>BKTXT</code></td><td>Belge başlık metni ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BRNCH</code></td><td>Şube ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUPLA</code></td><td>İş yeri (vergi açısından) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BVTYP</code></td><td>Muhatap banka türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>COPY_BY_BELNR</code></td><td>Kopyalanan kaynak faturanın numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>COPY_BY_YEAR</code></td><td>Kopyalanan kaynak faturanın yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>COPY_TO_BELNR</code></td><td>Kopyayla oluşan faturanın numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>COPY_TO_YEAR</code></td><td>Kopyayla oluşan faturanın yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>COPY_USER</code></td><td>Faturayı kopyalayan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUTM</code></td><td>Sisteme giriş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>CTXKRS</code></td><td>Vergi kuru (yerel para birimi) ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>DIEKZ</code></td><td>Hizmet göstergesi (ödemeler dengesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Elektronik ödeme bildirim anahtarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Elektronik ödeme talimat anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EGMLD</code></td><td>AB vergi beyan ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EMPFB</code></td><td>Farklı ödeme alıcısı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EMPFG</code></td><td>Ödeme alıcısı ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>ERFNAM</code></td><td>Faturayı giren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERFPR</code></td><td>Giriş ekranı profili ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERNAME</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ESRNR</code></td><td>ISR (ödeme fişi) abone numarası (İsviçre) ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>ESRPZ</code></td><td>ISR kontrol basamağı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ESRRE</code></td><td>ISR veya QR referans numarası ‡</td><td>CHAR (27)</td></tr>
+<tr><td><code>FDLEV</code></td><td>Nakit planlama düzeyi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FDTAG</code></td><td>Nakit planlama günü ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FILKD</code></td><td>Şube hesabı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FITYP</code></td><td>Vergi mükellefiyet türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FRGKZ</code></td><td>Onay göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HBKID</code></td><td>Kendi bankamızın kısa anahtarı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKONT</code></td><td>Ana hesap ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>INTAD</code></td><td>Muhasebe sorumlusunun e-posta adresi ‡</td><td>CHAR (130)</td></tr>
+<tr><td><code>INV_TRAN</code></td><td>Fatura işlem türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IVTYP</code></td><td>Fatura kontrol kategorisi (nasıl girildiği) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KIDNO</code></td><td>Ödeme referansı ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>KNUMVE</code></td><td>Belge koşullarının numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMVL</code></td><td>Satıcı koşullarının numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KURSF</code></td><td>Döviz kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>LAND1</code></td><td>Ülke anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDL</code></td><td>Mal veya hizmeti sağlayan ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LIEFFMW</code></td><td>Satıcı hatasındaki vergi tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LIEFFN</code></td><td>Satıcı hatası (net) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOTKZ</code></td><td>Belgeleri birleştiren parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Merkez bankası bildirim göstergesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MAKZMW</code></td><td>Elle kabul edilen verginin tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MAKZN</code></td><td>Elle kabul edilen net tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWSKZ1</code></td><td>Vergi kodu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSKZ_BNK</code></td><td>Plansız teslimat masrafının vergi kodu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NAME1</code></td><td>Ad / unvan 1 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Ad / unvan 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Ad 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Ad 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>ORT01</code></td><td>Şehir ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>Posta kutusu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PREPAY_AWKEY</code></td><td>Ön ödemeye ait fatura numarası ‡</td><td>-</td></tr>
+<tr><td><code>PREPAY_STATUS</code></td><td>Ön ödeme durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSKTO</code></td><td>Posta çeki hesap numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Posta kutusunun posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QSFBT</code></td><td>Stopajdan muaf tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSHB</code></td><td>Stopaj matrahı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSKZ</code></td><td>Stopaj kodu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>REBZG</code></td><td>Bağlı olduğu faturanın belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REBZJ</code></td><td>Bağlı faturanın yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>REGIO</code></td><td>Bölge / il kodu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>REINDAT</code></td><td>Faturanın alındığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>REPART</code></td><td>Fatura kontrol türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAPRL</code></td><td>Kaydı oluşturan SAP sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SECCO</code></td><td>Bölüm kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STCD1</code></td><td>Vergi numarası 1 ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD2</code></td><td>Vergi numarası 2 ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>STCD3</code></td><td>Vergi numarası 3 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD4</code></td><td>Vergi numarası 4 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD5</code></td><td>Vergi numarası 5 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCDT</code></td><td>Vergi numarası türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STCEG</code></td><td>KDV kayıt numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STKZA</code></td><td>Denkleştirme vergisine tabi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZN</code></td><td>Gerçek kişi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZU</code></td><td>KDV mükellefi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRAS</code></td><td>Sokak ve kapı numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>TCODE</code></td><td>İşlem kodu ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TXJCD_BNK</code></td><td>Plansız teslimat masrafının vergi bölgesi ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TXKRS</code></td><td>Vergi kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Ödeme yöntemi eki ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VATDATE</code></td><td>KDV beyan tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VGART</code></td><td>İşlem türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WSKTO</code></td><td>Belge para biriminde iskonto tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WWERT</code></td><td>Kur çevrim tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XAUTAKZ</code></td><td>Fatura farkı kendiliğinden kabul edildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCPDK</code></td><td>Tek seferlik müşteri ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEGDR</code></td><td>AB üçgen ticareti (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XINVE</code></td><td>Yatırım malı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMWST</code></td><td>Vergi kendiliğinden hesaplanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRBTX</code></td><td>Faturada birden çok vergi kodu var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREF3</code></td><td>Referans anahtarı 3 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>İskonto yüzdesi 1 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD1T</code></td><td>1. iskonto süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>İskonto yüzdesi 2 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2T</code></td><td>2. iskonto süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD3T</code></td><td>Net ödeme süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBFIX</code></td><td>Ödeme koşulu sabit göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -47,12 +163,12 @@
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="RSEG.html"><code>RSEG</code></a>, <a href="RBCO.html"><code>RBCO</code></a></p>
+<p><a href="RSEG.html"><code>RSEG</code></a>, <a href="RBCO.html"><code>RBCO</code></a>, <a href="RBSELBEST.html"><code>RBSELBEST</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_SUPPLIERINVOICEAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#rbkp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RBKP.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AUFK table: Orders: master record of internal, production, maintenance and other orders | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table AUFK: Orders: master record of internal, production, maintenance and other orders. Descriptions and types of its 18 fields: MANDT, AUFNR, AUART, AUTYP, ERDAT, ERNAM.">
+<meta name="description" content="SAP S/4HANA table AUFK: Orders: master record of internal, production, maintenance and other orders. Descriptions and types of its 97 fields: MANDT, AUFNR, AUART, AUTYP, ERDAT, ERNAM.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUFK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFK.html">
@@ -38,6 +38,85 @@
 <tr><td><code>PSPEL</code></td><td>WBS element to which it belongs (internal number)</td><td>NUMC (8)</td></tr>
 <tr><td><code>IDAT2</code></td><td>Technical closing date</td><td>DATS (8)</td></tr>
 <tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>ABGSL</code></td><td>Results analysis key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABKRS</code></td><td>Payroll area ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABUKR</code></td><td>Requesting company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ADRNRA</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEZEIT</code></td><td>Time of the last change ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>AKSTL</code></td><td>Requesting cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFAUFNR</code></td><td>Requesting order ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ASTKZ</code></td><td>Statistical order (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ASTNR</code></td><td>Order status ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>AUFEX</code></td><td>External order number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>AWSLS</code></td><td>Variance key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Accounting indicator (such as warranty, goodwill) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CCKEY</code></td><td>Cost collector key ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CLAIM_CONTROL</code></td><td>Warranty claim creation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COSTESTNR</code></td><td>Cost estimate number ‡</td><td>-</td></tr>
+<tr><td><code>CSTG_VRNT</code></td><td>Costing variant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CYCLE</code></td><td>Cycle name ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERFZEIT</code></td><td>Creation time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ESTNR</code></td><td>Order status reached ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>FLG_MLTPS</code></td><td>The order has several items (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>IDAT1</code></td><td>Release date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IDAT3</code></td><td>Closing date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IVPRO</code></td><td>Investment profile ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>IZWEK</code></td><td>Investment reason ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Sales order ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Sales order item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Cost element ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTEMPF</code></td><td>Production cost collector (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Usage of the condition table (A: Pricing) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LTEXT</code></td><td>Long name ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>OBJID</code></td><td>Object number ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PDAT1</code></td><td>Planned release date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PDAT2</code></td><td>Planned technical completion date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PDAT3</code></td><td>Planned closing date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PHAS0</code></td><td>Order was created (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHAS1</code></td><td>Order was released (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHAS2</code></td><td>Order is technically completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHAS3</code></td><td>Order is closed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PKOSA</code></td><td>Cost object controlling is active (X) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PLGKZ</code></td><td>Plan line items are written indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLINT</code></td><td>Integrated planning is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROCNR</code></td><td>Production process number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>PROTY</code></td><td>Production process type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REFNR</code></td><td>Reference order ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>RSORD</code></td><td>Repair (refurbishment) order (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAKNR</code></td><td>G/L account number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Object class (OCOST: Overhead, PRODT: Production, INVST: Investment) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SDATE</code></td><td>Start date of the cycle ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Sequence of the record under the same key ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>SETNM</code></td><td>Allocation set ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>SOWRK</code></td><td>Plant in which the order is placed ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STDAT</code></td><td>Date of the last status change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>STORT</code></td><td>Location of the asset ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>UMWKZ</code></td><td>Environmental investment indicator ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>USER0</code></td><td>Requester ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>USER1</code></td><td>Telephone of the applicant ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>USER2</code></td><td>Person responsible ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>USER3</code></td><td>Telephone of the person responsible ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>USER4</code></td><td>Estimated total cost ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>USER5</code></td><td>Requisition date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>USER6</code></td><td>Department or division ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>USER7</code></td><td>Start date of the work ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>USER8</code></td><td>End date of the work ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>USER9</code></td><td>Work approval has been given (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VAPLZ</code></td><td>Main work center ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VERAA_USER</code></td><td>User name of the person responsible ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VOGRP</code></td><td>Group of business transactions not allowed ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WAWRK</code></td><td>Plant of the main work center ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZSCHL</code></td><td>Overhead key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZSCHM</code></td><td>Interest calculation profile ‡</td><td>CHAR (7)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -46,12 +125,12 @@
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="BSEG_ADD.html"><code>BSEG_ADD</code></a>, <a href="FAGL_SPLINFO.html"><code>FAGL_SPLINFO</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="COBRB.html"><code>COBRB</code></a>, <a href="TKA3A.html"><code>TKA3A</code></a>, <a href="ESKN.html"><code>ESKN</code></a>, <a href="RBCO.html"><code>RBCO</code></a>, <a href="RKPF.html"><code>RKPF</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="MHIO.html"><code>MHIO</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<p><a href="BSEG_ADD.html"><code>BSEG_ADD</code></a>, <a href="FAGL_SPLINFO.html"><code>FAGL_SPLINFO</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="COBRB.html"><code>COBRB</code></a>, <a href="TKA3A.html"><code>TKA3A</code></a>, <a href="AUAA.html"><code>AUAA</code></a>, <a href="ONROR.html"><code>ONROR</code></a>, <a href="CKPE.html"><code>CKPE</code></a>, <a href="ESKN.html"><code>ESKN</code></a>, <a href="RBCO.html"><code>RBCO</code></a>, <a href="RKPF.html"><code>RKPF</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="AFRV.html"><code>AFRV</code></a>, <a href="RSDB.html"><code>RSDB</code></a>, <a href="AFRC.html"><code>AFRC</code></a>, <a href="AFRD.html"><code>AFRD</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="BLPK.html"><code>BLPK</code></a>, <a href="COMH.html"><code>COMH</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="MHIO.html"><code>MHIO</code></a>, <a href="T352R.html"><code>T352R</code></a>, <a href="HIKO.html"><code>HIKO</code></a>, <a href="HIVG.html"><code>HIVG</code></a>, <a href="IHSG.html"><code>IHSG</code></a>, <a href="HIMA.html"><code>HIMA</code></a>, <a href="PPDIT.html"><code>PPDIT</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_ORDER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#aufk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AUFK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

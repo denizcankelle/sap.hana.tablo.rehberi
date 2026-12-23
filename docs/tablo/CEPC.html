@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CEPC tablosu: Kâr merkezleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA CEPC tablosu: Kâr merkezleri. 9 alanın Türkçe açıklaması ve tipi: MANDT, PRCTR, DATBI, KOKRS, DATAB, SEGMENT.">
+<meta name="description" content="SAP S/4HANA CEPC tablosu: Kâr merkezleri. 45 alanın Türkçe açıklaması ve tipi: MANDT, PRCTR, DATBI, KOKRS, DATAB, SEGMENT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CEPC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CEPC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CEPC.html">
@@ -29,14 +29,50 @@
 <tr><td><code>VERAK</code></td><td>Sorumlu kişi</td><td>CHAR (20)</td></tr>
 <tr><td><code>KHINR</code></td><td>Hiyerarşi alanı</td><td>CHAR (12)</td></tr>
 <tr><td><code>LOCK_IND</code></td><td>Kilit göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABTEI</code></td><td>Bölüm ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANRED</code></td><td>Hitap (Bay, Bayan, Firma) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DATLT</code></td><td>Veri iletişim hattı numarası ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>DRNAM</code></td><td>Rapor yazıcısı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Uygulama (V: Satış, M: Satınalma) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Koşul tablosu kullanımı (A: Fiyatlandırma) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAND1</code></td><td>Ülke anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MERKMAL</code></td><td>Kârlılık analizi özelliği ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>NAME1</code></td><td>Ad / unvan 1 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Ad / unvan 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Ad 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Ad 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NPRCTR</code></td><td>Yerine geçen kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT01</code></td><td>Şehir ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>ORT02</code></td><td>Semt veya ilçe ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PCA_TEMPLATE</code></td><td>Formül planlama şablonu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PFACH</code></td><td>Posta kutusu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Posta kutusunun posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REGIO</code></td><td>Bölge / il kodu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STRAS</code></td><td>Sokak ve kapı numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>TELBX</code></td><td>Telebox numarası ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telefon ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELF2</code></td><td>İkinci telefon numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELFX</code></td><td>Faks numarası ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teleteks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Teleks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VERAK_USER</code></td><td>Sorumlunun kullanıcı adı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi ‡</td><td>CUKY (5)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="CEPCT.html"><code>CEPCT</code></a></p>
+<p><a href="BFOD_A.html"><code>BFOD_A</code></a>, <a href="BFOK_A.html"><code>BFOK_A</code></a>, <a href="BFIT_A.html"><code>BFIT_A</code></a>, <a href="BSIX.html"><code>BSIX</code></a>, <a href="CEPCT.html"><code>CEPCT</code></a>, <a href="CE1XXXX.html"><code>CE1XXXX</code></a>, <a href="CE4XXXX.html"><code>CE4XXXX</code></a>, <a href="AUAA.html"><code>AUAA</code></a>, <a href="CBPR.html"><code>CBPR</code></a>, <a href="CEPC_BUKRS.html"><code>CEPC_BUKRS</code></a>, <a href="CKPH.html"><code>CKPH</code></a>, <a href="VBREVE.html"><code>VBREVE</code></a>, <a href="WBRP.html"><code>WBRP</code></a>, <a href="IMPR.html"><code>IMPR</code></a>, <a href="CKBS.html"><code>CKBS</code></a>, <a href="KALM.html"><code>KALM</code></a>, <a href="KALO.html"><code>KALO</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="VITMOA.html"><code>VITMOA</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PROFITCENTER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#cepc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CEPC.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

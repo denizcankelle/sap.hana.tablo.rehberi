@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ANLC table: Annual values of the asset | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table ANLC: Annual values of the asset. Descriptions and types of its 13 fields: MANDT, BUKRS, ANLN1, ANLN2, GJAHR, AFABE.">
+<meta name="description" content="SAP S/4HANA table ANLC: Annual values of the asset. Descriptions and types of its 19 fields: MANDT, BUKRS, ANLN1, ANLN2, GJAHR, AFABE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANLC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANLC.html">
@@ -34,6 +34,12 @@
 <tr><td><code>KNAFA</code></td><td>Accumulated ordinary depreciation at the start of the year</td><td>CURR</td></tr>
 <tr><td><code>NAFAP</code></td><td>Planned ordinary depreciation of the year</td><td>CURR</td></tr>
 <tr><td><code>NAFAG</code></td><td>Ordinary depreciation posted for the year</td><td>CURR</td></tr>
+<tr><td><code>SAFAG</code></td><td>Special depreciation of the year ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KSAFA</code></td><td>Accumulated special depreciation ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KAAFA</code></td><td>Accumulated unplanned depreciation ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>AAFAG</code></td><td>Unplanned depreciation posted for the year ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NDABJ</code></td><td>Expired useful life (years) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>NDABP</code></td><td>Expired useful life (periods) ‡</td><td>NUMC (3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -42,7 +48,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/04-duran-varlik.md#anlc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ANLC.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

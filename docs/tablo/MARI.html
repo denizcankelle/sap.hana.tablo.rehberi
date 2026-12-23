@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MARI tablosu: Malzeme hareketi kısa belgesi (dizin) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA MARI tablosu: Malzeme hareketi kısa belgesi (dizin). 19 alanın Türkçe açıklaması ve tipi: MANDT, MBLNR, MJAHR, ZEILE, MATNR, WERKS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MARI", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
+<h1><code>MARI</code> tablosu</h1>
+<p>Malzeme hareketi kısa belgesi (dizin) ‡. SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, MBLNR, MJAHR, ZEILE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Malzeme belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Malzeme belgesi yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Malzeme belgesi kalemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Depo yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGART</code></td><td>İşlem türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUTM</code></td><td>Sisteme giriş saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

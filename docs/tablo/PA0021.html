@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0021 tablosu: Aile bireyleri (bilgi tipi 0021) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PA0021 tablosu: Aile bireyleri (bilgi tipi 0021). 18 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA PA0021 tablosu: Aile bireyleri (bilgi tipi 0021). 45 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0021.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0021.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0021.html">
@@ -38,6 +38,33 @@
 <tr><td><code>FGBLD</code></td><td>Doğduğu ülke</td><td>CHAR (3)</td></tr>
 <tr><td><code>FANAT</code></td><td>Uyruğu</td><td>CHAR (3)</td></tr>
 <tr><td><code>FASEX</code></td><td>Cinsiyeti</td><td>CHAR (1)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FGDEP</code></td><td>Aile bireyinin doğum yerinin ili ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ERBNR</code></td><td>Aile bireyinin referans personel numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FGBNA</code></td><td>Aile bireyinin doğum soyadı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>FNAC2</code></td><td>Aile bireyinin ikinci soyadı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>FCNAM</code></td><td>Aile bireyinin tam adı ‡</td><td>CHAR (80)</td></tr>
+<tr><td><code>FINIT</code></td><td>Aile bireyinin adının ilk harfleri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDSVH</code></td><td>Çocukla yakınlık ilişkisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDBSL</code></td><td>Çocuk yardımı hak göstergesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDUTB</code></td><td>Çocuğun ikamet adresi göstergesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDGBR</code></td><td>Çocuk parası hakkı (X) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDART</code></td><td>Çocuk türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDZUG</code></td><td>Çocuk primi (X) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FASDT</code></td><td>Aile bireyinin eğitiminin biteceği tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FASAR</code></td><td>Aile bireyinin okul türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FASIN</code></td><td>Aile bireyinin eğitim kurumu ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>FANA2</code></td><td>Aile bireyinin ikinci uyruğu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FANA3</code></td><td>Aile bireyinin üçüncü uyruğu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BETRG</code></td><td>Tutar ‡</td><td>CURR (9,2)</td></tr>
+<tr><td><code>TITEL</code></td><td>Unvan ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>EMRGN</code></td><td>Acil durumda aranacak kişi ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -45,7 +72,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa0021">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA0021.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

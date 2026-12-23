@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SKB1 tablosu: Ana hesap kartı (şirket kodu düzeyi) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA SKB1 tablosu: Ana hesap kartı (şirket kodu düzeyi). 14 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, SAKNR, WAERS, MITKZ, XOPVW.">
+<meta name="description" content="SAP S/4HANA SKB1 tablosu: Ana hesap kartı (şirket kodu düzeyi). 41 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, SAKNR, WAERS, MITKZ, XOPVW.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/SKB1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/SKB1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SKB1.html">
@@ -34,6 +34,33 @@
 <tr><td><code>FDLEV</code></td><td>Nakit planlama düzeyi</td><td>CHAR (2)</td></tr>
 <tr><td><code>XSPEB</code></td><td>Kayda kapalı</td><td>CHAR (1)</td></tr>
 <tr><td><code>XLOEB</code></td><td>Silme işareti</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEWGP</code></td><td>Değerleme grubu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUSAB</code></td><td>Muhasebe sorumlusu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DATLZ</code></td><td>Son faiz hesaplama çalışmasının tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FDGRV</code></td><td>Nakit planlama grubu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPLS</code></td><td>Mali bütçe kalemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Bütçe kalemi (taahhüt kalemi) ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>HBKID</code></td><td>Kendi bankamızın kısa anahtarı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Kendi banka hesabımızın kısa anahtarı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>INFKY</code></td><td>Enflasyon anahtarı ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KDFSL</code></td><td>Kur farkı anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MCAKEY</code></td><td>Çoklu para birimi muhasebesi anahtarı ‡</td><td>-</td></tr>
+<tr><td><code>STEXT</code></td><td>Sayımın adı ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>TOGRU</code></td><td>Tolerans grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VZSKZ</code></td><td>Faiz hesaplama göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WMETH</code></td><td>Hesap dış sistemde yönetilir göstergesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XGKON</code></td><td>Nakit giriş çıkış hesabı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLGCLR</code></td><td>Defter grubuna özgü kapatma (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMITK</code></td><td>Mutabakat hesabına girişe izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMWNO</code></td><td>Vergi kodsuz kayda izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNKON</code></td><td>Otomatik kaydın kalemi elle tamamlanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSALH</code></td><td>Bakiye yalnızca yerel para biriminde (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZINDT</code></td><td>Son faiz hesabının esas tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZINRT</code></td><td>Faiz hesaplama sıklığı (ay) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZUAWA</code></td><td>Atama alanını dolduran sıralama anahtarı ‡</td><td>CHAR (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -41,12 +68,12 @@
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="BSEG.html"><code>BSEG</code></a>, <a href="VBSEGS.html"><code>VBSEGS</code></a></p>
+<p><a href="BSEG.html"><code>BSEG</code></a>, <a href="VBSEGS.html"><code>VBSEGS</code></a>, <a href="BSIX.html"><code>BSIX</code></a>, <a href="HIMA.html"><code>HIMA</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_GLACCOUNTINCOMPANYCODE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#skb1">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SKB1.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

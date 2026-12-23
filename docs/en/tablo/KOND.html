@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KOND table: Condition data (material determination) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table KOND: Condition data (material determination). Descriptions and types of its 34 fields: MANDT, KNUMD, ZUSKO, KSCHL, ERNAM, ERDAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KOND.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KOND.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KOND.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KOND", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KOND.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>KOND</code> table</h1>
+<p>Condition data (material determination) ‡. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KNUMD, ZUSKO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KNUMD</code></td><td>Condition record number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZUSKO</code></td><td>Number of additional conditions</td><td>NUMC (2)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Condition type</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>KNUMT</code></td><td>Number of texts</td><td>CHAR (10)</td></tr>
+<tr><td><code>STFKZ</code></td><td>Scale type (A: From, B: To, D: Interval)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBZG</code></td><td>Scale basis (B: Value, C: Quantity, D: Gross weight)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRECH</code></td><td>Calculation type (A: Percentage, B: Fixed amount, C: Per quantity)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KONWA</code></td><td>Currency or %</td><td>CUKY (5)</td></tr>
+<tr><td><code>KMEIN</code></td><td>Unit of measure of the condition</td><td>UNIT (3)</td></tr>
+<tr><td><code>KPEIN</code></td><td>Price unit</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMZA</code></td><td>Numerator of the unit conversion</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMNE</code></td><td>Denominator of the unit conversion</td><td>DEC (5)</td></tr>
+<tr><td><code>KWAEH</code></td><td>Currency of the condition in the hierarchy</td><td>CUKY (5)</td></tr>
+<tr><td><code>KNTYP</code></td><td>Condition category</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTAT</code></td><td>Statistical condition; not included in the amount</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNPRS</code></td><td>Pricing type</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRUEK</code></td><td>Accrual condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRELI</code></td><td>Invoice list condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KMANU</code></td><td>Manual entry rule</td><td>CHAR (1)</td></tr>
+<tr><td><code>KGRPE</code></td><td>Group condition (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MXWRT</code></td><td>Lower limit of the condition amount</td><td>CURR (11,2)</td></tr>
+<tr><td><code>GKWRT</code></td><td>Upper limit of the condition amount</td><td>CURR (11,2)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZNEP</code></td><td>Condition exclusion indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOUPD</code></td><td>Condition update (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABRBG</code></td><td>Start of the settlement period</td><td>DATS (8)</td></tr>
+<tr><td><code>KVSL1</code></td><td>Account key</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVSL2</code></td><td>Accrual account key</td><td>CHAR (3)</td></tr>
+<tr><td><code>KSTBS</code></td><td>Scale base value</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KBETR</code></td><td>Condition amount or rate</td><td>CURR (11,2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#kond">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KOND.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

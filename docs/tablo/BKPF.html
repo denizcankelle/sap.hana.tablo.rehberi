@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BKPF tablosu: Muhasebe belgesi başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA BKPF tablosu: Muhasebe belgesi başlığı. 25 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, BELNR, GJAHR, BLART, BLDAT.">
+<meta name="description" content="SAP S/4HANA BKPF tablosu: Muhasebe belgesi başlığı. 90 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, BELNR, GJAHR, BLART, BLDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BKPF.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BKPF.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BKPF.html">
@@ -45,18 +45,83 @@
 <tr><td><code>LDGRP</code></td><td>Defter grubu</td><td>CHAR (4)</td></tr>
 <tr><td><code>AWTYP</code></td><td>Kaynak belge türü (örneğin VBRK, RMRP, MKPF, BKPF)</td><td>CHAR (5)</td></tr>
 <tr><td><code>AWKEY</code></td><td>Kaynak belge anahtarı</td><td>CHAR (20)</td></tr>
+<tr><td><code>ADISC</code></td><td>Vade farkı belgesi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ARCID</code></td><td>Arşiv veya çıkarma kimliği ‡</td><td>-</td></tr>
+<tr><td><code>AUSBK</code></td><td>Kaydın girildiği şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AWSYS</code></td><td>Kaynak mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BASW2</code></td><td>İkinci para birimi çevriminin kaynağı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BASW3</code></td><td>Üçüncü para birimi çevriminin kaynağı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BATCH</code></td><td>Toplu işlem parti numarası ‡</td><td>-</td></tr>
+<tr><td><code>BLIND</code></td><td>Belge dizini etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BRNCH</code></td><td>Şube ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BVORG</code></td><td>Şirketler arası işlem numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>CCINS</code></td><td>Ödeme kartı türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CCNUM</code></td><td>Ödeme kartı numarası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>CTXKRS</code></td><td>Vergi kuru (yerel para birimi) ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>CURT2</code></td><td>İkinci yerel para birimi türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CURT3</code></td><td>Üçüncü yerel para birimi türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DBBLG</code></td><td>Kaydın doğduğu düzenli kayıt belgesi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DOCCAT</code></td><td>Belge kategorisi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Mali yönetim alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FOLLOW_ON</code></td><td>İzleyen belge göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRATH</code></td><td>Teslimat masrafı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GLVOR</code></td><td>İş işlemi (genel muhasebe) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GRPID</code></td><td>Toplu giriş oturumunun adı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HWAE2</code></td><td>İkinci yerel para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>HWAE3</code></td><td>Üçüncü yerel para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>IBLAR</code></td><td>İç belge türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>INTDATE</code></td><td>Faiz hesaplama tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>INTFORM</code></td><td>Faiz formülü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KURS2</code></td><td>İkinci yerel para biriminin kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KURS3</code></td><td>Üçüncü yerel para biriminin kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KURST</code></td><td>Kur türü (M: Ortalama) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUTY2</code></td><td>İkinci para birimi için kur türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUTY3</code></td><td>Üçüncü para birimi için kur türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZKRS</code></td><td>Grup para birimi kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KZWRS</code></td><td>Grup para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>LOTKZ</code></td><td>Belgeleri birleştiren parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NUMPG</code></td><td>Sayfa sayısı ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PENRC</code></td><td>Geç ödeme nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PPDAT</code></td><td>Ön kayıt tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PPNAM</code></td><td>Ön kaydı yapan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PPTCOD</code></td><td>Ön kaydın işlem kodu ‡</td><td>-</td></tr>
+<tr><td><code>PPTME</code></td><td>Ön kaydın saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>REINDAT</code></td><td>Faturanın alındığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RESUBMISSION</code></td><td>Yeniden ele alma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Defter ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SNAME</code></td><td>Kullanıcı adı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>STODT</code></td><td>Planlanan ters kayıt tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TXKRS</code></td><td>Vergi kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>UMRD2</code></td><td>İkinci para birimi çevrim tarihi türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMRD3</code></td><td>Üçüncü para birimi çevrim tarihi türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UPDDT</code></td><td>Son güncelleme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VATDATE</code></td><td>KDV beyan tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>WWERT</code></td><td>Kur çevrim tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XBLNR_ALT</code></td><td>Alternatif referans numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XMWST</code></td><td>Vergi kendiliğinden hesaplanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNETB</code></td><td>Belge net kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREF1_HD</code></td><td>Referans anahtarı 1 (başlık) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XREF2_HD</code></td><td>Referans anahtarı 2 (başlık) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XRUEB</code></td><td>Önceki döneme kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSNET</code></td><td>Hesap kalemindeki tutarlar vergi hariç girildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPLIT</code></td><td>Belge bölme etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSTOV</code></td><td>Ters kayıt işaretli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUSVR</code></td><td>ABD vergi ayrıntısı değiştirildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWVOF</code></td><td>Müşteri senedi vadeden önce ödendi (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="BSET.html"><code>BSET</code></a>, <a href="BKDF.html"><code>BKDF</code></a>, <a href="VBKPF.html"><code>VBKPF</code></a>, <a href="BSAS.html"><code>BSAS</code></a>, <a href="BSEC.html"><code>BSEC</code></a>, <a href="BSIS.html"><code>BSIS</code></a>, <a href="WITH_ITEM.html"><code>WITH_ITEM</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSIK.html"><code>BSIK</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="BSET.html"><code>BSET</code></a>, <a href="BKDF.html"><code>BKDF</code></a>, <a href="VBKPF.html"><code>VBKPF</code></a>, <a href="BSAS.html"><code>BSAS</code></a>, <a href="BSEC.html"><code>BSEC</code></a>, <a href="BSIS.html"><code>BSIS</code></a>, <a href="WITH_ITEM.html"><code>WITH_ITEM</code></a>, <a href="TTYPT.html"><code>TTYPT</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSIK.html"><code>BSIK</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_JOURNALENTRY</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#bkpf">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BKPF.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

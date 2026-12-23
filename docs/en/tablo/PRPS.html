@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PRPS table: WBS elements (work breakdown structure) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PRPS: WBS elements (work breakdown structure). Descriptions and types of its 16 fields: MANDT, PSPNR, POSID, POST1, PSPHI, STUFE.">
+<meta name="description" content="SAP S/4HANA table PRPS: WBS elements (work breakdown structure). Descriptions and types of its 79 fields: MANDT, PSPNR, POSID, POST1, PSPHI, STUFE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PRPS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PRPS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PRPS.html">
@@ -36,6 +36,69 @@
 <tr><td><code>BELKZ</code></td><td>Account assignment element</td><td>CHAR (1)</td></tr>
 <tr><td><code>FAKKZ</code></td><td>Billing element</td><td>CHAR (1)</td></tr>
 <tr><td><code>LOEVM</code></td><td>Deletion flag</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABGSL</code></td><td>Results analysis key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABUKR</code></td><td>Requesting company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AKOKR</code></td><td>Controlling area of the requesting cost center ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AKSTL</code></td><td>Requesting cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ASTNA</code></td><td>Project status summary ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ASTNR</code></td><td>Order status ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>EQUNR</code></td><td>Equipment number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EVGEW</code></td><td>Weight of the percentage of completion ‡</td><td>DEC (8)</td></tr>
+<tr><td><code>FABKL</code></td><td>Factory calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FKOKR</code></td><td>Controlling area of the responsible cost center ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FPLNR</code></td><td>Billing plan number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GRPKZ</code></td><td>Project stock grouping indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IMPRF</code></td><td>Investment profile ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ISIZE</code></td><td>Scale ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>IUMKZ</code></td><td>Integrated planning indicator ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>IZWEK</code></td><td>Investment reason ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>JIBCL</code></td><td>Joint venture object class ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>JIBSA</code></td><td>Joint venture subclass ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Costing variant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTRG</code></td><td>Allocation set ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Usage of the condition table (A: Pricing) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBWS</code></td><td>Special stock valuation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NPFAZ</code></td><td>Summary (cumulative) key figure ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PGPRF</code></td><td>Planning profile ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PGSBR</code></td><td>Business area of the WBS element ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PLINT</code></td><td>Integrated planning is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POSKI</code></td><td>Short description of the WBS element ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>PRART</code></td><td>Project type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSPRI</code></td><td>Priority ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFIPPNT</code></td><td>Interim point reference ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Object class (OCOST: Overhead, PRODT: Production, INVST: Investment) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SLWID</code></td><td>User fields key ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>SORT1</code></td><td>Search term 1 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT2</code></td><td>Second sort criterion in mass printing ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT3</code></td><td>Third sort criterion in mass printing ‡</td><td>-</td></tr>
+<tr><td><code>SPSNR</code></td><td>Standard WBS element ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>STORT</code></td><td>Location of the asset ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SUBPR</code></td><td>Subproject indicator ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TADAT</code></td><td>Technical completion date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Functional location ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TRMEQ</code></td><td>Activity dates are transferred to the element indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>USR00</code></td><td>User field: text 1 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>VERNA</code></td><td>Name of the person responsible ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>VERNR</code></td><td>Number of the person responsible for the project ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>VLPKZ</code></td><td>Template indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VLPSP</code></td><td>WBS element used as a template ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>XSTAT</code></td><td>Statistical elements in the project (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZSCHM</code></td><td>Interest calculation profile ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>ZUORD</code></td><td>Assignment field ‡</td><td>CHAR (20)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -44,10 +107,10 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="MSPR.html"><code>MSPR</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="BPGE.html"><code>BPGE</code></a>, <a href="RPSCO.html"><code>RPSCO</code></a></p>
+<p><a href="CKPE.html"><code>CKPE</code></a>, <a href="MSPR.html"><code>MSPR</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="BPGE.html"><code>BPGE</code></a>, <a href="RPSCO.html"><code>RPSCO</code></a>, <a href="GRPGA.html"><code>GRPGA</code></a>, <a href="KALM.html"><code>KALM</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#prps">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PRPS.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

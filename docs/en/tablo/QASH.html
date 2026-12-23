@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QASH table: Quality control charts | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table QASH: Quality control charts. Descriptions and types of its 36 fields: MANDT, QRKNR, QRKART, WERK, PLNTY, PLNNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QASH.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QASH.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QASH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "QASH", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QASH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m9">Quality Management</a></nav>
+<h1><code>QASH</code> table</h1>
+<p>Quality control charts ‡. Part of the Quality Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, QRKNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>QRKNR</code></td><td>Control chart number</td><td>NUMC (12)</td></tr>
+<tr><td><code>QRKART</code></td><td>Control chart type</td><td>CHAR (3)</td></tr>
+<tr><td><code>WERK</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Group counter</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERWMERKM</code></td><td>Master inspection characteristic</td><td>CHAR (8)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operation number</td><td>CHAR (4)</td></tr>
+<tr><td><code>KURZTEXT</code></td><td>Short text</td><td>CHAR (40)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status of the card</td><td>NUMC (1)</td></tr>
+<tr><td><code>SOLLWERT</code></td><td>Target value</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>TOLERANZOB</code></td><td>Upper tolerance limit</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>TOLERANZUN</code></td><td>Lower tolerance limit</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>STELLEN</code></td><td>Number of decimals</td><td>INT1 (3)</td></tr>
+<tr><td><code>PLNFL</code></td><td>Operation sequence</td><td>CHAR (6)</td></tr>
+<tr><td><code>PLNKN</code></td><td>Operation node</td><td>NUMC (8)</td></tr>
+<tr><td><code>ENAME</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>EDATUM</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>EZEIT</code></td><td>Time / hours</td><td>TIMS (6)</td></tr>
+<tr><td><code>ANAME</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>ADATUM</code></td><td>Change date</td><td>DATS (8)</td></tr>
+<tr><td><code>GRENZEOB1</code></td><td>First upper specification limit</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>GRENZEUN1</code></td><td>First lower specification limit</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>GRENZEOB2</code></td><td>Second upper specification limit</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>GRENZEUN2</code></td><td>Second lower specification limit</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>SOLLWNI</code></td><td>Target value is defined (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>TOLOBNI</code></td><td>Upper tolerance limit is defined (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>TOLUNNI</code></td><td>Lower tolerance limit is defined (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRENZOB1NI</code></td><td>First upper limit is defined (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRENZUN1NI</code></td><td>First lower limit is defined (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRENZOB2NI</code></td><td>Second upper limit is defined (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRENZUN2NI</code></td><td>Second lower limit is defined (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>DUMMY10</code></td><td>Information field 1</td><td>CHAR (10)</td></tr>
+<tr><td><code>DUMMY20</code></td><td>Information field 2</td><td>CHAR (20)</td></tr>
+<tr><td><code>DUMMY40</code></td><td>Information field 3</td><td>CHAR (40)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qash">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QASH.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T005 table: Countries | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table T005: Countries. Descriptions and types of its 8 fields: MANDT, LAND1, LANDK, WAERS, KALSM, INTCA.">
+<meta name="description" content="SAP S/4HANA table T005: Countries. Descriptions and types of its 65 fields: MANDT, LAND1, LANDK, WAERS, KALSM, INTCA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T005.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T005.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T005.html">
@@ -28,14 +28,71 @@
 <tr><td><code>INTCA</code></td><td>ISO country code</td><td>CHAR (2)</td></tr>
 <tr><td><code>INTCA3</code></td><td>Three-letter ISO country code</td><td>CHAR (3)</td></tr>
 <tr><td><code>XEGLD</code></td><td>EU member</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADDRS</code></td><td>Address format key ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>AFAPL</code></td><td>Chart of depreciation ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BNKEY</code></td><td>What the bank key is (bank number, account number) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CURHA</code></td><td>Hard currency ‡</td><td>-</td></tr>
+<tr><td><code>CURIN</code></td><td>Index-based currency ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DATFM</code></td><td>Date format ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GWGWRT</code></td><td>Maximum amount for a low-value asset ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>INTCN</code></td><td>Intrastat country code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>INTCN3</code></td><td>Three-digit numeric ISO country code ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZRBWB</code></td><td>Net book value is posted on asset retirement (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZSRV</code></td><td>Tax is at service level (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LANDA</code></td><td>Alternative country key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDD</code></td><td>Nationality name ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>LANDGRP_VP</code></td><td>Country group of the shipping schedule ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LKVRZ</code></td><td>Short name in foreign trade statistics ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LNBKN</code></td><td>Length of the bank account number ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNBKS</code></td><td>Length of the bank key ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNBLZ</code></td><td>Length of the bank number ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNPLZ</code></td><td>Length of the postal code ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNPSK</code></td><td>Length of the postal giro account number ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNST1</code></td><td>Length of tax number 1 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNST2</code></td><td>Length of tax number 2 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNST3</code></td><td>Length of tax number 3 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNST4</code></td><td>Length of tax number 4 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LNST5</code></td><td>Length of tax number 5 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>NMFMT</code></td><td>Standard name format ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRBKN</code></td><td>Check rule for the bank account number ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRBKS</code></td><td>Check rule for the bank key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRBLZ</code></td><td>Check rule for the bank number ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRPLZ</code></td><td>Check rule for the postal code ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRPSK</code></td><td>Check rule for the postal giro account ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRST1</code></td><td>Check rule for tax number 1 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRST2</code></td><td>Check rule for tax number 2 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRST3</code></td><td>Check rule for tax number 3 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRST4</code></td><td>Check rule for tax number 4 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRST5</code></td><td>Check rule for tax number 5 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRUIN</code></td><td>Check rule for the VAT registration number ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>SUREG</code></td><td>Superior region (retail) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UINLN</code></td><td>Length of the VAT registration number ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>UMRWRT</code></td><td>Net book value limit for the depreciation method changeover ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WECHF</code></td><td>Bill of exchange payment period (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>XADDR</code></td><td>Country name is printed in the address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XANZUM</code></td><td>Asset under construction without down payments is capitalized (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XDEZP</code></td><td>Decimal display format ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XGCCV</code></td><td>Member of the Gulf Cooperation Council (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLAND</code></td><td>Country version indicator ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XMWSN</code></td><td>Tax base is the net amount after cash discount (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPLPF</code></td><td>Postal code is mandatory for the PO box (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPLST</code></td><td>Postal code is mandatory for the street address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPLZS</code></td><td>Postal code is mandatory (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPRBK</code></td><td>Bank data is checked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPRSO</code></td><td>Other data is checked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREGS</code></td><td>City file check is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSKFN</code></td><td>Discount base is the net amount without tax (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XXINVE</code></td><td>Capital goods indicator is used (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="T005T.html"><code>T005T</code></a></p>
+<p><a href="KNAS.html"><code>KNAS</code></a>, <a href="T005T.html"><code>T005T</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_COUNTRY</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#t005">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T005.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

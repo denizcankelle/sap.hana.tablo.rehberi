@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DD03L tablosu: Tablo alanları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA DD03L tablosu: Tablo alanları. 14 alanın Türkçe açıklaması ve tipi: TABNAME, FIELDNAME, AS4LOCAL, AS4VERS, POSITION, KEYFLAG.">
+<meta name="description" content="SAP S/4HANA DD03L tablosu: Tablo alanları. 29 alanın Türkçe açıklaması ve tipi: TABNAME, FIELDNAME, AS4LOCAL, AS4VERS, POSITION, KEYFLAG.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DD03L.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DD03L.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD03L.html">
@@ -35,6 +35,21 @@
 <tr><td><code>DECIMALS</code></td><td>Ondalık hane</td><td>NUMC (6)</td></tr>
 <tr><td><code>REFTABLE</code></td><td>Para veya ölçü biriminin tablosu</td><td>CHAR (30)</td></tr>
 <tr><td><code>REFFIELD</code></td><td>Para veya ölçü biriminin alanı</td><td>CHAR (30)</td></tr>
+<tr><td><code>ADMINFIELD</code></td><td>Yönetim alanı düzeyi (iç içe include derinliği) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>COMPTYPE</code></td><td>Bileşen türü (E: Veri öğesi, S: Yapı, R: Referans) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CONROUT</code></td><td>Kontrol modülü ‡</td><td>CHAR (32)</td></tr>
+<tr><td><code>DBPOSITION</code></td><td>Veri tabanı tablosundaki sıra ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>DEPTH</code></td><td>İç içe yapı derinliği ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>INTLEN</code></td><td>İç uzunluk (bayt) ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>INTTYPE</code></td><td>ABAP veri türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LANGUFLAG</code></td><td>Metin dili alanı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANDATORY</code></td><td>Zorunlu alan (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NOTNULL</code></td><td>Veri tabanında NOT NULL (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OUTPUTSTYLE</code></td><td>Ondalık kayan noktalı sayının gösterim biçimi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>PRECFIELD</code></td><td>Dahil edilen yapının adı ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>REFTYPE</code></td><td>Gösterilen nesnenin türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SHLPORIGIN</code></td><td>Arama yardımının kaynağı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TABLETYPE</code></td><td>Alanın geldiği tablo türü ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -42,7 +57,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/15-genel.md#dd03l">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DD03L.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

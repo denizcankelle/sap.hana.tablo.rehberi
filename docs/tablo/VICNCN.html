@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VICNCN tablosu: Gayrimenkul sözleşmesi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VICNCN tablosu: Gayrimenkul sözleşmesi. 26 alanın Türkçe açıklaması ve tipi: MANDT, INTRENO, BUKRS, RECNNR, OBJNR, IMKEY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VICNCN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VICNCN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VICNCN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VICNCN", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VICNCN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m21">Gayrimenkul Yönetimi</a></nav>
+<h1><code>VICNCN</code> tablosu</h1>
+<p>Gayrimenkul sözleşmesi ‡. SAP S/4HANA veritabanında, Gayrimenkul Yönetimi modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, INTRENO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>INTRENO</code></td><td>Gayrimenkul nesnesinin iç kodu</td><td>CHAR (13)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNNR</code></td><td>Sözleşme numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Gayrimenkul nesnesinin iç anahtarı</td><td>CHAR (8)</td></tr>
+<tr><td><code>CREATIONTYPE</code></td><td>Nesnenin oluşturulma biçimi</td><td>CHAR (1)</td></tr>
+<tr><td><code>TERF</code></td><td>İlk giriş saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>RESPONSIBLE</code></td><td>Sorumlu kişi</td><td>CHAR (12)</td></tr>
+<tr><td><code>USEREXCLUSIVE</code></td><td>Değiştirme yetkisi yalnızca bu kullanıcıda</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUTHGRP</code></td><td>Yetki grubu</td><td>CHAR (40)</td></tr>
+<tr><td><code>RECNTYPE</code></td><td>Sözleşme türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNBEG</code></td><td>Sözleşme başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNENDABS</code></td><td>Sözleşmenin kesin bitiş tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNTXT</code></td><td>Sözleşme adı</td><td>CHAR (80)</td></tr>
+<tr><td><code>RECNDACTIV</code></td><td>Sözleşmenin etkinleştirildiği tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNTLAW</code></td><td>Uygulanan kira hukuku</td><td>CHAR (5)</td></tr>
+<tr><td><code>RECNTXTOLD</code></td><td>Eski sözleşme numarası</td><td>CHAR (20)</td></tr>
+<tr><td><code>RECNBUKRSCOLLECT</code></td><td>Ana sözleşmenin şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNNRCOLLECT</code></td><td>Ana sözleşmenin numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>RECNCNCURR</code></td><td>Sözleşme para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>INDUSTRY</code></td><td>Sektör</td><td>CHAR (10)</td></tr>
+<tr><td><code>SRRELEVANT</code></td><td>Ciro kirası uygulanır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>DPTARGETTYPE</code></td><td>Depozito türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNDAT</code></td><td>Sözleşme imza tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNDPO</code></td><td>İlk kayıt tarihi</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="VICNNT.html"><code>VICNNT</code></a>, <a href="VICNRN.html"><code>VICNRN</code></a>, <a href="VITMNT.html"><code>VITMNT</code></a>, <a href="VITMOA.html"><code>VITMOA</code></a>, <a href="VITMPY.html"><code>VITMPY</code></a>, <a href="VITMRH.html"><code>VITMRH</code></a>, <a href="VITMRN.html"><code>VITMRN</code></a>, <a href="VITMWT.html"><code>VITMWT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/22-gayrimenkul.md#vicncn">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VICNCN.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

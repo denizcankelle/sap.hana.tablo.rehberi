@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARD tablosu: Malzemenin depo yeri stoku | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MARD tablosu: Malzemenin depo yeri stoku. 12 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, LABST, INSME.">
+<meta name="description" content="SAP S/4HANA MARD tablosu: Malzemenin depo yeri stoku. 48 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, LABST, INSME.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARD.html">
@@ -33,6 +33,42 @@
 <tr><td><code>RETME</code></td><td>İade stoku</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>LGPBE</code></td><td>Depo adresi</td><td>CHAR (10)</td></tr>
 <tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Stok verisinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Stok verisinin dönemi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Bakımı yapılan görünümler ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>KLABS</code></td><td>Satıcı konsinyesi: serbest stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KINSM</code></td><td>Satıcı konsinyesi: kalite stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KEINM</code></td><td>Satıcı konsinyesi: kısıtlı stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KSPEM</code></td><td>Satıcı konsinyesi: bloke stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMLAB</code></td><td>Önceki dönem: serbest stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMINS</code></td><td>Önceki dönem: kalite stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMEIN</code></td><td>Önceki dönem: kısıtlı stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMSPE</code></td><td>Önceki dönem: bloke stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMUML</code></td><td>Önceki dönem: nakildeki stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMRET</code></td><td>Önceki dönem: iade stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPERR</code></td><td>Sayım blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DISKZ</code></td><td>Depo yerinin MRP göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LMINB</code></td><td>Depo yerinin yeniden sipariş noktası ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LBSTF</code></td><td>Depo yerinin ikmal miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>DLINL</code></td><td>Son sayım tarihi (serbest stok) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSKRF</code></td><td>Stok düzeltme katsayısı ‡</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>EXPPG</code></td><td>Tercihli menşe göstergesi (sürdürülmüyor) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXVER</code></td><td>İhracat göstergesi (sürdürülmüyor) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HERKL</code></td><td>Menşe ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZILS</code></td><td>Bloke stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVLS</code></td><td>Bloke stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LSOBS</code></td><td>Depo yeri düzeyinde özel tedarik türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LWMKB</code></td><td>Yalın depo yönetiminde toplama alanı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MDJIN</code></td><td>Cari sayım göstergesinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>VKLAB</code></td><td>Satış fiyatıyla stok değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VKUML</code></td><td>Depo yeri transferindeki stokun satış değeri ‡</td><td>CURR (13,2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -47,7 +83,7 @@
 <p><code>I_PRODUCTSTORAGELOCATIONBASIC</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mard">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MARD.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

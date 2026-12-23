@@ -25,8 +25,8 @@
 <tr><td><code>CAJO_NUMBER</code></td><td>Cash journal number</td><td>CHAR (4)</td></tr>
 <tr><td><code>FISC_YEAR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
 <tr><td><code>POSTING_NUMBER</code></td><td>Internal number of the cash journal document</td><td>CHAR (10)</td></tr>
-<tr><td><code>POSITION_NUMBER</code></td><td>Item number</td><td>-</td></tr>
-<tr><td><code>TRANSACT_NUMBER</code></td><td>Cash journal transaction number</td><td>-</td></tr>
+<tr><td><code>POSITION_NUMBER</code></td><td>Item number</td><td>NUMC (3)</td></tr>
+<tr><td><code>TRANSACT_NUMBER</code></td><td>Cash journal transaction number</td><td>CHAR (4)</td></tr>
 <tr><td><code>POSTING_DATE</code></td><td>Posting date</td><td>DATS (8)</td></tr>
 <tr><td><code>CURRENCY</code></td><td>Currency</td><td>CUKY (5)</td></tr>
 <tr><td><code>P_RECEIPTS</code></td><td>Receipt amount of the item</td><td>CURR</td></tr>
@@ -35,11 +35,11 @@
 <tr><td><code>VENDOR_NO</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
 <tr><td><code>CUSTOMER</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
 <tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
-<tr><td><code>POSITION_TEXT</code></td><td>Item text</td><td>-</td></tr>
+<tr><td><code>POSITION_TEXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#tcj_positions">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TCJ_POSITIONS.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

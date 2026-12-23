@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AUSP table: Characteristic values of objects | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table AUSP: Characteristic values of objects. Descriptions and types of its 10 fields: MANDT, OBJEK, ATINN, ATZHL, MAFID, KLART.">
+<meta name="description" content="SAP S/4HANA table AUSP: Characteristic values of objects. Descriptions and types of its 26 fields: MANDT, OBJEK, ATINN, ATZHL, MAFID, KLART.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUSP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUSP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUSP.html">
@@ -30,6 +30,22 @@
 <tr><td><code>ATWRT</code></td><td>Characteristic value (text)</td><td>CHAR (70)</td></tr>
 <tr><td><code>ATFLV</code></td><td>Characteristic value (number, lower limit)</td><td>FLTP (16)</td></tr>
 <tr><td><code>ATFLB</code></td><td>Characteristic value (number, upper limit)</td><td>FLTP (16)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ATAUT</code></td><td>Assigned by (user or rule) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ATAW1</code></td><td>Internal unit of measure of the value ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ATAWE</code></td><td>Unit of measure of the value ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ATCOD</code></td><td>Code of the value definition (interval type) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ATIMB</code></td><td>Internal number of the class type characteristic value ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ATINC</code></td><td>Increment ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>ATPRZ</code></td><td>Tolerance percentage (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ATSRT</code></td><td>Sequence of the value ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ATTLB</code></td><td>Upper tolerance ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>ATTLV</code></td><td>Lower tolerance ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>ATVGLART</code></td><td>Comparison type ‡</td><td>-</td></tr>
+<tr><td><code>ATZIS</code></td><td>Sample counter ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>DATUB</code></td><td>Validity end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DATUV</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LKENZ</code></td><td>Deletion indicator ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -37,7 +53,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#ausp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AUSP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

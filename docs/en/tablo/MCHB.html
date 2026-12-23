@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MCHB table: Batch stock | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MCHB: Batch stock. Descriptions and types of its 9 fields: MANDT, MATNR, WERKS, LGORT, CHARG, CLABS.">
+<meta name="description" content="SAP S/4HANA table MCHB: Batch stock. Descriptions and types of its 36 fields: MANDT, MATNR, WERKS, LGORT, CHARG, CLABS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCHB.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCHB.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCHB.html">
@@ -30,6 +30,33 @@
 <tr><td><code>CINSM</code></td><td>Stock in quality inspection</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CSPEM</code></td><td>Blocked stock</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>CEINM</code></td><td>Restricted-use stock</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Fiscal year of the stock data ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Period of the stock data ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPERC</code></td><td>Physical inventory block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CUMLM</code></td><td>Batch stock in transfer between storage locations ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CRETM</code></td><td>Returns stock of the batch ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMLA</code></td><td>Previous period: unrestricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMIN</code></td><td>Previous period: stock in quality inspection ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMSP</code></td><td>Previous period: blocked stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>HERKL</code></td><td>Country of origin ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CHDLL</code></td><td>Date of the last count of the batch ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CHJIN</code></td><td>Fiscal year of the current physical inventory indicator ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>CVMEI</code></td><td>Restricted-use stock in the previous period ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMRE</code></td><td>Returns stock in the previous period ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CVMUM</code></td><td>Stock in transfer in the previous period ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KZICE</code></td><td>Physical inventory indicator for restricted-use stock (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICL</code></td><td>Physical inventory indicator for unrestricted-use stock (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICQ</code></td><td>Physical inventory indicator for stock in quality inspection (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZICS</code></td><td>Physical inventory indicator for blocked stock (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCE</code></td><td>Physical inventory indicator for restricted-use stock (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCL</code></td><td>Physical inventory indicator for unrestricted-use stock (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCQ</code></td><td>Physical inventory indicator for stock in quality inspection (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVCS</code></td><td>Physical inventory indicator for blocked stock (previous period) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -37,9 +64,11 @@
 <tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MCHA.html"><code>MCHA</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mchb">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MCHB.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

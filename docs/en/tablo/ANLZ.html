@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ANLZ table: Time-dependent assignments of the asset | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table ANLZ: Time-dependent assignments of the asset. Descriptions and types of its 16 fields: MANDT, BUKRS, ANLN1, ANLN2, BDATU, ADATU.">
+<meta name="description" content="SAP S/4HANA table ANLZ: Time-dependent assignments of the asset. Descriptions and types of its 31 fields: MANDT, BUKRS, ANLN1, ANLN2, BDATU, ADATU.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANLZ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLZ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANLZ.html">
@@ -36,6 +36,21 @@
 <tr><td><code>CAUFN</code></td><td>Internal order</td><td>CHAR (12)</td></tr>
 <tr><td><code>KFZKZ</code></td><td>Vehicle license plate</td><td>CHAR (15)</td></tr>
 <tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>ANUPD</code></td><td>Update indicator of the asset text ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>IAUFN</code></td><td>Internal order for investment ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>IPSNR</code></td><td>WBS element of the investment project ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KOSTLV</code></td><td>Responsible cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>MSFAK</code></td><td>Multiple-shift factor ‡</td><td>DEC (3,2)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Functional location ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>XSTIL</code></td><td>Asset is out of use (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -45,7 +60,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/04-duran-varlik.md#anlz">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ANLZ.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

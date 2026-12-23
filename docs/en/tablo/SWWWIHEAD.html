@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SWWWIHEAD table: Workflow work item header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table SWWWIHEAD: Workflow work item header. Descriptions and types of its 15 fields: CLIENT, WI_ID, WI_TYPE, WI_CREATOR, WI_LANG, WI_TEXT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SWWWIHEAD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/SWWWIHEAD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SWWWIHEAD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SWWWIHEAD", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SWWWIHEAD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m18">System, Data Dictionary and Workflow</a></nav>
+<h1><code>SWWWIHEAD</code> table</h1>
+<p>Workflow work item header ‡. Part of the System, Data Dictionary and Workflow module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>CLIENT, WI_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>WI_ID</code></td><td>Work item number</td><td>NUMC (12)</td></tr>
+<tr><td><code>WI_TYPE</code></td><td>Work item type (W: Dialog, F: Flow, B: Background)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WI_CREATOR</code></td><td>Created by object</td><td>CHAR (90)</td></tr>
+<tr><td><code>WI_LANG</code></td><td>Language of the text</td><td>LANG (1)</td></tr>
+<tr><td><code>WI_TEXT</code></td><td>Short text *</td><td>CHAR (120)</td></tr>
+<tr><td><code>WI_RHTEXT</code></td><td>Text of the task</td><td>CHAR (40)</td></tr>
+<tr><td><code>WI_CD</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>WI_CT</code></td><td>Creation time *</td><td>TIMS (6)</td></tr>
+<tr><td><code>WI_AAGENT</code></td><td>User who processed the work item *</td><td>CHAR (12)</td></tr>
+<tr><td><code>WI_CRUSER</code></td><td>Created by user *</td><td>CHAR (12)</td></tr>
+<tr><td><code>WI_CHCKWI</code></td><td>Superior work item</td><td>NUMC (12)</td></tr>
+<tr><td><code>WI_RH_TASK</code></td><td>Task ID (for example TS and a number)</td><td>CHAR (10)</td></tr>
+<tr><td><code>WI_STAT</code></td><td>Status (READY, SELECTED, STARTED, COMPLETED, ERROR)</td><td>CHAR (12)</td></tr>
+<tr><td><code>WI_PRIO</code></td><td>Priority *</td><td>NUMC (1)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SWWUSERWI.html"><code>SWWUSERWI</code></a>, <a href="SWW_WI2OBJ.html"><code>SWW_WI2OBJ</code></a>, <a href="SWWLOGHIST.html"><code>SWWLOGHIST</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/19-sistem.md#swwwihead">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SWWWIHEAD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NAST tablosu: Belge çıktı (mesaj) durumları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA NAST tablosu: Belge çıktı (mesaj) durumları. 12 alanın Türkçe açıklaması ve tipi: MANDT, KAPPL, OBJKY, KSCHL, SPRAS, PARNR.">
+<meta name="description" content="SAP S/4HANA NAST tablosu: Belge çıktı (mesaj) durumları. 54 alanın Türkçe açıklaması ve tipi: MANDT, KAPPL, OBJKY, KSCHL, SPRAS, PARNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/NAST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/NAST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/NAST.html">
@@ -33,10 +33,52 @@
 <tr><td><code>NACHA</code></td><td>Gönderim yolu (1: Yazıcı, 5: Harici, 6: EDI) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>VSTAT</code></td><td>İşlem durumu (0: İşlenmedi, 1: Başarılı, 2: Hatalı) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>DATVR</code></td><td>İşlenme tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AENDE</code></td><td>Değişiklik mesajı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AKTIV</code></td><td>Mesaj devre dışı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZAL</code></td><td>Basılacak kopya sayısı ‡</td><td>NUMC (1)</td></tr>
+<tr><td><code>CMFPNR</code></td><td>İşlem günlüğü numarası ‡</td><td>NUMC (9)</td></tr>
+<tr><td><code>DATRE</code></td><td>Yanıt tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DELET</code></td><td>Spool isteği basıldıktan sonra silinir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DIMME</code></td><td>Hemen basılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DSNAM</code></td><td>MRP sorumlusunun adı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>DSUF1</code></td><td>Spool isteğinin ek adı 1 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DSUF2</code></td><td>Spool isteğinin ek adı 2 ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EVENT</code></td><td>Yazışma türü ‡</td><td>-</td></tr>
+<tr><td><code>LDEST</code></td><td>Yazıcı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MANUE</code></td><td>Çıktı elle eklendi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAUTO</code></td><td>Çıktı koşul tekniğiyle kendiliğinden geldi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>İş nesnesi türü ‡</td><td>-</td></tr>
+<tr><td><code>OPTARCNR</code></td><td>Optik arşiv numarası ‡</td><td>-</td></tr>
+<tr><td><code>REPET</code></td><td>Çıktı tekrarlanabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SORT1</code></td><td>Arama terimi 1 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT2</code></td><td>Toplu basımda ikinci sıralama ölçütü ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT3</code></td><td>Toplu basımda üçüncü sıralama ölçütü ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TCODE</code></td><td>İşlem kodu ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TDARMOD</code></td><td>Arşivleme biçimi (1: Yalnızca bas, 2: Yalnızca arşivle, 3: İkisi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TDAUTORITY</code></td><td>Spool isteğine erişim yetkisi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TDCOVTITLE</code></td><td>Kapak sayfası metni ‡</td><td>CHAR (68)</td></tr>
+<tr><td><code>TDDIVISION</code></td><td>Kapak sayfasındaki bölüm ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TDID</code></td><td>Metin kimliği ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TDNAME</code></td><td>Metin anahtarı (örneğin belge numarası) ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TDOCOVER</code></td><td>SAP kapak sayfası basılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TDRECEIVER</code></td><td>Kapak sayfasındaki alıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TDSCHEDULE</code></td><td>Faksın gönderilme zamanı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TDSPRAS</code></td><td>Dil anahtarı ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>TELFX</code></td><td>Faks numarası ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teleteks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Teleks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TLAND</code></td><td>Faks alıcısının ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>UHRVR</code></td><td>İşlenme saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VSDAT</code></td><td>İstenen gönderim tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VSURA</code></td><td>Gönderim saati aralığının başı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VSURB</code></td><td>Gönderim saati aralığının sonu ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VSZTP</code></td><td>Gönderim zamanı (1: İş ile, 2: Zamanlı iş, 3: Elle, 4: Kayıtta hemen) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#nast">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/NAST.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

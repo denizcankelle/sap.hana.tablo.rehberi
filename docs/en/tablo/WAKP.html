@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WAKP table: Promotion item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table WAKP: Promotion item. Descriptions and types of its 41 fields: MANDT, AKTNR, ARTNR, MEBME, AKPOS, SATNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WAKP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WAKP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WAKP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WAKP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WAKP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>WAKP</code> table</h1>
+<p>Promotion item ‡. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, AKTNR, ARTNR, MEBME</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AKTNR</code></td><td>Promotion number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ARTNR</code></td><td>Material number</td><td>CHAR (18)</td></tr>
+<tr><td><code>MEBME</code></td><td>Sales unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>AKPOS</code></td><td>Promotion item</td><td>NUMC (6)</td></tr>
+<tr><td><code>SATNR</code></td><td>Cross-plant configurable material or generic article to which it belongs</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group</td><td>CHAR (9)</td></tr>
+<tr><td><code>AKTHE</code></td><td>Promotion theme</td><td>CHAR (4)</td></tr>
+<tr><td><code>SPDAT</code></td><td>Date on which the material was blocked</td><td>DATS (8)</td></tr>
+<tr><td><code>SPGRU</code></td><td>Blocking reason</td><td>CHAR (1)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group</td><td>CHAR (3)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>AKLIZ</code></td><td>Planned delivery time</td><td>DEC (3)</td></tr>
+<tr><td><code>PUMVP</code></td><td>Planned sales value (at promotion price)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PUMEP</code></td><td>Planned sales value (at purchase price)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PABBM</code></td><td>Planned sales quantity (base unit)</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PLVKP</code></td><td>Promotion sales price</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VPEIN</code></td><td>Unit of the sales price</td><td>DEC (5)</td></tr>
+<tr><td><code>PLEKP</code></td><td>Promotion purchase price</td><td>CURR (11,2)</td></tr>
+<tr><td><code>EPEIN</code></td><td>Unit of the purchase price</td><td>DEC (5)</td></tr>
+<tr><td><code>WAEEK</code></td><td>Currency of the purchase price</td><td>CUKY (5)</td></tr>
+<tr><td><code>WAELA</code></td><td>Planning currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>MELOG</code></td><td>Logistics unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEAUF</code></td><td>Allocation table unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>SBDAT</code></td><td>Latest order date</td><td>DATS (8)</td></tr>
+<tr><td><code>APSTP</code></td><td>Item category</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>ABELN</code></td><td>Allocation table number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABELP</code></td><td>Allocation table item</td><td>NUMC (5)</td></tr>
+<tr><td><code>EKKON</code></td><td>Conditions can be used (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ACTIV</code></td><td>Number of successful price activations</td><td>INT1 (3)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>REB_VALUE</code></td><td>Absolute discount amount</td><td>CURR (11,2)</td></tr>
+<tr><td><code>REB_PERC</code></td><td>Discount percentage</td><td>DEC (5,2)</td></tr>
+<tr><td><code>REB_STATUS</code></td><td>Status of the discount</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EKORG</code></td><td><a href="T024E.html"><code>T024E</code></a></td><td>EKORG is equal</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG is equal</td></tr>
+<tr><td><code>AKTNR</code></td><td><a href="WAKH.html"><code>WAKH</code></a></td><td>AKTNR is equal</td></tr>
+<tr><td><code>ARTNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>ARTNR = MARA.MATNR</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#wakp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WAKP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

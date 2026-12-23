@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ANLC tablosu: Varlığın yıllık değerleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA ANLC tablosu: Varlığın yıllık değerleri. 13 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, ANLN1, ANLN2, GJAHR, AFABE.">
+<meta name="description" content="SAP S/4HANA ANLC tablosu: Varlığın yıllık değerleri. 19 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, ANLN1, ANLN2, GJAHR, AFABE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANLC.html">
@@ -34,6 +34,12 @@
 <tr><td><code>KNAFA</code></td><td>Yıl başı birikmiş normal amortisman</td><td>CURR</td></tr>
 <tr><td><code>NAFAP</code></td><td>Yılın planlanan normal amortismanı</td><td>CURR</td></tr>
 <tr><td><code>NAFAG</code></td><td>Yılın kaydedilmiş normal amortismanı</td><td>CURR</td></tr>
+<tr><td><code>SAFAG</code></td><td>Yılın özel amortismanı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KSAFA</code></td><td>Birikmiş özel amortisman ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KAAFA</code></td><td>Birikmiş plan dışı amortisman ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>AAFAG</code></td><td>Yılın kaydedilen plan dışı amortismanı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NDABJ</code></td><td>Geçen faydalı ömür (yıl) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>NDABP</code></td><td>Geçen faydalı ömür (dönem) ‡</td><td>NUMC (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -42,7 +48,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/04-duran-varlik.md#anlc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ANLC.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

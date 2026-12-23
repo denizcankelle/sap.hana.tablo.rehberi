@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA2010 tablosu: Çalışan ücret bilgileri (bilgi tipi 2010) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PA2010 tablosu: Çalışan ücret bilgileri (bilgi tipi 2010). 16 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA PA2010 tablosu: Çalışan ücret bilgileri (bilgi tipi 2010). 43 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA2010.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA2010.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA2010.html">
@@ -36,6 +36,33 @@
 <tr><td><code>ZEINH</code></td><td>Miktar birimi</td><td>CHAR (3)</td></tr>
 <tr><td><code>BETRG</code></td><td>Tutar</td><td>CURR</td></tr>
 <tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEGUZ</code></td><td>Başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ENDUZ</code></td><td>Bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VTKEN</code></td><td>Önceki güne ait (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWGRL</code></td><td>Ödeme için farklı değerleme esası ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>AUFKZ</code></td><td>Miktar yapısı kontrolü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TRFGR</code></td><td>Ücret grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>TRFST</code></td><td>Ücret kademesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRAKN</code></td><td>Prim numarası ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRAKZ</code></td><td>Prim göstergesi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLANS</code></td><td>Pozisyon ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>VERSL</code></td><td>Fazla mesai karşılığı türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXBEL</code></td><td>Dış belge numarası ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Referans işlem (belgeyi oluşturan işlem türü) ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>AWREF</code></td><td>Kaynak belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWORG</code></td><td>Referans organizasyon birimleri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WTART</code></td><td>Çalışma vergi bölgesi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TDLANGU</code></td><td>Kimlikler için tanım kümesi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TDSUBLA</code></td><td>Kimlikler için tanım alt kümesi ‡</td><td>CHAR (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -43,7 +70,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa2010">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA2010.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

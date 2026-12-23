@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCHA tablosu: Partiler (üretim yeri düzeyi) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA MCHA tablosu: Partiler (üretim yeri düzeyi). 37 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, CHARG, ERSDA, ERNAM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCHA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCHA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCHA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MCHA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCHA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
+<h1><code>MCHA</code> tablosu</h1>
+<p>Partiler (üretim yeri düzeyi). SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, MATNR, WERKS, CHARG</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUSTD</code></td><td>Parti kısıtlı durumda (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü</td><td>CHAR (10)</td></tr>
+<tr><td><code>VFDAT</code></td><td>Son kullanma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>HSDAT</code></td><td>Üretim tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LICHA</code></td><td>Satıcının parti numarası</td><td>CHAR (15)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>BATCH_TYPE</code></td><td>Parti türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHAME</code></td><td>Partinin çıkış ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>CUOBJ_BM</code></td><td>Partinin sınıflandırma nesne numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>DEACT_BM</code></td><td>Parti artık etkin değil (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FVDT1</code></td><td>Partiye ait serbest kullanımlı tarih 1</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT2</code></td><td>Partiye ait serbest kullanımlı tarih 2</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT3</code></td><td>Partiye ait serbest kullanımlı tarih 3</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT4</code></td><td>Partiye ait serbest kullanımlı tarih 4</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT5</code></td><td>Partiye ait serbest kullanımlı tarih 5</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT6</code></td><td>Partiye ait serbest kullanımlı tarih 6</td><td>DATS (8)</td></tr>
+<tr><td><code>HERKL</code></td><td>Menşe ülke</td><td>CHAR (3)</td></tr>
+<tr><td><code>HERKR</code></td><td>Menşe bölge</td><td>CHAR (3)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>LWEDT</code></td><td>Son mal girişi tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>MTVER</code></td><td>İhracat ve ithalat malzeme grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>QNDAT</code></td><td>Bir sonraki kalite kontrol tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>VERAB</code></td><td>Kullanılabilir olduğu tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>VLCHA</code></td><td>Partinin kaynağı olan orijinal parti</td><td>CHAR (10)</td></tr>
+<tr><td><code>VLMAT</code></td><td>Partinin kaynağı olan orijinal malzeme</td><td>CHAR (40)</td></tr>
+<tr><td><code>VLWRK</code></td><td>Partinin kaynağı olan orijinal üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZAEDT</code></td><td>Parti durumunun son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ZFDAT</code></td><td>Parti onay tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ZUSCH</code></td><td>İlk maliyet bölünmesine girer (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATNR, CHARG</code></td><td><a href="MCH1.html"><code>MCH1</code></a></td><td>Alanların hepsi eşit</td></tr>
+<tr><td><code>MATNR, WERKS</code></td><td><a href="MARC.html"><code>MARC</code></a></td><td>Alanların hepsi eşit</td></tr>
+<tr><td><code>MATNR, WERKS, CHARG</code></td><td><a href="MCHB.html"><code>MCHB</code></a></td><td>Alanların hepsi eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mcha">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MCHA.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

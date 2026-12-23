@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFPO table: Production order item | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table AFPO: Production order item. Descriptions and types of its 15 fields: MANDT, AUFNR, POSNR, MATNR, DWERK, LGORT.">
+<meta name="description" content="SAP S/4HANA table AFPO: Production order item. Descriptions and types of its 86 fields: MANDT, AUFNR, POSNR, MATNR, DWERK, LGORT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFPO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFPO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFPO.html">
@@ -35,6 +35,77 @@
 <tr><td><code>KDPOS</code></td><td>Sales order item</td><td>NUMC (6)</td></tr>
 <tr><td><code>VERID</code></td><td>Production version</td><td>CHAR (4)</td></tr>
 <tr><td><code>PLNUM</code></td><td>Source planned order</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>AMEIN</code></td><td>Unit of measure of the item ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ANZSN</code></td><td>Number of serial numbers ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>ARSNR</code></td><td>Rebate settlement reservation ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ARSPS</code></td><td>Rebate settlement reservation item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>BERID</code></td><td>MRP area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BESKZ</code></td><td>Procurement type (E: In-house production, F: External procurement, X: Both) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Valuation category (split valuation) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CH_PROC</code></td><td>Change transaction type ‡</td><td>-</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Internal number of the classification object ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DAUAT</code></td><td>Order type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DAUTY</code></td><td>Order category ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DFREI</code></td><td>Item was released indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DGLTP</code></td><td>Basic finish date of the order ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DGLTS</code></td><td>Scheduled finish date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DNREL</code></td><td>Not considered in MRP (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ETRMP</code></td><td>Opening date of the planned order ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FXPRU</code></td><td>Fixed-price co-product (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBTR</code></td><td>Total commitment of the order ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>IAMNG</code></td><td>Actual scrap quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stock type (blank or F: Unrestricted-use, X or 2: Quality inspection, S or 3: Blocked) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>KBNKZ</code></td><td>Kanban indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KCKEY</code></td><td>Cost collector key ‡</td><td>-</td></tr>
+<tr><td><code>KDEIN</code></td><td>Schedule line of the sales order ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Account assignment category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRSNR</code></td><td>Kanban reservation ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>KRSPS</code></td><td>Item of the kanban reservation ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KSBIS</code></td><td>Validity end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KSVON</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KZAVC</code></td><td>Availability check type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBWS</code></td><td>Special stock valuation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Consumption indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LTRMI</code></td><td>Actual delivery (receipt into stock) date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LTRMP</code></td><td>Delivery date of the planned order ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NDISR</code></td><td>Item is not relevant to MRP (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNP</code></td><td>Status object of the WBS element ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>Business object type ‡</td><td>-</td></tr>
+<tr><td><code>PAMNG</code></td><td>Fixed scrap quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PGMNG</code></td><td>Planned order quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PSAMG</code></td><td>Planned scrap quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PWERK</code></td><td>Planning plant of the order ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QUNUM</code></td><td>Quota arrangement number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QUPOS</code></td><td>Quota item ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>RTP01</code></td><td>Repetitive manufacturing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RTP02</code></td><td>Kanban production (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RTP03</code></td><td>Sales order stock (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RTP04</code></td><td>External production planning system (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAFNR</code></td><td>Repetitive manufacturing order ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SERNP</code></td><td>Serial number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERNR</code></td><td>Serial number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRMP</code></td><td>Start date of the planned order ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standard variant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TPAUF</code></td><td>Planned order was partially converted (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTK</code></td><td>Unlimited overdelivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Overdelivery tolerance (%) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UMREN</code></td><td>Denominator for conversion from order unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Numerator for conversion from order unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UNTTO</code></td><td>Underdelivery tolerance (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>VERTO</code></td><td>Consumption distribution key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VFMNG</code></td><td>Confirmed quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WEAED</code></td><td>Goods receipt valuation can be changed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Goods receipt processing time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Person receiving the goods ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Goods receipt is expected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEUNB</code></td><td>Goods receipt is not valuated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEWRT</code></td><td>Goods receipt value ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XLOEK</code></td><td>Deleted item ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -45,7 +116,7 @@
 <p><code>I_MANUFACTURINGORDERITEM</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#afpo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFPO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THOL table: Public holidays | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table THOL: Public holidays. Descriptions and types of its 8 fields: FTGID, REGEL, MONAT, MOTAG, WOTAG, ABSTD.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/THOL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/THOL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/THOL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "THOL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/THOL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m14">General Settings, Data Dictionary and System</a></nav>
+<h1><code>THOL</code> table</h1>
+<p>Public holidays ‡. Part of the General Settings, Data Dictionary and System module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>FTGID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FTGID</code></td><td>Public holiday code</td><td>CHAR (3)</td></tr>
+<tr><td><code>REGEL</code></td><td>Rule for determining the holiday date</td><td>CHAR (1)</td></tr>
+<tr><td><code>MONAT</code></td><td>Posting period</td><td>NUMC (2)</td></tr>
+<tr><td><code>MOTAG</code></td><td>Day of the month on which the holiday falls</td><td>NUMC (2)</td></tr>
+<tr><td><code>WOTAG</code></td><td>Day of the week</td><td>NUMC (1)</td></tr>
+<tr><td><code>ABSTD</code></td><td>Difference in days from Easter</td><td>DEC (3)</td></tr>
+<tr><td><code>KONFE</code></td><td>Denomination / religion</td><td>CHAR (2)</td></tr>
+<tr><td><code>KLASS</code></td><td>Holiday class</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="THOLT.html"><code>THOLT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#thol">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/THOL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

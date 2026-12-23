@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FMCI tablosu: Bütçe kalemleri (taahhüt kalemi) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA FMCI tablosu: Bütçe kalemleri (taahhüt kalemi). 18 alanın Türkçe açıklaması ve tipi: MANDT, FIKRS, GJAHR, FIPEX, KATEG, FIVOR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMCI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMCI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMCI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FMCI", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMCI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m20">Bütçe ve Fon Yönetimi</a></nav>
+<h1><code>FMCI</code> tablosu</h1>
+<p>Bütçe kalemleri (taahhüt kalemi) ‡. SAP S/4HANA veritabanında, Bütçe ve Fon Yönetimi modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, FIKRS, GJAHR, FIPEX</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Mali yönetim alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>FIPEX</code></td><td>Bütçe kalemi (taahhüt kalemi)</td><td>CHAR (24)</td></tr>
+<tr><td><code>KATEG</code></td><td>Doğrudan kayıt yapılabilir göstergesi</td><td>NUMC (1)</td></tr>
+<tr><td><code>FIVOR</code></td><td>Mali işlem kategorisi (30: Gelir ve gider kaydı)</td><td>NUMC (2)</td></tr>
+<tr><td><code>POTYP</code></td><td>Kalem kategorisi (2: Gelir, 3: Gider)</td><td>NUMC (1)</td></tr>
+<tr><td><code>KRTYP</code></td><td>Ölçüt kategorisi</td><td>CHAR (5)</td></tr>
+<tr><td><code>FPART</code></td><td>Bütçe kalemi türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>FIPUP</code></td><td>Üst bütçe kalemi</td><td>CHAR (24)</td></tr>
+<tr><td><code>POSIT</code></td><td>Taahhüt kalemi</td><td>CHAR (8)</td></tr>
+<tr><td><code>FICTR</code></td><td>Mali merkez</td><td>CHAR (16)</td></tr>
+<tr><td><code>STATS</code></td><td>İstatistiki kayıt göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Bütçe kalemi (taahhüt kalemi)</td><td>CHAR (14)</td></tr>
+<tr><td><code>DATAB</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>DATBIS</code></td><td>Geçerlilik bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>DATE_EXP</code></td><td>Süre sonu tarihi</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FIKRS</code></td><td><a href="FM01.html"><code>FM01</code></a></td><td>FIKRS eşit</td></tr>
+<tr><td><code>FICTR</code></td><td><a href="FMFCTR.html"><code>FMFCTR</code></a></td><td>FICTR eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FMCIT.html"><code>FMCIT</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/21-butce-fon.md#fmci">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FMCI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

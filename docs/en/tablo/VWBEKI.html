@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VWBEKI table: Security postings, document header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VWBEKI: Security postings, document header. Descriptions and types of its 18 fields: MANDT, BUKRS, RBELNR, RANL, RLDEPO, DVORGANG.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VWBEKI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VWBEKI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VWBEKI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VWBEKI", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VWBEKI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m19">Treasury and Financial Transactions</a></nav>
+<h1><code>VWBEKI</code> table</h1>
+<p>Security postings, document header ‡. Part of the Treasury and Financial Transactions module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BUKRS, RBELNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>RBELNR</code></td><td>Flow document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>RANL</code></td><td>Security number (class)</td><td>CHAR (13)</td></tr>
+<tr><td><code>RLDEPO</code></td><td>Securities account</td><td>CHAR (10)</td></tr>
+<tr><td><code>DVORGANG</code></td><td>Process date</td><td>DATS (8)</td></tr>
+<tr><td><code>SVORGANG</code></td><td>Security transaction (purchase, sale, coupon)</td><td>CHAR (8)</td></tr>
+<tr><td><code>SSTATI</code></td><td>Status of the record</td><td>NUMC (2)</td></tr>
+<tr><td><code>HKONT</code></td><td>G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>RBELNRFI</code></td><td>Accounting document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>DORDER</code></td><td>Order date</td><td>DATS (8)</td></tr>
+<tr><td><code>NORDER</code></td><td>Order number</td><td>NUMC (8)</td></tr>
+<tr><td><code>RBANKK</code></td><td>Bank account</td><td>CHAR (10)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>RHANDPL</code></td><td>Exchange</td><td>CHAR (10)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>RFHA</code></td><td>Financial transaction number</td><td>CHAR (13)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+<tr><td><code>RFHA</code></td><td><a href="VTBFHA.html"><code>VTBFHA</code></a></td><td>RFHA is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VWBEPI.html"><code>VWBEPI</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/20-hazine.md#vwbeki">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VWBEKI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

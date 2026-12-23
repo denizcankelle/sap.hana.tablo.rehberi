@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PPDHD table: Payroll posting to accounting: document header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PPDHD: Payroll posting to accounting: document header. Descriptions and types of its 14 fields: CLIENT, DOCNUM, DOCTYP, GLVOR, BUKRS, BUDAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PPDHD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PPDHD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PPDHD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PPDHD", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PPDHD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>PPDHD</code> table</h1>
+<p>Payroll posting to accounting: document header ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>CLIENT, DOCNUM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>DOCNUM</code></td><td>IDoc number</td><td>NUMC (10)</td></tr>
+<tr><td><code>DOCTYP</code></td><td>IDoc type (old field)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GLVOR</code></td><td>Business transaction (general ledger)</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>MONAT</code></td><td>Posting period</td><td>NUMC (2)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number</td><td>CHAR (16)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type</td><td>CHAR (2)</td></tr>
+<tr><td><code>EVTYP</code></td><td>Run type (PP: Payroll posting to accounting)</td><td>CHAR (2)</td></tr>
+<tr><td><code>RUNID</code></td><td>Run number</td><td>NUMC (10)</td></tr>
+<tr><td><code>REVDOC</code></td><td>Number of the reversal document</td><td>NUMC (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>EVTYP, RUNID</code></td><td><a href="PEVST.html"><code>PEVST</code></a></td><td>EVTYP = PEVST.TYPE, RUNID is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PPDIT.html"><code>PPDIT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#ppdhd">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PPDHD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

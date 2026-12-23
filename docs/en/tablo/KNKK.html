@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNKK table: Credit limit of the customer (old credit management) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KNKK: Credit limit of the customer (old credit management). Descriptions and types of its 11 fields: MANDT, KUNNR, KKBER, KLIMK, SKFOR, SAUFT.">
+<meta name="description" content="SAP S/4HANA table KNKK: Credit limit of the customer (old credit management). Descriptions and types of its 34 fields: MANDT, KUNNR, KKBER, KLIMK, SKFOR, SAUFT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNKK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNKK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNKK.html">
@@ -32,6 +32,29 @@
 <tr><td><code>SBGRP</code></td><td>Credit representative group</td><td>CHAR (3)</td></tr>
 <tr><td><code>NXTRV</code></td><td>Date of the next credit review</td><td>DATS (8)</td></tr>
 <tr><td><code>KNKLI</code></td><td>Customer account against which the limit is monitored</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABSBT</code></td><td>Amount of secured receivables ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AETXT</code></td><td>Date of the last text change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CASHA</code></td><td>Amount of the last payment ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>CASHC</code></td><td>Currency of the last payment ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CASHD</code></td><td>Date of the last payment ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DBMON</code></td><td>Dun &amp; Bradstreet monitoring indicator ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DBPAY</code></td><td>Dun &amp; Bradstreet payment index ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DBRAT</code></td><td>Dun &amp; Bradstreet rating ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DBRTG</code></td><td>Credit rating ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DBWAE</code></td><td>Currency of the recommended credit limit ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>DTREV</code></td><td>Date of the last internal credit review ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Cash planning group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KDGRP</code></td><td>Customer group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KRAUS</code></td><td>Customer number at the credit information agency ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PAYDB</code></td><td>Dun &amp; Bradstreet payment indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REVDB</code></td><td>Date of the last external credit review ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SBDAT</code></td><td>Reference date for determining the credit limit ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSOBL</code></td><td>Total special liabilities that affect the credit limit ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>UEDAT</code></td><td>Date on which the credit limit was exceeded ‡</td><td>DATS (8)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -39,7 +62,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#knkk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KNKK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

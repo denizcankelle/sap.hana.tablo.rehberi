@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LIKP tablosu: Teslimat başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA LIKP tablosu: Teslimat başlığı. 22 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, LFART, VBTYP, ERDAT, ERNAM.">
+<meta name="description" content="SAP S/4HANA LIKP tablosu: Teslimat başlığı. 142 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, LFART, VBTYP, ERDAT, ERNAM.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LIKP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LIKP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LIKP.html">
@@ -42,6 +42,126 @@
 <tr><td><code>KOSTK</code></td><td>Toplama (picking) durumu *</td><td>CHAR (1)</td></tr>
 <tr><td><code>FKSTK</code></td><td>Fatura durumu *</td><td>CHAR (1)</td></tr>
 <tr><td><code>GBSTK</code></td><td>Genel durum *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Boşaltma noktası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Ödeme garantisi şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AKKUR</code></td><td>Akreditif kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortisman yüzdesi (finansal belge) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AKWAE</code></td><td>Akreditif para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>AMTBL</code></td><td>Serbest bırakılan kredi tutarı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ANZPK</code></td><td>Teslimattaki koli sayısı ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>AULWE</code></td><td>Rota programı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Sipariş tek seferde tam teslim edilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEROT</code></td><td>Toplanan kalemlerin yeri ‡</td><td>-</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BOLNR</code></td><td>Konşimento numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>BORGR_GRP</code></td><td>Giriş teslimatı grubu ‡</td><td>-</td></tr>
+<tr><td><code>BZIRK</code></td><td>Satış bölgesi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>CMFRE</code></td><td>Kredi kontrolünden serbest bırakma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNGV</code></td><td>Kredi kontrolünde bir sonraki tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMWAE</code></td><td>Kredi kontrol alanı para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CONT_DG</code></td><td>Tehlikeli madde içerir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk kategorisi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DIRTA</code></td><td>Nakil siparişi teslimatla birlikte oluşturulur ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DLV_SPLIT_INITIA</code></td><td>Teslimat bölmeyi başlatan işlem ‡</td><td>-</td></tr>
+<tr><td><code>DLV_VERSION</code></td><td>Teslimat sürümü ‡</td><td>-</td></tr>
+<tr><td><code>ERZET</code></td><td>Oluşturulma saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Dış ticaret verisi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXPKZ</code></td><td>İhracat göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FAKSK</code></td><td>Fatura blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FKAIV</code></td><td>Şirketler arası fatura türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKARV</code></td><td>Varsayılan fatura türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKDAT</code></td><td>Fatura tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FKDIV</code></td><td>Şirketler arası fatura tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FOLAR</code></td><td>Oluşturulacak teslimat türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GRULG</code></td><td>Yükleme veya ağırlık grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Nakit planlama grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Taşıma biriminin iç kimliği ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Fiziksel teslim yeri ‡</td><td>-</td></tr>
+<tr><td><code>IMWRK</code></td><td>Teslimat üretim yerinde (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INCO1</code></td><td>Teslim koşulu (Incoterms) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INCO2</code></td><td>Teslim koşulu yeri ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Teslim şekli yeri 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Teslim şekli yeri 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Teslim şekli (Incoterms) sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSM_CH</code></td><td>Parti arama şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSP</code></td><td>Sevkiyat fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KDGRP</code></td><td>Müşteri grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KKBER</code></td><td>Kredi kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KLIEF</code></td><td>Düzeltme teslimatı (X) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNFAK</code></td><td>Müşterinin fabrika takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Limitin izlendiği müşteri hesabı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMP</code></td><td>Sevkiyat koşullarının belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KODAT</code></td><td>Toplama tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOUHR</code></td><td>Toplama saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>KUNIV</code></td><td>Şirketler arası faturada müşteri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Siparişler tek teslimatta birleştirilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWAB</code></td><td>Mal hareketi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Finansal belge (akreditif) numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LDDAT</code></td><td>Yükleme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDUHR</code></td><td>Yükleme saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LFUHR</code></td><td>Teslim saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LGBZO</code></td><td>Depodaki hazırlama alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Depo (ambar) numarası ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGTOR</code></td><td>Depo kapısı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LIFSK</code></td><td>Teslimat blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LISPL</code></td><td>Depoya göre teslimat bölme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPRIO</code></td><td>Teslimat önceliği ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LSTEL</code></td><td>Yükleme noktası ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net tutar (belge para birimi) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>PERFK</code></td><td>Fatura tarihleri takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PIOIV</code></td><td>Şirketler arası fatura takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PODAT</code></td><td>Teslim teyidi tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>POTIM</code></td><td>Teslim teyidi saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PROLI</code></td><td>Tehlikeli madde yönetim profili ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PRTNR</code></td><td>Sevkiyat koşulu belge kaydı ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PRVBE</code></td><td>Üretim besleme alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ROUTE</code></td><td>Rota ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SAKES</code></td><td>Depolama durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SBGRP</code></td><td>Kredi temsilcisi grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SDABW</code></td><td>Özel sevkiyat göstergesi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SPAIV</code></td><td>Şirketler arası faturada bölüm ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STAFO</code></td><td>İstatistik güncelleme grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCUR</code></td><td>İstatistik kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STWAE</code></td><td>İstatistik para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>TCODE</code></td><td>İşlem kodu ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TDDAT</code></td><td>Nakliye planlama tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDUHR</code></td><td>Taşıma planlama saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>TERNR</code></td><td>Randevu veya görev numarası ‡</td><td>-</td></tr>
+<tr><td><code>TPGRP</code></td><td>Taşıma aracı grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TPQUA</code></td><td>Taşıma aracı niteliği ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TPSID</code></td><td>Dış taşıma sisteminin kimliği ‡</td><td>-</td></tr>
+<tr><td><code>TRAGR</code></td><td>Taşıma grubu (rota belirlemede kullanılır) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TRAID</code></td><td>Taşıma aracının kimliği (plaka gibi) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TRATY</code></td><td>Taşıma aracı türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TRMTYP</code></td><td>Taşıma aracı ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TRSPG</code></td><td>Taşıma planlama blokaj nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TSEGFL</code></td><td>Zaman dilimi kaydı var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TZONIS</code></td><td>Teslim eden yerin saat dilimi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>TZONRC</code></td><td>Teslim alan yerin saat dilimi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VBEAK</code></td><td>Toplam sevkiyat işleme süresi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VERUR</code></td><td>Dağıtımda kaynak belge ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>VERURSYS</code></td><td>Dağıtımda kaynak sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VGANZ</code></td><td>Önceki sistemdeki kalem sayısı ‡</td><td>-</td></tr>
+<tr><td><code>VKBUR</code></td><td>Satış bürosu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKOIV</code></td><td>Şirketler arası faturada satış organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VLSTK</code></td><td>Ayrı depo sistemine dağıtım durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Hacim birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Hacim ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VSART</code></td><td>Sigorta türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VSBED</code></td><td>Sevkiyat koşulu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VTWIV</code></td><td>Şirketler arası faturada dağıtım kanalı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WAERK</code></td><td>Belge para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WAUHR</code></td><td>Mal çıkış saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XABLN</code></td><td>Mal giriş/çıkış fişi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XWOFF</code></td><td>Değer hesabı açık (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUKRL</code></td><td>Teslimat birleştirme ölçütü ‡</td><td>-</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -54,7 +174,7 @@
 <p><code>I_DELIVERYDOCUMENT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#likp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/LIKP.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

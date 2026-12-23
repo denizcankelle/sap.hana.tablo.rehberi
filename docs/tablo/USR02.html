@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>USR02 tablosu: Kullanıcı oturum bilgileri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA USR02 tablosu: Kullanıcı oturum bilgileri. 10 alanın Türkçe açıklaması ve tipi: MANDT, BNAME, USTYP, CLASS, GLTGV, GLTGB.">
+<meta name="description" content="SAP S/4HANA USR02 tablosu: Kullanıcı oturum bilgileri. 43 alanın Türkçe açıklaması ve tipi: MANDT, BNAME, USTYP, CLASS, GLTGV, GLTGB.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/USR02.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/USR02.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR02.html">
@@ -31,10 +31,45 @@
 <tr><td><code>TRDAT</code></td><td>Son oturum tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>LTIME</code></td><td>Son oturum saati</td><td>TIMS (6)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BCODE</code></td><td>Yasak parola kalıbı ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>LOCNT</code></td><td>Hatalı oturum açma denemesi sayısı ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>ACCNT</code></td><td>Hesap numarası (sistem kullanım ölçümü) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANAME</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OCOD1</code></td><td>1. eski parolanın özet değeri ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA1</code></td><td>1. eski parolanın değiştirilme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV1</code></td><td>1. eski parolanın özet yöntemi sürümü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD2</code></td><td>2. eski parolanın özet değeri ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA2</code></td><td>2. eski parolanın değiştirilme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV2</code></td><td>2. eski parolanın özet yöntemi sürümü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD3</code></td><td>3. eski parolanın özet değeri ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA3</code></td><td>3. eski parolanın değiştirilme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV3</code></td><td>3. eski parolanın özet yöntemi sürümü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD4</code></td><td>4. eski parolanın özet değeri ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA4</code></td><td>4. eski parolanın değiştirilme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV4</code></td><td>4. eski parolanın özet yöntemi sürümü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD5</code></td><td>5. eski parolanın özet değeri ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA5</code></td><td>5. eski parolanın değiştirilme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV5</code></td><td>5. eski parolanın özet yöntemi sürümü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERSN</code></td><td>Sürüm ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>CODVN</code></td><td>Parola özet yöntemi sürümü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TZONE</code></td><td>Kullanıcının saat dilimi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZBVMASTER</code></td><td>Merkezi kullanıcı yönetimi şablonu göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PASSCODE</code></td><td>Parolanın özet değeri (SHA1) ‡</td><td>RAW (20)</td></tr>
+<tr><td><code>PWDCHGDATE</code></td><td>Parolanın son değiştirilme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDSTATE</code></td><td>Parola değiştirme durumu ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>PWDHISTORY</code></td><td>Eski parolaların özetleri ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>PWDLGNDATE</code></td><td>Parolayla son oturum açma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDSETDATE</code></td><td>Parolanın yönetici tarafından sıfırlandığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDINITIAL</code></td><td>Parola ilk (geçici) parola (1: Evet, 2: Hayır) ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>PWDLOCKDATE</code></td><td>Parolanın kilitlendiği tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDSALTEDHASH</code></td><td>Parolanın tuzlanmış özet değeri ‡</td><td>CHAR (255)</td></tr>
+<tr><td><code>SECURITY_POLICY</code></td><td>Güvenlik ilkesi ‡</td><td>CHAR (40)</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="USR01.html"><code>USR01</code></a>, <a href="USR05.html"><code>USR05</code></a>, <a href="UST04.html"><code>UST04</code></a>, <a href="USH02.html"><code>USH02</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/15-genel.md#usr02">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/USR02.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

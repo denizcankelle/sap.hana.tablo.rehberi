@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0002 table: Personal data (infotype 0002) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0002: Personal data (infotype 0002). Descriptions and types of its 15 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0002: Personal data (infotype 0002). Descriptions and types of its 55 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0002.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0002.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0002.html">
@@ -35,10 +35,50 @@
 <tr><td><code>NATIO</code></td><td>Nationality</td><td>CHAR (3)</td></tr>
 <tr><td><code>FAMST</code></td><td>Marital status</td><td>CHAR (1)</td></tr>
 <tr><td><code>PERID</code></td><td>Identification number</td><td>CHAR (20)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>INITS</code></td><td>Initials ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NACH2</code></td><td>Second last name ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>CNAME</code></td><td>Full name ‡</td><td>CHAR (80)</td></tr>
+<tr><td><code>TITEL</code></td><td>Title ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TITL2</code></td><td>Second title ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>NAMZU</code></td><td>Name affix (other title) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VORSW</code></td><td>Last name prefix ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VORS2</code></td><td>Prefix of the birth name ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>RUFNM</code></td><td>Known as ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MIDNM</code></td><td>Middle name ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KNZNM</code></td><td>Name format indicator ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GBLND</code></td><td>Country of birth ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GBDEP</code></td><td>State or region of birth ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GBORT</code></td><td>Place of birth ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NATI2</code></td><td>Second nationality ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>NATI3</code></td><td>Third nationality ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPRSL</code></td><td>Language key ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>KONFE</code></td><td>Denomination / religion ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FAMDT</code></td><td>Start date of the marital status ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANZKD</code></td><td>Number of children ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>NACON</code></td><td>Connector between last names ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERMO</code></td><td>Personnel ID format modifier ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GBPAS</code></td><td>Date of birth in the passport ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GBJHR</code></td><td>Year of birth ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>GBMON</code></td><td>Month of birth ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>GBTAG</code></td><td>Day of birth ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>NCHMC</code></td><td>Last name (search help field) ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>VNAMC</code></td><td>First name (search help field) ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>NAMZ2</code></td><td>Affix of the birth name ‡</td><td>CHAR (15)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0002">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0002.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

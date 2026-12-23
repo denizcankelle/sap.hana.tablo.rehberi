@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T001N table: Foreign VAT registration numbers of the company code | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table T001N: Foreign VAT registration numbers of the company code. Descriptions and types of its 14 fields: MANDT, BUKRS, LAND1, STCEG, BUTXT, ADRNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001N.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T001N.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001N.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "T001N", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001N.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>T001N</code> table</h1>
+<p>Foreign VAT registration numbers of the company code ‡. Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BUKRS, LAND1</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number</td><td>CHAR (20)</td></tr>
+<tr><td><code>BUTXT</code></td><td>Company name</td><td>CHAR (25)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number</td><td>CHAR (10)</td></tr>
+<tr><td><code>VMZL1</code></td><td>EC sales list registration data 1</td><td>CHAR (48)</td></tr>
+<tr><td><code>VMZL2</code></td><td>EC sales list registration data 2</td><td>CHAR (48)</td></tr>
+<tr><td><code>VMZL3</code></td><td>EC sales list registration data 3</td><td>CHAR (48)</td></tr>
+<tr><td><code>INKNR</code></td><td>Intrastat ID number</td><td>CHAR (20)</td></tr>
+<tr><td><code>INZNR</code></td><td>Intrastat additional number</td><td>NUMC (3)</td></tr>
+<tr><td><code>EXFNR</code></td><td>Extrastat company number</td><td>CHAR (7)</td></tr>
+<tr><td><code>EXMNR</code></td><td>Extrastat material number</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCD1</code></td><td>Tax number 1</td><td>CHAR (16)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#t001n">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T001N.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

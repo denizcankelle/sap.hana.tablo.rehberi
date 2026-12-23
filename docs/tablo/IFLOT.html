@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IFLOT tablosu: Teknik birimler | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA IFLOT tablosu: Teknik birimler. 10 alanın Türkçe açıklaması ve tipi: MANDT, TPLNR, FLTYP, TPLMA, ILOAN, IWERK.">
+<meta name="description" content="SAP S/4HANA IFLOT tablosu: Teknik birimler. 48 alanın Türkçe açıklaması ve tipi: MANDT, TPLNR, FLTYP, TPLMA, ILOAN, IWERK.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IFLOT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IFLOT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IFLOT.html">
@@ -30,6 +30,44 @@
 <tr><td><code>IEQUI</code></td><td>Ekipman takılabilir</td><td>CHAR (1)</td></tr>
 <tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANSDT</code></td><td>Alım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANSWT</code></td><td>Edinim değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BAUJJ</code></td><td>Üretim yılı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BAUMM</code></td><td>Üretim ayı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Brüt ağırlık ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>DATAB</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EINZL</code></td><td>Aynı anda yalnızca bir ekipman takılabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EINZLI</code></td><td>Tekli takma göstergesinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMATN</code></td><td>Üretici parça malzemesi (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EQART</code></td><td>Nesne türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Ağırlık birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GROES</code></td><td>Boyut veya ölçüler (serbest metin) ‡</td><td>CHAR (32)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Taşıma biriminin iç kimliği ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>HERST</code></td><td>Üretici ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>IEQUII</code></td><td>Ekipman takma izninin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INGRP</code></td><td>Planlayıcı grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INGRPI</code></td><td>Planlama grubunun kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INVNR</code></td><td>Envanter numarası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ISTYP</code></td><td>Fonksiyonel yer montaj türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IWERKI</code></td><td>Planlama üretim yerinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAPAR</code></td><td>Üretici parça numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>MAPARI</code></td><td>Parça numarasının kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLANG</code></td><td>Asıl dil ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>PM_OBJTY</code></td><td>İş yerinin nesne türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>RBNR</code></td><td>Katalog profili ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>RBNR_I</code></td><td>Katalog profilinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERGE</code></td><td>Üretici seri numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>SUBMT</code></td><td>Yapı tipi ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SUBMTI</code></td><td>Yapı malzemesinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TPLKZ</code></td><td>Yapı göstergesi ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>TRPNR</code></td><td>Referans teknik birim ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TYPBZ</code></td><td>Üretici modeli ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi ‡</td><td>CUKY (5)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -37,10 +75,10 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="ILOA.html"><code>ILOA</code></a>, <a href="IFLOTX.html"><code>IFLOTX</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="ILOA.html"><code>ILOA</code></a>, <a href="IFLOTX.html"><code>IFLOTX</code></a>, <a href="T352R.html"><code>T352R</code></a>, <a href="IFLOS.html"><code>IFLOS</code></a>, <a href="TAPL.html"><code>TAPL</code></a>, <a href="TPST.html"><code>TPST</code></a>, <a href="IHSG.html"><code>IHSG</code></a>, <a href="IMAK.html"><code>IMAK</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/11-bakim.md#iflot">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/IFLOT.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

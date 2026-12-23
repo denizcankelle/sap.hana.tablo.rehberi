@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBEP tablosu: Satış belgesi termin satırları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA VBEP tablosu: Satış belgesi termin satırları. 13 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, ETENR, ETTYP, EDATU.">
+<meta name="description" content="SAP S/4HANA VBEP tablosu: Satış belgesi termin satırları. 57 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, ETENR, ETTYP, EDATU.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBEP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBEP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBEP.html">
@@ -33,6 +33,50 @@
 <tr><td><code>WADAT</code></td><td>Planlanan mal çıkış tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>MBDAT</code></td><td>Malzeme hazır olma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>BANFN</code></td><td>Satınalma talebi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABART</code></td><td>Çağrı türü (1: Tahmin, 2: Kesin) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABGES</code></td><td>Garanti altına alınan oran ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ABRUF</code></td><td>Çağrı numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AESKD</code></td><td>Müşterinin mühendislik değişiklik durumu ‡</td><td>CHAR (17)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AULWE</code></td><td>Rota programı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BDART</code></td><td>İhtiyaç türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BDDAT</code></td><td>İhtiyacın gerekli olduğu tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BNFPO</code></td><td>Satınalma talebi kalemi ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>BSART</code></td><td>Belge türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Belge kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>CMENG</code></td><td>Teyit için düzeltilen miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ETART</code></td><td>Termin satırı kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ETENE</code></td><td>Karşı belgedeki termin satırı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>EZEIT</code></td><td>Saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GRSTR</code></td><td>Yapı verisi grup tanımı ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>IDNNR</code></td><td>Bakım talebi ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>LDDAT</code></td><td>Yükleme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDUHR</code></td><td>Yükleme saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LFREL</code></td><td>Kalem teslimata konu olur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LMENG</code></td><td>Stok biriminde gereken miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MBUHR</code></td><td>Malzemenin hazır olacağı saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PLART</code></td><td>Planlama türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNUM</code></td><td>Kaynak planlı sipariş ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNE</code></td><td>Karşı belgenin kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>PRGRS</code></td><td>Terminin tarih türü (gün, hafta, ay) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REPOS</code></td><td>Fatura beklenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFORM</code></td><td>Değişken boyutlu kalemin formül anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ROMEI</code></td><td>Boyutların ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ROMS1</code></td><td>Boyut 1 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS2</code></td><td>Boyut 2 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS3</code></td><td>Boyut 3 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RSDAT</code></td><td>Rezervasyonun ana tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SERNR</code></td><td>Seri numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TDDAT</code></td><td>Nakliye planlama tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDUHR</code></td><td>Taşıma planlama saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UMVKN</code></td><td>Satış biriminden temel birime çevrim paydası ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMVKZ</code></td><td>Satış biriminden temel birime çevrim payı ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VBELE</code></td><td>Karşı belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VERFP</code></td><td>Kullanılabilirlik teyidi kendiliğinden yapıldı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAUHR</code></td><td>Mal çıkış saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Mal girişi beklenir (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -44,7 +88,7 @@
 <p><code>I_SALESDOCUMENTSCHEDULELINE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbep">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VBEP.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VTIOF tablosu: Opsiyon ek bilgileri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VTIOF tablosu: Opsiyon ek bilgileri. 18 alanın Türkçe açıklaması ve tipi: MANDT, OPTNR, ORFHA, SGSART, RFHA, SOPTAUS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTIOF.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTIOF.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTIOF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VTIOF", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTIOF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m19">Hazine ve Finansal İşlemler</a></nav>
+<h1><code>VTIOF</code> tablosu</h1>
+<p>Opsiyon ek bilgileri ‡. SAP S/4HANA veritabanında, Hazine ve Finansal İşlemler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, OPTNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>OPTNR</code></td><td>Opsiyon veya vadeli işlem sınıfı</td><td>CHAR (13)</td></tr>
+<tr><td><code>ORFHA</code></td><td>Bağlı tezgâh üstü işlemin numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>SGSART</code></td><td>Ürün türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>RFHA</code></td><td>Dayanak işlemin numarası (tek ise)</td><td>CHAR (13)</td></tr>
+<tr><td><code>SOPTAUS</code></td><td>Kullanım türü (Avrupa veya Amerikan tipi)</td><td>NUMC (1)</td></tr>
+<tr><td><code>DMATUR</code></td><td>Vade sonu tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>VERFDA</code></td><td>Vade sonu türü</td><td>CHAR (5)</td></tr>
+<tr><td><code>MARGART</code></td><td>Teminat (marj) türü</td><td>CHAR (5)</td></tr>
+<tr><td><code>XNAME</code></td><td>Opsiyon veya vadeli işlemin adı</td><td>CHAR (30)</td></tr>
+<tr><td><code>NOTTYPE</code></td><td>Opsiyon veya vadeli işlem kotasyon türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>GATTUNG</code></td><td>Dayanak varlığın sınıfı</td><td>CHAR (13)</td></tr>
+<tr><td><code>SABRMET</code></td><td>Hesaplaşma yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>SETTLFL</code></td><td>Hesaplaşma göstergesi (nakdi, fiziki)</td><td>CHAR (1)</td></tr>
+<tr><td><code>OPTTYP</code></td><td>Opsiyonun ilk kategorisi</td><td>NUMC (3)</td></tr>
+<tr><td><code>UNUMBER</code></td><td>Dayanak sayısı</td><td>DEC (4)</td></tr>
+<tr><td><code>WLWAERS</code></td><td>Öndeki para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>WFWAERS</code></td><td>İzleyen para birimi</td><td>CUKY (5)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>RFHA</code></td><td><a href="VTBFHA.html"><code>VTBFHA</code></a></td><td>RFHA eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/20-hazine.md#vtiof">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VTIOF.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBAP tablosu: Satış belgesi kalemi | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA VBAP tablosu: Satış belgesi kalemi. 32 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, MATNR, ARKTX, MATKL.">
+<meta name="description" content="SAP S/4HANA VBAP tablosu: Satış belgesi kalemi. 216 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, MATNR, ARKTX, MATKL.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBAP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBAP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBAP.html">
@@ -52,6 +52,190 @@
 <tr><td><code>GBSTA</code></td><td>Genel durum *</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABDAT</code></td><td>Kümülatif miktar mutabakat tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ABFOR</code></td><td>Ödeme garantisi türü ‡</td><td>-</td></tr>
+<tr><td><code>ABGES</code></td><td>Garanti altına alınan oran ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ABGRS</code></td><td>Sonuç analizi anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABLFZ</code></td><td>Teslimat miktarı yuvarlama katı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ABSFZ</code></td><td>İzin verilen mutlak miktar sapması ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANTLF</code></td><td>Kalem başına izin verilen azami kısmi teslimat sayısı ‡</td><td>DEC (1)</td></tr>
+<tr><td><code>ANZSN</code></td><td>Seri numarası sayısı ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>ARSNUM</code></td><td>Bileşen rezervasyonunun numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ARSPOS</code></td><td>Bileşen rezervasyonunun kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ATPKZ</code></td><td>Yedek parçadır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWAHR</code></td><td>Siparişin gerçekleşme olasılığı (yüzde) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BEDAE</code></td><td>İhtiyaç türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BERID</code></td><td>MRP alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BONUS</code></td><td>Ciro primi (bonus) grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Brüt ağırlık ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Bütçe dönemi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTEX</code></td><td>Değerleme ayrı yürütülür (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CEPOK</code></td><td>Müşterinin beklediği fiyatın durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CHMVS</code></td><td>Parti belirlemede miktar önerisi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>CHSPL</code></td><td>Parti bölmeye izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLINT</code></td><td>Sınıfın iç numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>CMETH</code></td><td>Miktar hesaplama yöntemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMKUA</code></td><td>Kredi verisi için kur ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>CMPNT</code></td><td>Kalem kredi kontrolüne girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMPRE</code></td><td>Kredi kontrolünde kullanılan kalem fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>CMTFG</code></td><td>Kredi kontrolünde kısmi serbest bırakma ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Sınıflandırma nesnesinin iç numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>EAN11</code></td><td>Barkod (EAN/UPC) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>EANNR</code></td><td>Eski barkod numarası (yerini EAN11 aldı) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>ERLRE</code></td><td>Teklif veya sözleşme kaleminin tamamlanma kuralı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERZET</code></td><td>Oluşturulma saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXART</code></td><td>İşlem türü (dış ticaret istatistiği) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FAKSP</code></td><td>Fatura blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FISTL</code></td><td>Mali merkez ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FIXMG</code></td><td>Tarih ve miktar sabit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKREL</code></td><td>Faturalamaya esas belge (A: Teslimat, B: Sipariş) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FMENG</code></td><td>Miktar sabit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FONDS</code></td><td>Fon ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Ağırlık birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>GRKOR</code></td><td>Birlikte teslim edilecek kalemlerin grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GRPOS</code></td><td>Bu kalem hangi kaleme alternatif ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Fiziksel teslim yeri ‡</td><td>-</td></tr>
+<tr><td><code>KALNR</code></td><td>Maliyet tahmini numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>KALSM_K</code></td><td>Maliyetlendirme şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALVAR</code></td><td>Maliyet hesaplama varyantı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KANNR</code></td><td>Kanban veya sıra numarası ‡</td><td>-</td></tr>
+<tr><td><code>KBMENG</code></td><td>Satış biriminde teyit edilen kümülatif miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>KBVER</code></td><td>İzin verilen miktar sapması (yüzde) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>KDMAT</code></td><td>Müşterinin malzeme numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>KEVER</code></td><td>İzin verilen gün sapması ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>KLMENG</code></td><td>Temel birimde teyit edilen kümülatif miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Maliyetleme varyantı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KMEIN</code></td><td>Koşulun ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>KMPMG</code></td><td>Üst kalemin bir birimi için bileşen miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Hesap tayin kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNUMA_AG</code></td><td>Satış anlaşması numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMA_PI</code></td><td>Promosyon numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMH</code></td><td>Koşul kaydı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONDM</code></td><td>Malzeme fiyatlandırma grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOSCH</code></td><td>Ürün tahsisatı belirleme şeması ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOUPD</code></td><td>Koşul güncellemesi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOWRR</code></td><td>Kalem tutarı toplama girmez (istatistiksel) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KPEIN</code></td><td>Fiyat birimi ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>KTGRM</code></td><td>Hesap tayin grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KZBWS</code></td><td>Özel stok değerleme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZFME</code></td><td>Ürün grubunda öndeki ölçü birimi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZTLF</code></td><td>Kalem düzeyinde kısmi teslimat (boş: izinli, C: yalnızca tam) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Tüketim göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWI1</code></td><td>Fiyatlandırma şemasından ara toplam 1 ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI2</code></td><td>Fiyatlandırma şemasından ara toplam 2 ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI3</code></td><td>Fiyatlandırma şemasından ara toplam 3 ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI4</code></td><td>Fiyatlandırma şemasından ara toplam 4 ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI5</code></td><td>Fiyatlandırma şemasından ara toplam 5 ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI6</code></td><td>Fiyatlandırma şemasından ara toplam 6 ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LFMNG</code></td><td>Asgari teslimat miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFREL</code></td><td>Kalem teslimata konu olur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYS_EXT</code></td><td>Kaynak dış sistemin mantıksal adı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LPRIO</code></td><td>Teslimat önceliği ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LSMENG</code></td><td>Teslim edilmesi gereken kümülatif miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>LSTANR</code></td><td>Bedelsiz ürün teslimat kontrolü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAGRV</code></td><td>Ambalaj malzemesi grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATWA</code></td><td>Kullanıcının girdiği malzeme (belirleme öncesi) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MFRGR</code></td><td>Malzeme navlun grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MOD_ALLOW</code></td><td>Belge değiştirilebilir ‡</td><td>-</td></tr>
+<tr><td><code>MPROK</code></td><td>Fiyat elle değiştirildi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MTVFP</code></td><td>Kullanılabilirlik kontrolü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MVGR1</code></td><td>Malzeme grubu 1 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR2</code></td><td>Malzeme grubu 2 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR3</code></td><td>Malzeme grubu 3 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR4</code></td><td>Malzeme grubu 4 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR5</code></td><td>Malzeme grubu 5 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MWSBP</code></td><td>Vergi tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NACHL</code></td><td>Müşteri mal girişini henüz kaydetmedi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NRAB_KNUMH</code></td><td>Bedelsiz ürün koşulunun kayıt numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net ağırlık ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar) ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PARGB</code></td><td>Karşı iş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PCTRF</code></td><td>Faturalama için kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PLAVO</code></td><td>Teslimat planı planlama talimatı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PMATN</code></td><td>Fiyatlandırmada esas alınan malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>POSAR</code></td><td>Kalem türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POSEX</code></td><td>Müşteri siparişinin kalem numarası ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>POSNV</code></td><td>Önceki belgenin kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>PRBME</code></td><td>Ürün grubunun ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PREFE</code></td><td>Tercih göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROSA</code></td><td>Malzeme belirleme etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROVG</code></td><td>Komisyon grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRSOK</code></td><td>Fiyatlandırma tamam (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RKFKF</code></td><td>Üretim maliyeti için faturalama yöntemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERAIL</code></td><td>Seri numarası profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERNR</code></td><td>Seri numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SKOPF</code></td><td>Koli türü veya set göstergesi ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SKTOF</code></td><td>İskonto (peşin ödeme) uygulanabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SMENG</code></td><td>Fiyatlandırma kademe miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPOSN</code></td><td>Set içindeki kalem numarası ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>STADAT</code></td><td>İstatistik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>STAFO</code></td><td>İstatistik güncelleme grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCUR</code></td><td>İstatistik kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STDAT</code></td><td>Ürün ağacının geçerlilik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>STKEY</code></td><td>Ürün ağacının kaynağı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STLKN</code></td><td>Kalem düğümü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>STLNR</code></td><td>Ürün ağacı numarası ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STLTY</code></td><td>Ürün ağacı kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STMAN</code></td><td>Konfigürasyon tutarsız (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STPOS</code></td><td>Ürün ağacı kalem numarası ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>STPOZ</code></td><td>Sayaç ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>SUGRD</code></td><td>Malzeme yerine geçme nedeni ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SUMBD</code></td><td>İhtiyaçların toplanma biçimi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM1</code></td><td>1. vergi sınıfı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM2</code></td><td>2. vergi sınıfı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM3</code></td><td>Malzemenin vergi sınıfı 3 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM4</code></td><td>Malzemenin vergi sınıfı 4 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM5</code></td><td>Malzemenin vergi sınıfı 5 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM6</code></td><td>Malzemenin vergi sınıfı 6 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM7</code></td><td>Malzemenin vergi sınıfı 7 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM8</code></td><td>Malzemenin vergi sınıfı 8 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXM9</code></td><td>Malzemenin vergi sınıfı 9 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standart varyant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>UEBTK</code></td><td>Sınırsız fazla teslimat (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Fazla teslim toleransı (%) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UEPVW</code></td><td>Üst kalemin kullanım amacı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UKONM</code></td><td>Ana kalemin malzeme fiyat grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>UMREF</code></td><td>İstatistik dönüşüm katsayısı ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>UMZIN</code></td><td>Hedef miktarın temel birime çevrim payı ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMZIZ</code></td><td>Hedef miktarın temel birime çevrim payı ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UNTTO</code></td><td>Eksik teslimat toleransı (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UPFLU</code></td><td>Belge akışı güncellenir göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UPMAT</code></td><td>Ana kalemin fiyat referans malzemesi ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>VBEAF</code></td><td>Sevkiyatın sabit işleme süresi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VBEAV</code></td><td>Sevkiyatın değişken işleme süresi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VBELV</code></td><td>Önceki belge ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VGREF</code></td><td>Önceki belge referansla oluştu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGTYP</code></td><td>Ekstre işlem türü grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKAUS</code></td><td>Malzemenin müşterideki kullanımı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VKGRU</code></td><td>Onarım işleminde kalemin sınıfı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Hacim birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Hacim ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VOREF</code></td><td>Referans belge tamamen kopyalandı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VPMAT</code></td><td>Planlama malzemesi ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>VPWRK</code></td><td>Planlama üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPZUO</code></td><td>Planlı ihtiyaca mahsup göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAVWR</code></td><td>Maliyet tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WGRU1</code></td><td>Malzeme grubu hiyerarşisi 1 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>WGRU2</code></td><td>Malzeme grubu hiyerarşisi 2 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>WKTNR</code></td><td>Değer sözleşmesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WKTPS</code></td><td>Değer sözleşmesi kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>XCHAR</code></td><td>Partiyle yönetilir (iç gösterge, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCHPF</code></td><td>Parti yönetimi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZIEME</code></td><td>Hedef miktarın birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZMENG</code></td><td>Hedef miktar (sözleşmelerde) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ZSCHL_K</code></td><td>Genel gider anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZWERT</code></td><td>Sözleşmenin hedef tutarı ‡</td><td>CURR (15,2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -65,7 +249,7 @@
 <p><code>I_SALESDOCUMENTITEM</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbap">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VBAP.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

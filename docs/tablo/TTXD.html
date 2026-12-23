@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TTXD tablosu: Vergi bölgesi kodunun yapısı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA TTXD tablosu: Vergi bölgesi kodunun yapısı. 8 alanın Türkçe açıklaması ve tipi: MANDT, KALSM, LENG1, LENG2, LENG3, LENG4.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TTXD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TTXD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TTXD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TTXD", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TTXD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>TTXD</code> tablosu</h1>
+<p>Vergi bölgesi kodunun yapısı ‡. SAP S/4HANA veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Havuz tablosudur: satırları veritabanında bir havuz tablosunun içinde durur. Doğrudan SQL ile bu adla okunamaz; ABAP Open SQL veya SE16 kullanın.</p>
+<p>Birincil anahtar: <code>MANDT, KALSM</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması</td><td>CHAR (6)</td></tr>
+<tr><td><code>LENG1</code></td><td>1. düzeyin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>LENG2</code></td><td>2. düzeyin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>LENG3</code></td><td>3. düzeyin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>LENG4</code></td><td>4. düzeyin uzunluğu</td><td>NUMC (2)</td></tr>
+<tr><td><code>XEXTN</code></td><td>Vergi dış sistemde hesaplanır (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFCDEST</code></td><td>RFC hedefi</td><td>CHAR (32)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#ttxd">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TTXD.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

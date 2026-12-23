@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FMFCTR table: Funds centers (responsibility centers) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table FMFCTR: Funds centers (responsibility centers). Descriptions and types of its 39 fields: MANDT, FIKRS, FICTR, DATBIS, DATAB, CTR_OBJNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMFCTR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMFCTR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMFCTR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FMFCTR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMFCTR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m20">Budget and Funds Management</a></nav>
+<h1><code>FMFCTR</code> table</h1>
+<p>Funds centers (responsibility centers) ‡. Part of the Budget and Funds Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, FIKRS, FICTR, DATBIS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Financial management area</td><td>CHAR (4)</td></tr>
+<tr><td><code>FICTR</code></td><td>Funds center</td><td>CHAR (16)</td></tr>
+<tr><td><code>DATBIS</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>DATAB</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>CTR_OBJNR</code></td><td>Status object number</td><td>CHAR (22)</td></tr>
+<tr><td><code>ERFDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERFNAME</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AENNAME</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>BOSS_CODE</code></td><td>Code of the person responsible</td><td>NUMC (8)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>BOSSOT</code></td><td>Object type of the person responsible (user, position)</td><td>CHAR (2)</td></tr>
+<tr><td><code>BOSSID</code></td><td>ID of the person responsible</td><td>CHAR (12)</td></tr>
+<tr><td><code>BOSSNAME</code></td><td>Name of the person responsible</td><td>CHAR (20)</td></tr>
+<tr><td><code>FINCODE</code></td><td>Fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUGRP</code></td><td>Authorization group</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>DECKUNG</code></td><td>Coverage eligibility indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>DATE_EXP</code></td><td>Expiry date</td><td>DATS (8)</td></tr>
+<tr><td><code>ANREDE</code></td><td>Form of address</td><td>CHAR (15)</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4</td><td>CHAR (35)</td></tr>
+<tr><td><code>STRASSE</code></td><td>Street and house number</td><td>CHAR (35)</td></tr>
+<tr><td><code>POSTLZ</code></td><td>Postal code</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT</code></td><td>City</td><td>CHAR (35)</td></tr>
+<tr><td><code>ORTSTEIL</code></td><td>District</td><td>CHAR (35)</td></tr>
+<tr><td><code>POSTFACH</code></td><td>PO box</td><td>CHAR (10)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>REGION</code></td><td>Region / state code</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T)</td><td>LANG (1)</td></tr>
+<tr><td><code>TELEFON1</code></td><td>Telephone</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELEFON2</code></td><td>Second telephone</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELEFAX</code></td><td>Fax</td><td>CHAR (31)</td></tr>
+<tr><td><code>HBKID</code></td><td>Short key of our own bank</td><td>CHAR (5)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>FIKRS</code></td><td><a href="FM01.html"><code>FM01</code></a></td><td>FIKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FMCI.html"><code>FMCI</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="FMAVCT.html"><code>FMAVCT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/21-butce-fon.md#fmfctr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FMFCTR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

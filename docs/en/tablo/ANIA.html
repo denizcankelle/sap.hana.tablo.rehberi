@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANIA table: Depreciation simulation of the investment project | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table ANIA: Depreciation simulation of the investment project. Descriptions and types of its 22 fields: MANDT, OBJNR, LFDNR, BUKRS, ANLKL, ANLAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANIA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANIA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANIA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ANIA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANIA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m3">Fixed Assets</a></nav>
+<h1><code>ANIA</code> table</h1>
+<p>Depreciation simulation of the investment project ‡. Part of the Fixed Assets module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, OBJNR, LFDNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>LFDNR</code></td><td>Sequence number</td><td>NUMC (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANLKL</code></td><td>Asset class</td><td>CHAR (8)</td></tr>
+<tr><td><code>ANLAR</code></td><td>Asset type</td><td>CHAR (5)</td></tr>
+<tr><td><code>KTOGR</code></td><td>Account determination</td><td>CHAR (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AKTIV</code></td><td>Planned capitalization date</td><td>DATS (8)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>MSFAK</code></td><td>Multiple-shift factor</td><td>DEC (3,2)</td></tr>
+<tr><td><code>GPLAB</code></td><td>Planned retirement date</td><td>DATS (8)</td></tr>
+<tr><td><code>CAUFN</code></td><td>Internal order</td><td>CHAR (12)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFPR</code></td><td>Percentage distributed to the cost center or class</td><td>DEC (5,2)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>AQZIF</code></td><td>Settlement equivalence number</td><td>DEC (10)</td></tr>
+<tr><td><code>BETRG</code></td><td>Amount distributed in the simulation</td><td>CURR (15,2)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object</td><td>CHAR (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/04-duran-varlik.md#ania">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ANIA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARA tablosu: Malzeme ana verileri (genel) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MARA tablosu: Malzeme ana verileri (genel). 20 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, MTART, MBRSH, MATKL, MEINS.">
+<meta name="description" content="SAP S/4HANA MARA tablosu: Malzeme ana verileri (genel). 177 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, MTART, MBRSH, MATKL, MEINS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARA.html">
@@ -40,6 +40,163 @@
 <tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
 <tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AEKLK</code></td><td>Net değişiklik hesabında dikkate alınır ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AESZN</code></td><td>Teknik resmin değişiklik numarası ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ALLOW_PMAT_IGNO</code></td><td>Varyantın fiyatı ana maddeden farklı olabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANIMAL_ORIGIN</code></td><td>Hayvansal kökenli, tekstil dışı parça içerir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANP</code></td><td>ANP kodu (Brezilya petrol kurumu) ‡</td><td>NUMC (9)</td></tr>
+<tr><td><code>ATTYP</code></td><td>Dağıtım türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BBTYP</code></td><td>Ürün gamı listesi türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEHVO</code></td><td>Kap (ambalaj) koşulu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BFLME</code></td><td>Genel malzemenin lojistik farklılık gösteren varyantları var ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BLANZ</code></td><td>Teknik resmin sayfa sayısı ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BLATT</code></td><td>Teknik resmin sayfa numarası ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BMATN</code></td><td>Üretici parçasının bağlı olduğu iç malzeme numarası ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>BRAND_ID</code></td><td>Marka ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BREIT</code></td><td>Genişlik ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTAT</code></td><td>Belge durumu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BWSCL</code></td><td>Tedarik kaynağı (perakende) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWVOR</code></td><td>Tedarik kuralı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CADKZ</code></td><td>CAD göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMETH</code></td><td>Miktar hesaplama yöntemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMREL</code></td><td>Konfigürasyon yönetimiyle ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COLOR</code></td><td>Renk ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>COMMODITY</code></td><td>Fiziksel emtia ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>COMPL</code></td><td>Malzeme kartının tamamlanma düzeyi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>CUOBF</code></td><td>Konfigüre edilebilir malzemenin iç nesne numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DATAB</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DG_PACK_STATUS</code></td><td>Tehlikeli madde ambalaj durumu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DISST</code></td><td>Ürün ağacındaki en alt düzey kodu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EANNR</code></td><td>Eski barkod numarası (yerini EAN11 aldı) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>EKWSL</code></td><td>Satınalma değer anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERGEI</code></td><td>İzin verilen ambalaj ağırlığının birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ERGEW</code></td><td>İzin verilen ambalaj ağırlığı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERVOE</code></td><td>İzin verilen ambalaj hacminin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ERVOL</code></td><td>İzin verilen ambalaj hacmi ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ETIAG</code></td><td>Etiketleme malzeme grubu ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>ETIAR</code></td><td>Etiket türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ETIFO</code></td><td>Etiket biçimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EXTWG</code></td><td>Dış malzeme grubu ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>FASHGRD</code></td><td>Moda derecesi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FERTH</code></td><td>Üretim veya kontrol notu ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>FORMT</code></td><td>Üretim belgesinin sayfa biçimi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FREE_CHAR</code></td><td>Varyant oluşturmada kullanılan serbest özellik değeri ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>FUELG</code></td><td>Azami doluluk oranı (hacim olarak) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>GDS_RELEVANT</code></td><td>Küresel ürün verisi eşitlemesine (GDS) gönderilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GENNR</code></td><td>Önceden ambalajlanmış genel malzeme ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GEWTO</code></td><td>Taşıma biriminin ağırlık aşım toleransı (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>GROES</code></td><td>Boyut veya ölçüler (serbest metin) ‡</td><td>CHAR (32)</td></tr>
+<tr><td><code>GTIN_VARIANT</code></td><td>Küresel ürün numarası (GTIN) varyantı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HAZMAT</code></td><td>Tehlikeli maddeyle ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HERKL</code></td><td>Menşe ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HNDLCODE</code></td><td>Elleçleme göstergesi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HOEHE</code></td><td>Yükseklik ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>HUTYP</code></td><td>Taşıma birimi türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HUTYP_DFLT</code></td><td>Standart taşıma birimi türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>IHIVI</code></td><td>Çok akışkan olmayan (yüksek viskoziteli) malzeme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ILOOS</code></td><td>Dökme veya sıvı malzeme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IMATN</code></td><td>Birbirinin yerine geçen parçalar sınıfı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>INHAL</code></td><td>Net içerik (temel fiyat için) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>INHBR</code></td><td>Brüt içerik ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>INHME</code></td><td>İçerik birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>IPMIPPRODUCT</code></td><td>Fikri mülkiyet ürünü ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>IPRKZ</code></td><td>Raf ömrünün dönem göstergesi (gün, hafta, ay, yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSCH</code></td><td>Ürün tahsisatı belirleme şeması ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZEFF</code></td><td>Etkinlik parametresi veya seri numarasıyla değişiklik yönetimi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZGVH</code></td><td>Ambalaj malzemesi kapalı kaptır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKFG</code></td><td>Malzeme konfigüre edilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Eş ürün olabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZNFM</code></td><td>Yerine geçecek malzemesi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZREV</code></td><td>Malzemeye revizyon düzeyi atanmış (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZUMW</code></td><td>Çevre açısından önemli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWSM</code></td><td>Ölçü birimi kullanım göstergesi (etken madde, parti birimi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LABOR</code></td><td>Laboratuvar / tasarım ofisi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LAENG</code></td><td>Uzunluk ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LIQDT</code></td><td>Silinme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LOGLEV_RETO</code></td><td>İadenin gönderileceği lojistik düzeyi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGUNIT</code></td><td>Lojistik ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MAGRV</code></td><td>Ambalaj malzemesi grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATFI</code></td><td>Malzeme kilitli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAXB</code></td><td>Ambalaj malzemesinin azami dolu genişliği ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MAXC</code></td><td>Ambalaj malzemesinin azami kapasitesi ‡</td><td>DEC (15,3)</td></tr>
+<tr><td><code>MAXC_TOL</code></td><td>Kapasite aşım toleransı ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>MAXDIM_UOM</code></td><td>Azami dolu ölçülerin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MAXH</code></td><td>Ambalaj malzemesinin azami dolu yüksekliği ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MAXL</code></td><td>Ambalaj malzemesinin azami dolu uzunluğu ‡</td><td>-</td></tr>
+<tr><td><code>MCOND</code></td><td>Malzeme koşul yönetimi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEABM</code></td><td>Uzunluk, genişlik ve yüksekliğin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEDIUM</code></td><td>Ortam (yayıncılık) ‡</td><td>-</td></tr>
+<tr><td><code>MFRGR</code></td><td>Malzeme navlun grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MFRNR</code></td><td>Üretici numarası (LFA1) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MFRPN</code></td><td>Üretici parça numarası ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MHDHB</code></td><td>Toplam raf ömrü ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>MHDLP</code></td><td>Depoda tüketilebilecek raf ömrü yüzdesi ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MHDRZ</code></td><td>Mal girişinde aranan asgari kalan raf ömrü ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>MLGUT</code></td><td>Boş ambalaj (kasa, şişe) ürün ağacı var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MPROF</code></td><td>Üretici parça numarası profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MSTAV</code></td><td>Dağıtım kanalları arası satış durumu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MSTDE</code></td><td>Üretim yerleri arası malzeme durumunun geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MSTDV</code></td><td>Dağıtım kanalları arası durumun geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MTPOS_MARA</code></td><td>Genel kalem kategorisi grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NORMT</code></td><td>Sektör standardı tanımı (örneğin DIN, ISO) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>NRFHG</code></td><td>Mal indiriminde bedelsiz ürüne uygundur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NSNID</code></td><td>NATO stok numarası ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>NUMTP</code></td><td>Barkod (EAN) numara kategorisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PACKCODE</code></td><td>Ambalajlama kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PICNUM</code></td><td>Yerine geçme zinciri numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>PILFERABLE</code></td><td>Çalınma riski yüksek ürün (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLGTP</code></td><td>Fiyat bandı kategorisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PMATA</code></td><td>Fiyatlandırmada esas alınan malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PROFL</code></td><td>Proje profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRZUS</code></td><td>Ambalaj üzerindeki ürün içeriği bilgisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSM_CODE</code></td><td>Koruma altındaki tür kodu ‡</td><td>-</td></tr>
+<tr><td><code>PSTAT</code></td><td>Bakımı yapılan görünümler ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>PS_SMARTFORM</code></td><td>Etiket veya form adı ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>QGRP</code></td><td>Kalite kontrol grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QMPUR</code></td><td>Satınalmada kalite yönetimi etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QQTIME</code></td><td>Karantina süresi ‡</td><td>QUAN (3)</td></tr>
+<tr><td><code>QQTIMEUOM</code></td><td>Karantina süresinin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>RAUBE</code></td><td>Depolama koşulu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RBNRM</code></td><td>Katalog profili (bakım bildirimlerinde) ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>RDMHD</code></td><td>Son kullanma tarihi yuvarlama kuralı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RETDELC</code></td><td>İade kodu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RMATP</code></td><td>Ambalajlama için referans malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>SAISJ</code></td><td>Sezon yılı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAISO</code></td><td>Sezon ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAITY</code></td><td>Sezon dalgası (rollout) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SATNR</code></td><td>Bağlı olduğu üretim yerleri arası konfigüre edilebilir malzeme veya genel ürün ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>SERIAL</code></td><td>Seri numarası profili (depo tarafı) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERLV</code></td><td>Seri numarasının benzersizlik düzeyi (boş: malzeme içinde, 1: ekipman numarasıyla aynı) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SIZE1</code></td><td>Ana beden ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SIZE2</code></td><td>İkinci beden ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SLED_BBD</code></td><td>Tarih türü (son kullanma veya tavsiye edilen tüketim) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPROF</code></td><td>Rakip fiyat değerlendirme profili ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STFAK</code></td><td>İstiflenebilirlik katsayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>STOFF</code></td><td>Tehlikeli madde numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TAKLV</code></td><td>Malzemenin vergi sınıfı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TARE_VAR</code></td><td>Dara ağırlığı değişkendir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TEMPB</code></td><td>Sıcaklık koşulu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TRAGR</code></td><td>Taşıma grubu (rota belirlemede kullanılır) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VABME</code></td><td>Değişken satınalma sipariş birimi etkin ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VHART</code></td><td>Ambalaj malzemesi türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Hacim birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLTO</code></td><td>Taşıma biriminin hacim aşım toleransı (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Hacim ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VPREH</code></td><td>Karşılaştırma fiyatı birimi ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VPSTA</code></td><td>Tamamlanmış bakım durumu (malzemenin açılmış bütün görünümleri) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>WEORA</code></td><td>Menşe sınırlaması kabul koşulu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WESCH</code></td><td>Basılacak mal giriş fişi sayısı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WHMATGR</code></td><td>Depo malzeme grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WHSTC</code></td><td>Depolama koşulu (depo tarafı) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WRKST</code></td><td>Malzemenin yapıldığı temel madde (metin) ‡</td><td>CHAR (48)</td></tr>
+<tr><td><code>XGCHP</code></td><td>Onaylı parti kaydı zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEIAR</code></td><td>Teknik resim belge türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ZEIFO</code></td><td>Teknik resmin sayfa biçimi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZEINR</code></td><td>Teknik resim numarası (belge yönetimi dışında) ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>ZEIVR</code></td><td>Teknik resmin sürümü ‡</td><td>CHAR (2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -47,12 +204,12 @@
 <tr><td><code>MATKL</code></td><td><a href="T023T.html"><code>T023T</code></a></td><td>MATKL eşit, dil filtreli</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="KEKO.html"><code>KEKO</code></a>, <a href="CKIS.html"><code>CKIS</code></a>, <a href="VBAP.html"><code>VBAP</code></a>, <a href="VBFA.html"><code>VBFA</code></a>, <a href="LIPS.html"><code>LIPS</code></a>, <a href="VBRP.html"><code>VBRP</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="VBBE.html"><code>VBBE</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="EQUK.html"><code>EQUK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="RBMA.html"><code>RBMA</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="MAKT.html"><code>MAKT</code></a>, <a href="MARC.html"><code>MARC</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MBEW.html"><code>MBEW</code></a>, <a href="MARM.html"><code>MARM</code></a>, <a href="MVKE.html"><code>MVKE</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MCHB.html"><code>MCHB</code></a>, <a href="MSKA.html"><code>MSKA</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="RESB.html"><code>RESB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="MEAN.html"><code>MEAN</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="MLAN.html"><code>MLAN</code></a>, <a href="MSPR.html"><code>MSPR</code></a>, <a href="MVER.html"><code>MVER</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="MAMT.html"><code>MAMT</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="AFPO.html"><code>AFPO</code></a>, <a href="MAST.html"><code>MAST</code></a>, <a href="STPO.html"><code>STPO</code></a>, <a href="MAPL.html"><code>MAPL</code></a>, <a href="PLAF.html"><code>PLAF</code></a>, <a href="MDKP.html"><code>MDKP</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QMEL.html"><code>QMEL</code></a>, <a href="QALT.html"><code>QALT</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="QINF.html"><code>QINF</code></a>, <a href="QMAT.html"><code>QMAT</code></a>, <a href="EQUI.html"><code>EQUI</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="LTAP.html"><code>LTAP</code></a>, <a href="LQUA.html"><code>LQUA</code></a>, <a href="LTBP.html"><code>LTBP</code></a>, <a href="MLGN.html"><code>MLGN</code></a>, <a href="MLGT.html"><code>MLGT</code></a>, <a href="PACKPO.html"><code>PACKPO</code></a>, <a href="VEPO.html"><code>VEPO</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="LFEI.html"><code>LFEI</code></a>, <a href="KEKO.html"><code>KEKO</code></a>, <a href="CKIS.html"><code>CKIS</code></a>, <a href="COKEY.html"><code>COKEY</code></a>, <a href="CKPE.html"><code>CKPE</code></a>, <a href="VBAP.html"><code>VBAP</code></a>, <a href="VBFA.html"><code>VBFA</code></a>, <a href="LIPS.html"><code>LIPS</code></a>, <a href="VBRP.html"><code>VBRP</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="VBBE.html"><code>VBBE</code></a>, <a href="A004.html"><code>A004</code></a>, <a href="A304.html"><code>A304</code></a>, <a href="TVPOD.html"><code>TVPOD</code></a>, <a href="WBRP.html"><code>WBRP</code></a>, <a href="AUPO.html"><code>AUPO</code></a>, <a href="WAKP.html"><code>WAKP</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="EQUK.html"><code>EQUK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="RBMA.html"><code>RBMA</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="A017.html"><code>A017</code></a>, <a href="EKBEH.html"><code>EKBEH</code></a>, <a href="EKUB.html"><code>EKUB</code></a>, <a href="EKBO.html"><code>EKBO</code></a>, <a href="EBUB.html"><code>EBUB</code></a>, <a href="EKPB.html"><code>EKPB</code></a>, <a href="EBOX.html"><code>EBOX</code></a>, <a href="MAKT.html"><code>MAKT</code></a>, <a href="MARC.html"><code>MARC</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MBEW.html"><code>MBEW</code></a>, <a href="MARM.html"><code>MARM</code></a>, <a href="MVKE.html"><code>MVKE</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MCHB.html"><code>MCHB</code></a>, <a href="MSKA.html"><code>MSKA</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="RESB.html"><code>RESB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="MEAN.html"><code>MEAN</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="MLAN.html"><code>MLAN</code></a>, <a href="MSPR.html"><code>MSPR</code></a>, <a href="MVER.html"><code>MVER</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="MAMT.html"><code>MAMT</code></a>, <a href="MAPR.html"><code>MAPR</code></a>, <a href="MOFF.html"><code>MOFF</code></a>, <a href="MLEA.html"><code>MLEA</code></a>, <a href="MARI.html"><code>MARI</code></a>, <a href="MAEX.html"><code>MAEX</code></a>, <a href="MAPE.html"><code>MAPE</code></a>, <a href="MYMS.html"><code>MYMS</code></a>, <a href="MYMP.html"><code>MYMP</code></a>, <a href="MYMFT.html"><code>MYMFT</code></a>, <a href="MSCA.html"><code>MSCA</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="AFPO.html"><code>AFPO</code></a>, <a href="MAST.html"><code>MAST</code></a>, <a href="STPO.html"><code>STPO</code></a>, <a href="MAPL.html"><code>MAPL</code></a>, <a href="PLAF.html"><code>PLAF</code></a>, <a href="MDKP.html"><code>MDKP</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="KDST.html"><code>KDST</code></a>, <a href="MDFD.html"><code>MDFD</code></a>, <a href="COCH.html"><code>COCH</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="BLPK.html"><code>BLPK</code></a>, <a href="COCHP.html"><code>COCHP</code></a>, <a href="PBIC.html"><code>PBIC</code></a>, <a href="PBID.html"><code>PBID</code></a>, <a href="PBIV.html"><code>PBIV</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QMEL.html"><code>QMEL</code></a>, <a href="QALT.html"><code>QALT</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="QINF.html"><code>QINF</code></a>, <a href="QMAT.html"><code>QMAT</code></a>, <a href="PLMW.html"><code>PLMW</code></a>, <a href="QPRS.html"><code>QPRS</code></a>, <a href="QCPR.html"><code>QCPR</code></a>, <a href="EQUI.html"><code>EQUI</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="SERI.html"><code>SERI</code></a>, <a href="HIMA.html"><code>HIMA</code></a>, <a href="INET.html"><code>INET</code></a>, <a href="PRST.html"><code>PRST</code></a>, <a href="LTAP.html"><code>LTAP</code></a>, <a href="LQUA.html"><code>LQUA</code></a>, <a href="LTBP.html"><code>LTBP</code></a>, <a href="MLGN.html"><code>MLGN</code></a>, <a href="MLGT.html"><code>MLGT</code></a>, <a href="PACKPO.html"><code>PACKPO</code></a>, <a href="VEPO.html"><code>VEPO</code></a>, <a href="LINV.html"><code>LINV</code></a>, <a href="CKPS.html"><code>CKPS</code></a>, <a href="KALM.html"><code>KALM</code></a>, <a href="KALO.html"><code>KALO</code></a>, <a href="AEZU.html"><code>AEZU</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PRODUCT, I_PRODUCTPROCUREMENT, I_PRODUCTQM, I_PRODUCTSALES</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mara">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MARA.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

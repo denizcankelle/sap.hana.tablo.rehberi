@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PPDIT table: Payroll posting to accounting: document item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PPDIT: Payroll posting to accounting: document item. Descriptions and types of its 46 fields: CLIENT, DOCNUM, DOCLIN, ITTYP, BUKRS, SGTXT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PPDIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PPDIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PPDIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PPDIT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PPDIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>PPDIT</code> table</h1>
+<p>Payroll posting to accounting: document item ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>CLIENT, DOCNUM, DOCLIN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLIENT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>DOCNUM</code></td><td>IDoc number</td><td>NUMC (10)</td></tr>
+<tr><td><code>DOCLIN</code></td><td>Document line</td><td>NUMC (10)</td></tr>
+<tr><td><code>ITTYP</code></td><td>Item category (asset, liability, revenue, expense)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>KTOSL</code></td><td>Account determination transaction key</td><td>CHAR (3)</td></tr>
+<tr><td><code>HKONT</code></td><td>G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code)</td><td>CHAR (2)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code</td><td>CHAR (15)</td></tr>
+<tr><td><code>ABPER</code></td><td>Settlement period</td><td>ACCP (6)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field</td><td>CHAR (18)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance)</td><td>CHAR (12)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Cost object</td><td>CHAR (12)</td></tr>
+<tr><td><code>POSNR</code></td><td>WBS element</td><td>NUMC (8)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number</td><td>CHAR (12)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operation number</td><td>CHAR (4)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Sales order</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Sales order item</td><td>NUMC (6)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center</td><td>CHAR (16)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item</td><td>CHAR (14)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZFBDT</code></td><td>Baseline date for the due date calculation</td><td>DATS (8)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Payment method supplement</td><td>CHAR (2)</td></tr>
+<tr><td><code>SUBST</code></td><td>Account assignment object was replaced by another object (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity (hours, days)</td><td>DEC (15,2)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>CURTP</code></td><td>Currency type (10: Company code)</td><td>CHAR (2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>WRBTR</code></td><td>Amount in document currency (unsigned)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>FWBAS</code></td><td>Tax base (document currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>LTLST</code></td><td>Activity type</td><td>CHAR (6)</td></tr>
+<tr><td><code>FIPEX</code></td><td>Commitment item</td><td>CHAR (24)</td></tr>
+<tr><td><code>RCOMP</code></td><td>Company to which it belongs (T880)</td><td>CHAR (6)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Condition type</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTAT</code></td><td>Statistical condition; not included in the amount</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant</td><td>CHAR (20)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Segment</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+<tr><td><code>DOCNUM</code></td><td><a href="PPDHD.html"><code>PPDHD</code></a></td><td>DOCNUM is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#ppdit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PPDIT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

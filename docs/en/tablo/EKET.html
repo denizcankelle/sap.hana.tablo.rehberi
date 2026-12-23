@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKET table: Purchasing schedule lines | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EKET: Purchasing schedule lines. Descriptions and types of its 10 fields: MANDT, EBELN, EBELP, ETENR, EINDT, MENGE.">
+<meta name="description" content="SAP S/4HANA table EKET: Purchasing schedule lines. Descriptions and types of its 46 fields: MANDT, EBELN, EBELP, ETENR, EINDT, MENGE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKET.html">
@@ -30,6 +30,42 @@
 <tr><td><code>WAMNG</code></td><td>Quantity issued in the stock transfer</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>BANFN</code></td><td>Purchase requisition number</td><td>CHAR (10)</td></tr>
 <tr><td><code>BNFPO</code></td><td>Purchase requisition item</td><td>NUMC (5)</td></tr>
+<tr><td><code>ABART</code></td><td>Release type (1: Forecast, 2: Just-in-time) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALTDT</code></td><td>Previous delivery date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AMENG</code></td><td>Previous quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ANZSN</code></td><td>Number of serial numbers ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>AULWE</code></td><td>Route schedule ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEDAT</code></td><td>Document date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CHKOM</code></td><td>Subcontracting components were changed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DABMG</code></td><td>Quantity regarded as received for MRP ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>DAT01</code></td><td>Date 1 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ELDAT</code></td><td>Latest date of the goods receipt ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ELUHR</code></td><td>Latest time of the goods receipt ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ESTKZ</code></td><td>Creation indicator (B: MRP, F: Production order, R: Manual) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FIXKZ</code></td><td>Value was fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GLMNG</code></td><td>Cumulative goods issue quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LDDAT</code></td><td>Loading date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDUHR</code></td><td>Loading time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LICHA</code></td><td>Vendor&#x27;s batch number ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>LPEIN</code></td><td>Delivery date type (day, week, month) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAHNZ</code></td><td>Number of reminders sent ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MBDAT</code></td><td>Material availability date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MBUHR</code></td><td>Time at which the material will be available ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MNG02</code></td><td>Quantity committed ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>NODISP</code></td><td>Reservation or requisition is not considered in MRP ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QUNUM</code></td><td>Quota arrangement number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QUPOS</code></td><td>Quota item ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>RSNUM</code></td><td>Reservation number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SERNR</code></td><td>Serial number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SLFDT</code></td><td>Statistical delivery date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDDAT</code></td><td>Transportation planning date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDUHR</code></td><td>Transportation planning time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UZEIT</code></td><td>Time / hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VERID</code></td><td>Production version ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planned goods issue date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>WAUHR</code></td><td>Goods issue time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>WESBB</code></td><td>Goods receipt in valuated blocked stock (order unit) ‡</td><td>QUAN (13,3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -39,7 +75,7 @@
 <p><code>I_PURORDSCHEDULELINEAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#eket">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EKET.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

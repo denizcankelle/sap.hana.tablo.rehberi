@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0002 tablosu: Kişisel veriler (bilgi tipi 0002) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PA0002 tablosu: Kişisel veriler (bilgi tipi 0002). 15 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA PA0002 tablosu: Kişisel veriler (bilgi tipi 0002). 55 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0002.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0002.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0002.html">
@@ -35,10 +35,50 @@
 <tr><td><code>NATIO</code></td><td>Uyruk</td><td>CHAR (3)</td></tr>
 <tr><td><code>FAMST</code></td><td>Medeni durum</td><td>CHAR (1)</td></tr>
 <tr><td><code>PERID</code></td><td>Kimlik numarası</td><td>CHAR (20)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>INITS</code></td><td>Adının ilk harfleri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NAME2</code></td><td>Ad / unvan 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NACH2</code></td><td>İkinci soyadı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>CNAME</code></td><td>Tam ad ‡</td><td>CHAR (80)</td></tr>
+<tr><td><code>TITEL</code></td><td>Unvan ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TITL2</code></td><td>İkinci unvan ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>NAMZU</code></td><td>Ad eki (diğer unvan) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VORSW</code></td><td>Soyadı ön eki ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VORS2</code></td><td>Doğum soyadının ön eki ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>RUFNM</code></td><td>Bilinen adı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MIDNM</code></td><td>İkinci (orta) ad ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KNZNM</code></td><td>Ad biçimi göstergesi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ANRED</code></td><td>Hitap (Bay, Bayan, Firma) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GBLND</code></td><td>Doğum ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GBDEP</code></td><td>Doğum yerinin ili veya bölgesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GBORT</code></td><td>Doğum yeri ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NATI2</code></td><td>İkinci uyruk ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>NATI3</code></td><td>Üçüncü uyruk ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPRSL</code></td><td>Dil anahtarı ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>KONFE</code></td><td>Mezhep / din ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FAMDT</code></td><td>Medeni durumun başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANZKD</code></td><td>Çocuk sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>NACON</code></td><td>Soyadları arasındaki bağlaç ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERMO</code></td><td>Personel kimlik biçimi değiştiricisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GBPAS</code></td><td>Pasaporttaki doğum tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GBJHR</code></td><td>Doğum yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>GBMON</code></td><td>Doğum ayı ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>GBTAG</code></td><td>Doğum günü ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>NCHMC</code></td><td>Soyadı (arama yardımı alanı) ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>VNAMC</code></td><td>Ad (arama yardımı alanı) ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>NAMZ2</code></td><td>Doğum soyadının eki ‡</td><td>CHAR (15)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa0002">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA0002.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>COEP tablosu: Kontrol belgesi kalemleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA COEP tablosu: Kontrol belgesi kalemleri. 16 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, BELNR, BUZEI, GJAHR, OBJNR.">
+<meta name="description" content="SAP S/4HANA COEP tablosu: Kontrol belgesi kalemleri. 79 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, BELNR, BUZEI, GJAHR, OBJNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COEP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COEP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COEP.html">
@@ -37,14 +37,79 @@
 <tr><td><code>MBGBTR</code></td><td>Miktar</td><td>QUAN</td></tr>
 <tr><td><code>BEKNZ</code></td><td>Borç/alacak göstergesi</td><td>CHAR (1)</td></tr>
 <tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Defter ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TWAER</code></td><td>İşlem para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>MEGBTR</code></td><td>Toplam miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEINB</code></td><td>Kaydedilen ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VRGNG</code></td><td>İşlem (iş hareketi) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Menşe grubu ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PARGB</code></td><td>Karşı iş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAROB</code></td><td>Karşı (ortak) nesne ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>PAROB1</code></td><td>Karşı nesne (kaynak) ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>USPOB</code></td><td>Masrafın kaynak nesnesi ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>OWAER</code></td><td>Nesne para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>GKONT</code></td><td>Karşı hesap ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GKOAR</code></td><td>Karşı hesabın türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Faaliyet türü ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>WKFBTR</code></td><td>Kontrol alanı para biriminde sabit tutar ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>REFBZ</code></td><td>Referans belgenin kalemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>SEGMENT</code></td><td>Bölüm (segment) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWSTRAT</code></td><td>Fiyat belirleme stratejisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BELTP</code></td><td>Borç türü ‡</td><td>NUMC (1)</td></tr>
+<tr><td><code>BTRKL</code></td><td>Tutar sınıfı ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Bütçe dönemi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BW_REFBZ</code></td><td>İşlem sürümündeki belge satırı ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Mutabakat referans tarihi (alıcı) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERLKZ</code></td><td>Kalem tamamlandı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fon ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>LOGSYSO</code></td><td>Nesnenin mantıksal sistemi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOGSYSP</code></td><td>Karşı nesnenin mantıksal sistemi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MBFBTR</code></td><td>Girilen sabit miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEFBTR</code></td><td>Sabit miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MVFLG</code></td><td>Miktar tam değil göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNR_HK</code></td><td>Kaynak nesne ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJNR_N1</code></td><td>Yan hesap tayini 1 ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJNR_N2</code></td><td>Yan hesap tayini 2 ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJNR_N3</code></td><td>Yan hesap tayini 3 ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>PAFBTR</code></td><td>Sabit fiyat farkı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>PAGBTR</code></td><td>Toplam fiyat farkı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PBUKRS</code></td><td>Karşı şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PFKBER</code></td><td>Karşı fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>PGEBER</code></td><td>Karşı fon ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PGRANT_NBR</code></td><td>Karşı hibe ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>PKSTAR</code></td><td>Karşı masraf çeşidi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRODPER</code></td><td>Üretim ayı ‡</td><td>-</td></tr>
+<tr><td><code>PSCOPE</code></td><td>Karşı nesne sınıfı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PSEGMENT</code></td><td>Karşı bölüm (segment) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QMNUM</code></td><td>Bildirim numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>RBEST</code></td><td>Taahhüt referans belgesi kategorisi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>REFBZ_FI</code></td><td>Muhasebe belgesinin kalemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Nesne sınıfı (OCOST: Genel gider, PRODT: Üretim, INVST: Yatırım) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TIMESTMP</code></td><td>Kaydın zaman damgası ‡</td><td>DEC (16)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Hesap tayini sıra numarası ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZLENR</code></td><td>Kaynak belgenin kalemi ‡</td><td>NUMC (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>KOKRS, BELNR</code></td><td><a href="COBK.html"><code>COBK</code></a></td><td>İki alan da eşit</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="COEPT.html"><code>COEPT</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#coep">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/COEP.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

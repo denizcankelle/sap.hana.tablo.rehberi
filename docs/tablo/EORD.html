@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EORD tablosu: Kaynak listesi | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EORD tablosu: Kaynak listesi. 12 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, ZEORD, VDATU, BDATU.">
+<meta name="description" content="SAP S/4HANA EORD tablosu: Kaynak listesi. 24 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, ZEORD, VDATU, BDATU.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EORD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EORD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EORD.html">
@@ -32,6 +32,18 @@
 <tr><td><code>EBELP</code></td><td>Satınalma belge kalemi</td><td>NUMC (5)</td></tr>
 <tr><td><code>FLIFN</code></td><td>Sabit satıcı (X) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>NOTKZ</code></td><td>Bloke kaynak (X) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUTET</code></td><td>Kaynağın MRP&#x27;de kullanımı (1: Talepte, 2: Termin satırında) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMATN</code></td><td>Üretici parça malzemesi (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EORTP</code></td><td>Kaynak listesi kaydının kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FEBEL</code></td><td>Sabit çerçeve sözleşme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRESW</code></td><td>Sabit tedarik üretim yeri (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSY</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>RESWK</code></td><td>Stok nakli siparişinde gönderen üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRTYP</code></td><td>Tedarik kaynağının sözleşme türü (K: Sözleşme, L: Teslimat planı) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -43,7 +55,7 @@
 <p><code>I_MPPURCHASINGSOURCEITEM</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#eord">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EORD.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

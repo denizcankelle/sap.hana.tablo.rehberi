@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VTBFHAPO tablosu: Hazine işleminin akışları (tutar, tarih, ödeme) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VTBFHAPO tablosu: Hazine işleminin akışları (tutar, tarih, ödeme). 56 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, RFHA, RFHAZU, RFHAZB, ABASTAGE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTBFHAPO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTBFHAPO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBFHAPO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VTBFHAPO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTBFHAPO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m19">Hazine ve Finansal İşlemler</a></nav>
+<h1><code>VTBFHAPO</code> tablosu</h1>
+<p>Hazine işleminin akışları (tutar, tarih, ödeme) ‡. SAP S/4HANA veritabanında, Hazine ve Finansal İşlemler modülünde yer alır.</p>
+<p class="not">İşlemin nakit akışlarını tutar: anapara, faiz, masraf. Nakit planlama ve muhasebe kaydı bu satırlardan üretilir.</p>
+<p>Birincil anahtar: <code>MANDT, BUKRS, RFHA, RFHAZU, RFHAZB</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>RFHA</code></td><td>Finansal işlem numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>RFHAZU</code></td><td>İşlemin faaliyet numarası</td><td>NUMC (5)</td></tr>
+<tr><td><code>RFHAZB</code></td><td>İşlemin akış numarası</td><td>NUMC (4)</td></tr>
+<tr><td><code>ABASTAGE</code></td><td>Faiz hesabında baz gün sayısı</td><td>NUMC (6)</td></tr>
+<tr><td><code>ASTUECK</code></td><td>Adet</td><td>DEC (15,5)</td></tr>
+<tr><td><code>ATAGE</code></td><td>Faiz günü sayısı</td><td>NUMC (6)</td></tr>
+<tr><td><code>AWKEY</code></td><td>Kaynak belge anahtarı</td><td>CHAR (20)</td></tr>
+<tr><td><code>BBASIS</code></td><td>Hesaplama matrahı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BBBETR</code></td><td>Kayıt tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BHWBETR</code></td><td>Yerel para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BZBETR</code></td><td>Ödeme para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>CRUSER</code></td><td>Oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>DCRDAT</code></td><td>Oluşturma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DUPDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DZTERM</code></td><td>Ödeme veya teslim tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>LANDL</code></td><td>Mal veya hizmeti sağlayan ülke</td><td>CHAR (3)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Merkez bankası bildirim göstergesi</td><td>CHAR (3)</td></tr>
+<tr><td><code>MNDID</code></td><td>SEPA talimat numarası</td><td>CHAR (35)</td></tr>
+<tr><td><code>PRKEY</code></td><td>Birincil etiket (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Paketlenen miktar (temel birim)</td><td>-</td></tr>
+<tr><td><code>RANL</code></td><td>Menkul kıymet numarası (sınıf)</td><td>CHAR (13)</td></tr>
+<tr><td><code>RANTYP</code></td><td>Sözleşme türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>RGATT</code></td><td>Menkul kıymet sınıfı</td><td>CHAR (13)</td></tr>
+<tr><td><code>RHANDPL</code></td><td>Borsa</td><td>CHAR (10)</td></tr>
+<tr><td><code>RLDEPO</code></td><td>Menkul kıymet hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>SBERFIMA</code></td><td>Nakit akışı hesaplama kategorisi</td><td>CHAR (4)</td></tr>
+<tr><td><code>SKOART</code></td><td>Finansal koşul türü</td><td>NUMC (4)</td></tr>
+<tr><td><code>SKURSART</code></td><td>Kur veya fiyat türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>SSIGN</code></td><td>Akışın yönü (+ giriş, - çıkış)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STATUS</code></td><td>Akış kaleminin durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>TCRTIM</code></td><td>Oluşturma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>TUPTIM</code></td><td>Son değişiklik saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>UPUSER</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Ödeme yöntemi eki</td><td>CHAR (2)</td></tr>
+<tr><td><code>WBASIS</code></td><td>Baz para birimi (genellikle yerel)</td><td>CUKY (5)</td></tr>
+<tr><td><code>WZBETR</code></td><td>Ödeme para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı</td><td>CHAR (18)</td></tr>
+<tr><td><code>ZWELS</code></td><td>Ödeme yöntemleri</td><td>CHAR (10)</td></tr>
+<tr><td><code>SFHAZBA</code></td><td>Akış türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>DBUCHUNG</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DFAELL</code></td><td>Vade tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DVALUT</code></td><td>Hesaplama (valör) tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>DBERVON</code></td><td>Hesaplama döneminin başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>DBERBIS</code></td><td>Hesaplama döneminin bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>PKOND</code></td><td>Koşul yüzdesi (faiz oranı)</td><td>DEC (10,7)</td></tr>
+<tr><td><code>SSTORNOBWG</code></td><td>Akış ters kaydedildi göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>RAHABKI</code></td><td>Kendi ana bankamız</td><td>CHAR (5)</td></tr>
+<tr><td><code>RAHKTID</code></td><td>Kendi banka hesabımız</td><td>CHAR (5)</td></tr>
+<tr><td><code>RPZAHL</code></td><td>Ödeme yapılan iş ortağı</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPBANK</code></td><td>Ödeme yapılan tarafın banka bilgisi</td><td>CHAR (4)</td></tr>
+<tr><td><code>KHWKURS</code></td><td>Yerel para birimi kuru</td><td>-</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>BUKRS, RFHA</code></td><td><a href="VTBFHA.html"><code>VTBFHA</code></a></td><td>Alanların hepsi eşit</td></tr>
+<tr><td><code>SFHAZBA</code></td><td><a href="TZB0A.html"><code>TZB0A</code></a></td><td>SFHAZBA = TZB0A.SBEWART</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/20-hazine.md#vtbfhapo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VTBFHAPO.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

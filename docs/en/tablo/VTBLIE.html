@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VTBLIE table: Limit utilization by transaction | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VTBLIE: Limit utilization by transaction. Descriptions and types of its 12 fields: MANDT, TLI, OBJNR, SLE, SLI, DLI.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBLIE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTBLIE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBLIE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VTBLIE", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBLIE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m19">Treasury and Financial Transactions</a></nav>
+<h1><code>VTBLIE</code> table</h1>
+<p>Limit utilization by transaction ‡. Part of the Treasury and Financial Transactions module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, TLI, OBJNR, SLE, SLI, DLI, VLI</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>TLI</code></td><td>Object number category</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>SLE</code></td><td>Limit utilization calculation method</td><td>NUMC (2)</td></tr>
+<tr><td><code>SLI</code></td><td>Limit utilization status</td><td>NUMC (1)</td></tr>
+<tr><td><code>DLI</code></td><td>Reference date of the limit utilization</td><td>DATS (8)</td></tr>
+<tr><td><code>VLI</code></td><td>Validity start of the limit utilization</td><td>DATS (8)</td></tr>
+<tr><td><code>BLI</code></td><td>Limit utilization amount</td><td>CURR (17,2)</td></tr>
+<tr><td><code>CLI</code></td><td>Risk amount of the transaction</td><td>CURR (17,2)</td></tr>
+<tr><td><code>COLI</code></td><td>Collateral amount of the transaction</td><td>CURR (17,2)</td></tr>
+<tr><td><code>WLI</code></td><td>Currency of the transaction</td><td>CUKY (5)</td></tr>
+<tr><td><code>RLI</code></td><td>Risk period (months)</td><td>NUMC (4)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/20-hazine.md#vtblie">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VTBLIE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CSKS table: Cost centers | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table CSKS: Cost centers. Descriptions and types of its 15 fields: MANDT, KOKRS, KOSTL, DATBI, DATAB, BUKRS.">
+<meta name="description" content="SAP S/4HANA table CSKS: Cost centers. Descriptions and types of its 68 fields: MANDT, KOKRS, KOSTL, DATBI, DATAB, BUKRS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSKS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSKS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSKS.html">
@@ -36,6 +36,59 @@
 <tr><td><code>BKZKP</code></td><td>Lock for actual primary postings</td><td>CHAR (1)</td></tr>
 <tr><td><code>BKZKS</code></td><td>Lock for actual secondary postings</td><td>CHAR (1)</td></tr>
 <tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>ABTEI</code></td><td>Department or division ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AFUNK</code></td><td>Alternative function of the cost center ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BKZER</code></td><td>Actual revenue posting is locked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BKZOB</code></td><td>Locked for commitment updates (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CCKEY</code></td><td>Cost collector key ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CPD_TEMPL</code></td><td>Activity-dependent formula planning template ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CPI_TEMPL</code></td><td>Activity-independent formula planning template ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DATLT</code></td><td>Data communication line number ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>DRNAM</code></td><td>Report printer ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FUNKT</code></td><td>Function ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOMPL</code></td><td>Posting completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSZSCHL</code></td><td>Overhead key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Usage of the condition table (A: Pricing) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MGEFL</code></td><td>Quantity is also recorded (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NKOST</code></td><td>Replacement cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT01</code></td><td>City ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>ORT02</code></td><td>District ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PKZER</code></td><td>Revenue planning is locked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PKZKP</code></td><td>Primary cost planning is locked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PKZKS</code></td><td>Secondary cost planning is locked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Postal code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SCD_TEMPL</code></td><td>Activity-dependent allocation template ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SCI_TEMPL</code></td><td>Activity-independent allocation template ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKD_TEMPL</code></td><td>Actual statistical key figure template (activity-dependent) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKI_TEMPL</code></td><td>Actual statistical key figure template (activity-independent) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STAKZ</code></td><td>Statistical cost center indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>TELBX</code></td><td>Telebox number ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telephone ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELF2</code></td><td>Second telephone number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELFX</code></td><td>Fax number ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teletex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Telex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>USNAM</code></td><td>User ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VERAK_USER</code></td><td>User name of the person responsible ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VMETH</code></td><td>Allowed distribution methods ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -44,12 +97,12 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="CSKT.html"><code>CSKT</code></a>, <a href="RKPF.html"><code>RKPF</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="CSKT.html"><code>CSKT</code></a>, <a href="AUAA.html"><code>AUAA</code></a>, <a href="CBPR.html"><code>CBPR</code></a>, <a href="ANLQ.html"><code>ANLQ</code></a>, <a href="ANIA.html"><code>ANIA</code></a>, <a href="WBRP.html"><code>WBRP</code></a>, <a href="RKPF.html"><code>RKPF</code></a>, <a href="AFRV.html"><code>AFRV</code></a>, <a href="IMPR.html"><code>IMPR</code></a>, <a href="PA0017.html"><code>PA0017</code></a>, <a href="PPDIT.html"><code>PPDIT</code></a>, <a href="USR03.html"><code>USR03</code></a>, <a href="VWBEKI.html"><code>VWBEKI</code></a>, <a href="VWBEPP.html"><code>VWBEPP</code></a>, <a href="VWORDE.html"><code>VWORDE</code></a>, <a href="VDBEPI.html"><code>VDBEPI</code></a>, <a href="VDBEPP.html"><code>VDBEPP</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_COSTCENTER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#csks">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CSKS.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

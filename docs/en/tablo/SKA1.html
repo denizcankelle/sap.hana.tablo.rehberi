@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SKA1 table: G/L account master (chart of accounts level) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table SKA1: G/L account master (chart of accounts level). Descriptions and types of its 13 fields: MANDT, KTOPL, SAKNR, XBILK, GLACCOUNT_TYPE, GVTYP.">
+<meta name="description" content="SAP S/4HANA table SKA1: G/L account master (chart of accounts level). Descriptions and types of its 19 fields: MANDT, KTOPL, SAKNR, XBILK, GLACCOUNT_TYPE, GVTYP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SKA1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/SKA1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/SKA1.html">
@@ -33,14 +33,20 @@
 <tr><td><code>XSPEB</code></td><td>Blocked for posting</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>MCOD1</code></td><td>Search term: name 1 ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MUSTR</code></td><td>Sample account number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAKAN</code></td><td>Account number in significant length ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>XSPEA</code></td><td>Closed for account creation (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPEP</code></td><td>Blocked for planning (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="SKAT.html"><code>SKAT</code></a>, <a href="SKB1.html"><code>SKB1</code></a>, <a href="T004.html"><code>T004</code></a>, <a href="T077S.html"><code>T077S</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="SKAT.html"><code>SKAT</code></a>, <a href="SKB1.html"><code>SKB1</code></a>, <a href="T004.html"><code>T004</code></a>, <a href="T077S.html"><code>T077S</code></a>, <a href="T074.html"><code>T074</code></a>, <a href="T095B.html"><code>T095B</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_GLACCOUNTINCHARTOFACCOUNTS</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#ska1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SKA1.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

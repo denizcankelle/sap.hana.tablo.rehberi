@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MAST table: Assignment of material to BOM | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MAST: Assignment of material to BOM. Descriptions and types of its 8 fields: MANDT, MATNR, WERKS, STLAN, STLNR, STLAL.">
+<meta name="description" content="SAP S/4HANA table MAST: Assignment of material to BOM. Descriptions and types of its 13 fields: MANDT, MATNR, WERKS, STLAN, STLNR, STLAL.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MAST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MAST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MAST.html">
@@ -28,6 +28,11 @@
 <tr><td><code>STLAL</code></td><td>Alternative BOM</td><td>CHAR (2)</td></tr>
 <tr><td><code>LOSVN</code></td><td>Start of the lot size interval</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>LOSBS</code></td><td>End of the lot size interval</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CSLTY</code></td><td>Configured material (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -39,7 +44,7 @@
 <p><a href="MKAL.html"><code>MKAL</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#mast">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MAST.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

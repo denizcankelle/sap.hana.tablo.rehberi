@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MBEW table: Material valuation | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MBEW: Material valuation. Descriptions and types of its 13 fields: MANDT, MATNR, BWKEY, BWTAR, BKLAS, VPRSV.">
+<meta name="description" content="SAP S/4HANA table MBEW: Material valuation. Descriptions and types of its 107 fields: MANDT, MATNR, BWKEY, BWTAR, BKLAS, VPRSV.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MBEW.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MBEW.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MBEW.html">
@@ -34,6 +34,100 @@
 <tr><td><code>SALK3</code></td><td>Value of valuated stock</td><td>CURR</td></tr>
 <tr><td><code>KALN1</code></td><td>Cost estimate number</td><td>NUMC (12)</td></tr>
 <tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Fiscal year of the valuation data ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Period of the valuation data ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Valuation category (split valuation) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SALKV</code></td><td>Stock value at moving average ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VMKUM</code></td><td>Previous period stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMSAL</code></td><td>Previous period stock value ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VMVPR</code></td><td>Previous period price control ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VMVER</code></td><td>Previous period moving average price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VMSTP</code></td><td>Previous period standard price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VMPEI</code></td><td>Previous period price unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VJKUM</code></td><td>Previous year stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VJSAL</code></td><td>Previous year stock value ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VJVER</code></td><td>Previous year moving average price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VJSTP</code></td><td>Previous year standard price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>STPRV</code></td><td>Previous standard price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>LAEPR</code></td><td>Date of the last price change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZKPRS</code></td><td>Future planned price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZKDAT</code></td><td>Validity date of the future price ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PDATL</code></td><td>Fiscal year of the current cost estimate ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PPRDL</code></td><td>Period of the current cost estimate ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KALNR</code></td><td>Material ledger object number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>EKLAS</code></td><td>Valuation class of sales order stock ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QKLAS</code></td><td>Valuation class of project stock ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MLAST</code></td><td>Material ledger price determination (2: Transaction-based, 3: Single-/multilevel) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLMAA</code></td><td>Material ledger is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Origin group ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>HKMAT</code></td><td>Origin is tracked by material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWPRS</code></td><td>Tax price 1 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWPRH</code></td><td>Commercial price 1 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VKSAL</code></td><td>Stock value at sales price ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XBEWM</code></td><td>Valuated from the batch unit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABCIW</code></td><td>Value-based periodic inventory count indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABWKZ</code></td><td>Devaluation indicator for lowest value determination ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>BWPEI</code></td><td>Price unit of the tax and commercial prices ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>BWPH1</code></td><td>Valuation price for the commercial balance sheet, level 2 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWPS1</code></td><td>Valuation price for the tax balance sheet, level 2 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWSPA</code></td><td>Profit margin in valuation at sales price ‡</td><td>DEC (6,2)</td></tr>
+<tr><td><code>BWVA1</code></td><td>Valuation variant of the future planned cost ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWVA2</code></td><td>Valuation variant of the current planned cost ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWVA3</code></td><td>Valuation variant of the previous planned cost ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKALR</code></td><td>Material is costed with a quantity structure (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FBWST</code></td><td>Future valuation strategy ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FPLPX</code></td><td>Fixed part of the future planned price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>KALKL</code></td><td>Current cost estimate indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALKV</code></td><td>Previous cost estimate indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALKZ</code></td><td>Included in costing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALSC</code></td><td>Overhead key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KOSGR</code></td><td>Overhead group ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZIWL</code></td><td>Physical inventory indicator for value-based material ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LBWST</code></td><td>Current valuation strategy ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPLPR</code></td><td>Price of the current cost estimate ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>LPLPX</code></td><td>Fixed part of the current planned price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>MTORG</code></td><td>Origin of the material (Brazil: 0 domestic, 1 imported) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MTUSE</code></td><td>Intended use of the material (Brazil) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MYPOL</code></td><td>LIFO pool number ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>OKLAS</code></td><td>Valuation class for special stock at the vendor ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>OWNPR</code></td><td>In-house production (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PDATV</code></td><td>Fiscal year of the previous estimate ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PDATZ</code></td><td>Fiscal year of the future estimate ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PPERL</code></td><td>Period of the current standard cost ‡</td><td>ACCP (6)</td></tr>
+<tr><td><code>PPERV</code></td><td>Period of the previous standard cost ‡</td><td>ACCP (6)</td></tr>
+<tr><td><code>PPERZ</code></td><td>Period of the future standard cost ‡</td><td>ACCP (6)</td></tr>
+<tr><td><code>PPRDV</code></td><td>Period of the previous estimate ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PPRDZ</code></td><td>Period of the future estimate ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Maintained views ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>SPERW</code></td><td>Blocked because of physical inventory (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TIMESTAMP</code></td><td>Time stamp of the record ‡</td><td>DEC (15)</td></tr>
+<tr><td><code>VBWST</code></td><td>Previous valuation strategy ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERS1</code></td><td>Version of the future cost estimate ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VERS2</code></td><td>Version of the current cost estimate ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VERS3</code></td><td>Version of the previous cost estimate ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VJBKL</code></td><td>Valuation class in the previous year ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VJBWH</code></td><td>Valuation price for the commercial balance sheet, level 3 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VJBWS</code></td><td>Valuation price for the tax balance sheet, level 3 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VJPEI</code></td><td>Price unit in the previous year ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VJSAV</code></td><td>Value from total stock and standard price in the previous year ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VJVPR</code></td><td>Price control in the previous year (S or V) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VMBKL</code></td><td>Valuation class in the previous period ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VMSAV</code></td><td>Value from total stock and standard price in the previous period ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VPLPR</code></td><td>Price of the previous cost estimate ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VPLPX</code></td><td>Fixed part of the previous planned price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VVJLB</code></td><td>Total stock before the previous year ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VVJSL</code></td><td>Total value before the previous year ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VVMLB</code></td><td>Total stock before the previous period ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VVSAL</code></td><td>Total value before the previous period ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WLINL</code></td><td>Date of the last count (value-based) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XLIFO</code></td><td>Included in LIFO or FIFO valuation (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZPLD1</code></td><td>Valid-from date of planned price 1 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZPLD2</code></td><td>Valid-from date of planned price 2 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZPLD3</code></td><td>Valid-from date of planned price 3 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZPLP1</code></td><td>Planned price 1 entered manually ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZPLP2</code></td><td>Planned price 2 entered manually ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZPLP3</code></td><td>Planned price 3 entered manually ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZPLPR</code></td><td>Price of the future cost estimate ‡</td><td>CURR (11,2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -44,7 +138,7 @@
 <p><a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mbew">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MBEW.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

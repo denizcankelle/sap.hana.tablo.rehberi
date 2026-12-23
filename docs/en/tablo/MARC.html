@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARC table: Plant data of the material | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MARC: Plant data of the material. Descriptions and types of its 20 fields: MANDT, MATNR, WERKS, MMSTA, EKGRP, PRCTR.">
+<meta name="description" content="SAP S/4HANA table MARC: Plant data of the material. Descriptions and types of its 209 fields: MANDT, MATNR, WERKS, MMSTA, EKGRP, PRCTR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARC.html">
@@ -41,6 +41,195 @@
 <tr><td><code>MTVFP</code></td><td>Availability check</td><td>CHAR (2)</td></tr>
 <tr><td><code>STEUC</code></td><td>Customs tariff (commodity) code</td><td>CHAR (16)</td></tr>
 <tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABCIN</code></td><td>Cycle counting indicator (A, B, C) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABFAC</code></td><td>Air buoyancy factor ‡</td><td>-</td></tr>
+<tr><td><code>AHDIS</code></td><td>How dependent requirements are considered in MRP ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALTSL</code></td><td>BOM selection method (order quantity, date, production version) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>APLAL</code></td><td>Counter of the quality plan or task list group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>APOKZ</code></td><td>Planned in the APO system ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ATPKZ</code></td><td>Is a spare part (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUFTL</code></td><td>Splitting indicator of the planned independent requirement ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUSDT</code></td><td>Date on which the dunning notice was issued ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AUSME</code></td><td>Unit of issue ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>AUSSS</code></td><td>Assembly scrap (percent) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AUTRU</code></td><td>Forecast model is reset automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWSLS</code></td><td>Variance key ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>BASMG</code></td><td>Base quantity for times and consumption ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BEARZ</code></td><td>In-house production processing time (days) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>BSTFE</code></td><td>Fixed lot size ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTMA</code></td><td>Maximum lot size ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTRF</code></td><td>Rounding value for the order quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BWESB</code></td><td>Valuated goods receipt blocked stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BWSCL</code></td><td>Source of supply (retail) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Valuation category (split valuation) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CASNR</code></td><td>CAS number (chemical substances) ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>CCFIX</code></td><td>Cycle counting indicator was fixed manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COMPL</code></td><td>Maintenance level of the material master ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>CONS_PROCG</code></td><td>Consignment procurement control ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CONVT</code></td><td>Conversion type of the production unit ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Internal number of the classification object ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>CUOBV</code></td><td>Configuration object at plant level ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DIBER</code></td><td>MRP area is defined for the material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DISGR</code></td><td>MRP group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DISPR</code></td><td>MRP profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DPLFS</code></td><td>Fair share rule (deployment) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DPLHO</code></td><td>Deployment horizon ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>DPLPU</code></td><td>Push distribution indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EISLO</code></td><td>Lower limit of the safety stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>EPRIO</code></td><td>Stock determination group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EXPME</code></td><td>Unit of measure for foreign trade statistics (commodity code) ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>FABKZ</code></td><td>JIT delivery schedules are used ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FEVOR</code></td><td>Production scheduler ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FFREI</code></td><td>Production order created from a planned order is released automatically ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FHORI</code></td><td>Scheduling margin key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FIXLS</code></td><td>Planned fixed lot (production) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>FPRFM</code></td><td>Distribution profile of the material in the plant ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FRTME</code></td><td>Production unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>FVIDK</code></td><td>Production version to be used in costing ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FXHOR</code></td><td>Planning time fence (days) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>FXPRU</code></td><td>Fixed-price co-product (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GI_PR_TIME</code></td><td>Goods issue processing time ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>GLGMG</code></td><td>Tied empties stock in the plant ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GPMKZ</code></td><td>Rough-cut planning material indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GPNUM</code></td><td>PRODCOM number (EU industry statistics) ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>HERBL</code></td><td>Region of the manufacturer&#x27;s country ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HERKL</code></td><td>Country of origin ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HERKR</code></td><td>Region of origin ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INDUS</code></td><td>CFOP category of the material (Brazil) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stock type (blank or F: Unrestricted-use, X or 2: Quality inspection, S or 3: Blocked) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITARK</code></td><td>Military goods indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAUSF</code></td><td>Component scrap (percent) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>KAUTB</code></td><td>Automatic purchase order is allowed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KORDB</code></td><td>Source list is mandatory (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZAGL</code></td><td>Promotion consumption is smoothed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZAUS</code></td><td>Discontinuation indicator of the material (follow-up material) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBED</code></td><td>Collective requirements indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDIE</code></td><td>The MRP controller is also the buyer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDKZ</code></td><td>Certificate is mandatory for incoming goods (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZECH</code></td><td>Time of batch entry in the production order ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKFK</code></td><td>Correction factors are used (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKRI</code></td><td>Critical part (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Can be a co-product (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPPV</code></td><td>Inspection plan indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPRO</code></td><td>Indicator for supplying material to production (kanban, order-based) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPSP</code></td><td>Cross-project material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LADGR</code></td><td>Loading group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAGPR</code></td><td>Storage costs indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Fiscal year of the current period ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Current period (posting period) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LFRHY</code></td><td>MRP planning cycle ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGFSB</code></td><td>Proposed storage location for external procurement ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGPRO</code></td><td>Storage location used for issues to production ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGRAD</code></td><td>Target service level (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>LOGGR</code></td><td>Logistics handling group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOSFX</code></td><td>Link field for fixed cost and currency ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOSGR</code></td><td>Costing lot size ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LTINC</code></td><td>Lot size increment ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LZEIH</code></td><td>Unit of the maximum storage period ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MAABC</code></td><td>ABC indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MABST</code></td><td>Maximum stock level ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MATGR</code></td><td>Material group for the movement or transition matrix ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>MAXLS</code></td><td>Maximum lot size (product costing) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MAXLZ</code></td><td>Maximum storage period ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>MAX_TROC</code></td><td>Maximum target range of coverage ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>MDACH</code></td><td>Action for uncovered requirements of the previous period ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Unit of measure group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MFRGR</code></td><td>Material freight group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MINLS</code></td><td>Minimum lot size (product costing) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MIN_TROC</code></td><td>Minimum target range of coverage ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>MISKZ</code></td><td>Mixed MRP indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MMSTD</code></td><td>Start date of the plant-specific material status ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MOGRU</code></td><td>EU agricultural policy (CAP) product group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>MOWNR</code></td><td>EU agricultural policy (CAP) product list number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>MPDAU</code></td><td>Average inspection duration (days) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>MRPPP</code></td><td>Planning calendar ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MTVER</code></td><td>Export and import material group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MULTIPLE_EKGRP</code></td><td>Joint purchasing between purchasing groups (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NCOST</code></td><td>Material is not costed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NFMAT</code></td><td>Material to be used when the stock runs out ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NKMPR</code></td><td>Next recurring inspection date (date parameter) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>OBJID</code></td><td>Object number ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>OCMPF</code></td><td>Overall change profile (order change) ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERIV</code></td><td>Fiscal year variant ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERKZ</code></td><td>Period type (M: Monthly, W: Weekly) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PFREI</code></td><td>Planned orders are firmed automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLVAR</code></td><td>Plan version (the active plan is usually 01) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PPSKZ</code></td><td>Advanced planning (APS) indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PREFE</code></td><td>Preference indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRENC</code></td><td>Exemption certificate indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PREND</code></td><td>Issue date of the exemption certificate ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PRENE</code></td><td>Vendor declaration status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRENG</code></td><td>Validity end of the vendor declaration ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PRENO</code></td><td>Exemption certificate number ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PRFRQ</code></td><td>Recurring inspection interval (days) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Maintained views ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>QMATA</code></td><td>Quality management authorization group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>QMATV</code></td><td>Quality inspection settings exist for the material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QSSYS</code></td><td>Quality system expected from the vendor ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QUAZT</code></td><td>Quarantine time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>QZGTP</code></td><td>Required quality certificate type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>RDPRF</code></td><td>Rounding profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REF_SCHEMA</code></td><td>Reference material determination procedure ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RESVP</code></td><td>Adjustment horizon for independent requirements ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>RGEKZ</code></td><td>Backflush indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ROTATION_DATE</code></td><td>Indicator of the date used for storage ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RUEZT</code></td><td>Setup and teardown time ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>RWPRO</code></td><td>Range of coverage profile ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SAUFT</code></td><td>Repetitive manufacturing indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SBDKZ</code></td><td>Dependent requirements individual (1) or collective (2) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SCHGT</code></td><td>Bulk material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERNP</code></td><td>Serial number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERVG</code></td><td>Service level (percent) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SFCPF</code></td><td>Production scheduling profile ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SFEPR</code></td><td>Repetitive manufacturing profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SHFLG</code></td><td>Safety time indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SHPRO</code></td><td>Safety time period profile ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SHZET</code></td><td>Safety time (workdays) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>SOBSK</code></td><td>Special procurement type to be used in costing ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPROZ</code></td><td>Sampling percentage for quality inspection ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>SSQSS</code></td><td>Quality control key in procurement ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STAWN</code></td><td>Commodity code (statistical number) ‡</td><td>CHAR (17)</td></tr>
+<tr><td><code>STDPD</code></td><td>Plant-specific configurable material ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STLAL</code></td><td>Alternative BOM ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STLAN</code></td><td>BOM usage (1: Production, 5: Sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRGR</code></td><td>Planning strategy group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TAKZT</code></td><td>Takt time of the production line ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>TARGET_STOCK</code></td><td>Target stock quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>TRAME</code></td><td>Stock in transit ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>TRANZ</code></td><td>Time between operations ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>UCHKZ</code></td><td>Original batch management indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UCMAT</code></td><td>Reference material for the original batch ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>UEETK</code></td><td>Unlimited overdelivery is allowed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEETO</code></td><td>Overdelivery tolerance (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UMLMC</code></td><td>Stock in transfer between plants ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>UMRSL</code></td><td>Conversion group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UNETO</code></td><td>Underdelivery tolerance (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UOMGR</code></td><td>Unit of measure group (petroleum) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>USEQU</code></td><td>Quota arrangement usage indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VBAMG</code></td><td>Base quantity in shipping capacity planning ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VBEAZ</code></td><td>Variable shipping processing time ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VERKZ</code></td><td>Production version exists (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VINT1</code></td><td>Backward consumption period ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>VINT2</code></td><td>Forward consumption period ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>VKGLG</code></td><td>Sales value of the linked empties ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VKTRW</code></td><td>Value of the stock in transit at sales price ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VKUMC</code></td><td>Sales value of the stock in transfer between plants ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VRBDT</code></td><td>Consumption of the reference material is taken up to this date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VRBFK</code></td><td>Multiplier of the reference consumption ‡</td><td>DEC (4,2)</td></tr>
+<tr><td><code>VRBMT</code></td><td>Material whose consumption is used as a reference ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>VRBWK</code></td><td>Plant whose consumption is used as a reference ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VRMOD</code></td><td>Forecast consumption direction ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRVEZ</code></td><td>Fixed shipping setup time ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VSPVB</code></td><td>Proposed production supply area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VZUSL</code></td><td>Value contribution factor (percent) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>WSTGH</code></td><td>Active ingredient content (percent) ‡</td><td>DEC (9)</td></tr>
+<tr><td><code>WZEIT</code></td><td>Total replenishment lead time (workdays) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>XCHAR</code></td><td>Managed in batches (internal indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCHPF</code></td><td>Batch management (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMCNG</code></td><td>Negative stock is allowed in the plant (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -48,12 +237,12 @@
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="EQUK.html"><code>EQUK</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="QMAT.html"><code>QMAT</code></a></p>
+<p><a href="EQUK.html"><code>EQUK</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MCHA.html"><code>MCHA</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="QMAT.html"><code>QMAT</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_PRODUCTPLANTBASIC, I_PRODUCTPLANTCOSTING, I_PRODUCTPLANTFORECAST, I_PRODUCTPLANTINTLTRD</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#marc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MARC.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

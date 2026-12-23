@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TRFCQOUT tablosu: Giden kuyruklu RFC (qRFC) kayıtları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA TRFCQOUT tablosu: Giden kuyruklu RFC (qRFC) kayıtları. 10 alanın Türkçe açıklaması ve tipi: MANDT, QNAME, DEST, QCOUNT, QSTATE, ERRMESS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TRFCQOUT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TRFCQOUT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TRFCQOUT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TRFCQOUT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TRFCQOUT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem, Veri Sözlüğü ve İş Akışı</a></nav>
+<h1><code>TRFCQOUT</code> tablosu</h1>
+<p>Giden kuyruklu RFC (qRFC) kayıtları ‡. SAP S/4HANA veritabanında, Sistem, Veri Sözlüğü ve İş Akışı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, QNAME, DEST</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>QNAME</code></td><td>Kuyruk adı</td><td>CHAR (24)</td></tr>
+<tr><td><code>DEST</code></td><td>RFC hedefi</td><td>CHAR (32)</td></tr>
+<tr><td><code>QCOUNT</code></td><td>Kuyruktaki sıra *</td><td>-</td></tr>
+<tr><td><code>QSTATE</code></td><td>Kuyruğun durumu</td><td>CHAR (8)</td></tr>
+<tr><td><code>ERRMESS</code></td><td>Hata metni *</td><td>CHAR (50)</td></tr>
+<tr><td><code>QRFCDATUM</code></td><td>Kayıt tarihi *</td><td>DATS (8)</td></tr>
+<tr><td><code>QRFCUZEIT</code></td><td>Kayıt saati *</td><td>TIMS (6)</td></tr>
+<tr><td><code>QRFCUSER</code></td><td>Kullanıcı *</td><td>CHAR (12)</td></tr>
+<tr><td><code>QRFCFNAM</code></td><td>Çağrılan işlev modülü *</td><td>CHAR (30)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/19-sistem.md#trfcqout">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TRFCQOUT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

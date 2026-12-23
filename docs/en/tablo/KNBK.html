@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNBK table: Bank accounts of the customer | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KNBK: Bank accounts of the customer. Descriptions and types of its 7 fields: MANDT, KUNNR, BANKS, BANKL, BANKN, KOINH.">
+<meta name="description" content="SAP S/4HANA table KNBK: Bank accounts of the customer. Descriptions and types of its 10 fields: MANDT, KUNNR, BANKS, BANKL, BANKN, KOINH.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNBK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNBK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNBK.html">
@@ -27,6 +27,9 @@
 <tr><td><code>BANKN</code></td><td>Bank account number</td><td>CHAR (18)</td></tr>
 <tr><td><code>KOINH</code></td><td>Account holder</td><td>CHAR (60)</td></tr>
 <tr><td><code>BVTYP</code></td><td>Partner bank type</td><td>CHAR (4)</td></tr>
+<tr><td><code>BKONT</code></td><td>Bank control key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BKREF</code></td><td>Reference text for the bank account ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XEZER</code></td><td>Direct debit authorization exists (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -37,7 +40,7 @@
 <p><code>I_BUSINESSPARTNERBANK</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#knbk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KNBK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

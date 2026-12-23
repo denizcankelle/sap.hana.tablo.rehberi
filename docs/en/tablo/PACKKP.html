@@ -22,23 +22,23 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
 <tr><td><code>PACKNR</code></td><td>Internal number of the packing instruction</td><td>CHAR (22)</td></tr>
-<tr><td><code>HDCOUNT</code></td><td>Header counter</td><td>-</td></tr>
+<tr><td><code>HDCOUNT</code></td><td>Header counter</td><td>NUMC (8)</td></tr>
 <tr><td><code>POBJID</code></td><td>Packing instruction ID</td><td>CHAR (20)</td></tr>
 <tr><td><code>HEIGHT</code></td><td>Height</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>WIDTH</code></td><td>Width</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>LENGTH</code></td><td>Length</td><td>QUAN (13,3)</td></tr>
-<tr><td><code>UNITDIM</code></td><td>Unit of the dimensions</td><td>-</td></tr>
-<tr><td><code>TOTLWEI</code></td><td>Total weight</td><td>-</td></tr>
-<tr><td><code>UNITWEI</code></td><td>Weight unit</td><td>-</td></tr>
-<tr><td><code>TOTLVOL</code></td><td>Total volume</td><td>-</td></tr>
-<tr><td><code>UNITVOL</code></td><td>Volume unit</td><td>-</td></tr>
+<tr><td><code>UNITDIM</code></td><td>Unit of the dimensions</td><td>UNIT (3)</td></tr>
+<tr><td><code>TOTLWEI</code></td><td>Total weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>UNITWEI</code></td><td>Weight unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>TOTLVOL</code></td><td>Total volume</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>UNITVOL</code></td><td>Volume unit</td><td>UNIT (3)</td></tr>
 <tr><td><code>CRNAM</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Released CDS view</h2>
 <p><code>I_PACKINGINSTRUCTIONHEADER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/13-depo.md#packkp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PACKKP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKKN table: Account assignment of the purchasing document | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EKKN: Account assignment of the purchasing document. Descriptions and types of its 13 fields: MANDT, EBELN, EBELP, ZEKKN, MENGE, VPROZ.">
+<meta name="description" content="SAP S/4HANA table EKKN: Account assignment of the purchasing document. Descriptions and types of its 51 fields: MANDT, EBELN, EBELP, ZEKKN, MENGE, VPROZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKKN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKKN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKKN.html">
@@ -33,6 +33,44 @@
 <tr><td><code>ANLN1</code></td><td>Main asset number</td><td>CHAR (12)</td></tr>
 <tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
 <tr><td><code>VBELN</code></td><td>Sales order</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Asset subnumber ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>APLZL_ORD</code></td><td>Operation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUFPL_ORD</code></td><td>Routing number of the order ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Reconciliation reference date (receiver) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EREKZ</code></td><td>Final invoice received (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FM_SPLIT_BATCH</code></td><td>Fund distribution run number ‡</td><td>-</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Earmarked funds (commitment) document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KBLPOS</code></td><td>Item of the earmarked funds document ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Cost object ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KZBRB</code></td><td>Gross requirements indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NAVNW</code></td><td>Nondeductible tax amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PRZNR</code></td><td>Business process (activity-based costing) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VBELP</code></td><td>Sales document item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>VETEN</code></td><td>Sales document schedule line ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>VPTNR</code></td><td>Partner (joint venture) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Person receiving the goods ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>XBAUF</code></td><td>Posted to the order (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBPRO</code></td><td>Posted to the project (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -42,7 +80,7 @@
 <p><code>I_PURORDACCOUNTASSIGNMENTAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#ekkn">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EKKN.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

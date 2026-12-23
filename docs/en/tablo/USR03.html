@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USR03 table: User address data (old) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table USR03: User address data (old). Descriptions and types of its 23 fields: MANDT, BNAME, NAME1, NAME2, ABTLG, KOSTL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR03.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/USR03.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR03.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "USR03", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR03.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m16">Authorizations, Integration and Background Jobs</a></nav>
+<h1><code>USR03</code> table</h1>
+<p>User address data (old) ‡. Part of the Authorizations, Integration and Background Jobs module in the SAP S/4HANA database.</p>
+<p class="not">In newer releases addresses are kept in central address management; read <code>ADRP</code> and <code>ADRC</code> through <code>USR21</code>.</p>
+<p>Primary key: <code>MANDT, BNAME</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BNAME</code></td><td>User name</td><td>CHAR (12)</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1 of the user</td><td>CHAR (30)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2 of the user</td><td>CHAR (30)</td></tr>
+<tr><td><code>ABTLG</code></td><td>Department</td><td>CHAR (12)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (8)</td></tr>
+<tr><td><code>TELNR</code></td><td>Telephone number</td><td>CHAR (16)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3</td><td>CHAR (30)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4</td><td>CHAR (30)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number</td><td>CHAR (30)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Postal code</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT01</code></td><td>City</td><td>CHAR (25)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code</td><td>CHAR (3)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T)</td><td>LANG (1)</td></tr>
+<tr><td><code>TEL01</code></td><td>Telephone 1</td><td>CHAR (5)</td></tr>
+<tr><td><code>TELX1</code></td><td>Telex number</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELFX</code></td><td>Fax number</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teletex number</td><td>CHAR (30)</td></tr>
+<tr><td><code>ORT02</code></td><td>District</td><td>CHAR (25)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box</td><td>CHAR (10)</td></tr>
+<tr><td><code>TZONE</code></td><td>Time zone of the user</td><td>CHAR (6)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#usr03">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/USR03.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

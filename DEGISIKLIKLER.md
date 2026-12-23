@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.4.0 (2026-12-23)
+
+- 1.081 yeni tablo ve 6 yeni modül: ürün maliyeti ve malzeme defteri, sistem ve iş akışı, hazine, bütçe ve fon, gayrimenkul, konfigürasyon ve değişiklik yönetimi
+- Var olan tablolara 7.147 alan eklendi, 230 alanın eksik tipi tamamlandı
+- ECC rehberinden gelen tablo ve alanlar `‡` ile işaretlendi; S/4HANA'da kaldırıldığı bilinen tablolar alınmadı
+
 ## 1.3.0 (2026-12-23)
 
 - İngilizce sürüm eklendi: tablo ve alan açıklamaları, rehber sayfaları, 12 hazır rapor ve arama sayfası

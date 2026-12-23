@@ -26,11 +26,11 @@
 <tr><td><code>LIEFERANT</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
 <tr><td><code>WERK</code></td><td>Plant</td><td>CHAR (4)</td></tr>
 <tr><td><code>FREI_DAT</code></td><td>Validity end of the vendor approval</td><td>DATS (8)</td></tr>
-<tr><td><code>FREI_MNG</code></td><td>Total quantity released</td><td>-</td></tr>
-<tr><td><code>ME</code></td><td>Unit of measure</td><td>-</td></tr>
-<tr><td><code>BEST_MG</code></td><td>Quantity ordered</td><td>-</td></tr>
-<tr><td><code>SPERRGRUND</code></td><td>Blocking reason</td><td>-</td></tr>
-<tr><td><code>NOINSP</code></td><td>No inspection at the source</td><td>-</td></tr>
+<tr><td><code>FREI_MNG</code></td><td>Total quantity released</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ME</code></td><td>Unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>BEST_MG</code></td><td>Quantity ordered</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPERRGRUND</code></td><td>Blocking reason</td><td>CHAR (40)</td></tr>
+<tr><td><code>NOINSP</code></td><td>No inspection at the source</td><td>CHAR (1)</td></tr>
 <tr><td><code>LOEKZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
@@ -39,7 +39,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qinf">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QINF.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

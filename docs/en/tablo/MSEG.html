@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MSEG table: Material document item (ECC) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MSEG: Material document item (ECC). Descriptions and types of its 24 fields: MANDT, MBLNR, MJAHR, ZEILE, BWART, SHKZG.">
+<meta name="description" content="SAP S/4HANA table MSEG: Material document item (ECC). Descriptions and types of its 174 fields: MANDT, MBLNR, MJAHR, ZEILE, BWART, SHKZG.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MSEG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MSEG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MSEG.html">
@@ -45,6 +45,156 @@
 <tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
 <tr><td><code>SMBLN</code></td><td>Number of the canceled document</td><td>CHAR (10)</td></tr>
 <tr><td><code>SJAHR</code></td><td>Year of the canceled document</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XAUTO</code></td><td>Item created automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BNBTR</code></td><td>Delivery cost amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SALK3</code></td><td>Stock value before the movement ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LBKUM</code></td><td>Stock quantity before the movement ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERFMG</code></td><td>Quantity in unit of entry ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERFME</code></td><td>Unit of entry ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>BPMNG</code></td><td>Quantity in order price unit ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPRME</code></td><td>Order price unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>LFBJA</code></td><td>Year of the reference document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFBNR</code></td><td>Reference document (goods receipt) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFPOS</code></td><td>Reference document item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>SMBLP</code></td><td>Item of the canceled document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ELIKZ</code></td><td>Delivery completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Person receiving the goods ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Asset number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Asset subnumber ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>RSNUM</code></td><td>Reservation number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>RSPOS</code></td><td>Reservation item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KZEAR</code></td><td>Reservation completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Sales order number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Sales order item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>MAT_KDAUF</code></td><td>Sales order stock: order ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MAT_KDPOS</code></td><td>Sales order stock: item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>MAT_PSPNR</code></td><td>Project stock: WBS element ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>UMMAT</code></td><td>Receiving material ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>UMWRK</code></td><td>Receiving plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UMLGO</code></td><td>Receiving storage location ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UMCHA</code></td><td>Receiving batch ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>UMSOK</code></td><td>Receiving special stock indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBEW</code></td><td>Movement indicator (B: Purchase order, F: Production order, L: Delivery) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Consumption indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZZUG</code></td><td>Entry indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRUND</code></td><td>Movement reason ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>XBLVS</code></td><td>Transferred to warehouse management (WM) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Warehouse number ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGTYP</code></td><td>Storage type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGPLA</code></td><td>Storage bin ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TBNUM</code></td><td>Transfer requirement number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>TANUM</code></td><td>Transfer order number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>VFDAT</code></td><td>Expiration date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HSDAT</code></td><td>Date of manufacture ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SAKTO</code></td><td>G/L account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BELNR</code></td><td>Accounting document number (rarely filled) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXBWR</code></td><td>Amount entered externally ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VKWRT</code></td><td>Value at sales price ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EQUNR</code></td><td>Equipment number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>VBELN_IM</code></td><td>Delivery number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBELP_IM</code></td><td>Delivery item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>BUSTM</code></td><td>Quantity update rule ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUSTW</code></td><td>Value update rule ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LINE_ID</code></td><td>Internal ID of the item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>PARENT_ID</code></td><td>Internal ID of the higher-level item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>AKTNR</code></td><td>Promotion number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUFPS</code></td><td>Order item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>BELUM</code></td><td>Material document number of the revaluation ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Accounting indicator (such as warranty, goodwill) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BERKZ</code></td><td>Material staging indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BESTQ</code></td><td>Stock category (Q: Quality inspection, S: Blocked, R: Returns) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTME</code></td><td>Order unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>BSTMG</code></td><td>Quantity in purchase order unit ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BUALT</code></td><td>Amount posted with alternative price control ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Line item number within the document ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BWLVS</code></td><td>WM movement type ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>CONDI</code></td><td>Condition indicator (commodity) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DABRBZ</code></td><td>Reconciliation reference date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Reconciliation reference date (receiver) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DISUB_OWNER</code></td><td>Owner of the stock ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DMBUM</code></td><td>Revaluation amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DYPLA</code></td><td>Dynamic storage bin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMATN</code></td><td>Manufacturer part material (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EMLIF</code></td><td>Vendor to which the goods are to be sent ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EVERE</code></td><td>Code for compliance with shipping instructions ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EVERS</code></td><td>Shipping instruction code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EXVKW</code></td><td>Sales value entered manually ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Earmarked funds (commitment) document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KBLPOS</code></td><td>Item of the earmarked funds document ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KDEIN</code></td><td>Schedule line of the sales order ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Cost object ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KZBWS</code></td><td>Special stock valuation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZSTR</code></td><td>Statistics-relevant posting ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LINE_DEPTH</code></td><td>Hierarchy level in the document ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LLIEF</code></td><td>Vendor that actually ships the goods ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LSMEH</code></td><td>Unit of the delivery note quantity ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>LSMNG</code></td><td>Quantity in the delivery note ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Activity type ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>MATBF</code></td><td>Material under which the stock is managed ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MENGU</code></td><td>Quantity is updated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NSCHN</code></td><td>Interim storage at the destination indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PALAN</code></td><td>Number of pallets ‡</td><td>DEC (11)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PARBU</code></td><td>Partner company code of the cross-company posting ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PARGB</code></td><td>Partner business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PBAMG</code></td><td>Quantity of the movement in the parallel unit of measure ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PLPLA</code></td><td>Distribution differences indicator ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PPRCTR</code></td><td>Partner profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRZNR</code></td><td>Business process (activity-based costing) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>QINSPST</code></td><td>Quality inspection status in the goods receipt document ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RSART</code></td><td>Record type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SHKUM</code></td><td>Debit/credit indicator of the revaluation ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TBPOS</code></td><td>Transfer requirement item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>TBPRI</code></td><td>Priority of the transfer requirement ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>UBNUM</code></td><td>Posting change notice number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>UMBAR</code></td><td>Valuation type of the transfer batch ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UMMAB</code></td><td>Receiving or replacement material (stock material) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>UMZST</code></td><td>Transfer batch is in restricted use (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMZUS</code></td><td>Status key of the transfer batch ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>URZEI</code></td><td>Line of the source material document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>VKMWS</code></td><td>Sales tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VKWRA</code></td><td>Sales value excluding VAT ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VPRSV</code></td><td>Price control (S: Standard price, V: Moving average) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VPTNR</code></td><td>Partner (joint venture) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VSCHN</code></td><td>Interim storage on issue indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEANZ</code></td><td>Number of goods receipt slips to print ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WERTU</code></td><td>Value is updated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEUNB</code></td><td>Goods receipt is not valuated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBEAU</code></td><td>Order was created during the goods receipt (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMACC</code></td><td>There are several account assignments (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XOBEW</code></td><td>Valuation of vendor stock is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRUEJ</code></td><td>Backposting to the previous year (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRUEM</code></td><td>Posting to the previous period is allowed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSAUF</code></td><td>Statistical posting to the order (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSERG</code></td><td>Statistical posting to profitability analysis (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSKST</code></td><td>Statistical posting to the cost center (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPRO</code></td><td>Statistical posting to the project (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWOFF</code></td><td>Value account is open (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWSBR</code></td><td>Goods receipt was reversed although an invoice had been entered (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Account assignment sequence number ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZUSCH</code></td><td>Included in the primary cost split (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUSTD</code></td><td>Batch is in restricted status (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUSTD_T156M</code></td><td>Stock type change ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -60,7 +210,7 @@
 <p><code>I_MATERIALDOCUMENTITEM_2</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mseg">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MSEG.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

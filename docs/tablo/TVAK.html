@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TVAK tablosu: Satış belgesi türleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA TVAK tablosu: Satış belgesi türleri. 6 alanın Türkçe açıklaması ve tipi: MANDT, AUART, VBTYP, KALVG, LFARV, FKARV.">
+<meta name="description" content="SAP S/4HANA TVAK tablosu: Satış belgesi türleri. 17 alanın Türkçe açıklaması ve tipi: MANDT, AUART, VBTYP, KALVG, LFARV, FKARV.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVAK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVAK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TVAK.html">
@@ -26,12 +26,23 @@
 <tr><td><code>KALVG</code></td><td>Fiyatlandırma şeması göstergesi</td><td>CHAR (1)</td></tr>
 <tr><td><code>LFARV</code></td><td>Varsayılan teslimat türü *</td><td>CHAR (4)</td></tr>
 <tr><td><code>FKARV</code></td><td>Varsayılan fatura türü *</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUFAK</code></td><td>Operasyon fire katsayısı ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>BEZOB</code></td><td>Referans belge zorunluluğu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOPGR</code></td><td>Ekran sırası grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFSK</code></td><td>Teslimat blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NUMKE</code></td><td>Dış numara aralığı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NUMKI</code></td><td>İç numara aralığı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARGR</code></td><td>Muhatap belirleme şeması ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PVBSM</code></td><td>Ürün önerisi şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SPERR</code></td><td>Merkezi kayıt blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXTGR</code></td><td>Metin belirleme şeması ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VBKLT</code></td><td>Belgenin hangi sistemde işlendiği göstergesi ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_SALESDOCUMENTTYPE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#tvak">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TVAK.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

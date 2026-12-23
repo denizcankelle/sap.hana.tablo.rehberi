@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COCH tablosu: Kontrol reçetesi başlığı (süreç üretimi) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA COCH tablosu: Kontrol reçetesi başlığı (süreç üretimi). 23 alanın Türkçe açıklaması ve tipi: MANDT, CRID, WERK, BID, PHSEQ, ADRES.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COCH.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COCH.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COCH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COCH", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COCH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m8">Üretim</a></nav>
+<h1><code>COCH</code> tablosu</h1>
+<p>Kontrol reçetesi başlığı (süreç üretimi) ‡. SAP S/4HANA veritabanında, Üretim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, CRID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>CRID</code></td><td>Kontrol reçetesi numarası</td><td>NUMC (18)</td></tr>
+<tr><td><code>WERK</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>BID</code></td><td>Süreç yönetimi grubu kimliği</td><td>CHAR (12)</td></tr>
+<tr><td><code>PHSEQ</code></td><td>Kontrol reçetesinin hedefi</td><td>CHAR (2)</td></tr>
+<tr><td><code>ADRES</code></td><td>Hedef adresi</td><td>CHAR (32)</td></tr>
+<tr><td><code>COTYP</code></td><td>Kontrol reçetesinin türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>CRSTAT</code></td><td>Kontrol reçetesinin durumu</td><td>CHAR (5)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ANUZT</code></td><td>Oluşturulma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KTXT</code></td><td>Kısa metin</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>PRUEFLOS</code></td><td>Kontrol partisi numarası</td><td>NUMC (12)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>FSAVD</code></td><td>Planlanan başlangıç tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>FSAVZ</code></td><td>Planlanan başlangıç saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>MATXT</code></td><td>Malzeme tanımı</td><td>CHAR (40)</td></tr>
+<tr><td><code>ERRKZ</code></td><td>Mesajın işlenme durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>ARFCIPID</code></td><td>İşlem kimliği: sunucu adresi</td><td>CHAR (8)</td></tr>
+<tr><td><code>ARFCPID</code></td><td>İşlem kimliği: süreç numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>ARFCTIME</code></td><td>İşlem kimliği: zaman</td><td>CHAR (8)</td></tr>
+<tr><td><code>ARFCTIDCNT</code></td><td>İşlem kimliği: sayaç</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#coch">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/COCH.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

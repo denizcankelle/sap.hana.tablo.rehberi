@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TVAK table: Sales document types | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table TVAK: Sales document types. Descriptions and types of its 6 fields: MANDT, AUART, VBTYP, KALVG, LFARV, FKARV.">
+<meta name="description" content="SAP S/4HANA table TVAK: Sales document types. Descriptions and types of its 17 fields: MANDT, AUART, VBTYP, KALVG, LFARV, FKARV.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TVAK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVAK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TVAK.html">
@@ -26,12 +26,23 @@
 <tr><td><code>KALVG</code></td><td>Pricing procedure indicator</td><td>CHAR (1)</td></tr>
 <tr><td><code>LFARV</code></td><td>Default delivery type *</td><td>CHAR (4)</td></tr>
 <tr><td><code>FKARV</code></td><td>Default billing type *</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUFAK</code></td><td>Operation scrap factor ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>BEZOB</code></td><td>Mandatory reference document ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOPGR</code></td><td>Screen sequence group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFSK</code></td><td>Delivery block ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NUMKE</code></td><td>External number range ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NUMKI</code></td><td>Internal number range ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARGR</code></td><td>Partner determination procedure ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PVBSM</code></td><td>Product proposal procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SPERR</code></td><td>Central posting block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXTGR</code></td><td>Text determination procedure ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VBKLT</code></td><td>Indicator of the system in which the document is processed ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Released CDS view</h2>
 <p><code>I_SALESDOCUMENTTYPE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#tvak">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TVAK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

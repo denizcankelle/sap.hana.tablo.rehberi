@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARC tablosu: Malzemenin üretim yeri verileri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MARC tablosu: Malzemenin üretim yeri verileri. 20 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, MMSTA, EKGRP, PRCTR.">
+<meta name="description" content="SAP S/4HANA MARC tablosu: Malzemenin üretim yeri verileri. 209 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, MMSTA, EKGRP, PRCTR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARC.html">
@@ -41,6 +41,195 @@
 <tr><td><code>MTVFP</code></td><td>Kullanılabilirlik kontrolü</td><td>CHAR (2)</td></tr>
 <tr><td><code>STEUC</code></td><td>Gümrük tarife (GTİP) kodu</td><td>CHAR (16)</td></tr>
 <tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABCIN</code></td><td>Dönemsel sayım göstergesi (A, B, C) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABFAC</code></td><td>Hava kaldırma katsayısı ‡</td><td>-</td></tr>
+<tr><td><code>AHDIS</code></td><td>Bağımlı ihtiyaçların MRP&#x27;de dikkate alınma biçimi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALTSL</code></td><td>Ürün ağacı seçim yöntemi (sipariş miktarı, tarih, üretim sürümü) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>APLAL</code></td><td>Kalite veya iş planı grubunun sayacı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>APOKZ</code></td><td>Planlaması APO sisteminde yapılır ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ATPKZ</code></td><td>Yedek parçadır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUFTL</code></td><td>Plan bağımsız ihtiyacın bölünme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUSDT</code></td><td>İhtarın düzenlenme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AUSME</code></td><td>Çıkış ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>AUSSS</code></td><td>Montaj firesi (yüzde) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AUTRU</code></td><td>Tahmin modeli kendiliğinden sıfırlanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWSLS</code></td><td>Fark anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>BASMG</code></td><td>Süre ve tüketimlerin dayandığı temel miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BEARZ</code></td><td>İç üretim işlem süresi (gün) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>BSTFE</code></td><td>Sabit parti büyüklüğü ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTMA</code></td><td>En büyük lot ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTRF</code></td><td>Sipariş miktarı yuvarlama değeri ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BWESB</code></td><td>Değerlenmiş mal girişi bloke stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BWSCL</code></td><td>Tedarik kaynağı (perakende) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Değerleme kategorisi (ayrı değerleme) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CASNR</code></td><td>CAS numarası (kimyasal maddeler) ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>CCFIX</code></td><td>Dönemsel sayım göstergesi elle sabitlendi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COMPL</code></td><td>Malzeme kartının tamamlanma düzeyi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>CONS_PROCG</code></td><td>Konsinye tedarik kontrolü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CONVT</code></td><td>Üretim biriminin dönüşüm türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Sınıflandırma nesnesinin iç numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>CUOBV</code></td><td>Üretim yeri düzeyindeki konfigürasyon nesnesi ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DIBER</code></td><td>Malzeme için MRP alanı tanımlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DISGR</code></td><td>MRP grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DISPR</code></td><td>MRP profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DPLFS</code></td><td>Adil dağıtım kuralı (deployment) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DPLHO</code></td><td>Dağıtım planlama ufku ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>DPLPU</code></td><td>İterek dağıtım göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EISLO</code></td><td>Emniyet stokunun alt sınırı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>EPRIO</code></td><td>Stok belirleme grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EXPME</code></td><td>Dış ticaret istatistiği (GTİP) ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>FABKZ</code></td><td>JIT teslimat planlarıyla çalışılır ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FEVOR</code></td><td>Üretim sorumlusu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FFREI</code></td><td>Planlı siparişten doğan üretim siparişi kendiliğinden serbest bırakılır ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FHORI</code></td><td>Terminleme tolerans anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FIXLS</code></td><td>Planlanan sabit parti (üretim) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>FPRFM</code></td><td>Malzemenin üretim yerindeki dağıtım profili ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FRTME</code></td><td>Üretim ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>FVIDK</code></td><td>Maliyetlendirmede kullanılacak üretim sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FXHOR</code></td><td>Planlama zaman çiti (gün) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>FXPRU</code></td><td>Sabit fiyatlı eş ürün (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GI_PR_TIME</code></td><td>Mal çıkışı işleme süresi ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>GLGMG</code></td><td>Üretim yerindeki bağlı boş ambalaj stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GPMKZ</code></td><td>Kaba planlama malzemesi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GPNUM</code></td><td>PRODCOM numarası (AB sanayi istatistiği) ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>HERBL</code></td><td>Üretici ülkenin bölgesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HERKL</code></td><td>Menşe ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HERKR</code></td><td>Menşe bölge ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INDUS</code></td><td>Malzemenin CFOP kategorisi (Brezilya) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stok türü (boş veya F: Serbest, X veya 2: Kalite, S veya 3: Bloke) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITARK</code></td><td>Askeri malzeme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAUSF</code></td><td>Bileşen firesi (yüzde) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>KAUTB</code></td><td>Otomatik satınalma siparişine izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KORDB</code></td><td>Kaynak listesi zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZAGL</code></td><td>Kampanya tüketimi düzleştirilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZAUS</code></td><td>Malzemenin devamlılığı göstergesi (yerine geçen malzeme) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBED</code></td><td>Toplu ihtiyaç göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDIE</code></td><td>MRP sorumlusu aynı zamanda satınalmacıdır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDKZ</code></td><td>Gelen malın sertifika belgesi zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZECH</code></td><td>Üretim siparişinde parti girişinin zamanı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKFK</code></td><td>Düzeltme katsayıları kullanılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKRI</code></td><td>Kritik parça (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Eş ürün olabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPPV</code></td><td>Kontrol planı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPRO</code></td><td>Üretim yerine malzeme getirme göstergesi (kanban, sipariş bazında) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPSP</code></td><td>Projeler arası malzeme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LADGR</code></td><td>Yükleme grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAGPR</code></td><td>Depolama maliyeti göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Güncel dönemin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Güncel dönem (kayıt dönemi) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LFRHY</code></td><td>MRP planlama döngüsü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGFSB</code></td><td>Dış tedarikte önerilen depo yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGPRO</code></td><td>Üretime çıkışta kullanılan depo yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGRAD</code></td><td>Hedef hizmet düzeyi (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>LOGGR</code></td><td>Lojistik elleçleme grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOSFX</code></td><td>Sabit maliyet ve para birimi bağlantı alanı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOSGR</code></td><td>Maliyet hesabının lot büyüklüğü ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LTINC</code></td><td>Parti büyüklüğü artışı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LZEIH</code></td><td>Azami depolama süresinin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MAABC</code></td><td>ABC göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MABST</code></td><td>Azami stok düzeyi ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MATGR</code></td><td>Hareket veya geçiş matrisi için malzeme grubu ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>MAXLS</code></td><td>Azami parti büyüklüğü (ürün maliyeti) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MAXLZ</code></td><td>Azami depolama süresi ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>MAX_TROC</code></td><td>Azami hedef stok süresi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>MDACH</code></td><td>Önceki dönemin karşılanmamış ihtiyaçlarında yapılacak işlem ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Ölçü birimi grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MFRGR</code></td><td>Malzeme navlun grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MINLS</code></td><td>Asgari parti büyüklüğü (ürün maliyeti) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MIN_TROC</code></td><td>Asgari hedef stok süresi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>MISKZ</code></td><td>Karma MRP göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MMSTD</code></td><td>Üretim yerine özgü malzeme durumunun başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MOGRU</code></td><td>AB tarım politikası (CAP) ürün grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>MOWNR</code></td><td>AB tarım politikası (CAP) ürün listesi numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>MPDAU</code></td><td>Ortalama kalite kontrol süresi (gün) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>MRPPP</code></td><td>Planlama takvimi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MTVER</code></td><td>İhracat ve ithalat malzeme grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MULTIPLE_EKGRP</code></td><td>Satınalma grupları arasında ortak satınalma (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NCOST</code></td><td>Malzeme maliyetlendirilmez (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NFMAT</code></td><td>Stok bitince yerine kullanılacak malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NKMPR</code></td><td>Bir sonraki tekrar kontrol tarihi (tarih parametresi) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>OBJID</code></td><td>Nesne numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>OCMPF</code></td><td>Genel değişiklik profili (sipariş değişikliği) ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERIV</code></td><td>Mali yıl varyantı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERKZ</code></td><td>Dönem türü (M: Aylık, W: Haftalık) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PFREI</code></td><td>Planlı siparişler kendiliğinden sabitlenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>İş planı grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>İş planı türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLVAR</code></td><td>Plan sürümü (geçerli plan çoğunlukla 01) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PPSKZ</code></td><td>İleri planlama (APS) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PREFE</code></td><td>Tercih göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRENC</code></td><td>Muafiyet belgesi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PREND</code></td><td>Muafiyet belgesinin düzenlenme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PRENE</code></td><td>Satıcı beyanı durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRENG</code></td><td>Satıcı beyanının geçerlilik bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PRENO</code></td><td>Muafiyet belgesi numarası ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PRFRQ</code></td><td>Tekrar kalite kontrol aralığı (gün) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Bakımı yapılan görünümler ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>QMATA</code></td><td>Kalite yönetimi yetki grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>QMATV</code></td><td>Malzeme için kalite kontrol ayarı var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QSSYS</code></td><td>Satıcıdan beklenen kalite sistemi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QUAZT</code></td><td>Karantina süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>QZGTP</code></td><td>İstenen kalite sertifikası türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>RDPRF</code></td><td>Yuvarlama profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REF_SCHEMA</code></td><td>Referans malzeme belirleme şeması ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RESVP</code></td><td>Bağımsız ihtiyaçları düzeltme süresi ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>RGEKZ</code></td><td>Geriye dönük malzeme düşme (backflush) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ROTATION_DATE</code></td><td>Depolamada esas alınan tarih göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RUEZT</code></td><td>Hazırlık ve söküm süresi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>RWPRO</code></td><td>Stok süresi (kapsam) profili ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SAUFT</code></td><td>Seri üretim (tekrarlı imalat) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SBDKZ</code></td><td>Bağımlı ihtiyaç bireysel (1) veya toplu (2) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SCHGT</code></td><td>Dökme malzeme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERNP</code></td><td>Seri numarası profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERVG</code></td><td>Hizmet düzeyi (yüzde) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SFCPF</code></td><td>Üretim çizelgeleme profili ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SFEPR</code></td><td>Seri üretim profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SHFLG</code></td><td>Emniyet süresi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SHPRO</code></td><td>Emniyet süresi dönem profili ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SHZET</code></td><td>Emniyet süresi (iş günü) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>SOBSK</code></td><td>Maliyetlendirmede kullanılacak özel tedarik türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPROZ</code></td><td>Kalite kontrol örnekleme yüzdesi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>SSQSS</code></td><td>Satınalmada kalite kontrol anahtarı ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STAWN</code></td><td>Gümrük tarife istatistik numarası (GTİP) ‡</td><td>CHAR (17)</td></tr>
+<tr><td><code>STDPD</code></td><td>Üretim yerine özgü konfigüre edilebilir malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STLAL</code></td><td>Alternatif ürün ağacı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STLAN</code></td><td>Ürün ağacı kullanımı (1: Üretim, 5: Satış) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRGR</code></td><td>Planlama stratejisi grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TAKZT</code></td><td>Akış hattı çevrim (takt) süresi ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>TARGET_STOCK</code></td><td>Hedef stok miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>TRAME</code></td><td>Yoldaki stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>TRANZ</code></td><td>Operasyonlar arası süre ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>UCHKZ</code></td><td>Orijinal parti yönetimi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UCMAT</code></td><td>Orijinal parti için referans malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>UEETK</code></td><td>Sınırsız fazla teslimata izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEETO</code></td><td>Fazla teslimat toleransı (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UMLMC</code></td><td>Üretim yerleri arası nakil stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>UMRSL</code></td><td>Dönüşüm grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UNETO</code></td><td>Eksik teslimat toleransı (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UOMGR</code></td><td>Ölçü birimi grubu (petrol) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>USEQU</code></td><td>Tedarik kotası kullanım göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VBAMG</code></td><td>Sevkiyat kapasite planlamasında temel miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VBEAZ</code></td><td>Sevkiyatın değişken işleme süresi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VERKZ</code></td><td>Üretim sürümü var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VINT1</code></td><td>Geriye tüketim süresi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>VINT2</code></td><td>İleriye tüketim süresi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>VKGLG</code></td><td>Bağlı boş ambalajın satış değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VKTRW</code></td><td>Yoldaki stokun satış fiyatıyla değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VKUMC</code></td><td>Üretim yerleri arası transferdeki stokun satış değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VRBDT</code></td><td>Referans malzemenin tüketimi bu tarihe kadar alınır ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VRBFK</code></td><td>Referans tüketimin çarpanı ‡</td><td>DEC (4,2)</td></tr>
+<tr><td><code>VRBMT</code></td><td>Tüketimi örnek alınan malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>VRBWK</code></td><td>Tüketimi örnek alınan üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VRMOD</code></td><td>Tahmin tüketim yönü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRVEZ</code></td><td>Sevkiyatın sabit hazırlık süresi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VSPVB</code></td><td>Önerilen üretim besleme alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VZUSL</code></td><td>Değer katkı payı katsayısı (yüzde) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>WSTGH</code></td><td>Etken madde içeriği (yüzde) ‡</td><td>DEC (9)</td></tr>
+<tr><td><code>WZEIT</code></td><td>Toplam yenileme süresi (iş günü) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>XCHAR</code></td><td>Partiyle yönetilir (iç gösterge, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCHPF</code></td><td>Parti yönetimi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMCNG</code></td><td>Üretim yerinde eksi stoka izin var (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -48,12 +237,12 @@
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="EQUK.html"><code>EQUK</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="QMAT.html"><code>QMAT</code></a></p>
+<p><a href="EQUK.html"><code>EQUK</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MCHA.html"><code>MCHA</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="QMAT.html"><code>QMAT</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PRODUCTPLANTBASIC, I_PRODUCTPLANTCOSTING, I_PRODUCTPLANTFORECAST, I_PRODUCTPLANTINTLTRD</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#marc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MARC.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

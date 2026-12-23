@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BSIS tablosu: Ana hesapların açık kalemleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA BSIS tablosu: Ana hesapların açık kalemleri. 14 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, HKONT, AUGDT, AUGBL, ZUONR.">
+<meta name="description" content="SAP S/4HANA BSIS tablosu: Ana hesapların açık kalemleri. 21 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, HKONT, AUGDT, AUGBL, ZUONR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSIS.html">
@@ -35,6 +35,13 @@
 <tr><td><code>DMBTR</code></td><td>Şirket kodu para biriminde tutar (işaretsiz)</td><td>CURR</td></tr>
 <tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
 <tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>WRBTR</code></td><td>Belge para biriminde tutar (işaretsiz) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım) ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -44,7 +51,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#bsis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BSIS.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

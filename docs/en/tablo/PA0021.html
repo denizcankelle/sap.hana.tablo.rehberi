@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0021 table: Family members (infotype 0021) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0021: Family members (infotype 0021). Descriptions and types of its 18 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0021: Family members (infotype 0021). Descriptions and types of its 45 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0021.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0021.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0021.html">
@@ -38,6 +38,33 @@
 <tr><td><code>FGBLD</code></td><td>Country of birth</td><td>CHAR (3)</td></tr>
 <tr><td><code>FANAT</code></td><td>Nationality</td><td>CHAR (3)</td></tr>
 <tr><td><code>FASEX</code></td><td>Gender</td><td>CHAR (1)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FGDEP</code></td><td>State of birth of the family member ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ERBNR</code></td><td>Reference personnel number of the family member ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FGBNA</code></td><td>Birth name of the family member ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>FNAC2</code></td><td>Second last name of the family member ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>FCNAM</code></td><td>Full name of the family member ‡</td><td>CHAR (80)</td></tr>
+<tr><td><code>FINIT</code></td><td>Initials of the family member ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDSVH</code></td><td>Relationship to the child ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDBSL</code></td><td>Child allowance entitlement indicator ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDUTB</code></td><td>Child&#x27;s residential address indicator ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDGBR</code></td><td>Child benefit entitlement (X) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDART</code></td><td>Child type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDZUG</code></td><td>Child bonus (X) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FASDT</code></td><td>Date on which the family member&#x27;s education ends ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FASAR</code></td><td>School type of the family member ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FASIN</code></td><td>Educational institution of the family member ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>FANA2</code></td><td>Second nationality of the family member ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FANA3</code></td><td>Third nationality of the family member ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BETRG</code></td><td>Amount ‡</td><td>CURR (9,2)</td></tr>
+<tr><td><code>TITEL</code></td><td>Title ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>EMRGN</code></td><td>Emergency contact ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -45,7 +72,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0021">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0021.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

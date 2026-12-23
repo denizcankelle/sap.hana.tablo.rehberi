@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KAKO table: Capacity header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KAKO: Capacity header. Descriptions and types of its 8 fields: MANDT, KAPID, NAME, WERKS, KAPAR, PLANR.">
+<meta name="description" content="SAP S/4HANA table KAKO: Capacity header. Descriptions and types of its 41 fields: MANDT, KAPID, NAME, WERKS, KAPAR, PLANR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KAKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KAKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KAKO.html">
@@ -28,6 +28,39 @@
 <tr><td><code>PLANR</code></td><td>Capacity planner group</td><td>CHAR (3)</td></tr>
 <tr><td><code>BEGZT</code></td><td>Start time (seconds within the day)</td><td>TIMS (6)</td></tr>
 <tr><td><code>ENDZT</code></td><td>End time (seconds within the day)</td><td>TIMS (6)</td></tr>
+<tr><td><code>ANG_MAX</code></td><td>Maximum capacity ‡</td><td>-</td></tr>
+<tr><td><code>ANG_MIN</code></td><td>Minimum capacity ‡</td><td>-</td></tr>
+<tr><td><code>ANG_UNIT</code></td><td>Unit of the available capacity ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>AZMAX</code></td><td>Maximum number of individual capacities ‡</td><td>-</td></tr>
+<tr><td><code>AZNOR</code></td><td>Number of individual capacities ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>BRGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUFFERTIME</code></td><td>Buffer time ‡</td><td>-</td></tr>
+<tr><td><code>BUFFERTIME_UNIT</code></td><td>Unit of the buffer time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>CAPACITY_A</code></td><td>Capacity of the period ‡</td><td>-</td></tr>
+<tr><td><code>CAPACITY_A_UNIT</code></td><td>Unit of the period capacity ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>IS_BOTTLENECK</code></td><td>Bottleneck resource (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALID</code></td><td>Factory calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KAPAVO</code></td><td>Can be used in several operations at the same time (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPEH</code></td><td>Capacity unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>KAPIE</code></td><td>Reference capacity for consumption ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KAPLPL</code></td><td>Not included in long-term planning (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPTER</code></td><td>Relevant to finite scheduling (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOSS_FACTOR</code></td><td>Loss factor (percent) ‡</td><td>-</td></tr>
+<tr><td><code>MAX_STORAGE</code></td><td>Maximum stock level ‡</td><td>-</td></tr>
+<tr><td><code>MEHR</code></td><td>Has individual capacities (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MIN_STORAGE</code></td><td>Minimum production quantity ‡</td><td>-</td></tr>
+<tr><td><code>MOSID</code></td><td>Shift grouping ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>NGRAD</code></td><td>Capacity utilization rate (%) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PAUSE</code></td><td>Total break time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>POOLK</code></td><td>Pooled capacity (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFID</code></td><td>Reference available capacity ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RESTYPE</code></td><td>Resource category ‡</td><td>-</td></tr>
+<tr><td><code>STORAGE_UNIT</code></td><td>Stockkeeping unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>TYPE</code></td><td>Type (P: Single value, S: Selection range) ‡</td><td>-</td></tr>
+<tr><td><code>UEBERLAST</code></td><td>Allowed overload (percent) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>UNDERLOAD</code></td><td>Minimum load (percent) ‡</td><td>-</td></tr>
+<tr><td><code>VERSA</code></td><td>Active version of the available capacity ‡</td><td>CHAR (3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -38,7 +71,7 @@
 <p><a href="CRCA.html"><code>CRCA</code></a>, <a href="KAPA.html"><code>KAPA</code></a>, <a href="KAZY.html"><code>KAZY</code></a>, <a href="KBED.html"><code>KBED</code></a>, <a href="KAKT.html"><code>KAKT</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#kako">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KAKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -2,7 +2,7 @@
 
 # SAP S/4HANA Table Guide
 
-A reference to the most used tables of SAP S/4HANA, grouped by module. 642 tables and 5,928 fields with their keys, types, descriptions and relationships.
+A reference to the most used tables of SAP S/4HANA, grouped by module. 1,723 tables and 24,783 fields with their keys, types, descriptions and relationships.
 
 > **Note:** The descriptions were prepared with the help of AI. This project is not official SAP documentation and may contain errors. Tables change by release and installation; check them on your own system before use.
 
@@ -16,23 +16,29 @@ SAP HANA is a database. SAP S/4HANA is the enterprise resource planning (ERP) so
 
 | Module | Tables |
 |---|---|
-| [Finance and General Ledger](modules/01-finans.md) | 58 |
-| [Business Partners, Customers and Vendors](modules/02-is-ortagi.md) | 65 |
-| [Controlling (Cost Accounting)](modules/03-kontrol.md) | 42 |
-| [Fixed Assets](modules/04-duran-varlik.md) | 20 |
-| [Banking and Payments](modules/05-banka-odeme.md) | 35 |
-| [Sales, Shipping and Billing](modules/06-satis.md) | 65 |
-| [Purchasing and Invoice Verification](modules/07-satinalma.md) | 54 |
-| [Materials and Inventory](modules/08-malzeme-stok.md) | 57 |
-| [Production](modules/09-uretim.md) | 59 |
-| [Quality Management](modules/10-kalite.md) | 32 |
-| [Maintenance](modules/11-bakim.md) | 32 |
-| [Projects](modules/12-proje.md) | 11 |
-| [Warehouse Management (WM and EWM)](modules/13-depo.md) | 20 |
-| [Human Resources](modules/14-insan-kaynaklari.md) | 27 |
-| [General Settings, Data Dictionary and System](modules/15-genel.md) | 42 |
-| [Transportation](modules/16-nakliye.md) | 13 |
-| [Authorizations, Integration and Background Jobs](modules/17-yetki-ve-entegrasyon.md) | 10 |
+| [Finance and General Ledger](modules/01-finans.md) | 138 |
+| [Business Partners, Customers and Vendors](modules/02-is-ortagi.md) | 105 |
+| [Controlling (Cost Accounting)](modules/03-kontrol.md) | 102 |
+| [Fixed Assets](modules/04-duran-varlik.md) | 50 |
+| [Banking and Payments](modules/05-banka-odeme.md) | 91 |
+| [Sales, Shipping and Billing](modules/06-satis.md) | 224 |
+| [Purchasing and Invoice Verification](modules/07-satinalma.md) | 114 |
+| [Materials and Inventory](modules/08-malzeme-stok.md) | 102 |
+| [Production](modules/09-uretim.md) | 166 |
+| [Quality Management](modules/10-kalite.md) | 52 |
+| [Maintenance](modules/11-bakim.md) | 70 |
+| [Projects](modules/12-proje.md) | 34 |
+| [Warehouse Management (WM and EWM)](modules/13-depo.md) | 44 |
+| [Human Resources](modules/14-insan-kaynaklari.md) | 122 |
+| [General Settings, Data Dictionary and System](modules/15-genel.md) | 66 |
+| [Transportation](modules/16-nakliye.md) | 17 |
+| [Authorizations, Integration and Background Jobs](modules/17-yetki-ve-entegrasyon.md) | 41 |
+| [Product Costing and Material Ledger](modules/18-maliyet-malzeme-defteri.md) | 20 |
+| [System, Data Dictionary and Workflow](modules/19-sistem.md) | 46 |
+| [Treasury and Financial Transactions](modules/20-hazine.md) | 49 |
+| [Budget and Funds Management](modules/21-butce-fon.md) | 28 |
+| [Real Estate Management](modules/22-gayrimenkul.md) | 15 |
+| [Configuration, Change and Document Management](modules/23-siniflandirma-degisiklik.md) | 27 |
 
 Each table has its keys and main fields, not all of its fields. Tables such as `ACDOCA` and `VBAP` have hundreds of fields; for the full list, see SE11 or the `DD03L` table.
 
@@ -54,7 +60,8 @@ Search and table equivalents across several ERP programs: [ERP Table Guide](http
 
 ## Reading notes
 
-- Fields or codes ending in `*` could not be verified in the open sources below; check them in SE11 before use. About 5% of the fields are like this.
+- Fields or codes ending in `*` could not be verified in the open sources below; check them in SE11 before use.
+- Tables and fields ending in `‡` were taken from the [SAP R/3 (ECC) guide](https://github.com/denizcankelle/sap.r3.tablo.rehberi/tree/main/en). Tables known to be removed or replaced in S/4HANA were left out. The rest are expected to exist in S/4HANA too, but were not seen in an open S/4HANA source; check them in SE11 before use.
 - Field names and keys were compared with open sources. Some types were taken from a field with the same name in another table; where the type is not certain, `-` is written instead. The [checking tool](../dogrulama/README.md) compares all of them with your own system.
 - Some sources show the ECC structure. Fields that became longer in S/4HANA (such as `MATNR` 40 and `VBTYP` 4) are given with their new length, but some may have been missed.
 - No length is given for amount fields (`CURR`), because it depends on the release.

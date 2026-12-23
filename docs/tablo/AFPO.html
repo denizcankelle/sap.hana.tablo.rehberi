@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFPO tablosu: Üretim siparişi kalemi | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA AFPO tablosu: Üretim siparişi kalemi. 15 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, POSNR, MATNR, DWERK, LGORT.">
+<meta name="description" content="SAP S/4HANA AFPO tablosu: Üretim siparişi kalemi. 86 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, POSNR, MATNR, DWERK, LGORT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFPO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFPO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFPO.html">
@@ -35,6 +35,77 @@
 <tr><td><code>KDPOS</code></td><td>Müşteri siparişi kalemi</td><td>NUMC (6)</td></tr>
 <tr><td><code>VERID</code></td><td>Üretim versiyonu</td><td>CHAR (4)</td></tr>
 <tr><td><code>PLNUM</code></td><td>Kaynak planlı sipariş</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Boşaltma noktası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>AMEIN</code></td><td>Kalemin ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ANZSN</code></td><td>Seri numarası sayısı ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>ARSNR</code></td><td>Bonus hesaplaşma rezervasyonu ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ARSPS</code></td><td>Bonus hesaplaşma rezervasyonu kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>BERID</code></td><td>MRP alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BESKZ</code></td><td>Tedarik türü (E: Üretim, F: Dış tedarik, X: İkisi de) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Değerleme kategorisi (ayrı değerleme) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CH_PROC</code></td><td>Değişiklik işlem türü ‡</td><td>-</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Sınıflandırma nesnesinin iç numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DAUAT</code></td><td>Sipariş türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DAUTY</code></td><td>Sipariş kategorisi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DFREI</code></td><td>Kalem serbest bırakıldı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DGLTP</code></td><td>Siparişin temel bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DGLTS</code></td><td>Çizelgelenen bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DNREL</code></td><td>MRP&#x27;de dikkate alınmaz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ETRMP</code></td><td>Planlı siparişin açılış tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FXPRU</code></td><td>Sabit fiyatlı eş ürün (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBTR</code></td><td>Siparişin toplam taahhüdü ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>IAMNG</code></td><td>Fiili fire miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stok türü (boş veya F: Serbest, X veya 2: Kalite, S veya 3: Bloke) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALNR</code></td><td>Maliyet tahmini numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>KBNKZ</code></td><td>Kanban göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KCKEY</code></td><td>Maliyet toplayıcı anahtarı ‡</td><td>-</td></tr>
+<tr><td><code>KDEIN</code></td><td>Müşteri siparişinin termin satırı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Hesap tayin kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRSNR</code></td><td>Kanban rezervasyonu ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>KRSPS</code></td><td>Kanban rezervasyonunun kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KSBIS</code></td><td>Geçerlilik bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KSVON</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KZAVC</code></td><td>Kullanılabilirlik kontrol türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBWS</code></td><td>Özel stok değerleme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Tüketim göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LTRMI</code></td><td>Fiili teslim (stoka giriş) tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LTRMP</code></td><td>Planlı siparişin teslim tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NDISR</code></td><td>Kalem MRP ile ilgisiz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNP</code></td><td>PYP öğesinin durum nesnesi ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>İş nesnesi türü ‡</td><td>-</td></tr>
+<tr><td><code>PAMNG</code></td><td>Sabit fire miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PGMNG</code></td><td>Planlanan sipariş miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PSAMG</code></td><td>Planlanan fire miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PWERK</code></td><td>Siparişin planlama üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QUNUM</code></td><td>Kota düzenlemesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QUPOS</code></td><td>Kota kalemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>RTP01</code></td><td>Seri üretim (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RTP02</code></td><td>Kanban üretimi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RTP03</code></td><td>Müşteri siparişi stoku (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RTP04</code></td><td>Dış üretim planlama sistemi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAFNR</code></td><td>Seri üretim siparişi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SERNP</code></td><td>Seri numarası profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERNR</code></td><td>Seri numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRMP</code></td><td>Planlı siparişin başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standart varyant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TPAUF</code></td><td>Planlı sipariş kısmen dönüştürüldü (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTK</code></td><td>Sınırsız fazla teslimat (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Fazla teslim toleransı (%) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UMREN</code></td><td>Sipariş biriminden temel birime çevrim paydası ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Sipariş biriminden temel birime çevrim payı ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UNTTO</code></td><td>Eksik teslimat toleransı (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>VERTO</code></td><td>Tüketim dağıtım anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VFMNG</code></td><td>Teyit edilen miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WEAED</code></td><td>Mal giriş değerlemesi değiştirilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Mal girişi işlem süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Malı teslim alan kişi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Mal girişi beklenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEUNB</code></td><td>Mal girişi değerlenmez (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEWRT</code></td><td>Mal girişi tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XLOEK</code></td><td>Silinmiş kalem ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -45,7 +116,7 @@
 <p><code>I_MANUFACTURINGORDERITEM</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#afpo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AFPO.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

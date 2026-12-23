@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0007 tablosu: Planlanan çalışma süresi (bilgi tipi 0007) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PA0007 tablosu: Planlanan çalışma süresi (bilgi tipi 0007). 13 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA PA0007 tablosu: Planlanan çalışma süresi (bilgi tipi 0007). 38 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0007.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0007.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0007.html">
@@ -33,10 +33,35 @@
 <tr><td><code>ARBST</code></td><td>Günlük çalışma saati</td><td>DEC (5,2)</td></tr>
 <tr><td><code>WOSTD</code></td><td>Haftalık çalışma saati</td><td>DEC (5,2)</td></tr>
 <tr><td><code>MOSTD</code></td><td>Aylık çalışma saati</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZTERF</code></td><td>Zaman yönetimi durumu (0: Katılmaz, 1: Fiili zaman, 9: Planlanan zaman) ‡</td><td>NUMC (1)</td></tr>
+<tr><td><code>WKWDY</code></td><td>Haftalık iş günü sayısı ‡</td><td>DEC (4,2)</td></tr>
+<tr><td><code>JRSTD</code></td><td>Yıllık çalışma saati ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>TEILK</code></td><td>Yarı zamanlı çalışan (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MINTA</code></td><td>Günlük asgari çalışma saati ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MAXTA</code></td><td>Günlük azami çalışma saati ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MINWO</code></td><td>Haftalık asgari çalışma saati ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MAXWO</code></td><td>Haftalık azami çalışma saati ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MINMO</code></td><td>Aylık asgari çalışma saati ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MAXMO</code></td><td>Aylık azami çalışma saati ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MINJA</code></td><td>Yıllık asgari çalışma saati ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>MAXJA</code></td><td>Yıllık azami çalışma saati ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>DYSCH</code></td><td>Günlük çalışma programı dinamik oluşturulur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZTIM</code></td><td>Zaman yönetimi için ek gösterge ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WWEEK</code></td><td>Çalışma haftası tanımı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Referans işlem (belgeyi oluşturan işlem türü) ‡</td><td>CHAR (5)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa0007">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA0007.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

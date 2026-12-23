@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PROJ table: Project definition | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PROJ: Project definition. Descriptions and types of its 16 fields: MANDT, PSPNR, PSPID, POST1, OBJNR, VBUKR.">
+<meta name="description" content="SAP S/4HANA table PROJ: Project definition. Descriptions and types of its 29 fields: MANDT, PSPNR, PSPID, POST1, OBJNR, VBUKR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PROJ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PROJ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PROJ.html">
@@ -36,6 +36,19 @@
 <tr><td><code>LOEVM</code></td><td>Deletion flag</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ASTNA</code></td><td>Project status summary ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ASTNR</code></td><td>Order status ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>BPROF</code></td><td>Budget profile ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPART</code></td><td>Division ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERNA</code></td><td>Name of the person responsible ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>VGSBR</code></td><td>Business area of the project ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XSTAT</code></td><td>Statistical elements in the project (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -46,7 +59,7 @@
 <p><a href="PRPS.html"><code>PRPS</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#proj">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PROJ.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

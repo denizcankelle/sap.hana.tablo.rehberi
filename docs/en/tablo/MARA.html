@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARA table: Material master data (general) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MARA: Material master data (general). Descriptions and types of its 20 fields: MANDT, MATNR, MTART, MBRSH, MATKL, MEINS.">
+<meta name="description" content="SAP S/4HANA table MARA: Material master data (general). Descriptions and types of its 177 fields: MANDT, MATNR, MTART, MBRSH, MATKL, MEINS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARA.html">
@@ -40,6 +40,163 @@
 <tr><td><code>ERSDA</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
 <tr><td><code>LAEDA</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AEKLK</code></td><td>Considered in net change costing ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AESZN</code></td><td>Change number of the drawing ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ALLOW_PMAT_IGNO</code></td><td>Price of the variant can differ from that of the main material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANIMAL_ORIGIN</code></td><td>Contains nontextile parts of animal origin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANP</code></td><td>ANP code (Brazilian petroleum agency) ‡</td><td>NUMC (9)</td></tr>
+<tr><td><code>ATTYP</code></td><td>Distribution type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BBTYP</code></td><td>Assortment list type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEHVO</code></td><td>Container requirement ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BFLME</code></td><td>The generic material has logistical variants ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BLANZ</code></td><td>Number of pages of the drawing ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BLATT</code></td><td>Page number of the drawing ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BMATN</code></td><td>Internal material number to which the manufacturer part belongs ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>BRAND_ID</code></td><td>Brand ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BREIT</code></td><td>Width ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTAT</code></td><td>Document status ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BWSCL</code></td><td>Source of supply (retail) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWVOR</code></td><td>Procurement rule ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CADKZ</code></td><td>CAD indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMETH</code></td><td>Quantity calculation method ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CMREL</code></td><td>Relevant to configuration management (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COLOR</code></td><td>Color ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>COMMODITY</code></td><td>Physical commodity ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>COMPL</code></td><td>Maintenance level of the material master ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>CUOBF</code></td><td>Internal object number of the configurable material ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DATAB</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DG_PACK_STATUS</code></td><td>Dangerous goods packaging status ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DISST</code></td><td>Low-level code in the BOM ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EANNR</code></td><td>Old bar code number (replaced by EAN11) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>EKWSL</code></td><td>Purchasing value key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERGEI</code></td><td>Unit of the allowed packaging weight ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ERGEW</code></td><td>Allowed packaging weight ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERVOE</code></td><td>Unit of the allowed packaging volume ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ERVOL</code></td><td>Allowed packaging volume ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ETIAG</code></td><td>Labeling material group ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>ETIAR</code></td><td>Label type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ETIFO</code></td><td>Label format ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EXTWG</code></td><td>External material group ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>FASHGRD</code></td><td>Fashion grade ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FERTH</code></td><td>Production or inspection memo ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>FORMT</code></td><td>Page format of the production paper ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FREE_CHAR</code></td><td>Free characteristic value used in creating the variant ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>FUELG</code></td><td>Maximum fill level (by volume) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>GDS_RELEVANT</code></td><td>Sent to global data synchronization (GDS) (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GENNR</code></td><td>Pre-packed generic material ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GEWTO</code></td><td>Excess weight tolerance of the handling unit (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>GROES</code></td><td>Size or dimensions (free text) ‡</td><td>CHAR (32)</td></tr>
+<tr><td><code>GTIN_VARIANT</code></td><td>Global Trade Item Number (GTIN) variant ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HAZMAT</code></td><td>Relevant to hazardous materials (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HERKL</code></td><td>Country of origin ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HNDLCODE</code></td><td>Handling indicator ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HOEHE</code></td><td>Height ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>HUTYP</code></td><td>Handling unit type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HUTYP_DFLT</code></td><td>Default handling unit type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>IHIVI</code></td><td>Highly viscous material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ILOOS</code></td><td>Bulk or liquid material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IMATN</code></td><td>Class of interchangeable parts ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>INHAL</code></td><td>Net contents (for the base price) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>INHBR</code></td><td>Gross contents ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>INHME</code></td><td>Content unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>IPMIPPRODUCT</code></td><td>Intellectual property product ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>IPRKZ</code></td><td>Period indicator of the shelf life (day, week, month, year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSCH</code></td><td>Product allocation determination procedure ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZEFF</code></td><td>Change management by effectivity parameter or serial number (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZGVH</code></td><td>Packaging material is a closed container (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKFG</code></td><td>Material is configurable (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Can be a co-product (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZNFM</code></td><td>Has a follow-up material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZREV</code></td><td>A revision level is assigned to the material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZUMW</code></td><td>Environmentally relevant (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWSM</code></td><td>Unit of measure usage indicator (active ingredient, batch unit) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LABOR</code></td><td>Laboratory / design office ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LAENG</code></td><td>Length ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LIQDT</code></td><td>Deletion date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LOGLEV_RETO</code></td><td>Logistics level to which the return is sent ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGUNIT</code></td><td>Logistics unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MAGRV</code></td><td>Packaging material group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATFI</code></td><td>Material is locked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAXB</code></td><td>Maximum packed width of the packaging material ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MAXC</code></td><td>Maximum capacity of the packaging material ‡</td><td>DEC (15,3)</td></tr>
+<tr><td><code>MAXC_TOL</code></td><td>Excess capacity tolerance ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>MAXDIM_UOM</code></td><td>Unit of the maximum packed dimensions ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MAXH</code></td><td>Maximum packed height of the packaging material ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MAXL</code></td><td>Maximum packed length of the packaging material ‡</td><td>-</td></tr>
+<tr><td><code>MCOND</code></td><td>Material condition management ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEABM</code></td><td>Unit of length, width and height ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEDIUM</code></td><td>Medium (publishing) ‡</td><td>-</td></tr>
+<tr><td><code>MFRGR</code></td><td>Material freight group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MFRNR</code></td><td>Manufacturer number (LFA1) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MFRPN</code></td><td>Manufacturer part number ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MHDHB</code></td><td>Total shelf life ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>MHDLP</code></td><td>Percentage of shelf life that may be used up in the warehouse ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MHDRZ</code></td><td>Minimum remaining shelf life required at goods receipt ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>MLGUT</code></td><td>There is an empties (crate, bottle) BOM (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MPROF</code></td><td>Manufacturer part number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MSTAV</code></td><td>Cross-distribution-chain sales status ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MSTDE</code></td><td>Valid-from date of the cross-plant material status ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MSTDV</code></td><td>Valid-from date of the cross-distribution-chain status ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MTPOS_MARA</code></td><td>General item category group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NORMT</code></td><td>Industry standard description (for example DIN, ISO) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>NRFHG</code></td><td>Eligible for inclusive free goods (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NSNID</code></td><td>NATO stock number ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>NUMTP</code></td><td>Bar code (EAN) number category ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PACKCODE</code></td><td>Packaging code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PICNUM</code></td><td>Supersession chain number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>PILFERABLE</code></td><td>Product with a high risk of theft (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLGTP</code></td><td>Price band category ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PMATA</code></td><td>Material on which pricing is based ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PROFL</code></td><td>Project profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRZUS</code></td><td>Product composition information on the package ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSM_CODE</code></td><td>Protected species code ‡</td><td>-</td></tr>
+<tr><td><code>PSTAT</code></td><td>Maintained views ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>PS_SMARTFORM</code></td><td>Label or form name ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>QGRP</code></td><td>Quality inspection group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QMPUR</code></td><td>Quality management in procurement is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QQTIME</code></td><td>Quarantine time ‡</td><td>QUAN (3)</td></tr>
+<tr><td><code>QQTIMEUOM</code></td><td>Unit of the quarantine time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>RAUBE</code></td><td>Storage condition ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RBNRM</code></td><td>Catalog profile (in maintenance notifications) ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>RDMHD</code></td><td>Rounding rule for the expiration date ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RETDELC</code></td><td>Return code ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RMATP</code></td><td>Reference material for packing ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>SAISJ</code></td><td>Season year ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAISO</code></td><td>Season ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAITY</code></td><td>Season wave (rollout) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SATNR</code></td><td>Cross-plant configurable material or generic article to which it belongs ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>SERIAL</code></td><td>Serial number profile (warehouse side) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERLV</code></td><td>Uniqueness level of the serial number (blank: within the material, 1: same as the equipment number) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SIZE1</code></td><td>Main size ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SIZE2</code></td><td>Second size ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SLED_BBD</code></td><td>Date type (expiration or best before) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPROF</code></td><td>Competitor price evaluation profile ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STFAK</code></td><td>Stackability factor ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>STOFF</code></td><td>Hazardous material number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TAKLV</code></td><td>Tax classification of the material ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TARE_VAR</code></td><td>Tare weight is variable (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TEMPB</code></td><td>Temperature condition ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TRAGR</code></td><td>Transportation group (used in route determination) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VABME</code></td><td>Variable purchase order unit is active ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VHART</code></td><td>Packaging material type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLTO</code></td><td>Excess volume tolerance of the handling unit (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VPREH</code></td><td>Unit of the comparison price ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VPSTA</code></td><td>Complete maintenance status (all views created for the material) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>WEORA</code></td><td>Origin restriction acceptance condition ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WESCH</code></td><td>Number of goods receipt slips to print ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WHMATGR</code></td><td>Warehouse material group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WHSTC</code></td><td>Storage condition (warehouse side) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WRKST</code></td><td>Basic material from which the material is made (text) ‡</td><td>CHAR (48)</td></tr>
+<tr><td><code>XGCHP</code></td><td>Approved batch record is required (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEIAR</code></td><td>Drawing document type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ZEIFO</code></td><td>Page format of the drawing ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZEINR</code></td><td>Drawing number (outside document management) ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>ZEIVR</code></td><td>Version of the drawing ‡</td><td>CHAR (2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -47,12 +204,12 @@
 <tr><td><code>MATKL</code></td><td><a href="T023T.html"><code>T023T</code></a></td><td>MATKL is equal, filtered by language</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="KEKO.html"><code>KEKO</code></a>, <a href="CKIS.html"><code>CKIS</code></a>, <a href="VBAP.html"><code>VBAP</code></a>, <a href="VBFA.html"><code>VBFA</code></a>, <a href="LIPS.html"><code>LIPS</code></a>, <a href="VBRP.html"><code>VBRP</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="VBBE.html"><code>VBBE</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="EQUK.html"><code>EQUK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="RBMA.html"><code>RBMA</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="MAKT.html"><code>MAKT</code></a>, <a href="MARC.html"><code>MARC</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MBEW.html"><code>MBEW</code></a>, <a href="MARM.html"><code>MARM</code></a>, <a href="MVKE.html"><code>MVKE</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MCHB.html"><code>MCHB</code></a>, <a href="MSKA.html"><code>MSKA</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="RESB.html"><code>RESB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="MEAN.html"><code>MEAN</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="MLAN.html"><code>MLAN</code></a>, <a href="MSPR.html"><code>MSPR</code></a>, <a href="MVER.html"><code>MVER</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="MAMT.html"><code>MAMT</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="AFPO.html"><code>AFPO</code></a>, <a href="MAST.html"><code>MAST</code></a>, <a href="STPO.html"><code>STPO</code></a>, <a href="MAPL.html"><code>MAPL</code></a>, <a href="PLAF.html"><code>PLAF</code></a>, <a href="MDKP.html"><code>MDKP</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QMEL.html"><code>QMEL</code></a>, <a href="QALT.html"><code>QALT</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="QINF.html"><code>QINF</code></a>, <a href="QMAT.html"><code>QMAT</code></a>, <a href="EQUI.html"><code>EQUI</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="LTAP.html"><code>LTAP</code></a>, <a href="LQUA.html"><code>LQUA</code></a>, <a href="LTBP.html"><code>LTBP</code></a>, <a href="MLGN.html"><code>MLGN</code></a>, <a href="MLGT.html"><code>MLGT</code></a>, <a href="PACKPO.html"><code>PACKPO</code></a>, <a href="VEPO.html"><code>VEPO</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="LFEI.html"><code>LFEI</code></a>, <a href="KEKO.html"><code>KEKO</code></a>, <a href="CKIS.html"><code>CKIS</code></a>, <a href="COKEY.html"><code>COKEY</code></a>, <a href="CKPE.html"><code>CKPE</code></a>, <a href="VBAP.html"><code>VBAP</code></a>, <a href="VBFA.html"><code>VBFA</code></a>, <a href="LIPS.html"><code>LIPS</code></a>, <a href="VBRP.html"><code>VBRP</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="VBBE.html"><code>VBBE</code></a>, <a href="A004.html"><code>A004</code></a>, <a href="A304.html"><code>A304</code></a>, <a href="TVPOD.html"><code>TVPOD</code></a>, <a href="WBRP.html"><code>WBRP</code></a>, <a href="AUPO.html"><code>AUPO</code></a>, <a href="WAKP.html"><code>WAKP</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="EQUK.html"><code>EQUK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="RBMA.html"><code>RBMA</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="A017.html"><code>A017</code></a>, <a href="EKBEH.html"><code>EKBEH</code></a>, <a href="EKUB.html"><code>EKUB</code></a>, <a href="EKBO.html"><code>EKBO</code></a>, <a href="EBUB.html"><code>EBUB</code></a>, <a href="EKPB.html"><code>EKPB</code></a>, <a href="EBOX.html"><code>EBOX</code></a>, <a href="MAKT.html"><code>MAKT</code></a>, <a href="MARC.html"><code>MARC</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MBEW.html"><code>MBEW</code></a>, <a href="MARM.html"><code>MARM</code></a>, <a href="MVKE.html"><code>MVKE</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MCHB.html"><code>MCHB</code></a>, <a href="MSKA.html"><code>MSKA</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="RESB.html"><code>RESB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="MEAN.html"><code>MEAN</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="MLAN.html"><code>MLAN</code></a>, <a href="MSPR.html"><code>MSPR</code></a>, <a href="MVER.html"><code>MVER</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a>, <a href="MAMT.html"><code>MAMT</code></a>, <a href="MAPR.html"><code>MAPR</code></a>, <a href="MOFF.html"><code>MOFF</code></a>, <a href="MLEA.html"><code>MLEA</code></a>, <a href="MARI.html"><code>MARI</code></a>, <a href="MAEX.html"><code>MAEX</code></a>, <a href="MAPE.html"><code>MAPE</code></a>, <a href="MYMS.html"><code>MYMS</code></a>, <a href="MYMP.html"><code>MYMP</code></a>, <a href="MYMFT.html"><code>MYMFT</code></a>, <a href="MSCA.html"><code>MSCA</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="AFPO.html"><code>AFPO</code></a>, <a href="MAST.html"><code>MAST</code></a>, <a href="STPO.html"><code>STPO</code></a>, <a href="MAPL.html"><code>MAPL</code></a>, <a href="PLAF.html"><code>PLAF</code></a>, <a href="MDKP.html"><code>MDKP</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="MDMA.html"><code>MDMA</code></a>, <a href="MKAL.html"><code>MKAL</code></a>, <a href="PBIM.html"><code>PBIM</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="KDST.html"><code>KDST</code></a>, <a href="MDFD.html"><code>MDFD</code></a>, <a href="COCH.html"><code>COCH</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="BLPK.html"><code>BLPK</code></a>, <a href="COCHP.html"><code>COCHP</code></a>, <a href="PBIC.html"><code>PBIC</code></a>, <a href="PBID.html"><code>PBID</code></a>, <a href="PBIV.html"><code>PBIV</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QMEL.html"><code>QMEL</code></a>, <a href="QALT.html"><code>QALT</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="QINF.html"><code>QINF</code></a>, <a href="QMAT.html"><code>QMAT</code></a>, <a href="PLMW.html"><code>PLMW</code></a>, <a href="QPRS.html"><code>QPRS</code></a>, <a href="QCPR.html"><code>QCPR</code></a>, <a href="EQUI.html"><code>EQUI</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="SERI.html"><code>SERI</code></a>, <a href="HIMA.html"><code>HIMA</code></a>, <a href="INET.html"><code>INET</code></a>, <a href="PRST.html"><code>PRST</code></a>, <a href="LTAP.html"><code>LTAP</code></a>, <a href="LQUA.html"><code>LQUA</code></a>, <a href="LTBP.html"><code>LTBP</code></a>, <a href="MLGN.html"><code>MLGN</code></a>, <a href="MLGT.html"><code>MLGT</code></a>, <a href="PACKPO.html"><code>PACKPO</code></a>, <a href="VEPO.html"><code>VEPO</code></a>, <a href="LINV.html"><code>LINV</code></a>, <a href="CKPS.html"><code>CKPS</code></a>, <a href="KALM.html"><code>KALM</code></a>, <a href="KALO.html"><code>KALO</code></a>, <a href="AEZU.html"><code>AEZU</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_PRODUCT, I_PRODUCTPROCUREMENT, I_PRODUCTQM, I_PRODUCTSALES</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mara">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MARA.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

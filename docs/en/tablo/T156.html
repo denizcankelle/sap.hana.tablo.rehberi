@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T156 table: Movement types | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table T156: Movement types. Descriptions and types of its 4 fields: MANDT, BWART, SHKZG, XSTBW.">
+<meta name="description" content="SAP S/4HANA table T156: Movement types. Descriptions and types of its 27 fields: MANDT, BWART, SHKZG, XSTBW, BUSTR, KZBWA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T156.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T156.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T156.html">
@@ -24,6 +24,29 @@
 <tr><td><code>BWART</code></td><td>Movement or transaction type</td><td>CHAR (3)</td></tr>
 <tr><td><code>SHKZG</code></td><td>Debit/credit indicator (S: Receipt, H: Issue)</td><td>CHAR (1)</td></tr>
 <tr><td><code>XSTBW</code></td><td>Reversal movement type</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUSTR</code></td><td>Posting string reference ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZBWA</code></td><td>Transaction type category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZCLA</code></td><td>Mandatory batch classification ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDIR</code></td><td>Direction of the movement (receipt, issue, transfer) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDRU</code></td><td>Item can be printed indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZGRU</code></td><td>Control of movement reason entry ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKON</code></td><td>Account assignment field control ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZMHD</code></td><td>Shelf life check ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZSTR</code></td><td>Statistics-relevant posting ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWES</code></td><td>Goods receipt into blocked stock (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZZDE</code></td><td>Status maintenance indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QSSBW</code></td><td>No inspection lot is created (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RSTYP</code></td><td>Account assignment category of the reservation ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>RULES</code></td><td>Stock determination rule ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SELPA</code></td><td>Selection parameter ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>XINVB</code></td><td>Physical inventory document is created automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKCFC</code></td><td>Extended classification (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKOKO</code></td><td>Permission for the cost element account (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLAUT</code></td><td>Storage location data is created automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNEBE</code></td><td>Order is created automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XOARC</code></td><td>Document is stored in the optical archive (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPBED</code></td><td>Independent requirements are reduced (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWSBR</code></td><td>Goods receipt was reversed although an invoice had been entered (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="T156T.html"><code>T156T</code></a>, <a href="RKPF.html"><code>RKPF</code></a></p>
@@ -31,7 +54,7 @@
 <p><code>I_GOODSMOVEMENTTYPE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#t156">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T156.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

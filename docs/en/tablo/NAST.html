@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NAST table: Document output (message) status | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table NAST: Document output (message) status. Descriptions and types of its 12 fields: MANDT, KAPPL, OBJKY, KSCHL, SPRAS, PARNR.">
+<meta name="description" content="SAP S/4HANA table NAST: Document output (message) status. Descriptions and types of its 54 fields: MANDT, KAPPL, OBJKY, KSCHL, SPRAS, PARNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/NAST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/NAST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/NAST.html">
@@ -33,10 +33,52 @@
 <tr><td><code>NACHA</code></td><td>Transmission medium (1: Printer, 5: External, 6: EDI) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>VSTAT</code></td><td>Processing status (0: Not processed, 1: Successful, 2: With errors) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>DATVR</code></td><td>Processing date</td><td>DATS (8)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AENDE</code></td><td>Change message (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AKTIV</code></td><td>Message is deactivated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZAL</code></td><td>Number of copies to print ‡</td><td>NUMC (1)</td></tr>
+<tr><td><code>CMFPNR</code></td><td>Processing log number ‡</td><td>NUMC (9)</td></tr>
+<tr><td><code>DATRE</code></td><td>Response date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DELET</code></td><td>Spool request is deleted after printing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DIMME</code></td><td>Printed immediately (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DSNAM</code></td><td>Name of the MRP controller ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>DSUF1</code></td><td>Additional name 1 of the spool request ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DSUF2</code></td><td>Additional name 2 of the spool request ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EVENT</code></td><td>Correspondence type ‡</td><td>-</td></tr>
+<tr><td><code>LDEST</code></td><td>Printer ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MANUE</code></td><td>Output was added manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAUTO</code></td><td>Output came automatically through the condition technique (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>Business object type ‡</td><td>-</td></tr>
+<tr><td><code>OPTARCNR</code></td><td>Optical archive number ‡</td><td>-</td></tr>
+<tr><td><code>REPET</code></td><td>Output can be repeated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SORT1</code></td><td>Search term 1 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT2</code></td><td>Second sort criterion in mass printing ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT3</code></td><td>Third sort criterion in mass printing ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TCODE</code></td><td>Transaction code ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TDARMOD</code></td><td>Archiving mode (1: Print only, 2: Archive only, 3: Both) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TDAUTORITY</code></td><td>Access authorization for the spool request ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TDCOVTITLE</code></td><td>Cover page text ‡</td><td>CHAR (68)</td></tr>
+<tr><td><code>TDDIVISION</code></td><td>Department on the cover page ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TDID</code></td><td>Text ID ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TDNAME</code></td><td>Text key (for example document number) ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TDOCOVER</code></td><td>SAP cover page is printed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TDRECEIVER</code></td><td>Recipient on the cover page ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TDSCHEDULE</code></td><td>Time at which the fax is sent ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TDSPRAS</code></td><td>Language key ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>TELFX</code></td><td>Fax number ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teletex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Telex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TLAND</code></td><td>Country of the fax recipient ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>UHRVR</code></td><td>Processing time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>USNAM</code></td><td>User ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VSDAT</code></td><td>Requested dispatch date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VSURA</code></td><td>Start of the sending time interval ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VSURB</code></td><td>End of the sending time interval ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VSZTP</code></td><td>Dispatch time (1: With a job, 2: With a timed job, 3: Manually, 4: Immediately on saving) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#nast">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/NAST.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

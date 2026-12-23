@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0016 table: Contract elements (infotype 0016) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0016: Contract elements (infotype 0016). Descriptions and types of its 18 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0016: Contract elements (infotype 0016). Descriptions and types of its 38 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0016.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0016.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0016.html">
@@ -38,6 +38,26 @@
 <tr><td><code>KDGF2</code></td><td>Employee&#x27;s notice period</td><td>CHAR (2)</td></tr>
 <tr><td><code>EINDT</code></td><td>Initial hire date</td><td>DATS (8)</td></tr>
 <tr><td><code>KONDT</code></td><td>Date of entry into the corporate group</td><td>DATS (8)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NBTGK</code></td><td>Has a second job (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WTTKL</code></td><td>Noncompetition clause applies (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFZFR</code></td><td>Continued pay period (number) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LFZZH</code></td><td>Continued pay period (unit) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LFZSO</code></td><td>Special rule for continued pay ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>KGZFR</code></td><td>Sick pay supplement period (number) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>KGZZH</code></td><td>Sick pay supplement period (unit) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ARBER</code></td><td>Expiry date of the work permit ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KONSL</code></td><td>Group key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERSG</code></td><td>Employee group ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERSK</code></td><td>Employee subgroup ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTBEG</code></td><td>Contract start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CTNUM</code></td><td>Contract number ‡</td><td>CHAR (20)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -45,7 +65,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0016">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0016.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

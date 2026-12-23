@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EBAN tablosu: Satınalma talebi kalemleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EBAN tablosu: Satınalma talebi kalemleri. 30 alanın Türkçe açıklaması ve tipi: MANDT, BANFN, BNFPO, BSART, LOEKZ, MATNR.">
+<meta name="description" content="SAP S/4HANA EBAN tablosu: Satınalma talebi kalemleri. 66 alanın Türkçe açıklaması ve tipi: MANDT, BANFN, BNFPO, BSART, LOEKZ, MATNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EBAN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EBAN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EBAN.html">
@@ -50,6 +50,42 @@
 <tr><td><code>BSMNG</code></td><td>Siparişe çevrilen miktar *</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KNTTP</code></td><td>Hesap tayin kategorisi *</td><td>CHAR (1)</td></tr>
 <tr><td><code>PSTYP</code></td><td>Kalem kategorisi *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADRN2</code></td><td>Elle girilen teslimat adresinin numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BANPR</code></td><td>Talebin işleme (onay) durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEDNR</code></td><td>İhtiyaç takip numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BERID</code></td><td>MRP alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLCKD</code></td><td>Talep bloke (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSAKZ</code></td><td>Belge kontrol göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Belge kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DISPO</code></td><td>MRP sorumlusu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EBAKZ</code></td><td>Talep kapatıldı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ESTKZ</code></td><td>Oluşturma göstergesi (B: MRP, F: Üretim siparişi, R: Elle) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FIXKZ</code></td><td>Değer sabitlendi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRGDT</code></td><td>Talebin serbest bırakılma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FRGRL</code></td><td>Serbest bırakma onayı tamamlanmadı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IDNLF</code></td><td>Satıcının malzeme numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>INFNR</code></td><td>Bilgi kaydı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONNR</code></td><td>Bağlı sözleşme ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTPNR</code></td><td>Bağlı sözleşme kalemi ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Tüketim göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPEIN</code></td><td>Teslim tarihi türü (gün, hafta, ay) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MHDRZ</code></td><td>Mal girişinde aranan asgari kalan raf ömrü ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planlanan teslim süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>REPOS</code></td><td>Fatura beklenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RESWK</code></td><td>Stok nakli siparişinde gönderen üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REVLV</code></td><td>Malzeme revizyon düzeyi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RSNUM</code></td><td>Rezervasyon numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STATU</code></td><td>Sınıflandırma durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRTKZ</code></td><td>Çoklu hesap tayininde dağıtım yöntemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRTYP</code></td><td>Tedarik kaynağının sözleşme türü (K: Sözleşme, L: Teslimat planı) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Mal girişi işlem süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Mal girişi beklenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEUNB</code></td><td>Mal girişi değerlenmez (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUGBA</code></td><td>Talebe atanmış kaynak işleniyor (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -58,12 +94,12 @@
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="EBKN.html"><code>EBKN</code></a></p>
+<p><a href="EBKN.html"><code>EBKN</code></a>, <a href="EKETH.html"><code>EKETH</code></a>, <a href="EBUB.html"><code>EBUB</code></a>, <a href="RSDB.html"><code>RSDB</code></a>, <a href="SER09.html"><code>SER09</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PURCHASEREQUISITIONITEMAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#eban">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EBAN.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

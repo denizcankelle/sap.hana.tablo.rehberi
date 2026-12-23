@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BPDJ table: Budget entry document: annual amounts | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table BPDJ: Budget entry document: annual amounts. Descriptions and types of its 15 fields: MANDT, BELNR, BUZEI, LEDNR, TRGKZ, WRTTP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BPDJ.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BPDJ.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BPDJ.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BPDJ", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BPDJ.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m11">Projects</a></nav>
+<h1><code>BPDJ</code> table</h1>
+<p>Budget entry document: annual amounts ‡. Part of the Projects module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BELNR, BUZEI, LEDNR, TRGKZ, WRTTP, VORGA, TWAER, GJAHR, SUBVO, GNJHR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>NUMC (10)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Line item number within the document</td><td>NUMC (3)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Ledger</td><td>CHAR (4)</td></tr>
+<tr><td><code>TRGKZ</code></td><td>Object indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Value type (04: Actual, 11: Statistical actual)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VORGA</code></td><td>Budget type</td><td>CHAR (4)</td></tr>
+<tr><td><code>TWAER</code></td><td>Transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>SUBVO</code></td><td>Budget subtype</td><td>CHAR (4)</td></tr>
+<tr><td><code>GNJHR</code></td><td>Year of the cash effect</td><td>NUMC (4)</td></tr>
+<tr><td><code>WTJHR</code></td><td>Annual amount (transaction currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WLJHR</code></td><td>Annual amount (ledger currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average)</td><td>CHAR (4)</td></tr>
+<tr><td><code>BELTP</code></td><td>Debt type</td><td>NUMC (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#bpdj">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BPDJ.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

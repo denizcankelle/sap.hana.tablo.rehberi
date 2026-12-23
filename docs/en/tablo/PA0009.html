@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0009 table: Bank details (infotype 0009) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0009: Bank details (infotype 0009). Descriptions and types of its 22 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0009: Bank details (infotype 0009). Descriptions and types of its 52 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0009.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0009.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0009.html">
@@ -42,6 +42,36 @@
 <tr><td><code>ANZHL</code></td><td>Percentage</td><td>DEC (5,2)</td></tr>
 <tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
 <tr><td><code>ZWECK</code></td><td>Payment note</td><td>CHAR (40)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>OPKEN</code></td><td>Operation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEINH</code></td><td>Quantity unit ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BKPLZ</code></td><td>Postal code of the recipient ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BKORT</code></td><td>City of the recipient ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BKONT</code></td><td>Bank control key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Electronic payment instruction key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Electronic payment advice key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCD1</code></td><td>Tax number 1 ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD2</code></td><td>Tax number 2 ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>PSKTO</code></td><td>Postal giro account number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>ESRNR</code></td><td>ISR (payment slip) subscriber number (Switzerland) ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>ESRRE</code></td><td>ISR or QR reference number ‡</td><td>CHAR (27)</td></tr>
+<tr><td><code>ESRPZ</code></td><td>ISR check digit ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EMFSL</code></td><td>Recipient key ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>BTTYP</code></td><td>Postal giro transfer type ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>PAYTY</code></td><td>Payroll type (blank: Regular, A: Bonus, B: Correction) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PAYID</code></td><td>Identifier of payroll runs on the same day ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCRSN</code></td><td>Off-cycle payroll reason ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BONDT</code></td><td>Off-cycle payroll payment date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BKREF</code></td><td>Reference text for the bank account ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>STATE</code></td><td>State or region ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DEBIT</code></td><td>Direct debit authorization indicator ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -49,7 +79,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0009">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0009.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

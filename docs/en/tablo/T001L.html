@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T001L table: Storage locations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table T001L: Storage locations. Descriptions and types of its 4 fields: MANDT, WERKS, LGORT, LGOBE.">
+<meta name="description" content="SAP S/4HANA table T001L: Storage locations. Descriptions and types of its 19 fields: MANDT, WERKS, LGORT, LGOBE, DISKZ, KUNNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001L.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T001L.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001L.html">
@@ -24,6 +24,21 @@
 <tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
 <tr><td><code>LGORT</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
 <tr><td><code>LGOBE</code></td><td>Storage location name</td><td>CHAR (16)</td></tr>
+<tr><td><code>DISKZ</code></td><td>MRP indicator of the storage location ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MESBS</code></td><td>Business system of the manufacturing execution system (MES) ‡</td><td>-</td></tr>
+<tr><td><code>MESST</code></td><td>MES inventory management type ‡</td><td>-</td></tr>
+<tr><td><code>PARLG</code></td><td>Receiving storage location ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SPART</code></td><td>Division ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSTEL</code></td><td>Shipping point ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XBLGO</code></td><td>Authorization check is performed for the storage location (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBUFX</code></td><td>Book inventory can be frozen for the count (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XHUPF</code></td><td>Handling unit management is mandatory (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLONG</code></td><td>Negative stock is allowed in the storage location (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRESS</code></td><td>Storage location is planned as a resource (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -33,7 +48,7 @@
 <p><a href="MARD.html"><code>MARD</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="IKPF.html"><code>IKPF</code></a>, <a href="PVBE.html"><code>PVBE</code></a>, <a href="T320.html"><code>T320</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#t001l">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T001L.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

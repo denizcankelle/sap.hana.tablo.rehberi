@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VDARL tablosu: Verilen ve alınan krediler (kredi sözleşmesi) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VDARL tablosu: Verilen ve alınan krediler (kredi sözleşmesi). 31 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, SARCHIV, RANL, TERF, SSTATI.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VDARL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VDARL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VDARL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VDARL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VDARL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m19">Hazine ve Finansal İşlemler</a></nav>
+<h1><code>VDARL</code> tablosu</h1>
+<p>Verilen ve alınan krediler (kredi sözleşmesi) ‡. SAP S/4HANA veritabanında, Hazine ve Finansal İşlemler modülünde yer alır.</p>
+<p class="not">Kredi yönetiminin ana tablosudur; müşteri kredi limitiyle (<code>KNKK</code>) ilgisi yoktur.</p>
+<p>Birincil anahtar: <code>MANDT, BUKRS, SARCHIV, RANL</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>SARCHIV</code></td><td>Arşivleme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>RANL</code></td><td>Kredi sözleşmesi numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>TERF</code></td><td>İlk giriş saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSTATI</code></td><td>Kaydın durumu</td><td>NUMC (2)</td></tr>
+<tr><td><code>SANLF</code></td><td>Ürün kategorisi (döviz, para piyasası, menkul kıymet)</td><td>NUMC (3)</td></tr>
+<tr><td><code>GSART</code></td><td>Ürün türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>HBKID</code></td><td>Kendi bankamızın kısa anahtarı</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Kendi banka hesabımızın kısa anahtarı</td><td>CHAR (5)</td></tr>
+<tr><td><code>STITEL</code></td><td>Kredi türü</td><td>NUMC (3)</td></tr>
+<tr><td><code>SBILK</code></td><td>Bilanço göstergesi</td><td>CHAR (2)</td></tr>
+<tr><td><code>XALKZ</code></td><td>Kredinin kısa adı</td><td>CHAR (15)</td></tr>
+<tr><td><code>XALLB</code></td><td>Kredinin uzun adı</td><td>CHAR (60)</td></tr>
+<tr><td><code>XAKT</code></td><td>Dosya numarası</td><td>CHAR (32)</td></tr>
+<tr><td><code>SGR1</code></td><td>Serbest grup anahtarı 1</td><td>CHAR (6)</td></tr>
+<tr><td><code>SGR2</code></td><td>Serbest grup anahtarı 2</td><td>CHAR (6)</td></tr>
+<tr><td><code>RANLKET</code></td><td>Ana kredi numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>RANTRAG</code></td><td>Başvuru numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>DBLFZ</code></td><td>Vade başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>DELFZ</code></td><td>Vade bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>MABER</code></td><td>İhtar alanı</td><td>CHAR (2)</td></tr>
+<tr><td><code>MAHNS</code></td><td>İhtar seviyesi</td><td>NUMC (1)</td></tr>
+<tr><td><code>MADAT</code></td><td>Son ihtar tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>RPORTB</code></td><td>Portföy</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPLIT</code></td><td>Tahakkuk kalemlerinin bölünmesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>SAKTPAS</code></td><td>Aktif veya pasif işlem göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>DCLOSE</code></td><td>Kredinin kapanış tarihi</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="VDBEKI.html"><code>VDBEKI</code></a>, <a href="VDBEPP.html"><code>VDBEPP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/20-hazine.md#vdarl">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VDARL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

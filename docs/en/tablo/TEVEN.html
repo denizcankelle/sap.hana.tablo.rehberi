@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEVEN table: Turnstile and time terminal records | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table TEVEN: Turnstile and time terminal records. Descriptions and types of its 29 fields: MANDT, PDSNR, PERNR, LDATE, LTIME, ERDAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TEVEN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TEVEN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TEVEN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TEVEN", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TEVEN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>TEVEN</code> table</h1>
+<p>Turnstile and time terminal records ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PDSNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PDSNR</code></td><td>Time record number</td><td>NUMC (12)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>LDATE</code></td><td>Event date</td><td>DATS (8)</td></tr>
+<tr><td><code>LTIME</code></td><td>Event time</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERTIM</code></td><td>Entry time</td><td>TIMS (6)</td></tr>
+<tr><td><code>SATZA</code></td><td>Event type (such as arrival, departure)</td><td>CHAR (3)</td></tr>
+<tr><td><code>TERID</code></td><td>Terminal number</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABWGR</code></td><td>Absence reason</td><td>CHAR (4)</td></tr>
+<tr><td><code>ORIGF</code></td><td>Origin of the record</td><td>CHAR (1)</td></tr>
+<tr><td><code>USER2</code></td><td>User field</td><td>CHAR (40)</td></tr>
+<tr><td><code>UNAME</code></td><td>User name</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>STOKZ</code></td><td>Was canceled (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEINH</code></td><td>Quantity unit</td><td>CHAR (3)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person)</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLANS</code></td><td>Position</td><td>NUMC (8)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RUECK</code></td><td>Confirmation number</td><td>NUMC (10)</td></tr>
+<tr><td><code>TRFGR</code></td><td>Pay scale group</td><td>CHAR (8)</td></tr>
+<tr><td><code>TRFST</code></td><td>Pay scale level</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRAKN</code></td><td>Premium number</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRAKZ</code></td><td>Premium indicator</td><td>NUMC (4)</td></tr>
+<tr><td><code>AUFKZ</code></td><td>Quantity structure control</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWGRL</code></td><td>Different valuation basis for payment</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ZAUSW</code></td><td>Time card number</td><td>NUMC (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#teven">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TEVEN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

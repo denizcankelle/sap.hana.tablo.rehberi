@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MCH1 tablosu: Parti ana kaydı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MCH1 tablosu: Parti ana kaydı. 10 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, CHARG, VFDAT, HSDAT, LICHA.">
+<meta name="description" content="SAP S/4HANA MCH1 tablosu: Parti ana kaydı. 35 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, CHARG, VFDAT, HSDAT, LICHA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCH1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCH1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCH1.html">
@@ -30,6 +30,31 @@
 <tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BATCH_TYPE</code></td><td>Parti türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHAME</code></td><td>Partinin çıkış ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>CUOBJ_BM</code></td><td>Partinin sınıflandırma nesne numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>DEACT_BM</code></td><td>Parti artık etkin değil (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FVDT1</code></td><td>Partiye ait serbest kullanımlı tarih 1 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT2</code></td><td>Partiye ait serbest kullanımlı tarih 2 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT3</code></td><td>Partiye ait serbest kullanımlı tarih 3 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT4</code></td><td>Partiye ait serbest kullanımlı tarih 4 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT5</code></td><td>Partiye ait serbest kullanımlı tarih 5 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT6</code></td><td>Partiye ait serbest kullanımlı tarih 6 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HERKL</code></td><td>Menşe ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HERKR</code></td><td>Menşe bölge ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MTVER</code></td><td>İhracat ve ithalat malzeme grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QNDAT</code></td><td>Bir sonraki kalite kontrol tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VERAB</code></td><td>Kullanılabilir olduğu tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VLCHA</code></td><td>Partinin kaynağı olan orijinal parti ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VLMAT</code></td><td>Partinin kaynağı olan orijinal malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>VLWRK</code></td><td>Partinin kaynağı olan orijinal üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZAEDT</code></td><td>Parti durumunun son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZFDAT</code></td><td>Parti onay tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZUSCH</code></td><td>İlk maliyet bölünmesine girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUSTD</code></td><td>Parti kısıtlı durumda (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -37,12 +62,12 @@
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="MCHB.html"><code>MCHB</code></a></p>
+<p><a href="MCHB.html"><code>MCHB</code></a>, <a href="MCHA.html"><code>MCHA</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_BATCH</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mch1">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MCH1.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0009 tablosu: Banka bilgileri (bilgi tipi 0009) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PA0009 tablosu: Banka bilgileri (bilgi tipi 0009). 22 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA PA0009 tablosu: Banka bilgileri (bilgi tipi 0009). 52 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0009.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0009.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0009.html">
@@ -42,6 +42,36 @@
 <tr><td><code>ANZHL</code></td><td>Yüzde</td><td>DEC (5,2)</td></tr>
 <tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
 <tr><td><code>ZWECK</code></td><td>Ödeme açıklaması</td><td>CHAR (40)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>OPKEN</code></td><td>İşlem göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEINH</code></td><td>Miktar birimi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BKPLZ</code></td><td>Alıcının posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BKORT</code></td><td>Alıcının şehri ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BKONT</code></td><td>Banka kontrol anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Elektronik ödeme talimat anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Elektronik ödeme bildirim anahtarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCD1</code></td><td>Vergi numarası 1 ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD2</code></td><td>Vergi numarası 2 ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>PSKTO</code></td><td>Posta çeki hesap numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>ESRNR</code></td><td>ISR (ödeme fişi) abone numarası (İsviçre) ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>ESRRE</code></td><td>ISR veya QR referans numarası ‡</td><td>CHAR (27)</td></tr>
+<tr><td><code>ESRPZ</code></td><td>ISR kontrol basamağı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EMFSL</code></td><td>Alıcı anahtarı ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>BTTYP</code></td><td>Posta çeki havale türü ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>PAYTY</code></td><td>Bordro türü (boş: normal, A: ikramiye, B: düzeltme) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PAYID</code></td><td>Aynı gündeki bordro çalışmasının ayırt edici numarası ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCRSN</code></td><td>Ara bordro nedeni ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BONDT</code></td><td>Ara bordro ödeme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BKREF</code></td><td>Banka hesabı için referans metni ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STRAS</code></td><td>Sokak ve kapı numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>STATE</code></td><td>İl veya bölge ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DEBIT</code></td><td>Otomatik tahsilat yetkisi göstergesi ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -49,7 +79,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa0009">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA0009.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>
