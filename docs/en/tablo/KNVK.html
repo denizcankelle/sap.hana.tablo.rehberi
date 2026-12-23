@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNVK table: Contact persons of customers and vendors | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KNVK: Contact persons of customers and vendors. Descriptions and types of its 9 fields: MANDT, PARNR, KUNNR, LIFNR, NAMEV, NAME1.">
+<meta name="description" content="SAP S/4HANA table KNVK: Contact persons of customers and vendors. Descriptions and types of its 72 fields: MANDT, PARNR, KUNNR, LIFNR, NAMEV, NAME1.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNVK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVK.html">
@@ -29,6 +29,69 @@
 <tr><td><code>PAFKT</code></td><td>Function</td><td>CHAR (2)</td></tr>
 <tr><td><code>ABTNR</code></td><td>Department</td><td>CHAR (4)</td></tr>
 <tr><td><code>TELF1</code></td><td>Telephone</td><td>CHAR (16)</td></tr>
+<tr><td><code>ABTPA</code></td><td>Department of the contact person at the customer ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ADRND</code></td><td>Address number of the business address ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNP</code></td><td>Address number of the home address ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AKVER</code></td><td>Purchasing habit ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BRYTH</code></td><td>Visiting frequency ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DIAB1</code></td><td>Start of Tuesday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DIAB2</code></td><td>Start of Tuesday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DIBI1</code></td><td>End of Tuesday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DIBI2</code></td><td>End of Tuesday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOAB1</code></td><td>Start of Thursday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOAB2</code></td><td>Start of Thursday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOBI1</code></td><td>End of Thursday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOBI2</code></td><td>End of Thursday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FAMST</code></td><td>Marital status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRAB1</code></td><td>Start of Friday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FRAB2</code></td><td>Start of Friday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FRBI1</code></td><td>End of Friday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FRBI2</code></td><td>End of Friday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GBDAT</code></td><td>Date of birth ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KZHERK</code></td><td>Origin of the record ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MIAB1</code></td><td>Start of Wednesday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MIAB2</code></td><td>Start of Wednesday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MIBI1</code></td><td>End of Wednesday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MIBI2</code></td><td>End of Wednesday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOAB1</code></td><td>Start of Monday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOAB2</code></td><td>Start of Monday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOBI1</code></td><td>End of Monday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOBI2</code></td><td>End of Monday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>NMAIL</code></td><td>Advertising mail indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORT01</code></td><td>City ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PAKN1</code></td><td>Contact person attribute 6 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN2</code></td><td>Contact person attribute 7 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN3</code></td><td>Contact person attribute 8 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN4</code></td><td>Contact person attribute 9 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN5</code></td><td>Contact person attribute 10 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PARAU</code></td><td>Notes on the contact person ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PARGE</code></td><td>Gender (1: Male, 2: Female) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PARH1</code></td><td>Contact person attribute 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH2</code></td><td>Contact person attribute 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH3</code></td><td>Contact person attribute 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH4</code></td><td>Contact person attribute 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH5</code></td><td>Contact person attribute 5 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARLA</code></td><td>Language of the contact person ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>PARVO</code></td><td>Signing authority of the contact person ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PAVIP</code></td><td>Very important person (VIP) indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRSNR</code></td><td>Person number in address management ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAAB1</code></td><td>Start of Saturday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SAAB2</code></td><td>Start of Saturday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SABI1</code></td><td>End of Saturday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SABI2</code></td><td>End of Saturday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOAB1</code></td><td>Start of Sunday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOAB2</code></td><td>Start of Sunday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOBI1</code></td><td>End of Sunday morning visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOBI2</code></td><td>End of Sunday afternoon visiting hours ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SORTL</code></td><td>Search term ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPNAM</code></td><td>Nickname ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TITEL_AP</code></td><td>Title of the contact person ‡</td><td>-</td></tr>
+<tr><td><code>UEPAR</code></td><td>Contact person to whom they report ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>VRTNR</code></td><td>Sales representative number ‡</td><td>NUMC (8)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -39,7 +102,7 @@
 <p><code>I_CONTACTPERSON</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#knvk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KNVK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

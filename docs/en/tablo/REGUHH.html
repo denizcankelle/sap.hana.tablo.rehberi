@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REGUHH table: Earlier versions of the payment record before changes | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table REGUHH: Earlier versions of the payment record before changes. Descriptions and types of its 26 fields: MANDT, LAUFD, LAUFI, ZBUKR, LIFNR, KUNNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/REGUHH.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/REGUHH.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/REGUHH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "REGUHH", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/REGUHH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m4">Banking and Payments</a></nav>
+<h1><code>REGUHH</code> table</h1>
+<p>Earlier versions of the payment record before changes ‡. Part of the Banking and Payments module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, LAUFD, LAUFI, ZBUKR, LIFNR, KUNNR, EMPFG, VBLNR, VERSN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>LAUFD</code></td><td>Run date</td><td>DATS (8)</td></tr>
+<tr><td><code>LAUFI</code></td><td>Run ID</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZBUKR</code></td><td>Paying company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EMPFG</code></td><td>Payee</td><td>CHAR (16)</td></tr>
+<tr><td><code>VBLNR</code></td><td>Payment document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>VERSN</code></td><td>Sequence of the change</td><td>NUMC (4)</td></tr>
+<tr><td><code>RZAWE</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>HBKID</code></td><td>Short key of our own bank</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Short key of our own bank account</td><td>CHAR (5)</td></tr>
+<tr><td><code>VALUT</code></td><td>Value date</td><td>DATS (8)</td></tr>
+<tr><td><code>RBETR</code></td><td>Amount paid (company code currency)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>RSKON</code></td><td>Total cash discount (company code currency)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>RWBTR</code></td><td>Amount paid (payment currency)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>ZBNKS</code></td><td>Country of the payee&#x27;s bank</td><td>CHAR (3)</td></tr>
+<tr><td><code>ZBNKL</code></td><td>Bank key of the payee&#x27;s bank</td><td>CHAR (15)</td></tr>
+<tr><td><code>ZBNKN</code></td><td>Bank account number of the payee</td><td>CHAR (18)</td></tr>
+<tr><td><code>ZIBAN</code></td><td>Payee IBAN</td><td>CHAR (34)</td></tr>
+<tr><td><code>ANFAE</code></td><td>Due date of the bill of exchange payment request</td><td>DATS (8)</td></tr>
+<tr><td><code>RTEXT</code></td><td>Number of text lines of the items paid</td><td>DEC (5)</td></tr>
+<tr><td><code>WDATE</code></td><td>Issue date of the bill of exchange</td><td>DATS (8)</td></tr>
+<tr><td><code>AUGDT</code></td><td>Clearing date; blank if the item is open</td><td>DATS (8)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Payment method supplement</td><td>CHAR (2)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Electronic payment instruction key</td><td>CHAR (2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#reguhh">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/REGUHH.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

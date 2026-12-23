@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TKA01 table: Controlling areas | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table TKA01: Controlling areas. Descriptions and types of its 8 fields: MANDT, KOKRS, BEZEI, WAERS, KTOPL, LMONA.">
+<meta name="description" content="SAP S/4HANA table TKA01: Controlling areas. Descriptions and types of its 21 fields: MANDT, KOKRS, BEZEI, WAERS, KTOPL, LMONA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TKA01.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TKA01.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TKA01.html">
@@ -28,14 +28,27 @@
 <tr><td><code>LMONA</code></td><td>Fiscal year variant</td><td>CHAR (2)</td></tr>
 <tr><td><code>KHINR</code></td><td>Standard cost center hierarchy</td><td>CHAR (12)</td></tr>
 <tr><td><code>PHINR</code></td><td>Standard profit center hierarchy</td><td>CHAR (12)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BPHINR</code></td><td>Standard business process hierarchy ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CTYP</code></td><td>Certificate type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DEFPRCTR</code></td><td>Default (dummy) profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERKRS</code></td><td>Operating concern ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Financial management area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKFI</code></td><td>Company code to controlling area assignment indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTAR_FID</code></td><td>Default cost element for down payments made ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTAR_FIN</code></td><td>Default cost element for down payments received ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PCACUR</code></td><td>Currency of profit center accounting ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>PCACURTP</code></td><td>Currency type of profit center accounting ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PCATRCUR</code></td><td>Transaction currency is stored in the profit center (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="TKA02.html"><code>TKA02</code></a>, <a href="CSKS.html"><code>CSKS</code></a>, <a href="CSLA.html"><code>CSLA</code></a></p>
+<p><a href="TKA02.html"><code>TKA02</code></a>, <a href="CSKS.html"><code>CSKS</code></a>, <a href="CSLA.html"><code>CSLA</code></a>, <a href="AUAK.html"><code>AUAK</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_CONTROLLINGAREA</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#tka01">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TKA01.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

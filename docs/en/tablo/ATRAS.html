@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATRAS table: Treasury rate and price table | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table ATRAS: Treasury rate and price table. Descriptions and types of its 14 fields: MANDT, RANTYP, RANL, RHANDPL, SKURSART, DKURS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ATRAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ATRAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ATRAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ATRAS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ATRAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m19">Treasury and Financial Transactions</a></nav>
+<h1><code>ATRAS</code> table</h1>
+<p>Treasury rate and price table ‡. Part of the Treasury and Financial Transactions module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, RANTYP, RANL, RHANDPL, SKURSART, DKURS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>RANTYP</code></td><td>Contract type</td><td>CHAR (1)</td></tr>
+<tr><td><code>RANL</code></td><td>Security number (class)</td><td>CHAR (13)</td></tr>
+<tr><td><code>RHANDPL</code></td><td>Exchange</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKURSART</code></td><td>Rate or price type</td><td>CHAR (2)</td></tr>
+<tr><td><code>DKURS</code></td><td>Exchange rate date</td><td>DATS (8)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>PKUR</code></td><td>Price as a percentage</td><td>DEC (10,7)</td></tr>
+<tr><td><code>PKTKUR</code></td><td>Price per piece or in points</td><td>DEC (15,6)</td></tr>
+<tr><td><code>SKHERK</code></td><td>Origin of the exchange rate</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFGEB</code></td><td>Person who released the posting</td><td>CHAR (10)</td></tr>
+<tr><td><code>DFREI</code></td><td>Release date</td><td>DATS (8)</td></tr>
+<tr><td><code>TFREI</code></td><td>Release time</td><td>TIMS (6)</td></tr>
+<tr><td><code>SKZUSA</code></td><td>Additional note on the price</td><td>CHAR (6)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/20-hazine.md#atras">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ATRAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

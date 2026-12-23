@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VICNCN table: Real estate contract | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VICNCN: Real estate contract. Descriptions and types of its 26 fields: MANDT, INTRENO, BUKRS, RECNNR, OBJNR, IMKEY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VICNCN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VICNCN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VICNCN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VICNCN", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VICNCN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m21">Real Estate Management</a></nav>
+<h1><code>VICNCN</code> table</h1>
+<p>Real estate contract ‡. Part of the Real Estate Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, INTRENO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>INTRENO</code></td><td>Internal code of the real estate object</td><td>CHAR (13)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNNR</code></td><td>Contract number</td><td>CHAR (13)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object</td><td>CHAR (8)</td></tr>
+<tr><td><code>CREATIONTYPE</code></td><td>How the object was created</td><td>CHAR (1)</td></tr>
+<tr><td><code>TERF</code></td><td>Time of initial entry</td><td>TIMS (6)</td></tr>
+<tr><td><code>RESPONSIBLE</code></td><td>Person responsible</td><td>CHAR (12)</td></tr>
+<tr><td><code>USEREXCLUSIVE</code></td><td>Only this user is allowed to make changes</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUTHGRP</code></td><td>Authorization group</td><td>CHAR (40)</td></tr>
+<tr><td><code>RECNTYPE</code></td><td>Contract type</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNBEG</code></td><td>Contract start</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNENDABS</code></td><td>Absolute end date of the contract</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNTXT</code></td><td>Contract name</td><td>CHAR (80)</td></tr>
+<tr><td><code>RECNDACTIV</code></td><td>Date on which the contract was activated</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNTLAW</code></td><td>Applicable tenancy law</td><td>CHAR (5)</td></tr>
+<tr><td><code>RECNTXTOLD</code></td><td>Old contract number</td><td>CHAR (20)</td></tr>
+<tr><td><code>RECNBUKRSCOLLECT</code></td><td>Company code of the collective contract</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNNRCOLLECT</code></td><td>Number of the collective contract</td><td>CHAR (13)</td></tr>
+<tr><td><code>RECNCNCURR</code></td><td>Contract currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>INDUSTRY</code></td><td>Industry sector</td><td>CHAR (10)</td></tr>
+<tr><td><code>SRRELEVANT</code></td><td>Sales-based rent applies (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>DPTARGETTYPE</code></td><td>Deposit type</td><td>CHAR (4)</td></tr>
+<tr><td><code>RECNDAT</code></td><td>Contract signing date</td><td>DATS (8)</td></tr>
+<tr><td><code>RECNDPO</code></td><td>First posting date</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VICNNT.html"><code>VICNNT</code></a>, <a href="VICNRN.html"><code>VICNRN</code></a>, <a href="VITMNT.html"><code>VITMNT</code></a>, <a href="VITMOA.html"><code>VITMOA</code></a>, <a href="VITMPY.html"><code>VITMPY</code></a>, <a href="VITMRH.html"><code>VITMRH</code></a>, <a href="VITMRN.html"><code>VITMRN</code></a>, <a href="VITMWT.html"><code>VITMWT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/22-gayrimenkul.md#vicncn">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VICNCN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

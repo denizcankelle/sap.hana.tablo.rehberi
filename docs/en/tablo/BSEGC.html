@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSEGC table: Payment card data of the accounting document | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table BSEGC: Payment card data of the accounting document. Descriptions and types of its 14 fields: MANDT, BUKRS, BELNR, GJAHR, RFZEI, CCINS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSEGC.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSEGC.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSEGC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BSEGC", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSEGC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
+<h1><code>BSEGC</code> table</h1>
+<p>Payment card data of the accounting document ‡. Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BUKRS, BELNR, GJAHR, RFZEI</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>RFZEI</code></td><td>Sequence of the payment card record</td><td>NUMC (3)</td></tr>
+<tr><td><code>CCINS</code></td><td>Payment card type</td><td>CHAR (4)</td></tr>
+<tr><td><code>CCNUM</code></td><td>Payment card number</td><td>CHAR (25)</td></tr>
+<tr><td><code>DATBI</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>CCNAME</code></td><td>Name of the cardholder</td><td>CHAR (40)</td></tr>
+<tr><td><code>AUTWR</code></td><td>Amount authorized</td><td>CURR (15,2)</td></tr>
+<tr><td><code>CCWAE</code></td><td>Currency of the card transaction</td><td>CUKY (5)</td></tr>
+<tr><td><code>AUNUM</code></td><td>Authorization number</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#bsegc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BSEGC.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

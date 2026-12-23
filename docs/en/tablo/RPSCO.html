@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RPSCO table: Project cost and budget summaries | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table RPSCO: Project cost and budget summaries. Descriptions and types of its 16 fields: MANDT, OBJNR, LEDNR, WRTTP, TRGKZ, GJAHR.">
+<meta name="description" content="SAP S/4HANA table RPSCO: Project cost and budget summaries. Descriptions and types of its 17 fields: MANDT, OBJNR, LEDNR, WRTTP, TRGKZ, GJAHR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RPSCO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RPSCO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RPSCO.html">
@@ -36,6 +36,7 @@
 <tr><td><code>BELTP</code></td><td>Debt type</td><td>CHAR (1)</td></tr>
 <tr><td><code>WLP00</code></td><td>Period value (carryforward)</td><td>CURR</td></tr>
 <tr><td><code>WLP01</code></td><td>Value of period 1 (WLP02...WLP12 up to period 12)</td><td>CURR</td></tr>
+<tr><td><code>WTP00</code></td><td>Period 0 amount (transaction currency) ‡</td><td>CURR (15,2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -43,7 +44,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#rpsco">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RPSCO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

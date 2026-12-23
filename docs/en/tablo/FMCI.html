@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FMCI table: Commitment items | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table FMCI: Commitment items. Descriptions and types of its 18 fields: MANDT, FIKRS, GJAHR, FIPEX, KATEG, FIVOR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMCI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMCI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMCI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FMCI", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMCI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m20">Budget and Funds Management</a></nav>
+<h1><code>FMCI</code> table</h1>
+<p>Commitment items ‡. Part of the Budget and Funds Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, FIKRS, GJAHR, FIPEX</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Financial management area</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>FIPEX</code></td><td>Commitment item</td><td>CHAR (24)</td></tr>
+<tr><td><code>KATEG</code></td><td>Direct posting allowed indicator</td><td>NUMC (1)</td></tr>
+<tr><td><code>FIVOR</code></td><td>Financial transaction category (30: Revenue and expenditure posting)</td><td>NUMC (2)</td></tr>
+<tr><td><code>POTYP</code></td><td>Item category (2: Revenue, 3: Expenditure)</td><td>NUMC (1)</td></tr>
+<tr><td><code>KRTYP</code></td><td>Criterion category</td><td>CHAR (5)</td></tr>
+<tr><td><code>FPART</code></td><td>Commitment item type</td><td>CHAR (3)</td></tr>
+<tr><td><code>FIPUP</code></td><td>Superior commitment item</td><td>CHAR (24)</td></tr>
+<tr><td><code>POSIT</code></td><td>Commitment item</td><td>CHAR (8)</td></tr>
+<tr><td><code>FICTR</code></td><td>Funds center</td><td>CHAR (16)</td></tr>
+<tr><td><code>STATS</code></td><td>Statistical posting indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item</td><td>CHAR (14)</td></tr>
+<tr><td><code>DATAB</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>DATBIS</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>DATE_EXP</code></td><td>Expiry date</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FIKRS</code></td><td><a href="FM01.html"><code>FM01</code></a></td><td>FIKRS is equal</td></tr>
+<tr><td><code>FICTR</code></td><td><a href="FMFCTR.html"><code>FMFCTR</code></a></td><td>FICTR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FMCIT.html"><code>FMCIT</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/21-butce-fon.md#fmci">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FMCI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

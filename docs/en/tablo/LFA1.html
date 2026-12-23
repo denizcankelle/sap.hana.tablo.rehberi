@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LFA1 table: Vendor master (general) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table LFA1: Vendor master (general). Descriptions and types of its 26 fields: MANDT, LIFNR, NAME1, NAME2, SORTL, KTOKK.">
+<meta name="description" content="SAP S/4HANA table LFA1: Vendor master (general). Descriptions and types of its 104 fields: MANDT, LIFNR, NAME1, NAME2, SORTL, KTOKK.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFA1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFA1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFA1.html">
@@ -46,18 +46,96 @@
 <tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ACTSS</code></td><td>Social insurance activity code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BAHNS</code></td><td>Railway station ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BBBNR</code></td><td>International location number (GLN), part 1 ‡</td><td>NUMC (7)</td></tr>
+<tr><td><code>BBSNR</code></td><td>International location number (GLN), part 2 ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUBKZ</code></td><td>Check digit of the international location number ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CARRIER_CONF</code></td><td>Carrier confirmation is expected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COMSIZE</code></td><td>Company size ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CONFS</code></td><td>Confirmation status of bank or master data changes ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DATLT</code></td><td>Data communication line number ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>DLGRP</code></td><td>Service agent procedure group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Electronic payment advice key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Electronic payment instruction key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EMNFR</code></td><td>Manufacturer code or name in external system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ESRNR</code></td><td>ISR (payment slip) subscriber number (Switzerland) ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>FISKN</code></td><td>Partner whose tax address is kept in another master record ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FISKU</code></td><td>Tax office responsible ‡</td><td>-</td></tr>
+<tr><td><code>FITYP</code></td><td>Tax liability type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GBDAT</code></td><td>Date of birth ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GBORT</code></td><td>Place of birth of the person subject to withholding tax ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>IPISP</code></td><td>Tax split in the file (Brazil) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KONZS</code></td><td>Group (corporate group) key ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KRAUS</code></td><td>Customer number at the credit information agency ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTOCK</code></td><td>Reference account group for one-time accounts ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LFURL</code></td><td>Internet address ‡</td><td>CHAR (132)</td></tr>
+<tr><td><code>LNRZA</code></td><td>Alternative payee for all company codes ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LTSNA</code></td><td>Vendor subrange is used (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LZONE</code></td><td>Zone ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MCOD1</code></td><td>Search term: name 1 ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MCOD2</code></td><td>Search term: name 2 ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MCOD3</code></td><td>Search term: city ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NODEL</code></td><td>Master record cannot be deleted (central) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORT02</code></td><td>District ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PFORT</code></td><td>City of the PO box ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PLKAL</code></td><td>Factory calendar of the vendor ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PODKZB</code></td><td>Proof of delivery (POD) indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROFS</code></td><td>Profile names (combined text) ‡</td><td>LCHR (3750)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QSSYS</code></td><td>Quality system expected from the vendor ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QSSYSDAT</code></td><td>Validity end of the quality system certificate ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>REGSS</code></td><td>Registered for social insurance (X) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REVDB</code></td><td>Date of the last external credit review ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SCACD</code></td><td>Standard carrier alpha code (SCAC) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SCHEDULING_TYPE</code></td><td>Scheduling method ‡</td><td>-</td></tr>
+<tr><td><code>SEXKZ</code></td><td>Gender of the person subject to withholding tax ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SFRGR</code></td><td>Freight group of the carrier ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SPERQ</code></td><td>Function blocked for quality reasons ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPERZ</code></td><td>Payment block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STAGING_TIME</code></td><td>Staging time (days) ‡</td><td>-</td></tr>
+<tr><td><code>STCD4</code></td><td>Tax number 4 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD5</code></td><td>Tax number 5 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCD6</code></td><td>Tax number 6 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCDT</code></td><td>Tax number type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STENR</code></td><td>Tax number at the tax office ‡</td><td>-</td></tr>
+<tr><td><code>STGDL</code></td><td>Service agent statistics group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STKZA</code></td><td>Subject to equalization tax (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZN</code></td><td>Natural person (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZU</code></td><td>Liable for VAT (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXBS</code></td><td>Tax base percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>TELBX</code></td><td>Telebox number ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TELF2</code></td><td>Second telephone number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELFX</code></td><td>Fax number ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teletex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Telex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TERM_LI</code></td><td>Liability term ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TRANSPORT_CHAIN</code></td><td>Transportation chain ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>UPDAT</code></td><td>Date on which the change was approved ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UPTIM</code></td><td>Time at which the change was approved ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>WERKR</code></td><td>There is different data at plant level (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XLFZA</code></td><td>There are alternative payees allowed in the document (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZEMP</code></td><td>An alternative payer can be entered in the document (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="VBSEGK.html"><code>VBSEGK</code></a>, <a href="CVI_VEND_LINK.html"><code>CVI_VEND_LINK</code></a>, <a href="KNA1.html"><code>KNA1</code></a>, <a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVK.html"><code>KNVK</code></a>, <a href="LFB1.html"><code>LFB1</code></a>, <a href="LFM1.html"><code>LFM1</code></a>, <a href="LFBK.html"><code>LFBK</code></a>, <a href="BSIK.html"><code>BSIK</code></a>, <a href="BSAK.html"><code>BSAK</code></a>, <a href="LFB5.html"><code>LFB5</code></a>, <a href="LFBW.html"><code>LFBW</code></a>, <a href="LFC1.html"><code>LFC1</code></a>, <a href="LFC3.html"><code>LFC3</code></a>, <a href="LFM2.html"><code>LFM2</code></a>, <a href="LFZA.html"><code>LFZA</code></a>, <a href="WYT3.html"><code>WYT3</code></a>, <a href="ANLA.html"><code>ANLA</code></a>, <a href="REGUH.html"><code>REGUH</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="PAYR.html"><code>PAYR</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKKO.html"><code>EKKO</code></a>, <a href="RBKP.html"><code>RBKP</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="ELBK.html"><code>ELBK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="ELBP.html"><code>ELBP</code></a>, <a href="EQUP.html"><code>EQUP</code></a>, <a href="RBKP_BLOCKED.html"><code>RBKP_BLOCKED</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="AFVC.html"><code>AFVC</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="VTTK.html"><code>VTTK</code></a>, <a href="TVRO.html"><code>TVRO</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="VBSEGK.html"><code>VBSEGK</code></a>, <a href="BSIP.html"><code>BSIP</code></a>, <a href="BFOK_A.html"><code>BFOK_A</code></a>, <a href="BWPOS.html"><code>BWPOS</code></a>, <a href="CVI_VEND_LINK.html"><code>CVI_VEND_LINK</code></a>, <a href="KNA1.html"><code>KNA1</code></a>, <a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVK.html"><code>KNVK</code></a>, <a href="LFB1.html"><code>LFB1</code></a>, <a href="LFM1.html"><code>LFM1</code></a>, <a href="LFBK.html"><code>LFBK</code></a>, <a href="BSIK.html"><code>BSIK</code></a>, <a href="BSAK.html"><code>BSAK</code></a>, <a href="LFB5.html"><code>LFB5</code></a>, <a href="LFBW.html"><code>LFBW</code></a>, <a href="LFC1.html"><code>LFC1</code></a>, <a href="LFC3.html"><code>LFC3</code></a>, <a href="LFM2.html"><code>LFM2</code></a>, <a href="LFZA.html"><code>LFZA</code></a>, <a href="WYT3.html"><code>WYT3</code></a>, <a href="LFAS.html"><code>LFAS</code></a>, <a href="LFAT.html"><code>LFAT</code></a>, <a href="LFMH.html"><code>LFMH</code></a>, <a href="LFLR.html"><code>LFLR</code></a>, <a href="LFEI.html"><code>LFEI</code></a>, <a href="COOI.html"><code>COOI</code></a>, <a href="ANLA.html"><code>ANLA</code></a>, <a href="ANGA.html"><code>ANGA</code></a>, <a href="REGUH.html"><code>REGUH</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="PAYR.html"><code>PAYR</code></a>, <a href="MHND.html"><code>MHND</code></a>, <a href="MHNK.html"><code>MHNK</code></a>, <a href="REGUHH.html"><code>REGUHH</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="KOND.html"><code>KOND</code></a>, <a href="TVKN.html"><code>TVKN</code></a>, <a href="AUPO.html"><code>AUPO</code></a>, <a href="WALE.html"><code>WALE</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKKO.html"><code>EKKO</code></a>, <a href="RBKP.html"><code>RBKP</code></a>, <a href="EINA.html"><code>EINA</code></a>, <a href="EORD.html"><code>EORD</code></a>, <a href="ELBK.html"><code>ELBK</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ELBM.html"><code>ELBM</code></a>, <a href="ELBP.html"><code>ELBP</code></a>, <a href="EQUP.html"><code>EQUP</code></a>, <a href="RBKP_BLOCKED.html"><code>RBKP_BLOCKED</code></a>, <a href="RKWA.html"><code>RKWA</code></a>, <a href="A017.html"><code>A017</code></a>, <a href="EKBZH.html"><code>EKBZH</code></a>, <a href="EKBO.html"><code>EKBO</code></a>, <a href="EKRSDC.html"><code>EKRSDC</code></a>, <a href="EBOX.html"><code>EBOX</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCH1.html"><code>MCH1</code></a>, <a href="MSLB.html"><code>MSLB</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="MLEA.html"><code>MLEA</code></a>, <a href="MARI.html"><code>MARI</code></a>, <a href="T434P.html"><code>T434P</code></a>, <a href="MSCA.html"><code>MSCA</code></a>, <a href="AFVC.html"><code>AFVC</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="QALS.html"><code>QALS</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="QCPR.html"><code>QCPR</code></a>, <a href="HIMA.html"><code>HIMA</code></a>, <a href="COFP.html"><code>COFP</code></a>, <a href="PPDIT.html"><code>PPDIT</code></a>, <a href="VTTK.html"><code>VTTK</code></a>, <a href="TVRO.html"><code>TVRO</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="FMEP.html"><code>FMEP</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_SUPPLIER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#lfa1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LFA1.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

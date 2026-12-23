@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MKOL table: Vendor consignment stock | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MKOL: Vendor consignment stock. Descriptions and types of its 12 fields: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
+<meta name="description" content="SAP S/4HANA table MKOL: Vendor consignment stock. Descriptions and types of its 35 fields: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MKOL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MKOL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MKOL.html">
@@ -33,6 +33,29 @@
 <tr><td><code>SLABS</code></td><td>Unrestricted-use consignment stock</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>SINSM</code></td><td>Consignment stock in quality inspection</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>SSPEM</code></td><td>Blocked consignment stock</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SEINM</code></td><td>Restricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPERS</code></td><td>Physical inventory block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SVMLA</code></td><td>Previous period: unrestricted-use stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SVMIN</code></td><td>Previous period: stock in quality inspection ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SVMSP</code></td><td>Previous period: blocked stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AMENG</code></td><td>Previous quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KODLL</code></td><td>Date of the last count ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOJIN</code></td><td>Fiscal year of the current physical inventory indicator ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KZISE</code></td><td>Physical inventory indicator for restricted-use stock (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZISL</code></td><td>Physical inventory indicator for unrestricted-use stock (current year) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZISQ</code></td><td>Physical inventory indicator for stock in quality inspection (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZISS</code></td><td>Physical inventory indicator for blocked stock (current year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVSE</code></td><td>Physical inventory indicator for restricted-use stock (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVSL</code></td><td>Physical inventory indicator for unrestricted-use stock (previous period) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVSQ</code></td><td>Physical inventory indicator for stock in quality inspection (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVSS</code></td><td>Physical inventory indicator for blocked stock (previous period) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MMENG</code></td><td>Minimum order quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SVMEI</code></td><td>Restricted-use consignment stock in the previous period ‡</td><td>QUAN (13,3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -43,7 +66,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mkol">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MKOL.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

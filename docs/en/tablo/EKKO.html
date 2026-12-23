@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKKO table: Purchasing document header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EKKO: Purchasing document header. Descriptions and types of its 24 fields: MANDT, EBELN, BSTYP, BSART, BUKRS, EKORG.">
+<meta name="description" content="SAP S/4HANA table EKKO: Purchasing document header. Descriptions and types of its 95 fields: MANDT, EBELN, BSTYP, BSART, BUKRS, EKORG.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKKO.html">
@@ -44,6 +44,77 @@
 <tr><td><code>PROCSTAT</code></td><td>Processing status</td><td>CHAR (2)</td></tr>
 <tr><td><code>KNUMV</code></td><td>Number of the pricing conditions</td><td>CHAR (10)</td></tr>
 <tr><td><code>KONNR</code></td><td>Linked contract</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABGRU</code></td><td>Rejection reason; if filled, the item is rejected ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABSGR</code></td><td>Rejection reason (quotation) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANGDT</code></td><td>Quotation validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANGNR</code></td><td>Vendor&#x27;s quotation number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUSNR</code></td><td>Tender number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Order is delivered completely in one delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BNDDT</code></td><td>Quotation validity end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSAKZ</code></td><td>Document control indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWBDT</code></td><td>Application deadline in the request for quotation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DPAMT</code></td><td>Down payment amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DPDAT</code></td><td>Due date of the down payment ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DPPCT</code></td><td>Down payment percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>DPTYP</code></td><td>Down payment category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Foreign trade data number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXTERNALREFERENCEID</code></td><td>Reference ID in the external system ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>EXTERNALSYSTEM</code></td><td>ID of the external reference system ‡</td><td>-</td></tr>
+<tr><td><code>FIXPO</code></td><td>Fixed purchase indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRGGR</code></td><td>Release group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FRGRL</code></td><td>Release is not completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRGSX</code></td><td>Release strategy ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GWLDT</code></td><td>Start date of the customer warranty ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Physical place of handover ‡</td><td>-</td></tr>
+<tr><td><code>HIERARCHY_EXISTS</code></td><td>Part of a contract hierarchy (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IHRAN</code></td><td>Date of the vendor&#x27;s quotation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Reference of the counterparty ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>INCO2</code></td><td>Place of the delivery terms ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Incoterms location 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Incoterms location 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Incoterms version ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KORNR</code></td><td>Correction number (various provisions) ‡</td><td>-</td></tr>
+<tr><td><code>KTWRT</code></td><td>Target value in the contract header ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KUFIX</code></td><td>Exchange rate is fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LANDS</code></td><td>Tax reporting country ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LBLIF</code></td><td>Vendor or customer receiving the goods (subcontracting) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFRE</code></td><td>Vendor that issues the invoice ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LLIEF</code></td><td>Vendor that actually ships the goods ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOGSY</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LPHIS</code></td><td>Scheduling agreement releases are documented (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPONR</code></td><td>Last item number ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>MEMORY</code></td><td>Order is incomplete, put on hold (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEMORYTYPE</code></td><td>Hold category (incomplete, draft) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PINCR</code></td><td>Item number increment ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>REASON_CODE</code></td><td>Reason code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RELEASE_DATE</code></td><td>Release date of the contract ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RETPC</code></td><td>Retention percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>RETTP</code></td><td>Retention indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REVNO</code></td><td>Document version ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>RLWRT</code></td><td>Total value at the time of release ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SHIPCOND</code></td><td>Shipping condition ‡</td><td>-</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STAKO</code></td><td>Conditions are time-dependent (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STATU</code></td><td>Classification status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STCEG_L</code></td><td>Tax destination country ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SUBMI</code></td><td>Collective number (tender or campaign) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telephone ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>UNSEZ</code></td><td>Our reference ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>UPINC</code></td><td>Subitem number increment ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>VERKF</code></td><td>Salesperson at the vendor ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>VSART</code></td><td>Insurance type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VZSKZ</code></td><td>Interest calculation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEAKT</code></td><td>Goods receipt message is requested (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>Cash discount percentage 1 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD1T</code></td><td>Cash discount period 1 (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>Cash discount percentage 2 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2T</code></td><td>Cash discount period 2 (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD3T</code></td><td>Net payment period (days) ‡</td><td>DEC (3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -52,12 +123,12 @@
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="EKPO.html"><code>EKPO</code></a>, <a href="EKEK.html"><code>EKEK</code></a>, <a href="ESLH.html"><code>ESLH</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKAB.html"><code>EKAB</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPA.html"><code>EKPA</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ESSR.html"><code>ESSR</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="VFKP.html"><code>VFKP</code></a></p>
+<p><a href="AUPO.html"><code>AUPO</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKEK.html"><code>EKEK</code></a>, <a href="ESLH.html"><code>ESLH</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKAB.html"><code>EKAB</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPA.html"><code>EKPA</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ESSR.html"><code>ESSR</code></a>, <a href="EKAN.html"><code>EKAN</code></a>, <a href="EKBEH.html"><code>EKBEH</code></a>, <a href="EKBZH.html"><code>EKBZH</code></a>, <a href="EKEH.html"><code>EKEH</code></a>, <a href="EKETH.html"><code>EKETH</code></a>, <a href="ESUC.html"><code>ESUC</code></a>, <a href="EKUB.html"><code>EKUB</code></a>, <a href="EKBO.html"><code>EKBO</code></a>, <a href="EKPB.html"><code>EKPB</code></a>, <a href="EKDF.html"><code>EKDF</code></a>, <a href="EKEKH.html"><code>EKEKH</code></a>, <a href="EKEHH.html"><code>EKEHH</code></a>, <a href="EKRSDC.html"><code>EKRSDC</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="AFRV.html"><code>AFRV</code></a>, <a href="RSDB.html"><code>RSDB</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="QCPR.html"><code>QCPR</code></a>, <a href="SER08.html"><code>SER08</code></a>, <a href="COFP.html"><code>COFP</code></a>, <a href="VFKP.html"><code>VFKP</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="FMEP.html"><code>FMEP</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_PURCHASEORDERAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#ekko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EKKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

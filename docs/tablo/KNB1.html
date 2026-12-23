@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNB1 tablosu: Müşteri ana verileri (şirket kodu) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA KNB1 tablosu: Müşteri ana verileri (şirket kodu). 12 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, BUKRS, AKONT, ZTERM, ZWELS.">
+<meta name="description" content="SAP S/4HANA KNB1 tablosu: Müşteri ana verileri (şirket kodu). 75 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, BUKRS, AKONT, ZTERM, ZWELS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNB1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNB1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNB1.html">
@@ -32,6 +32,69 @@
 <tr><td><code>ALTKN</code></td><td>Eski müşteri numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>SPERR</code></td><td>Şirket kodunda kayıt blokajı</td><td>CHAR (1)</td></tr>
 <tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AVSND</code></td><td>Ödeme bildirimi XML ile gönderilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BLNKZ</code></td><td>Teşvik göstergesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CESSION_KZ</code></td><td>Alacak temliki göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CONFS</code></td><td>Banka veya ana veri değişikliğinin onay durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DATLZ</code></td><td>Son faiz hesaplama çalışmasının tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EIKTO</code></td><td>Şirketin müşteri veya satıcıdaki hesap numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EKVBD</code></td><td>Alım birliği ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FRGRP</code></td><td>Serbest bırakma onay grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GMVKZD</code></td><td>Müşteri icra takibinde (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRICD</code></td><td>Brüt gelir vergisi faaliyet kodu (Arjantin) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRIDT</code></td><td>Brüt gelir vergisi dağıtım türü (Arjantin) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GUZTE</code></td><td>Alacak dekontları için ödeme koşulu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HBKID</code></td><td>Kendi bankamızın kısa anahtarı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>INTAD</code></td><td>Muhasebe sorumlusunun e-posta adresi ‡</td><td>CHAR (130)</td></tr>
+<tr><td><code>KNRZB</code></td><td>Bu şirket kodunda başka ödeyen ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNRZE</code></td><td>Merkez hesap (şube hesaplarında dolu) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KULTG</code></td><td>Çekin tahsil edilme süresi (gün) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVERM</code></td><td>Hesap notu ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>LOCKB</code></td><td>Banka tahsilat kutusu (lockbox) ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>MGRUP</code></td><td>İhtar gruplama anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NODEL</code></td><td>Ana kayıt silinemez (merkezi, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERKZ</code></td><td>Dönem türü (M: Aylık, W: Haftalık) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>QLAND</code></td><td>Stopaj ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>REMIT</code></td><td>Sonraki ödeme alıcısı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SREGL</code></td><td>Ödeme bildirimi seçim kuralı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TLFNS</code></td><td>Muhasebe sorumlusunun telefonu ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TLFXS</code></td><td>Muhasebe sorumlusunun faksı ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TOGRU</code></td><td>Tolerans grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UPDAT</code></td><td>Değişikliğin onaylandığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UPTIM</code></td><td>Değişikliğin onaylandığı saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Ödeme yöntemi eki ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERDT</code></td><td>Alacak sigortasının geçerlilik bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VLIBB</code></td><td>Alacak sigortası tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VRBKZ</code></td><td>Alacak sigortası kurumu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VRSDG</code></td><td>Ödeme farkı neden kodu dönüştürme sürümü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VRSNR</code></td><td>Alacak sigortası poliçe numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VRSPR</code></td><td>Alacak sigortası muafiyet yüzdesi ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>VRSZL</code></td><td>Alacak sigortası vade süresi (ay) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VZSKZ</code></td><td>Faiz hesaplama göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAKON</code></td><td>Senet masrafı ödeme koşulu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WBRSL</code></td><td>Değer düzeltme (karşılık) anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WEBTR</code></td><td>Senet limiti ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XAUSZ</code></td><td>Dönemsel hesap ekstresi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XDEZV</code></td><td>Yerel (merkez dışı) işleme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEDIP</code></td><td>Ödeme bildirimi EDI ile gönderilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKNZB</code></td><td>Başka ödeyenler listesi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPORE</code></td><td>Kalemler ayrı ayrı ödenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XVERR</code></td><td>Müşteri ile satıcı hesabı karşılıklı mahsup edilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZVER</code></td><td>Ödeme alışkanlığı kaydedilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAMIB</code></td><td>Ödeme bildirimi muhasebeye gider (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAMIM</code></td><td>Müşteriye ödeme bildirimi, kapatılan kalemlerle (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAMIO</code></td><td>Müşteriye ödeme bildirimi, kapatılan kalemler olmadan (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAMIR</code></td><td>Ödeme bildirimi hukuk birimine gider (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAMIV</code></td><td>Ödeme bildirimi satış birimine gider (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGRUP</code></td><td>Ödeme gruplama anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZINDT</code></td><td>Son faiz hesabının esas tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZINRT</code></td><td>Faiz hesaplama sıklığı (ay) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZSABE</code></td><td>Karşı taraftaki muhasebe yetkilisi ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>ZUAWA</code></td><td>Atama alanını dolduran sıralama anahtarı ‡</td><td>CHAR (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -44,7 +107,7 @@
 <p><code>I_CUSTOMERCOMPANY</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#knb1">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KNB1.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

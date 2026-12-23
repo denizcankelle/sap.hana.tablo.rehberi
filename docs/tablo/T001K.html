@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T001K tablosu: Değerleme alanları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA T001K tablosu: Değerleme alanları. 5 alanın Türkçe açıklaması ve tipi: MANDT, BWKEY, BUKRS, BWMOD, MLBWA.">
+<meta name="description" content="SAP S/4HANA T001K tablosu: Değerleme alanları. 21 alanın Türkçe açıklaması ve tipi: MANDT, BWKEY, BUKRS, BWMOD, MLBWA, BDIFP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T001K.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T001K.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T001K.html">
@@ -25,16 +25,32 @@
 <tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
 <tr><td><code>BWMOD</code></td><td>Değerleme gruplama kodu</td><td>CHAR (4)</td></tr>
 <tr><td><code>MLBWA</code></td><td>Malzeme defteri etkin</td><td>CHAR (1)</td></tr>
+<tr><td><code>BDIFP</code></td><td>Stok düzeltme toleransı ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>EFREJ</code></td><td>Teslimat masrafı fiyat farkına bu yıldan sonra gider ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ERKLAERKOM</code></td><td>Fiyat analizi açıklama bileşeni etkin ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLAST</code></td><td>Malzeme defteri fiyat belirleme (2: İşlem, 3: Tek/çok düzeyli) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLASV</code></td><td>Malzeme fiyat belirleme yöntemi bağlayıcı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLBWV</code></td><td>Malzeme defteri zorunlu etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLCCS</code></td><td>Fiili maliyet bileşeni ayrımı etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRSFR</code></td><td>Planlı fiyat serbest bırakıldı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UPROF</code></td><td>Yeniden değerleme profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WBPRO</code></td><td>Değer bazlı stok yönetimi profili ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>X2FDO</code></td><td>Mal girişi ve fatura için iki ayrı muhasebe belgesi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBKNG</code></td><td>Eksi stoka izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEFRE</code></td><td>Teslimat masrafları fiyat farkı hesabına gider (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEWRX</code></td><td>Satınalma hesabı giriş değeriyle kaydedilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLBPD</code></td><td>Fason mal girişinde fiyat farkı ayrılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XVKBW</code></td><td>Satış fiyatıyla değerleme etkin (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="MBEW.html"><code>MBEW</code></a>, <a href="T001W.html"><code>T001W</code></a></p>
+<p><a href="MBEW.html"><code>MBEW</code></a>, <a href="T134M.html"><code>T134M</code></a>, <a href="T001W.html"><code>T001W</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#t001k">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/T001K.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

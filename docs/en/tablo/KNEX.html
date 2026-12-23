@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KNEX table: Sanctioned party list check of the customer | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table KNEX: Sanctioned party list check of the customer. Descriptions and types of its 9 fields: MANDT, KUNNR, LNDEX, TDOCO, TDODA, SDNCO.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNEX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNEX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNEX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KNEX", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNEX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m1">Business Partners, Customers and Vendors</a></nav>
+<h1><code>KNEX</code> table</h1>
+<p>Sanctioned party list check of the customer ‡. Part of the Business Partners, Customers and Vendors module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KUNNR, LNDEX</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LNDEX</code></td><td>Country being checked</td><td>CHAR (3)</td></tr>
+<tr><td><code>TDOCO</code></td><td>Table of denial orders (TDO) result</td><td>CHAR (1)</td></tr>
+<tr><td><code>TDODA</code></td><td>Table of denial orders check date</td><td>DATS (8)</td></tr>
+<tr><td><code>SDNCO</code></td><td>Sanctioned party list (SDN) result</td><td>CHAR (1)</td></tr>
+<tr><td><code>SDNDA</code></td><td>Sanctioned party list check date</td><td>DATS (8)</td></tr>
+<tr><td><code>DHRCO</code></td><td>Boycott list result</td><td>CHAR (1)</td></tr>
+<tr><td><code>DHRDA</code></td><td>Boycott list check date</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#knex">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KNEX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

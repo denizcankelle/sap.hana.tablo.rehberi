@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TABW table: Asset transaction types | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table TABW: Asset transaction types. Descriptions and types of its 3 fields: MANDT, BWASL, BWAGRP.">
+<meta name="description" content="SAP S/4HANA table TABW: Asset transaction types. Descriptions and types of its 22 fields: MANDT, BWASL, BWAGRP, ANSHKZ, BLART, BWAKON.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TABW.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TABW.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TABW.html">
@@ -23,6 +23,25 @@
 <tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
 <tr><td><code>BWASL</code></td><td>Movement or transaction type</td><td>CHAR (3)</td></tr>
 <tr><td><code>BWAGRP</code></td><td>Transaction type group</td><td>CHAR (2)</td></tr>
+<tr><td><code>ANSHKZ</code></td><td>Debit or credit indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BWAKON</code></td><td>Consolidation transaction type of the transaction type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWASLG</code></td><td>Contra transaction type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWASLN</code></td><td>Transaction type for the following year ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GITTGR</code></td><td>Dump display group ‡</td><td>-</td></tr>
+<tr><td><code>XABGMM</code></td><td>Asset retirement in materials management (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XABUCH</code></td><td>Automatic reversal indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XAKTIV</code></td><td>Active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XAVERB</code></td><td>Transaction with an affiliated company (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCOOBJ</code></td><td>Controlling object assignment (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XDEAKT</code></td><td>Asset is deactivated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XERLOS</code></td><td>Retirement with revenue (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XIFREL</code></td><td>Valid for the investment measure (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUMBHI</code></td><td>Transfer at account level (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUMJA</code></td><td>Transfer from a previous year (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUSBWA</code></td><td>Transaction type cannot be used manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XVERGA</code></td><td>Retirement of prior-year acquisitions (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZUGBR</code></td><td>Gross acquisition (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -32,7 +51,7 @@
 <p><a href="TABWT.html"><code>TABWT</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/04-duran-varlik.md#tabw">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TABW.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

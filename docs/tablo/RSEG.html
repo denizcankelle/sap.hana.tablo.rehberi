@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RSEG tablosu: Satıcı faturası kalemi | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA RSEG tablosu: Satıcı faturası kalemi. 16 alanın Türkçe açıklaması ve tipi: MANDT, BELNR, GJAHR, BUZEI, EBELN, EBELP.">
+<meta name="description" content="SAP S/4HANA RSEG tablosu: Satıcı faturası kalemi. 82 alanın Türkçe açıklaması ve tipi: MANDT, BELNR, GJAHR, BUZEI, EBELN, EBELP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RSEG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RSEG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RSEG.html">
@@ -36,6 +36,72 @@
 <tr><td><code>LFBNR</code></td><td>Referans mal girişi belgesi</td><td>CHAR (10)</td></tr>
 <tr><td><code>SPGRP</code></td><td>Fiyat farkı blokajı</td><td>CHAR (1)</td></tr>
 <tr><td><code>SPGRM</code></td><td>Miktar farkı blokajı</td><td>CHAR (1)</td></tr>
+<tr><td><code>BKLAS</code></td><td>Değerleme sınıfı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BNKAN</code></td><td>Plansız teslimat masrafı payı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BPMNG</code></td><td>Sipariş fiyat biriminde miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPRBM</code></td><td>Satıcı faturasındaki miktar (fiyat birimi) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPRME</code></td><td>Sipariş fiyat birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUSTW</code></td><td>Değer güncelleme kuralı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWKEY</code></td><td>Değerleme alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>COMPLAINT_REASON</code></td><td>İtiraz nedeni ‡</td><td>-</td></tr>
+<tr><td><code>DIFF_AMOUNT</code></td><td>Fark tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EREKZ</code></td><td>Son fatura alındı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXKBE</code></td><td>Sipariş dökümü güncellenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRBNR</code></td><td>Konşimento numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GITYP</code></td><td>Brüt gelir vergisi dağıtım türü (Arjantin) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRICD</code></td><td>Brüt gelir vergisi faaliyet kodu (Arjantin) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRIRG</code></td><td>Brüt gelir vergisi bölgesi (Arjantin) ‡</td><td>-</td></tr>
+<tr><td><code>HSN_SAC</code></td><td>Hindistan ürün veya hizmet vergi kodu (HSN, SAC) ‡</td><td>-</td></tr>
+<tr><td><code>INTROW</code></td><td>Satırın iç numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Hesap tayin kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Koşul türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZMEK</code></td><td>Düzeltme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LBKUM</code></td><td>Değerlenmiş toplam stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFEHL</code></td><td>Satıcı hatası göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Güncel dönemin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFPOS</code></td><td>Referans belge kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LICNO</code></td><td>Vergi muafiyet belgesinin numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATBF</code></td><td>Stokun yönetildiği malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Hizmet paketi numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PSTYP</code></td><td>Kalem kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RBMNG</code></td><td>Satıcı faturasındaki miktar (sipariş birimi) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RBWWR</code></td><td>Satıcı faturasındaki tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>RETDUEDT</code></td><td>Teminat kesintisinin vade tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RETPC</code></td><td>Teminat kesintisi yüzdesi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>SALK3</code></td><td>Değerlenmiş stokun tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>SPGRC</code></td><td>Blokaj nedeni: kalite ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGREXT</code></td><td>Blokaj nedeni: ek kontrol ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRG</code></td><td>Blokaj nedeni: sipariş fiyat miktarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRQ</code></td><td>Blokaj nedeni: elle ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRS</code></td><td>Blokaj nedeni: kalem tutarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRT</code></td><td>Blokaj nedeni: tarih ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPGRV</code></td><td>Blokaj nedeni: proje ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SRM_CONTRACT_ID</code></td><td>Merkezi (SRM) sözleşme numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SRM_CONTRACT_ITM</code></td><td>Merkezi (SRM) sözleşme kalemi ‡</td><td>-</td></tr>
+<tr><td><code>STOCK_POSTING</code></td><td>Stok hesabına kaydedilen tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>STOCK_POSTING_PP</code></td><td>Önceki dönem stokuna kaydedilen tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>STOCK_POSTING_PY</code></td><td>Önceki yıl stokuna kaydedilen tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>STUNR</code></td><td>Şemadaki adım numarası ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>TBTKZ</code></td><td>Sonradan borçlandırma veya alacaklandırma (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VMSAL</code></td><td>Önceki dönem stok tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VRKUM</code></td><td>Önceki dönemdeki değerlenmiş stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WEREC</code></td><td>Mal girişi ve fatura ara hesabı temizleme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XDINV</code></td><td>Fark faturası göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEKBZ</code></td><td>Teslimat masrafı güncellenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLIFO</code></td><td>LIFO veya FIFO değerlemesine girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRUEB</code></td><td>Önceki döneme kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSKRL</code></td><td>İskontoya tabi değil (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAEHK</code></td><td>Koşul sayacı ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Malzeme belgesi kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Hesap tayini sıra numarası ‡</td><td>NUMC (2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -50,7 +116,7 @@
 <p><code>I_SUPLRINVCITEMPURORDREFAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#rseg">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RSEG.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

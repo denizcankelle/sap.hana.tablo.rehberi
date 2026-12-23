@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CKBS table: Base planning object | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CKBS: Base planning object. Descriptions and types of its 31 fields: MANDT, KOKRS, EXTNR, OBJID, KSTAR, BUKRS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKBS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKBS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKBS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CKBS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKBS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m17">Product Costing and Material Ledger</a></nav>
+<h1><code>CKBS</code> table</h1>
+<p>Base planning object ‡. Part of the Product Costing and Material Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KOKRS, EXTNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>EXTNR</code></td><td>External object number</td><td>CHAR (18)</td></tr>
+<tr><td><code>OBJID</code></td><td>Cost estimate number</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Cost element</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERFNM</code></td><td>Entered by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERFDT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>HWGES</code></td><td>Total (company code currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>HWAER</code></td><td>Company code currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>LOSGR</code></td><td>Costing lot size</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEEHT</code></td><td>Unit of measure of the quantity</td><td>UNIT (3)</td></tr>
+<tr><td><code>PREIS</code></td><td>Valuation price</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company)</td><td>CHAR (15)</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4</td><td>CHAR (35)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box</td><td>CHAR (10)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Postal code</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT01</code></td><td>City</td><td>CHAR (35)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code</td><td>CHAR (3)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number</td><td>NUMC (12)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Costing variant</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure</td><td>CHAR (6)</td></tr>
+<tr><td><code>HWGFX</code></td><td>Fixed part of the amount</td><td>CURR (15,2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/18-maliyet-malzeme-defteri.md#ckbs">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CKBS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

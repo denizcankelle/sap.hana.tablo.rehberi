@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RBKP table: Vendor invoice header (logistics invoice verification) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table RBKP: Vendor invoice header (logistics invoice verification). Descriptions and types of its 20 fields: MANDT, BELNR, GJAHR, BLART, BLDAT, BUDAT.">
+<meta name="description" content="SAP S/4HANA table RBKP: Vendor invoice header (logistics invoice verification). Descriptions and types of its 136 fields: MANDT, BELNR, GJAHR, BLART, BLDAT, BUDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBKP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/RBKP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/RBKP.html">
@@ -40,6 +40,122 @@
 <tr><td><code>RBSTAT</code></td><td>Invoice status (5: Posted, A: Parked) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>USNAM</code></td><td>User who entered the record</td><td>CHAR (12)</td></tr>
 <tr><td><code>ZLSPR</code></td><td>Payment block</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>ARKUEMW</code></td><td>Tax on the automatic invoice reduction ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>ARKUEN</code></td><td>Automatic invoice reduction (net) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BANKL</code></td><td>Bank key ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BANKN</code></td><td>Bank account number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>BANKS</code></td><td>Bank country key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BEZNK</code></td><td>Unplanned delivery costs ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BKONT</code></td><td>Bank control key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BKREF</code></td><td>Reference text for the bank account ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>BKTXT</code></td><td>Document header text ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BRNCH</code></td><td>Branch ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUPLA</code></td><td>Business place (for tax) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BVTYP</code></td><td>Partner bank type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>COPY_BY_BELNR</code></td><td>Number of the original invoice that was copied ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>COPY_BY_YEAR</code></td><td>Year of the original invoice that was copied ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>COPY_TO_BELNR</code></td><td>Number of the invoice created by copying ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>COPY_TO_YEAR</code></td><td>Year of the invoice created by copying ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>COPY_USER</code></td><td>User who copied the invoice ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CPUDT</code></td><td>System entry date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUTM</code></td><td>System entry time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>CTXKRS</code></td><td>Tax exchange rate (local currency) ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>DIEKZ</code></td><td>Service indicator (balance of payments) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Electronic payment advice key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Electronic payment instruction key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EGMLD</code></td><td>EU tax reporting country ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EMPFB</code></td><td>Alternative payee ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EMPFG</code></td><td>Payee ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>ERFNAM</code></td><td>User who entered the invoice ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERFPR</code></td><td>Entry screen profile ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERNAME</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ESRNR</code></td><td>ISR (payment slip) subscriber number (Switzerland) ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>ESRPZ</code></td><td>ISR check digit ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ESRRE</code></td><td>ISR or QR reference number ‡</td><td>CHAR (27)</td></tr>
+<tr><td><code>FDLEV</code></td><td>Cash planning level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FDTAG</code></td><td>Cash planning day ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FILKD</code></td><td>Branch account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FITYP</code></td><td>Tax liability type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FRGKZ</code></td><td>Release indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HBKID</code></td><td>Short key of our own bank ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKONT</code></td><td>G/L account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>INTAD</code></td><td>E-mail address of the accounting clerk ‡</td><td>CHAR (130)</td></tr>
+<tr><td><code>INV_TRAN</code></td><td>Invoice transaction type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IVTYP</code></td><td>Invoice verification category (how it was entered) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KIDNO</code></td><td>Payment reference ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>KNUMVE</code></td><td>Number of the document conditions ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMVL</code></td><td>Number of the vendor conditions ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KURSF</code></td><td>Exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDL</code></td><td>Country that supplies the goods or service ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LIEFFMW</code></td><td>Tax amount in the vendor error ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LIEFFN</code></td><td>Vendor error (net) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOTKZ</code></td><td>Lot number that groups the documents ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Central bank reporting indicator ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MAKZMW</code></td><td>Tax amount accepted manually ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MAKZN</code></td><td>Net amount accepted manually ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWSKZ1</code></td><td>Tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSKZ_BNK</code></td><td>Tax code of the unplanned delivery costs ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>ORT01</code></td><td>City ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PREPAY_AWKEY</code></td><td>Invoice number of the prepayment ‡</td><td>-</td></tr>
+<tr><td><code>PREPAY_STATUS</code></td><td>Prepayment status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSKTO</code></td><td>Postal giro account number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Postal code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QSFBT</code></td><td>Amount exempt from withholding tax ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSHB</code></td><td>Withholding tax base ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSKZ</code></td><td>Withholding tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>REBZG</code></td><td>Document number of the invoice to which it refers ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REBZJ</code></td><td>Year of the linked invoice ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>REINDAT</code></td><td>Date on which the invoice was received ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>REPART</code></td><td>Invoice verification type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAPRL</code></td><td>SAP release that created the record ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SECCO</code></td><td>Section code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STCD1</code></td><td>Tax number 1 ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD2</code></td><td>Tax number 2 ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>STCD3</code></td><td>Tax number 3 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD4</code></td><td>Tax number 4 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD5</code></td><td>Tax number 5 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCDT</code></td><td>Tax number type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STKZA</code></td><td>Subject to equalization tax (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZN</code></td><td>Natural person (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZU</code></td><td>Liable for VAT (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>TCODE</code></td><td>Transaction code ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TXJCD_BNK</code></td><td>Tax jurisdiction of the unplanned delivery costs ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TXKRS</code></td><td>Tax exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Payment method supplement ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VATDATE</code></td><td>VAT reporting date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VGART</code></td><td>Transaction type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WSKTO</code></td><td>Cash discount amount in document currency ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WWERT</code></td><td>Exchange rate translation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XAUTAKZ</code></td><td>Invoice difference was accepted automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCPDK</code></td><td>One-time customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEGDR</code></td><td>EU triangular deal (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XINVE</code></td><td>Capital goods indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XMWST</code></td><td>Tax is calculated automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRBTX</code></td><td>There are several tax codes in the invoice (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREF3</code></td><td>Reference key 3 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>Cash discount percentage 1 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD1T</code></td><td>Cash discount period 1 (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>Cash discount percentage 2 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2T</code></td><td>Cash discount period 2 (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD3T</code></td><td>Net payment period (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBFIX</code></td><td>Fixed payment terms indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -47,12 +163,12 @@
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="RSEG.html"><code>RSEG</code></a>, <a href="RBCO.html"><code>RBCO</code></a></p>
+<p><a href="RSEG.html"><code>RSEG</code></a>, <a href="RBCO.html"><code>RBCO</code></a>, <a href="RBSELBEST.html"><code>RBSELBEST</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_SUPPLIERINVOICEAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#rbkp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RBKP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

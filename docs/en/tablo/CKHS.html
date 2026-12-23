@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CKHS table: Unit cost estimate header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CKHS: Unit cost estimate header. Descriptions and types of its 19 fields: MANDT, LEDNR, BZOBJ, KALNR, KALKA, KADKY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKHS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKHS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKHS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CKHS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKHS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m17">Product Costing and Material Ledger</a></nav>
+<h1><code>CKHS</code> table</h1>
+<p>Unit cost estimate header ‡. Part of the Product Costing and Material Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, LEDNR, BZOBJ, KALNR, KALKA, KADKY, TVERS, BWVAR, KKZMA</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>BZOBJ</code></td><td>Reference object (0: Material)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number</td><td>NUMC (12)</td></tr>
+<tr><td><code>KALKA</code></td><td>Cost estimate type</td><td>CHAR (2)</td></tr>
+<tr><td><code>KADKY</code></td><td>Costing date (key)</td><td>DATS (8)</td></tr>
+<tr><td><code>TVERS</code></td><td>Costing version</td><td>NUMC (2)</td></tr>
+<tr><td><code>BWVAR</code></td><td>Valuation variant</td><td>CHAR (3)</td></tr>
+<tr><td><code>KKZMA</code></td><td>Costs were entered manually</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEEHT</code></td><td>Unit of measure of the quantity</td><td>UNIT (3)</td></tr>
+<tr><td><code>HWGES</code></td><td>Total (company code currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>HWGFX</code></td><td>Fixed part of the amount</td><td>CURR (15,2)</td></tr>
+<tr><td><code>HWAER</code></td><td>Company code currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ERFDT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERFNM</code></td><td>Entered by user</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/18-maliyet-malzeme-defteri.md#ckhs">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CKHS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA0011 table: External bank transfers, such as alimony or garnishment (infotype 0011) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PA0011: External bank transfers, such as alimony or garnishment (infotype 0011). Descriptions and types of its 51 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0011.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0011.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0011.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA0011", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0011.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>PA0011</code> table</h1>
+<p>External bank transfers, such as alimony or garnishment (infotype 0011) ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA, BEGDA, SEQNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Subtype</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJPS</code></td><td>Object ID</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPRPS</code></td><td>Lock indicator (X: Locked)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Validity end (9999-12-31 for an open record)</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Sequence of the record under the same key</td><td>NUMC (3)</td></tr>
+<tr><td><code>LGART</code></td><td>Wage type</td><td>CHAR (4)</td></tr>
+<tr><td><code>OPKEN</code></td><td>Operation indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>BETRG</code></td><td>Amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ANZHL</code></td><td>Number</td><td>DEC (7,2)</td></tr>
+<tr><td><code>ZEINH</code></td><td>Time or unit of measure</td><td>CHAR (3)</td></tr>
+<tr><td><code>ZDATE</code></td><td>First payment date</td><td>DATS (8)</td></tr>
+<tr><td><code>ZFPER</code></td><td>First payment period</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZANZL</code></td><td>Payment interval</td><td>DEC (3)</td></tr>
+<tr><td><code>ZEINZ</code></td><td>Unit of the payment interval</td><td>CHAR (3)</td></tr>
+<tr><td><code>EMFTX</code></td><td>Name of the payee</td><td>CHAR (40)</td></tr>
+<tr><td><code>BKPLZ</code></td><td>Postal code of the recipient</td><td>CHAR (10)</td></tr>
+<tr><td><code>BKORT</code></td><td>City of the recipient</td><td>CHAR (25)</td></tr>
+<tr><td><code>BANKS</code></td><td>Bank country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>BANKL</code></td><td>Bank key</td><td>CHAR (15)</td></tr>
+<tr><td><code>BANKN</code></td><td>Bank account number</td><td>CHAR (18)</td></tr>
+<tr><td><code>SWIFT</code></td><td>SWIFT / BIC code</td><td>CHAR (11)</td></tr>
+<tr><td><code>ZWECK</code></td><td>Payment note</td><td>CHAR (40)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>CHAR (34)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments</td><td>CHAR (4)</td></tr>
+<tr><td><code>EMFSL</code></td><td>Recipient key</td><td>CHAR (8)</td></tr>
+<tr><td><code>BKONT</code></td><td>Bank control key</td><td>CHAR (2)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Electronic payment instruction key</td><td>CHAR (2)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Electronic payment advice key</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCD1</code></td><td>Tax number 1</td><td>CHAR (16)</td></tr>
+<tr><td><code>STCD2</code></td><td>Tax number 2</td><td>CHAR (11)</td></tr>
+<tr><td><code>PSKTO</code></td><td>Postal giro account number</td><td>CHAR (16)</td></tr>
+<tr><td><code>ESRNR</code></td><td>ISR (payment slip) subscriber number (Switzerland)</td><td>CHAR (11)</td></tr>
+<tr><td><code>ESRRE</code></td><td>ISR or QR reference number</td><td>CHAR (27)</td></tr>
+<tr><td><code>ESRPZ</code></td><td>ISR check digit</td><td>CHAR (2)</td></tr>
+<tr><td><code>UWDAT</code></td><td>Transfer date</td><td>DATS (8)</td></tr>
+<tr><td><code>BKREF</code></td><td>Reference text for the bank account</td><td>CHAR (20)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number</td><td>CHAR (30)</td></tr>
+<tr><td><code>STATE</code></td><td>State or region</td><td>CHAR (3)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0011">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0011.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

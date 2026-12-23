@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HRP1000 tablosu: Organizasyon nesneleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA HRP1000 tablosu: Organizasyon nesneleri. 11 alanın Türkçe açıklaması ve tipi: MANDT, PLVAR, OTYPE, OBJID, ISTAT, BEGDA.">
+<meta name="description" content="SAP S/4HANA HRP1000 tablosu: Organizasyon nesneleri. 22 alanın Türkçe açıklaması ve tipi: MANDT, PLVAR, OTYPE, OBJID, ISTAT, BEGDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HRP1000.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HRP1000.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1000.html">
@@ -31,12 +31,23 @@
 <tr><td><code>SEQNR</code></td><td>Aynı anahtarlı kayıt sıra numarası *</td><td>NUMC (3)</td></tr>
 <tr><td><code>SHORT</code></td><td>Kısa ad *</td><td>CHAR (12)</td></tr>
 <tr><td><code>STEXT</code></td><td>Nesne adı *</td><td>CHAR (40)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GDATE</code></td><td>Tarihsel kayıtta yeni nesnenin tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFTY</code></td><td>Bilgi tipi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ITXNR</code></td><td>Bilgi tipinün metin modülü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>MC_SEARK</code></td><td>Arama terimi (büyük harf) ‡</td><td>CHAR (52)</td></tr>
+<tr><td><code>MC_SHORT</code></td><td>Kısa ad (büyük harf) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>MC_STEXT</code></td><td>Nesne adı (büyük harf) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>OTJID</code></td><td>Nesne türü ile kimliğinin birleşimi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REASN</code></td><td>Kayıt nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="PA0001.html"><code>PA0001</code></a>, <a href="HRP1001.html"><code>HRP1001</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#hrp1000">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HRP1000.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

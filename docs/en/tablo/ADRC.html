@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADRC table: Central addresses | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table ADRC: Central addresses. Descriptions and types of its 14 fields: CLIENT, ADDRNUMBER, DATE_FROM, NATION, NAME1, NAME2.">
+<meta name="description" content="SAP S/4HANA table ADRC: Central addresses. Descriptions and types of its 92 fields: CLIENT, ADDRNUMBER, DATE_FROM, NATION, NAME1, NAME2.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ADRC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ADRC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ADRC.html">
@@ -34,12 +34,90 @@
 <tr><td><code>REGION</code></td><td>Region / state code</td><td>CHAR (3)</td></tr>
 <tr><td><code>COUNTRY</code></td><td>Country key</td><td>CHAR (3)</td></tr>
 <tr><td><code>TEL_NUMBER</code></td><td>Telephone</td><td>CHAR (30)</td></tr>
+<tr><td><code>ADDR_GROUP</code></td><td>Address group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ADRC_UUID</code></td><td>Unique ID of the address (UUID) ‡</td><td>RAW (16)</td></tr>
+<tr><td><code>BUILDING</code></td><td>Building number or code ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>CHCKSTATUS</code></td><td>Check status of the address against the city file ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CITYH_CODE</code></td><td>Code of the different city of residence ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CITYP_CODE</code></td><td>District code ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>CITY_CODE</code></td><td>City code ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CITY_CODE2</code></td><td>City code for the PO box ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>COUNTY</code></td><td>County ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>COUNTY_CODE</code></td><td>County code ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>DATE_TO</code></td><td>Validity end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DEFLT_COMM</code></td><td>Preferred communication method (INT: E-mail, FAX, LET: Letter) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DELI_SERV_NUMBER</code></td><td>Delivery service number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DELI_SERV_TYPE</code></td><td>Delivery service type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DONT_USE_P</code></td><td>Reason why the PO box address is undeliverable ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DONT_USE_S</code></td><td>Reason why the street address is undeliverable ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EXTENSION1</code></td><td>Additional communication data (data line) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EXTENSION2</code></td><td>Additional communication data (telebox) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>FAX_EXTENS</code></td><td>Fax extension ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FAX_NUMBER</code></td><td>Fax number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>FLAGCOMM10</code></td><td>A printer is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM11</code></td><td>There is an SSF signature address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM12</code></td><td>There is an Internet or FTP address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM13</code></td><td>There is a pager (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM2</code></td><td>There is a telephone number (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM3</code></td><td>There is a fax number (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM4</code></td><td>There is a teletex number (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM5</code></td><td>There is a telex number (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM6</code></td><td>There is an e-mail address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM7</code></td><td>There is an SAP internal mail address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM8</code></td><td>There is an X.400 address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM9</code></td><td>There is an RFC destination (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLOOR</code></td><td>Floor ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HOME_CITY</code></td><td>City of residence different from the postal city ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>HOUSE_NUM2</code></td><td>House number supplement ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HOUSE_NUM3</code></td><td>House number range ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LANGU</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>LANGU_CREA</code></td><td>Language in which the address was created ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>LOCATION</code></td><td>Street line 5 (location description) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MC_CITY1</code></td><td>Search term: city ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_COUNTY</code></td><td>Search term: county ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_NAME1</code></td><td>Search term: name ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_STREET</code></td><td>Search term: street ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_TOWNSHIP</code></td><td>Search term: township ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME_CO</code></td><td>Care of (c/o) name ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NAME_TEXT</code></td><td>Combined name ‡</td><td>CHAR (80)</td></tr>
+<tr><td><code>PCODE1_EXT</code></td><td>Suffix of the city postal code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PCODE2_EXT</code></td><td>Suffix of the PO box postal code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PCODE3_EXT</code></td><td>Suffix of the company postal code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PERS_ADDR</code></td><td>Personal address (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POSTALAREA</code></td><td>Postal delivery area ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>POST_CODE2</code></td><td>Postal code of the PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>POST_CODE3</code></td><td>Company postal code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PO_BOX</code></td><td>PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PO_BOX_CTY</code></td><td>Country of the PO box ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PO_BOX_LOBBY</code></td><td>PO box lobby ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PO_BOX_LOC</code></td><td>City of the PO box ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PO_BOX_NUM</code></td><td>PO box without a number (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PO_BOX_REG</code></td><td>Region of the PO box ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>REGIOGROUP</code></td><td>Regional structure group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>ROOMNUMBER</code></td><td>Room or apartment number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SORT1</code></td><td>Search term 1 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT2</code></td><td>Second sort criterion in mass printing ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT_PHN</code></td><td>Phonetic search field ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STREETABBR</code></td><td>Street abbreviation ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STREETCODE</code></td><td>Street code ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>STR_SUPPL1</code></td><td>Street line 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STR_SUPPL2</code></td><td>Street line 3 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STR_SUPPL3</code></td><td>Street line 4 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>TAXJURCODE</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TEL_EXTENS</code></td><td>Extension number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TIME_ZONE</code></td><td>Time zone ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>TITLE</code></td><td>Form of address key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TOWNSHIP</code></td><td>Township ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>TOWNSHIP_CODE</code></td><td>Township code ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>TRANSPZONE</code></td><td>Transportation zone (in route determination) ‡</td><td>CHAR (10)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="BUT020.html"><code>BUT020</code></a>, <a href="ADR6.html"><code>ADR6</code></a>, <a href="ADR12.html"><code>ADR12</code></a>, <a href="ADR2.html"><code>ADR2</code></a>, <a href="ADR3.html"><code>ADR3</code></a>, <a href="BUT021_FS.html"><code>BUT021_FS</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="USR21.html"><code>USR21</code></a></p>
+<p><a href="BUT020.html"><code>BUT020</code></a>, <a href="ADR6.html"><code>ADR6</code></a>, <a href="ADR12.html"><code>ADR12</code></a>, <a href="ADR2.html"><code>ADR2</code></a>, <a href="ADR3.html"><code>ADR3</code></a>, <a href="BUT021_FS.html"><code>BUT021_FS</code></a>, <a href="ADCP.html"><code>ADCP</code></a>, <a href="ADRCT.html"><code>ADRCT</code></a>, <a href="BUT052.html"><code>BUT052</code></a>, <a href="ADRU.html"><code>ADRU</code></a>, <a href="ADR7.html"><code>ADR7</code></a>, <a href="ADR9.html"><code>ADR9</code></a>, <a href="ADR10.html"><code>ADR10</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="USR21.html"><code>USR21</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#adrc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ADRC.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

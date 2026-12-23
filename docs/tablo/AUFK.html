@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AUFK tablosu: Siparişler: iç, üretim, bakım ve diğer siparişlerin ana kaydı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA AUFK tablosu: Siparişler: iç, üretim, bakım ve diğer siparişlerin ana kaydı. 18 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, AUART, AUTYP, ERDAT, ERNAM.">
+<meta name="description" content="SAP S/4HANA AUFK tablosu: Siparişler: iç, üretim, bakım ve diğer siparişlerin ana kaydı. 97 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, AUART, AUTYP, ERDAT, ERNAM.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUFK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUFK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFK.html">
@@ -38,6 +38,85 @@
 <tr><td><code>PSPEL</code></td><td>Bağlı PYP öğesi (iç numara)</td><td>NUMC (8)</td></tr>
 <tr><td><code>IDAT2</code></td><td>Teknik kapanış tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>ABGSL</code></td><td>Sonuç analizi anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABKRS</code></td><td>Bordro alanı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABUKR</code></td><td>Talep eden şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ADRNRA</code></td><td>Adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEZEIT</code></td><td>Son değişiklik saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>AKSTL</code></td><td>Talep eden masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFAUFNR</code></td><td>Talep eden sipariş ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ASTKZ</code></td><td>İstatistiki sipariş (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ASTNR</code></td><td>Sipariş durumu ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>AUFEX</code></td><td>Dış sipariş numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>AWSLS</code></td><td>Fark anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Muhasebe göstergesi (garanti, iyi niyet gibi) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CCKEY</code></td><td>Maliyet toplayıcı anahtarı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CLAIM_CONTROL</code></td><td>Garanti talebi oluşturma göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COSTESTNR</code></td><td>Maliyet tahmini numarası ‡</td><td>-</td></tr>
+<tr><td><code>CSTG_VRNT</code></td><td>Maliyetlendirme varyantı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CYCLE</code></td><td>Döngü adı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERFZEIT</code></td><td>Oluşturma saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ESTNR</code></td><td>Ulaşılan sipariş durumu ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>FLG_MLTPS</code></td><td>Siparişte birden çok kalem var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>IDAT1</code></td><td>Serbest bırakma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IDAT3</code></td><td>Kapatma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IVPRO</code></td><td>Yatırım profili ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>IZWEK</code></td><td>Yatırım nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Uygulama (V: Satış, M: Satınalma) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDAUF</code></td><td>Müşteri siparişi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Müşteri siparişi kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTAR</code></td><td>Masraf çeşidi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KSTEMPF</code></td><td>Üretim maliyet toplayıcısı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Koşul tablosu kullanımı (A: Fiyatlandırma) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LTEXT</code></td><td>Uzun ad ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>OBJID</code></td><td>Nesne numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PDAT1</code></td><td>Planlanan serbest bırakma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PDAT2</code></td><td>Planlanan teknik tamamlama tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PDAT3</code></td><td>Planlanan kapatma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PHAS0</code></td><td>Sipariş oluşturuldu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHAS1</code></td><td>Sipariş serbest bırakıldı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHAS2</code></td><td>Sipariş teknik olarak tamamlandı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHAS3</code></td><td>Sipariş kapatıldı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PKOSA</code></td><td>Maliyet nesnesi kontrolü etkin (X) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PLGKZ</code></td><td>Plan kalemleri yazılır göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLINT</code></td><td>Tümleşik planlama etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROCNR</code></td><td>Üretim süreci numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>PROTY</code></td><td>Üretim süreci türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REFNR</code></td><td>Referans sipariş ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>RSORD</code></td><td>Onarım (yenileme) siparişi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAKNR</code></td><td>Ana hesap numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Nesne sınıfı (OCOST: Genel gider, PRODT: Üretim, INVST: Yatırım) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SDATE</code></td><td>Döngünün başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Aynı anahtardaki kaydın sırası ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>SETNM</code></td><td>Dağıtım kümesi ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>SOWRK</code></td><td>Siparişin yapıldığı üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STDAT</code></td><td>Son durum değişikliğinin tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>STORT</code></td><td>Varlığın yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>UMWKZ</code></td><td>Çevre yatırımı göstergesi ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>USER0</code></td><td>Talep eden kişi ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>USER1</code></td><td>Talep edenin telefonu ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>USER2</code></td><td>Sorumlu kişi ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>USER3</code></td><td>Sorumlunun telefonu ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>USER4</code></td><td>Tahmini toplam maliyet ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>USER5</code></td><td>Talep tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>USER6</code></td><td>Bölüm ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>USER7</code></td><td>İşin başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>USER8</code></td><td>İşin bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>USER9</code></td><td>İş onayı verildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VAPLZ</code></td><td>Ana iş yeri ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VERAA_USER</code></td><td>Sorumlunun kullanıcı adı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VOGRP</code></td><td>İzin verilmeyen iş işlemleri grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WAWRK</code></td><td>Ana iş yerinin üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZSCHL</code></td><td>Genel gider anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZSCHM</code></td><td>Faiz hesaplama profili ‡</td><td>CHAR (7)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -46,12 +125,12 @@
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="BSEG_ADD.html"><code>BSEG_ADD</code></a>, <a href="FAGL_SPLINFO.html"><code>FAGL_SPLINFO</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="COBRB.html"><code>COBRB</code></a>, <a href="TKA3A.html"><code>TKA3A</code></a>, <a href="ESKN.html"><code>ESKN</code></a>, <a href="RBCO.html"><code>RBCO</code></a>, <a href="RKPF.html"><code>RKPF</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="MHIO.html"><code>MHIO</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<p><a href="BSEG_ADD.html"><code>BSEG_ADD</code></a>, <a href="FAGL_SPLINFO.html"><code>FAGL_SPLINFO</code></a>, <a href="KBLP.html"><code>KBLP</code></a>, <a href="COBRB.html"><code>COBRB</code></a>, <a href="TKA3A.html"><code>TKA3A</code></a>, <a href="AUAA.html"><code>AUAA</code></a>, <a href="ONROR.html"><code>ONROR</code></a>, <a href="CKPE.html"><code>CKPE</code></a>, <a href="ESKN.html"><code>ESKN</code></a>, <a href="RBCO.html"><code>RBCO</code></a>, <a href="RKPF.html"><code>RKPF</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="AFKO.html"><code>AFKO</code></a>, <a href="SAFK.html"><code>SAFK</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="AFRV.html"><code>AFRV</code></a>, <a href="RSDB.html"><code>RSDB</code></a>, <a href="AFRC.html"><code>AFRC</code></a>, <a href="AFRD.html"><code>AFRD</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="BLPK.html"><code>BLPK</code></a>, <a href="COMH.html"><code>COMH</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="MHIO.html"><code>MHIO</code></a>, <a href="T352R.html"><code>T352R</code></a>, <a href="HIKO.html"><code>HIKO</code></a>, <a href="HIVG.html"><code>HIVG</code></a>, <a href="IHSG.html"><code>IHSG</code></a>, <a href="HIMA.html"><code>HIMA</code></a>, <a href="PPDIT.html"><code>PPDIT</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_ORDER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#aufk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AUFK.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

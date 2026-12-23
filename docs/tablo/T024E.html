@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T024E tablosu: Satınalma organizasyonları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA T024E tablosu: Satınalma organizasyonları. 4 alanın Türkçe açıklaması ve tipi: MANDT, EKORG, EKOTX, BUKRS.">
+<meta name="description" content="SAP S/4HANA T024E tablosu: Satınalma organizasyonları. 12 alanın Türkçe açıklaması ve tipi: MANDT, EKORG, EKOTX, BUKRS, BPEFF, BUKRS_NTR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T024E.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T024E.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T024E.html">
@@ -24,16 +24,26 @@
 <tr><td><code>EKORG</code></td><td>Satınalma organizasyonu</td><td>CHAR (4)</td></tr>
 <tr><td><code>EKOTX</code></td><td>Satınalma organizasyonu adı</td><td>CHAR (20)</td></tr>
 <tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>BPEFF</code></td><td>Bilgi kaydında gösterilen etkin fiyat ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS_NTR</code></td><td>Dönem sonu primi hesaplaşması şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSE</code></td><td>Satınalma organizasyonu şema grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MKALS</code></td><td>Piyasa fiyatı şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>TXADR</code></td><td>Gönderen adresi metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXFUS</code></td><td>Alt bilgi metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXGRU</code></td><td>Kapanış metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXKOP</code></td><td>Mektup başlığı metninin adı ‡</td><td>CHAR (70)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LFMH.html"><code>LFMH</code></a>, <a href="WBRK.html"><code>WBRK</code></a>, <a href="AUKO.html"><code>AUKO</code></a>, <a href="AUFI.html"><code>AUFI</code></a>, <a href="WAKH.html"><code>WAKH</code></a>, <a href="WAKP.html"><code>WAKP</code></a>, <a href="WALE.html"><code>WALE</code></a>, <a href="T024Z.html"><code>T024Z</code></a>, <a href="MOFF.html"><code>MOFF</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PURCHASINGORGANIZATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#t024e">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/T024E.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

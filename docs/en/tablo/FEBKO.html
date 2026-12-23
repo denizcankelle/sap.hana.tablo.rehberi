@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FEBKO table: Electronic bank statement header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table FEBKO: Electronic bank statement header. Descriptions and types of its 14 fields: MANDT, KUKEY, ANWND, ABSND, AZIDT, EMKEY.">
+<meta name="description" content="SAP S/4HANA table FEBKO: Electronic bank statement header. Descriptions and types of its 17 fields: MANDT, KUKEY, ANWND, ABSND, AZIDT, EMKEY.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FEBKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FEBKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FEBKO.html">
@@ -35,6 +35,9 @@
 <tr><td><code>SSALD</code></td><td>Opening balance *</td><td>CURR</td></tr>
 <tr><td><code>ESALD</code></td><td>Closing balance *</td><td>CURR</td></tr>
 <tr><td><code>WAERS</code></td><td>Account currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ESBTR</code></td><td>Closing balance of the statement ‡</td><td>CURR (17,2)</td></tr>
+<tr><td><code>HKONT</code></td><td>G/L account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SSBTR</code></td><td>Opening balance of the statement ‡</td><td>CURR (17,2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -45,7 +48,7 @@
 <p><a href="FEBEP.html"><code>FEBEP</code></a>, <a href="FEBRE.html"><code>FEBRE</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#febko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FEBKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

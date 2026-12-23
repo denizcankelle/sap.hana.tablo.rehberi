@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMPR tablosu: Yatırım programı kalemleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA IMPR tablosu: Yatırım programı kalemleri. 30 alanın Türkçe açıklaması ve tipi: MANDT, POSNR, GJAHR, POSID, ABJHR, BIJHR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IMPR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IMPR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMPR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IMPR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IMPR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m11">Proje</a></nav>
+<h1><code>IMPR</code> tablosu</h1>
+<p>Yatırım programı kalemleri ‡. SAP S/4HANA veritabanında, Proje modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, POSNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>POSNR</code></td><td>Program kaleminin iç numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>POSID</code></td><td>Program kaleminin numarası</td><td>CHAR (24)</td></tr>
+<tr><td><code>ABJHR</code></td><td>Başlangıç yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>BIJHR</code></td><td>Bitiş yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>PRNAM</code></td><td>Program adı</td><td>CHAR (8)</td></tr>
+<tr><td><code>PPRIO</code></td><td>Öncelik</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>VERNR</code></td><td>Sorumlu kişinin numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>PARNR</code></td><td>Üst program kalemi</td><td>NUMC (8)</td></tr>
+<tr><td><code>IZWEK</code></td><td>Yatırım nedeni</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERNA</code></td><td>Sorumlunun adı</td><td>CHAR (25)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEBER</code></td><td>Tesis bölümü</td><td>CHAR (3)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Teknik birim</td><td>CHAR (30)</td></tr>
+<tr><td><code>LEFNR</code></td><td>Hiyerarşide soldaki kardeş konum</td><td>NUMC (8)</td></tr>
+<tr><td><code>RCOMP</code></td><td>Bağlı olduğu şirket (T880)</td><td>CHAR (6)</td></tr>
+<tr><td><code>LAND1</code></td><td>Ülke anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>OWAERS</code></td><td>Nesne para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>USR00</code></td><td>Kullanıcı alanı: metin 1</td><td>CHAR (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/12-proje.md#impr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/IMPR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

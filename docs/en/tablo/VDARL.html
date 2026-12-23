@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VDARL table: Loans given and received (loan contract) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VDARL: Loans given and received (loan contract). Descriptions and types of its 31 fields: MANDT, BUKRS, SARCHIV, RANL, TERF, SSTATI.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VDARL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VDARL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VDARL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VDARL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VDARL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m19">Treasury and Financial Transactions</a></nav>
+<h1><code>VDARL</code> table</h1>
+<p>Loans given and received (loan contract) ‡. Part of the Treasury and Financial Transactions module in the SAP S/4HANA database.</p>
+<p class="not">The main table of loans management; it has nothing to do with the customer credit limit (<code>KNKK</code>).</p>
+<p>Primary key: <code>MANDT, BUKRS, SARCHIV, RANL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>SARCHIV</code></td><td>Archiving indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>RANL</code></td><td>Loan contract number</td><td>CHAR (13)</td></tr>
+<tr><td><code>TERF</code></td><td>Time of initial entry</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSTATI</code></td><td>Status of the record</td><td>NUMC (2)</td></tr>
+<tr><td><code>SANLF</code></td><td>Product category (forex, money market, securities)</td><td>NUMC (3)</td></tr>
+<tr><td><code>GSART</code></td><td>Product type</td><td>CHAR (3)</td></tr>
+<tr><td><code>HBKID</code></td><td>Short key of our own bank</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Short key of our own bank account</td><td>CHAR (5)</td></tr>
+<tr><td><code>STITEL</code></td><td>Loan type</td><td>NUMC (3)</td></tr>
+<tr><td><code>SBILK</code></td><td>Balance sheet indicator</td><td>CHAR (2)</td></tr>
+<tr><td><code>XALKZ</code></td><td>Short name of the loan</td><td>CHAR (15)</td></tr>
+<tr><td><code>XALLB</code></td><td>Long name of the loan</td><td>CHAR (60)</td></tr>
+<tr><td><code>XAKT</code></td><td>File number</td><td>CHAR (32)</td></tr>
+<tr><td><code>SGR1</code></td><td>Free group key 1</td><td>CHAR (6)</td></tr>
+<tr><td><code>SGR2</code></td><td>Free group key 2</td><td>CHAR (6)</td></tr>
+<tr><td><code>RANLKET</code></td><td>Main loan number</td><td>CHAR (13)</td></tr>
+<tr><td><code>RANTRAG</code></td><td>Application number</td><td>CHAR (13)</td></tr>
+<tr><td><code>DBLFZ</code></td><td>Term start</td><td>DATS (8)</td></tr>
+<tr><td><code>DELFZ</code></td><td>Term end</td><td>DATS (8)</td></tr>
+<tr><td><code>MABER</code></td><td>Dunning area</td><td>CHAR (2)</td></tr>
+<tr><td><code>MAHNS</code></td><td>Dunning level</td><td>NUMC (1)</td></tr>
+<tr><td><code>MADAT</code></td><td>Date of the last dunning notice</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group</td><td>CHAR (4)</td></tr>
+<tr><td><code>RPORTB</code></td><td>Portfolio</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPLIT</code></td><td>Splitting of accrual items</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>SAKTPAS</code></td><td>Asset or liability transaction indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>DCLOSE</code></td><td>Closing date of the loan</td><td>DATS (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VDBEKI.html"><code>VDBEKI</code></a>, <a href="VDBEPP.html"><code>VDBEPP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/20-hazine.md#vdarl">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VDARL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

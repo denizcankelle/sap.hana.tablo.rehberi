@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STKO table: BOM header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table STKO: BOM header. Descriptions and types of its 10 fields: MANDT, STLTY, STLNR, STLAL, STKOZ, STLST.">
+<meta name="description" content="SAP S/4HANA table STKO: BOM header. Descriptions and types of its 28 fields: MANDT, STLTY, STLNR, STLAL, STKOZ, STLST.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STKO.html">
@@ -30,12 +30,30 @@
 <tr><td><code>BMENG</code></td><td>Base quantity</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>BMEIN</code></td><td>Base quantity unit</td><td>UNIT (3)</td></tr>
 <tr><td><code>LOEKZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ALEKZ</code></td><td>Distribution by ALE indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CADKZ</code></td><td>CAD indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DVDAT</code></td><td>Date on which the dates were moved ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DVNAM</code></td><td>User who moved the dates ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ECN_TO</code></td><td>Change number that ends the validity ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>LABOR</code></td><td>Laboratory / design office ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LKENZ</code></td><td>Deletion indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LTXSP</code></td><td>Language of the long text ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STKTX</code></td><td>Alternative BOM text ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>TECHV</code></td><td>Start of the technical status ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VALID_TO</code></td><td>Validity end (time stamp) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VGKZL</code></td><td>Previous header counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>WRKAN</code></td><td>Plant in which the BOM was created ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MAST.html"><code>MAST</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#stko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

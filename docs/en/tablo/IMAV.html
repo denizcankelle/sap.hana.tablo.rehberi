@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMAV table: Appropriation request variants | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table IMAV: Appropriation request variants. Descriptions and types of its 16 fields: MANDT, POSNR, VARNT, ERDAT, ERNAM, OBJNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMAV.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IMAV.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMAV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IMAV", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMAV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m11">Projects</a></nav>
+<h1><code>IMAV</code> table</h1>
+<p>Appropriation request variants ‡. Part of the Projects module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, POSNR, VARNT</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>POSNR</code></td><td>Internal number of the appropriation request</td><td>CHAR (12)</td></tr>
+<tr><td><code>VARNT</code></td><td>Variant number</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>XGENEH</code></td><td>Approved variant (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FDATU</code></td><td>Planned start date</td><td>DATS (8)</td></tr>
+<tr><td><code>IDATU</code></td><td>Planned commissioning date</td><td>DATS (8)</td></tr>
+<tr><td><code>KAPWRT</code></td><td>Net present value</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KAPRAT</code></td><td>Internal rate of return</td><td>DEC (7,3)</td></tr>
+<tr><td><code>AMORT</code></td><td>Payback period</td><td>DEC (7,3)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Costing variant</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number</td><td>NUMC (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#imav">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IMAV.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

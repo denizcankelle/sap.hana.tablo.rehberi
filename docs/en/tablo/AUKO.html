@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUKO table: Allocation table header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AUKO: Allocation table header. Descriptions and types of its 14 fields: MANDT, ABELN, AUFAR, BEZCH, EKORG, EKGRP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUKO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUKO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUKO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AUKO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUKO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>AUKO</code> table</h1>
+<p>Allocation table header ‡. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, ABELN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>ABELN</code></td><td>Allocation table number</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFAR</code></td><td>Allocation table type</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEZCH</code></td><td>Description</td><td>CHAR (40)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group</td><td>CHAR (3)</td></tr>
+<tr><td><code>ASTAK</code></td><td>Processing status of the allocation table</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPERR</code></td><td>Allocation table is blocked (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>PINCR</code></td><td>Item number increment</td><td>NUMC (5)</td></tr>
+<tr><td><code>RFCDEST</code></td><td>RFC destination</td><td>CHAR (32)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EKORG</code></td><td><a href="T024E.html"><code>T024E</code></a></td><td>EKORG is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AUPO.html"><code>AUPO</code></a>, <a href="AUFI.html"><code>AUFI</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#auko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AUKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

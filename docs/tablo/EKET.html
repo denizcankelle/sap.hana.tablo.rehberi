@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKET tablosu: Satınalma termin satırları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EKET tablosu: Satınalma termin satırları. 10 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, EBELP, ETENR, EINDT, MENGE.">
+<meta name="description" content="SAP S/4HANA EKET tablosu: Satınalma termin satırları. 46 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, EBELP, ETENR, EINDT, MENGE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKET.html">
@@ -30,6 +30,42 @@
 <tr><td><code>WAMNG</code></td><td>Stok naklinde çıkan miktar</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>BANFN</code></td><td>Satınalma talebi numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>BNFPO</code></td><td>Satınalma talebi kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>ABART</code></td><td>Çağrı türü (1: Tahmin, 2: Kesin) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALTDT</code></td><td>Önceki teslim tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AMENG</code></td><td>Önceki miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ANZSN</code></td><td>Seri numarası sayısı ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>AULWE</code></td><td>Rota programı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEDAT</code></td><td>Belge tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CHKOM</code></td><td>Fason bileşenleri değiştirildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DABMG</code></td><td>MRP&#x27;ye göre teslim alınmış sayılan miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>DAT01</code></td><td>1. tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ELDAT</code></td><td>Mal girişinin en geç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ELUHR</code></td><td>Mal girişinin en geç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ESTKZ</code></td><td>Oluşturma göstergesi (B: MRP, F: Üretim siparişi, R: Elle) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FIXKZ</code></td><td>Değer sabitlendi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GLMNG</code></td><td>Kümülatif mal çıkışı miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LDDAT</code></td><td>Yükleme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDUHR</code></td><td>Yükleme saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LICHA</code></td><td>Satıcının parti numarası ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>LPEIN</code></td><td>Teslim tarihi türü (gün, hafta, ay) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAHNZ</code></td><td>Gönderilen hatırlatma sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MBDAT</code></td><td>Malzeme hazır olma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MBUHR</code></td><td>Malzemenin hazır olacağı saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MNG02</code></td><td>Taahhüt edilen miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>NODISP</code></td><td>Rezervasyon veya talep MRP&#x27;de dikkate alınmaz ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QUNUM</code></td><td>Kota düzenlemesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>QUPOS</code></td><td>Kota kalemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>RSNUM</code></td><td>Rezervasyon numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SERNR</code></td><td>Seri numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SLFDT</code></td><td>İstatistiksel teslim tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDDAT</code></td><td>Nakliye planlama tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDUHR</code></td><td>Taşıma planlama saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UZEIT</code></td><td>Saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>VERID</code></td><td>Üretim versiyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WADAT</code></td><td>Planlanan mal çıkış tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>WAUHR</code></td><td>Mal çıkış saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>WESBB</code></td><td>Değerlenmiş bloke stoktaki mal girişi (sipariş birimi) ‡</td><td>QUAN (13,3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -39,7 +75,7 @@
 <p><code>I_PURORDSCHEDULELINEAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#eket">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EKET.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

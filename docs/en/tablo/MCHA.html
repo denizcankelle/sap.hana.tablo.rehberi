@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCHA table: Batches (plant level) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table MCHA: Batches (plant level). Descriptions and types of its 37 fields: MANDT, MATNR, WERKS, CHARG, ERSDA, ERNAM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCHA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCHA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCHA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MCHA", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCHA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m7">Materials and Inventory</a></nav>
+<h1><code>MCHA</code> table</h1>
+<p>Batches (plant level). Part of the Materials and Inventory module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, MATNR, WERKS, CHARG</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUSTD</code></td><td>Batch is in restricted status (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type</td><td>CHAR (10)</td></tr>
+<tr><td><code>VFDAT</code></td><td>Expiration date</td><td>DATS (8)</td></tr>
+<tr><td><code>HSDAT</code></td><td>Date of manufacture</td><td>DATS (8)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LICHA</code></td><td>Vendor&#x27;s batch number</td><td>CHAR (15)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>BATCH_TYPE</code></td><td>Batch type</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHAME</code></td><td>Unit of issue of the batch</td><td>UNIT (3)</td></tr>
+<tr><td><code>CUOBJ_BM</code></td><td>Classification object number of the batch</td><td>NUMC (8)</td></tr>
+<tr><td><code>DEACT_BM</code></td><td>Batch is no longer active (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FVDT1</code></td><td>Date 1 of the batch for free use</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT2</code></td><td>Date 2 of the batch for free use</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT3</code></td><td>Date 3 of the batch for free use</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT4</code></td><td>Date 4 of the batch for free use</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT5</code></td><td>Date 5 of the batch for free use</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT6</code></td><td>Date 6 of the batch for free use</td><td>DATS (8)</td></tr>
+<tr><td><code>HERKL</code></td><td>Country of origin</td><td>CHAR (3)</td></tr>
+<tr><td><code>HERKR</code></td><td>Region of origin</td><td>CHAR (3)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>LWEDT</code></td><td>Date of the last goods receipt</td><td>DATS (8)</td></tr>
+<tr><td><code>MTVER</code></td><td>Export and import material group</td><td>CHAR (4)</td></tr>
+<tr><td><code>QNDAT</code></td><td>Date of the next quality inspection</td><td>DATS (8)</td></tr>
+<tr><td><code>VERAB</code></td><td>Date from which it is available</td><td>DATS (8)</td></tr>
+<tr><td><code>VLCHA</code></td><td>Original batch from which the batch comes</td><td>CHAR (10)</td></tr>
+<tr><td><code>VLMAT</code></td><td>Original material from which the batch comes</td><td>CHAR (40)</td></tr>
+<tr><td><code>VLWRK</code></td><td>Original plant from which the batch comes</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZAEDT</code></td><td>Date of the last change to the batch status</td><td>DATS (8)</td></tr>
+<tr><td><code>ZFDAT</code></td><td>Batch release date</td><td>DATS (8)</td></tr>
+<tr><td><code>ZUSCH</code></td><td>Included in the primary cost split (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR, CHARG</code></td><td><a href="MCH1.html"><code>MCH1</code></a></td><td>All fields are equal</td></tr>
+<tr><td><code>MATNR, WERKS</code></td><td><a href="MARC.html"><code>MARC</code></a></td><td>All fields are equal</td></tr>
+<tr><td><code>MATNR, WERKS, CHARG</code></td><td><a href="MCHB.html"><code>MCHB</code></a></td><td>All fields are equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mcha">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MCHA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

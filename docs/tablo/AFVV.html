@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFVV tablosu: Sipariş operasyonlarının miktar ve süreleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA AFVV tablosu: Sipariş operasyonlarının miktar ve süreleri. 13 alanın Türkçe açıklaması ve tipi: MANDT, AUFPL, APLZL, MGVRG, LMNGA, XMNGA.">
+<meta name="description" content="SAP S/4HANA AFVV tablosu: Sipariş operasyonlarının miktar ve süreleri. 146 alanın Türkçe açıklaması ve tipi: MANDT, AUFPL, APLZL, MGVRG, LMNGA, XMNGA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFVV.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFVV.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFVV.html">
@@ -33,6 +33,139 @@
 <tr><td><code>FSEDD</code></td><td>En erken bitiş</td><td>DATS (8)</td></tr>
 <tr><td><code>ISDD</code></td><td>Gerçekleşen başlangıç</td><td>DATS (8)</td></tr>
 <tr><td><code>IEDD</code></td><td>Gerçekleşen bitiş</td><td>DATS (8)</td></tr>
+<tr><td><code>ABRUE</code></td><td>Söküm süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ARBEH</code></td><td>İş yükünün birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ARBEI</code></td><td>İş yükü ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>ARUZE</code></td><td>Söküm süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ASVRG</code></td><td>Operasyonun planlanan firesi ‡</td><td>-</td></tr>
+<tr><td><code>AUFKT</code></td><td>Bakım operasyonunun yapılma katsayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>BEARP</code></td><td>İşleme süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>BEAZE</code></td><td>İşleme süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>BMSCH</code></td><td>Temel miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BZOFFB</code></td><td>Başlangıç kaydırmasının referans tarihi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BZOFFE</code></td><td>Bitiş kaydırmasının referans tarihi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DAUME</code></td><td>Asgari süre birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>DAUMI</code></td><td>Asgari süre ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>DAUNE</code></td><td>Sürenin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>DAUNO</code></td><td>Normal süre ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>EHOFFB</code></td><td>Başlangıç kaydırmasının birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>EHOFFE</code></td><td>Bitiş kaydırmasının birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>EINSA</code></td><td>Başlangıç kısıtı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EINSE</code></td><td>Bitiş kısıtı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EPANF</code></td><td>Kapasiteye yerleştirilen başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EPANZ</code></td><td>Kapasiteye yerleştirilen başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EPEND</code></td><td>Kapasiteye yerleştirilen bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EPENZ</code></td><td>Kapasiteye yerleştirilen bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EWDAM</code></td><td>Tahmini asgari süre ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>EWDAN</code></td><td>Tahmini normal süre ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>EWEND</code></td><td>Tahmini bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EWENZ</code></td><td>Tahmini bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EWSTA</code></td><td>Tahmin için başlangıç kısıtı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EWSTD</code></td><td>Tahmini başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EWSTE</code></td><td>Tahmin için bitiş kısıtı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EWSTZ</code></td><td>Tahmini başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FPAVD</code></td><td>Tahmin: en erken başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FPAVZ</code></td><td>Tahmin: en erken başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FPEDD</code></td><td>Tahmin: en erken bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FPEDZ</code></td><td>Tahmin: en erken bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSAVZ</code></td><td>Planlanan başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSEDZ</code></td><td>En erken bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSELD</code></td><td>Bekleme sonu için en erken tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSELZ</code></td><td>Bekleme sonu için en erken saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSSAD</code></td><td>Söküm başlangıcı için en erken tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSSAZ</code></td><td>Söküm başlangıcı için en erken saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSSBD</code></td><td>İşleme başlangıcı için en erken tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSSBZ</code></td><td>İşleme başlangıcı için en erken saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FSSLD</code></td><td>Bekleme başlangıcı için en erken tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FSSLZ</code></td><td>Bekleme başlangıcı için en erken saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GMNGA</code></td><td>Teyit edilen iyi miktar (temel birim) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>IEAVD</code></td><td>Operasyonun fiili bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEBD</code></td><td>İşlemenin fiili bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEBZ</code></td><td>İşlemenin fiili bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IEDZ</code></td><td>Operasyonun fiili bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IERD</code></td><td>Hazırlığın fiili bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IERZ</code></td><td>Hazırlığın fiili bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ILE01</code></td><td>Faaliyet 1 birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISAD</code></td><td>Sökümün fiili başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISAVD</code></td><td>Operasyonun fiili başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISAZ</code></td><td>Sökümün fiili başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISBD</code></td><td>İşlemenin fiili başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISBZ</code></td><td>İşlemenin fiili başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISDZ</code></td><td>Operasyonun fiili başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISERH</code></td><td>Teyit edilen mola süresi ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ISMNW</code></td><td>Fiili iş ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>KNOTE</code></td><td>Mola noktaları ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIEGZ</code></td><td>Bekleme süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>LIGZE</code></td><td>Bekleme süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternatif ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MINWE</code></td><td>Örtüşmede asgari önden gönderme miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>NTANF</code></td><td>Başlangıç kısıtının tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NTANZ</code></td><td>Başlangıç kısıtının saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>NTEND</code></td><td>Bitiş kısıtının tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NTENZ</code></td><td>Bitiş kısıtının saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>OFFSTB</code></td><td>Başlangıca göre kaydırma ‡</td><td>QUAN (5)</td></tr>
+<tr><td><code>OFFSTE</code></td><td>Bitişe göre kaydırma ‡</td><td>QUAN (5)</td></tr>
+<tr><td><code>OFM01</code></td><td>Birinci faaliyet için kalan tahmini değer ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>OFMNW</code></td><td>Kalan tahmini iş ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>PDAE</code></td><td>Tahmini kalan sürenin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PDAU</code></td><td>Teyitten gelen tahmini kalan süre ‡</td><td>DEC (5,1)</td></tr>
+<tr><td><code>PEDD</code></td><td>Teyitten gelen tahmini bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PEDZ</code></td><td>Teyitten gelen tahmini bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planlanan teslim süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>PUFFP</code></td><td>Önceki tolerans ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PUFFR</code></td><td>Serbest bolluk ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PUFGP</code></td><td>Tahmin için toplam bolluk ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PUFGS</code></td><td>Toplam bolluk ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>QRASTEREH</code></td><td>Kontrol noktası miktar aralığının birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>QRASTMENG</code></td><td>İki kontrol noktası arasındaki miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>QRASTZEHT</code></td><td>Kontrol noktası zaman aralığının birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>QRASTZFAK</code></td><td>İki kontrol noktası arasındaki süre ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>RMNGA</code></td><td>Yeniden işlenecek miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RSTZE</code></td><td>Hazırlık süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>RUEST</code></td><td>Hazırlık süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>SPAVD</code></td><td>Tahmin: en geç başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SPAVZ</code></td><td>Tahmin: en geç başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SPEDD</code></td><td>Tahmin: en geç bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SPEDZ</code></td><td>Tahmin: en geç bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSAVD</code></td><td>Planlanan operasyon başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSAVZ</code></td><td>En geç başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSEDD</code></td><td>Planlanan operasyon bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSEDZ</code></td><td>En geç bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSELD</code></td><td>Bekleme sonu için en geç tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSELZ</code></td><td>Bekleme sonu için en geç saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSSAD</code></td><td>Söküm başlangıcı için en geç tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSSAZ</code></td><td>Söküm başlangıcı için en geç saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSSBD</code></td><td>İşleme başlangıcı için en geç tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSSBZ</code></td><td>İşleme başlangıcı için en geç saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSSLD</code></td><td>Bekleme başlangıcı için en geç tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SSSLZ</code></td><td>Bekleme başlangıcı için en geç saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>TAKT</code></td><td>Akış hattında takt sayısı ‡</td><td>QUAN (5)</td></tr>
+<tr><td><code>TRANZ</code></td><td>Operasyonlar arası süre ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>TRAZE</code></td><td>Taşıma süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMREN</code></td><td>Sipariş biriminden temel birime çevrim paydası ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Sipariş biriminden temel birime çevrim payı ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VSTGA</code></td><td>Sapma nedeni ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSTZW</code></td><td>Tarih damgası işlevi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WARTZ</code></td><td>Kuyruk süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>WRTZE</code></td><td>Kuyruk süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIER</code></td><td>Mola süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEILM</code></td><td>Azami bekleme süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEILP</code></td><td>Zorunlu bekleme süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIMB</code></td><td>Asgari işleme süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIMU</code></td><td>Asgari örtüşme süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEITM</code></td><td>Asgari taşıma süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEITN</code></td><td>Standart taşıma süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIWM</code></td><td>Asgari kuyruk süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZEIWN</code></td><td>Standart kuyruk süresi birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ZLMAX</code></td><td>Azami bekleme süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZLPRO</code></td><td>Asgari bekleme süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZMERH</code></td><td>Mola süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZMINB</code></td><td>Asgari işleme süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZMINU</code></td><td>Asgari örtüşme süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZTMIN</code></td><td>Asgari taşıma süresi ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ZTNOR</code></td><td>Standart taşıma süresi ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ZWMIN</code></td><td>Asgari kuyruk süresi ‡</td><td>DEC (9,3)</td></tr>
+<tr><td><code>ZWNOR</code></td><td>Standart kuyruk süresi ‡</td><td>DEC (9,3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -42,7 +175,7 @@
 <p><code>I_MANUFACTURINGORDEROPERATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#afvv">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AFVV.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

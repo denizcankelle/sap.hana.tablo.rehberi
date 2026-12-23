@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AENR tablosu: Mühendislik değişiklik ana kaydı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA AENR tablosu: Mühendislik değişiklik ana kaydı. 27 alanın Türkçe açıklaması ve tipi: MANDT, AENNR, AENST, AENBE, DATUV, TECHV.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AENR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AENR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AENR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AENR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AENR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m22">Konfigürasyon, Değişiklik ve Belge Yönetimi</a></nav>
+<h1><code>AENR</code> tablosu</h1>
+<p>Mühendislik değişiklik ana kaydı ‡. SAP S/4HANA veritabanında, Konfigürasyon, Değişiklik ve Belge Yönetimi modülünde yer alır.</p>
+<p class="not">Ürün ağacı, iş planı ve malzeme değişikliklerinin geçerlilik tarihini tutar. <code>STPO.AENNR</code> gibi alanlar bu numaraya bağlanır.</p>
+<p>Birincil anahtar: <code>MANDT, AENNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>AENNR</code></td><td>Değişiklik numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENST</code></td><td>Değişiklik numarasının durumu</td><td>NUMC (2)</td></tr>
+<tr><td><code>AENBE</code></td><td>Yetki grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>DATUV</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>TECHV</code></td><td>Teknik durumun başlangıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AETXT</code></td><td>Değişiklik numarasının açıklaması</td><td>CHAR (40)</td></tr>
+<tr><td><code>LTXSP</code></td><td>Uzun metnin dili</td><td>LANG (1)</td></tr>
+<tr><td><code>AEGRU</code></td><td>Değişiklik nedeni</td><td>CHAR (40)</td></tr>
+<tr><td><code>CCART</code></td><td>Değişiklik türü</td><td>NUMC (3)</td></tr>
+<tr><td><code>DYDAT</code></td><td>Geçerlilik tarihi dinamik belirlenir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEFUN</code></td><td>Değişiklik numarasının işlevi (talep, emir, paket)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UESTR</code></td><td>Çakışan değişikliklerde üzerine yazılabilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RLKEY</code></td><td>Serbest bırakma anahtarı</td><td>NUMC (2)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLINT</code></td><td>Sınıfın iç numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>AERNG</code></td><td>Değişiklik numarasının önceliği</td><td>NUMC (2)</td></tr>
+<tr><td><code>RLDAT</code></td><td>Serbest bırakma anahtarının değiştiği tarih</td><td>DATS (8)</td></tr>
+<tr><td><code>RLTIM</code></td><td>Serbest bırakma anahtarının değiştiği saat</td><td>TIMS (6)</td></tr>
+<tr><td><code>TEREL</code></td><td>Teknik serbest bırakma yapıldı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUDAT</code></td><td>Yasal geçiş süresinin bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>FLUSE</code></td><td>Değişiklik numarası kullanıldı (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERLED</code></td><td>Belge tamamlandı (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="VBSN.html"><code>VBSN</code></a>, <a href="AFFV.html"><code>AFFV</code></a>, <a href="AENV.html"><code>AENV</code></a>, <a href="AEOI.html"><code>AEOI</code></a>, <a href="AEDT.html"><code>AEDT</code></a>, <a href="AEEF.html"><code>AEEF</code></a>, <a href="CUCO.html"><code>CUCO</code></a>, <a href="CUOB.html"><code>CUOB</code></a>, <a href="CUKB.html"><code>CUKB</code></a>, <a href="CUKN.html"><code>CUKN</code></a>, <a href="CUXREF.html"><code>CUXREF</code></a>, <a href="IBIN.html"><code>IBIN</code></a>, <a href="IBST.html"><code>IBST</code></a>, <a href="IBSP.html"><code>IBSP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/23-siniflandirma-degisiklik.md#aenr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AENR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

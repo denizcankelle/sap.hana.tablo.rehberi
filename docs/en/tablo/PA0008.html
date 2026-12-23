@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0008 table: Basic pay (infotype 0008) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0008: Basic pay (infotype 0008). Descriptions and types of its 16 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0008: Basic pay (infotype 0008). Descriptions and types of its 43 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0008.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0008.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0008.html">
@@ -36,10 +36,37 @@
 <tr><td><code>ANSAL</code></td><td>Annual salary</td><td>CURR</td></tr>
 <tr><td><code>LGA01</code></td><td>Wage type 1 (LGA02...LGA40 up to line 40)</td><td>CHAR (4)</td></tr>
 <tr><td><code>BET01</code></td><td>Amount of wage type 1 (BET02...BET40)</td><td>CURR</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STVOR</code></td><td>Date of the next pay scale level increase ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ORZST</code></td><td>Local allowance level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARTN</code></td><td>Partnership indicator ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLTA</code></td><td>Comparison pay scale type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLGB</code></td><td>Comparison pay scale area ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLGR</code></td><td>Comparison pay scale group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VGLST</code></td><td>Comparison pay scale level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VGLSV</code></td><td>Date of the comparison step increase ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSGRD</code></td><td>Employment percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>DIVGV</code></td><td>Working hours in the payroll period ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>FALGK</code></td><td>Case group catalog ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FALGR</code></td><td>Case group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ANZ01</code></td><td>Number of payments received in period 1 ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>EIN01</code></td><td>Unit of the first wage type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>OPK01</code></td><td>Operation indicator of the first wage type (A: Deduction) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IND01</code></td><td>First wage type is calculated by indirect valuation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANCUR</code></td><td>Currency of the annual salary ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CPIND</code></td><td>Planned remuneration type ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0008">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0008.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

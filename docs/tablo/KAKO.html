@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KAKO tablosu: Kapasite başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA KAKO tablosu: Kapasite başlığı. 8 alanın Türkçe açıklaması ve tipi: MANDT, KAPID, NAME, WERKS, KAPAR, PLANR.">
+<meta name="description" content="SAP S/4HANA KAKO tablosu: Kapasite başlığı. 41 alanın Türkçe açıklaması ve tipi: MANDT, KAPID, NAME, WERKS, KAPAR, PLANR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KAKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KAKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KAKO.html">
@@ -28,6 +28,39 @@
 <tr><td><code>PLANR</code></td><td>Kapasite planlayıcısı grubu</td><td>CHAR (3)</td></tr>
 <tr><td><code>BEGZT</code></td><td>Başlangıç saati (gün içindeki saniye)</td><td>TIMS (6)</td></tr>
 <tr><td><code>ENDZT</code></td><td>Bitiş saati (gün içindeki saniye)</td><td>TIMS (6)</td></tr>
+<tr><td><code>ANG_MAX</code></td><td>Azami kapasite ‡</td><td>-</td></tr>
+<tr><td><code>ANG_MIN</code></td><td>Asgari kapasite ‡</td><td>-</td></tr>
+<tr><td><code>ANG_UNIT</code></td><td>Kullanılabilir kapasitenin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>AZMAX</code></td><td>Azami bireysel kapasite sayısı ‡</td><td>-</td></tr>
+<tr><td><code>AZNOR</code></td><td>Bireysel kapasite sayısı ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>BRGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUFFERTIME</code></td><td>Tampon süre ‡</td><td>-</td></tr>
+<tr><td><code>BUFFERTIME_UNIT</code></td><td>Tampon sürenin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>CAPACITY_A</code></td><td>Dönem kapasitesi ‡</td><td>-</td></tr>
+<tr><td><code>CAPACITY_A_UNIT</code></td><td>Dönem kapasitesinin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>IS_BOTTLENECK</code></td><td>Darboğaz kaynağı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALID</code></td><td>Fabrika takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KAPAVO</code></td><td>Aynı anda birden çok operasyonda kullanılabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPEH</code></td><td>Kapasite ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>KAPIE</code></td><td>Tüketim için referans kapasite ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KAPLPL</code></td><td>Uzun vadeli planlamaya girmez (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPTER</code></td><td>Sonlu çizelgelemeye girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOSS_FACTOR</code></td><td>Kayıp katsayısı (yüzde) ‡</td><td>-</td></tr>
+<tr><td><code>MAX_STORAGE</code></td><td>Azami stok düzeyi ‡</td><td>-</td></tr>
+<tr><td><code>MEHR</code></td><td>Bireysel kapasiteleri var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MIN_STORAGE</code></td><td>Asgari üretim miktarı ‡</td><td>-</td></tr>
+<tr><td><code>MOSID</code></td><td>Vardiya gruplaması ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>NGRAD</code></td><td>Kapasite kullanım oranı (%) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PAUSE</code></td><td>Toplam mola süresi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>POOLK</code></td><td>Havuz kapasitesi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFID</code></td><td>Referans kullanılabilir kapasite ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RESTYPE</code></td><td>Kaynak kategorisi ‡</td><td>-</td></tr>
+<tr><td><code>STORAGE_UNIT</code></td><td>Stok birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>TYPE</code></td><td>Tür (P: Tek değer, S: Seçim aralığı) ‡</td><td>-</td></tr>
+<tr><td><code>UEBERLAST</code></td><td>İzin verilen aşırı yük (yüzde) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>UNDERLOAD</code></td><td>Asgari yük (yüzde) ‡</td><td>-</td></tr>
+<tr><td><code>VERSA</code></td><td>Kullanılabilir kapasitenin etkin sürümü ‡</td><td>CHAR (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -38,7 +71,7 @@
 <p><a href="CRCA.html"><code>CRCA</code></a>, <a href="KAPA.html"><code>KAPA</code></a>, <a href="KAZY.html"><code>KAZY</code></a>, <a href="KBED.html"><code>KBED</code></a>, <a href="KAKT.html"><code>KAKT</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#kako">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KAKO.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

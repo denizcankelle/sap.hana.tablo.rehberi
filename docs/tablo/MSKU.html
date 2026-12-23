@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MSKU tablosu: Müşterideki (konsinye) özel stok | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MSKU tablosu: Müşterideki (konsinye) özel stok. 8 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, CHARG, SOBKZ, KUNNR.">
+<meta name="description" content="SAP S/4HANA MSKU tablosu: Müşterideki (konsinye) özel stok. 25 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, CHARG, SOBKZ, KUNNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MSKU.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MSKU.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MSKU.html">
@@ -29,6 +29,23 @@
 <tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>KULAB</code></td><td>Serbest kullanılabilir stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KUINS</code></td><td>Kalite kontrol stoku</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KUDLL</code></td><td>Son sayım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KUEIN</code></td><td>Kısıtlı kullanım stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KUFLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (sonraki yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUFLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (sonraki yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUILL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUILQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUJIN</code></td><td>Cari sayım göstergesinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KUSPR</code></td><td>Sayım nedeniyle bloke (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUUML</code></td><td>Üretim yerleri arası transferdeki stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KUVEI</code></td><td>Önceki dönemde kısıtlı kullanım stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KUVIN</code></td><td>Önceki dönemde kalite kontroldeki stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KUVLA</code></td><td>Önceki dönemde serbest kullanım stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KUVLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUVLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Güncel dönemin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Güncel dönem (kayıt dönemi) ‡</td><td>NUMC (2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -40,7 +57,7 @@
 <p><code>I_MATERIALSTOCK</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#msku">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MSKU.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

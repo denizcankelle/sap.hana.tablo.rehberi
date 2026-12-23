@@ -2,7 +2,7 @@
 
 # SAP S/4HANA Tablo Rehberi
 
-SAP S/4HANA'nın en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 642 tablo ve 5.928 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
+SAP S/4HANA'nın en çok kullanılan tabloları için modüllere ayrılmış Türkçe başvuru kaynağı. 1.723 tablo ve 24.783 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje SAP'nin resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve kuruluma göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -16,23 +16,29 @@ SAP HANA bir veritabanıdır. SAP S/4HANA ise onun üzerinde çalışan kurumsal
 
 | Modül | Tablo sayısı |
 |---|---|
-| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 58 |
-| [İş Ortağı, Müşteri ve Satıcı](moduller/02-is-ortagi.md) | 65 |
-| [Kontrol (Maliyet Muhasebesi)](moduller/03-kontrol.md) | 42 |
-| [Duran Varlık](moduller/04-duran-varlik.md) | 20 |
-| [Banka ve Ödeme](moduller/05-banka-odeme.md) | 35 |
-| [Satış, Sevkiyat ve Fatura](moduller/06-satis.md) | 65 |
-| [Satınalma ve Fatura Kontrolü](moduller/07-satinalma.md) | 54 |
-| [Malzeme ve Stok](moduller/08-malzeme-stok.md) | 57 |
-| [Üretim](moduller/09-uretim.md) | 59 |
-| [Kalite Yönetimi](moduller/10-kalite.md) | 32 |
-| [Bakım](moduller/11-bakim.md) | 32 |
-| [Proje](moduller/12-proje.md) | 11 |
-| [Depo Yönetimi (WM ve EWM)](moduller/13-depo.md) | 20 |
-| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 27 |
-| [Genel Tanımlar, Veri Sözlüğü ve Sistem](moduller/15-genel.md) | 42 |
-| [Nakliye](moduller/16-nakliye.md) | 13 |
-| [Yetki, Entegrasyon ve Arka Plan İşleri](moduller/17-yetki-ve-entegrasyon.md) | 10 |
+| [Finans ve Genel Muhasebe](moduller/01-finans.md) | 138 |
+| [İş Ortağı, Müşteri ve Satıcı](moduller/02-is-ortagi.md) | 105 |
+| [Kontrol (Maliyet Muhasebesi)](moduller/03-kontrol.md) | 102 |
+| [Duran Varlık](moduller/04-duran-varlik.md) | 50 |
+| [Banka ve Ödeme](moduller/05-banka-odeme.md) | 91 |
+| [Satış, Sevkiyat ve Fatura](moduller/06-satis.md) | 224 |
+| [Satınalma ve Fatura Kontrolü](moduller/07-satinalma.md) | 114 |
+| [Malzeme ve Stok](moduller/08-malzeme-stok.md) | 102 |
+| [Üretim](moduller/09-uretim.md) | 166 |
+| [Kalite Yönetimi](moduller/10-kalite.md) | 52 |
+| [Bakım](moduller/11-bakim.md) | 70 |
+| [Proje](moduller/12-proje.md) | 34 |
+| [Depo Yönetimi (WM ve EWM)](moduller/13-depo.md) | 44 |
+| [İnsan Kaynakları](moduller/14-insan-kaynaklari.md) | 122 |
+| [Genel Tanımlar, Veri Sözlüğü ve Sistem](moduller/15-genel.md) | 66 |
+| [Nakliye](moduller/16-nakliye.md) | 17 |
+| [Yetki, Entegrasyon ve Arka Plan İşleri](moduller/17-yetki-ve-entegrasyon.md) | 41 |
+| [Ürün Maliyeti ve Malzeme Defteri](moduller/18-maliyet-malzeme-defteri.md) | 20 |
+| [Sistem, Veri Sözlüğü ve İş Akışı](moduller/19-sistem.md) | 46 |
+| [Hazine ve Finansal İşlemler](moduller/20-hazine.md) | 49 |
+| [Bütçe ve Fon Yönetimi](moduller/21-butce-fon.md) | 28 |
+| [Gayrimenkul Yönetimi](moduller/22-gayrimenkul.md) | 15 |
+| [Konfigürasyon, Değişiklik ve Belge Yönetimi](moduller/23-siniflandirma-degisiklik.md) | 27 |
 
 Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı değil. `ACDOCA` ve `VBAP` gibi tablolarda yüzlerce alan vardır; tam liste için SE11'e veya `DD03L` tablosuna bakın.
 
@@ -54,7 +60,8 @@ On programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https:/
 
 ## Okuma notları
 
-- Sonunda `*` olan alan veya kodlar, aşağıdaki açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin. Alanların yaklaşık %5'i böyledir.
+- Sonunda `*` olan alan veya kodlar, aşağıdaki açık kaynaklarda doğrulanamadı; kullanmadan önce SE11'de kontrol edin.
+- Sonunda `‡` olan tablo ve alanlar [SAP R/3 (ECC) rehberinden](https://github.com/denizcankelle/sap.r3.tablo.rehberi) alındı. S/4HANA'da kaldırıldığı ya da yerine başkası geldiği bilinen tablolar alınmadı. Kalanların S/4HANA'da da bulunması beklenir, ama açık bir S/4HANA kaynağında görülmedi; kullanmadan önce SE11'de kontrol edin.
 - Alan adları ve anahtarlar açık kaynaklarla karşılaştırıldı. Tiplerin bir kısmı aynı adlı alanın başka tablolardaki tipinden alındı; kesin olmayanlarda tip yerine `-` yazar. [Doğrulama aracı](dogrulama/README.md) hepsini kendi sisteminizle karşılaştırır.
 - Bazı kaynaklar ECC yapısını gösterir. S/4HANA'da uzayan alanlar (`MATNR` 40, `VBTYP` 4 gibi) yeni uzunluğuyla yazıldı, atlanan olabilir.
 - Tutar alanlarında (`CURR`) uzunluk yazılmadı, sürüme göre değişir.

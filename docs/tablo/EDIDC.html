@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EDIDC tablosu: IDoc kontrol kayıtları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EDIDC tablosu: IDoc kontrol kayıtları. 21 alanın Türkçe açıklaması ve tipi: MANDT, DOCNUM, STATUS, DIRECT, MESTYP, IDOCTP.">
+<meta name="description" content="SAP S/4HANA EDIDC tablosu: IDoc kontrol kayıtları. 45 alanın Türkçe açıklaması ve tipi: MANDT, DOCNUM, STATUS, DIRECT, MESTYP, IDOCTP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDIDC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDIDC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EDIDC.html">
@@ -41,12 +41,36 @@
 <tr><td><code>UPDTIM</code></td><td>Son değişiklik saati</td><td>TIMS (6)</td></tr>
 <tr><td><code>TEST</code></td><td>Test IDoc&#x27;u (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>ARCKEY</code></td><td>Karşı sistemdeki kimlik</td><td>CHAR (70)</td></tr>
+<tr><td><code>DOCREL</code></td><td>IDoc&#x27;un SAP sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DOCTYP</code></td><td>IDoc türü (eski alan) ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>RCVSAD</code></td><td>Alıcı adresi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RCVSMN</code></td><td>Alıcı adresinin üst birim (client)si ‡</td><td>CLNT (3)</td></tr>
+<tr><td><code>RCVSCA</code></td><td>Alıcının iletişim türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RCVSLF</code></td><td>Alıcı adresinin sıra numarası ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RCVLAD</code></td><td>Alıcının mantıksal adresi ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>STD</code></td><td>EDI standardı (E: EDIFACT, X: ANSI X12) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STDVRS</code></td><td>EDI standardının sürümü ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STDMES</code></td><td>EDI mesaj türü ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>OUTMOD</code></td><td>Çıktı biçimi (toplu veya hemen) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SNDSAD</code></td><td>Gönderen adresi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SNDSMN</code></td><td>Gönderen adresinin üst birim (client)si ‡</td><td>CLNT (3)</td></tr>
+<tr><td><code>SNDSCA</code></td><td>Gönderenin iletişim türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SNDSLF</code></td><td>Gönderen adresinin sıra numarası ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SNDLAD</code></td><td>Gönderenin mantıksal adresi ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>REFINT</code></td><td>EDI değişim dosyası referansı ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>REFGRP</code></td><td>EDI mesaj grubu referansı ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>REFMES</code></td><td>EDI mesaj referansı ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>RCVPFC</code></td><td>Alıcının muhatap işlevi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SNDPFC</code></td><td>Gönderenin muhatap işlevi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SERIAL</code></td><td>Seri numarası profili (depo tarafı) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>EXPRSS</code></td><td>Gelen işlemede öncelik (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAXSEGNUM</code></td><td>Veri kaydı sayısı ‡</td><td>NUMC (6)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="EDID4.html"><code>EDID4</code></a>, <a href="EDIDS.html"><code>EDIDS</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/17-yetki-ve-entegrasyon.md#edidc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EDIDC.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

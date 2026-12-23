@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EQUZ tablosu: Ekipmanın zaman dilimleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EQUZ tablosu: Ekipmanın zaman dilimleri. 10 alanın Türkçe açıklaması ve tipi: MANDT, EQUNR, DATBI, EQLFN, DATAB, ILOAN.">
+<meta name="description" content="SAP S/4HANA EQUZ tablosu: Ekipmanın zaman dilimleri. 36 alanın Türkçe açıklaması ve tipi: MANDT, EQUNR, DATBI, EQLFN, DATAB, ILOAN.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EQUZ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EQUZ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EQUZ.html">
@@ -30,6 +30,32 @@
 <tr><td><code>INGRP</code></td><td>Planlayıcı grubu</td><td>CHAR (3)</td></tr>
 <tr><td><code>GEWRK</code></td><td>Sorumlu iş yeri (iç numara) *</td><td>NUMC (8)</td></tr>
 <tr><td><code>HEQUI</code></td><td>Üst ekipman</td><td>CHAR (18)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EQUZN</code></td><td>Aynı gündeki kullanım kaydı sırası ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FUNCID</code></td><td>İşlev kimliği ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>GEWRKI</code></td><td>Ana iş yerinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HEQNR</code></td><td>Üst ekipmandaki yer sırası ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>IBLNR</code></td><td>Sayım belgesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>INGRPI</code></td><td>Planlama grubunun kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IWERKI</code></td><td>Planlama üretim yerinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUND1</code></td><td>Müşteri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUND2</code></td><td>Son müşteri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUND3</code></td><td>İşletmeci ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIZNR</code></td><td>Lisans numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAPAR</code></td><td>Üretici parça numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>PM_OBJTY</code></td><td>İş yerinin nesne türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RBNR</code></td><td>Katalog profili ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>RBNR_I</code></td><td>Katalog profilinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUBMT</code></td><td>Yapı tipi ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standart varyant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TIDNR</code></td><td>Teknik kimlik numarası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>TIDNRI</code></td><td>Teknik kimliğin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TIMBI</code></td><td>Kaydın bitiş saati ‡</td><td>TIMS (6)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -38,7 +64,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/11-bakim.md#equz">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EQUZ.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BSAK tablosu: Satıcı kapatılmış kalemleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA BSAK tablosu: Satıcı kapatılmış kalemleri. 28 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, LIFNR, UMSKS, UMSKZ, AUGDT.">
+<meta name="description" content="SAP S/4HANA BSAK tablosu: Satıcı kapatılmış kalemleri. 169 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, LIFNR, UMSKS, UMSKZ, AUGDT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSAK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSAK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAK.html">
@@ -49,6 +49,147 @@
 <tr><td><code>REBZG</code></td><td>Bağlı olduğu faturanın belge numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
 <tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>ANFBJ</code></td><td>Senet talebi belgesinin yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ANFBN</code></td><td>Senet talebi belgesi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFBU</code></td><td>Senet talebinin şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Ana varlık numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Varlık alt numarası ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operasyon sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Siparişteki operasyon planı numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUGGJ</code></td><td>Kapatma belgesinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>BDIF2</code></td><td>Döviz değerleme farkı (ikinci para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BDIF3</code></td><td>Döviz değerleme farkı (üçüncü para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BDIFF</code></td><td>Döviz değerleme farkı (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BSCHL</code></td><td>Kayıt anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSTAT</code></td><td>Belge durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Bütçe dönemi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUPLA</code></td><td>İş yeri (vergi açısından) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUZID</code></td><td>Kalem kimliği ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BVTYP</code></td><td>Muhatap banka türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Mutabakat referans tarihi (alıcı) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DIEKZ</code></td><td>Hizmet göstergesi (ödemeler dengesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DMB21</code></td><td>Vergi dağılımı, ikinci para birimi ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBE2</code></td><td>İkinci yerel para biriminde tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBE3</code></td><td>Üçüncü yerel para biriminde tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBT1</code></td><td>Vergi dağılımı 1 (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBT2</code></td><td>Vergi dağılımı 2 (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DMBT3</code></td><td>Vergi dağılımı 3 (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DTWS1</code></td><td>Ödeme talimatı 1 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DTWS2</code></td><td>Ödeme talimatı 2 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DTWS3</code></td><td>Ödeme talimatı 3 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>DTWS4</code></td><td>Ödeme talimatı 4 ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>EGBLD</code></td><td>Malın varış ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EGLLD</code></td><td>Malı gönderen ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EMPFB</code></td><td>Farklı ödeme alıcısı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FILKD</code></td><td>Şube hesabı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Bütçe kalemi (taahhüt kalemi) ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Mali merkez ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKONT</code></td><td>Bütçe kalemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fon ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GMVKZ</code></td><td>Kalem icra takibinde (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HBKID</code></td><td>Kendi bankamızın kısa anahtarı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>HKTID</code></td><td>Kendi banka hesabımızın kısa anahtarı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Gayrimenkul nesnesinin iç anahtarı ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>INTRENO</code></td><td>Gayrimenkul nesnesinin iç kodu ‡</td><td>CHAR (13)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Fon ayırma (taahhüt) belgesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KBLPOS</code></td><td>Fon ayırma belgesinin kalemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KIDNO</code></td><td>Ödeme referansı ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>KONTL</code></td><td>Yatırım avansı için hesap tayini ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>KONTT</code></td><td>Yatırım avansı için hesap tayin kategorisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZBTR</code></td><td>Orijinal indirim tutarı (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LANDL</code></td><td>Mal veya hizmeti sağlayan ülke ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LNRAN</code></td><td>Varlık hareketi sıra numarası ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>LOTKZ</code></td><td>Belgeleri birleştiren parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Merkez bankası bildirim göstergesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MABER</code></td><td>İhtar alanı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MADAT</code></td><td>Son ihtar tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MANSP</code></td><td>İhtar blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANST</code></td><td>İhtar düzeyi ‡</td><td>NUMC (1)</td></tr>
+<tr><td><code>MONAT</code></td><td>Kayıt dönemi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>MSCHL</code></td><td>İhtar anahtarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSK1</code></td><td>Vergi göstergesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Stopaj kodu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK3</code></td><td>Vergi kodu (dağılım 3) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWST2</code></td><td>Vergi tutarı (ikinci para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWST3</code></td><td>Vergi tutarı (üçüncü para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWSTS</code></td><td>Vergi tutarı (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Ağ planı numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PENDAYS</code></td><td>Gecikme günü sayısı ‡</td><td>-</td></tr>
+<tr><td><code>PENFC</code></td><td>Gecikme cezası (belge para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENLC1</code></td><td>Gecikme cezası (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENLC2</code></td><td>Gecikme cezası (ikinci para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENLC3</code></td><td>Gecikme cezası (üçüncü para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PENRC</code></td><td>Geç ödeme nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PPDIF2</code></td><td>Gerçekleşen kur farkı, avans (ikinci para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PPDIF3</code></td><td>Gerçekleşen kur farkı, avans (üçüncü para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PPDIFF</code></td><td>Gerçekleşen kur farkı, avans (yerel para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PPRCT</code></td><td>Karşı kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PROJK</code></td><td>PYP öğesi (iç numara) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PSWBT</code></td><td>Ana hesapta güncellenen tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PSWSL</code></td><td>Ana hesapta güncellenen para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>PYAMT</code></td><td>Ödeme para biriminde tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PYCUR</code></td><td>Otomatik ödemenin para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>QBSHB</code></td><td>Stopaj tutarı (belge para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSFBT</code></td><td>Stopajdan muaf tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSHB</code></td><td>Stopaj matrahı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>QSSKZ</code></td><td>Stopaj kodu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>QSZNR</code></td><td>Stopaj muafiyet belgesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REBZJ</code></td><td>Bağlı faturanın yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>REBZT</code></td><td>Bağlı belgenin türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REBZZ</code></td><td>İlgili faturanın kalem numarası ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>RSTGR</code></td><td>Fark nedeni kodu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SAKNR</code></td><td>Ana hesap numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAMNR</code></td><td>Fatura listesi (toplu fatura) numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SECCO</code></td><td>Bölüm kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SKFBT</code></td><td>İskontoya esas tutar ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SKNT2</code></td><td>İskonto tutarı (ikinci para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SKNT3</code></td><td>İskonto tutarı (üçüncü para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SKNTO</code></td><td>İskonto tutarı (şirket kodu para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SRTYPE</code></td><td>Ek alacak türü ‡</td><td>-</td></tr>
+<tr><td><code>STCEG</code></td><td>KDV kayıt numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Ödeme yöntemi eki ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VBEWA</code></td><td>Akış türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VERTN</code></td><td>Sözleşme numarası ‡</td><td>CHAR (13)</td></tr>
+<tr><td><code>VERTT</code></td><td>Sözleşme türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WMWST</code></td><td>Vergi tutarı (belge para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WRBT1</code></td><td>Vergi dağılımı 1 (belge para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WRBT2</code></td><td>Vergi dağılımı 2 (belge para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WRBT3</code></td><td>Vergi dağılımı 3 (belge para birimi) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WSKTO</code></td><td>Belge para biriminde iskonto tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XANET</code></td><td>Avans net yöntemle kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XARCH</code></td><td>Arşivlendi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCPDD</code></td><td>Adres ve banka bilgisi belgede elle girildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEGDR</code></td><td>AB üçgen ticareti (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XINVE</code></td><td>Yatırım malı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNEGP</code></td><td>Eksi kayıt (borç veya alacağı azaltır, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNETB</code></td><td>Belge net kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPYPR</code></td><td>Ödeme gönderildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XRAGL</code></td><td>Kapatma geri alındı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREF1</code></td><td>Referans anahtarı 1 ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>XREF2</code></td><td>Referans anahtarı 2 ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>XREF3</code></td><td>Referans anahtarı 3 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XSTOV</code></td><td>Ters kayıt işaretli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZAHL</code></td><td>Ödeme işlemi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>İskonto yüzdesi 1 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>İskonto yüzdesi 2 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBFIX</code></td><td>Ödeme koşulu sabit göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Hesap tayini sıra numarası ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZINKZ</code></td><td>Faiz hesaplamasından hariç (X) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZLSPR</code></td><td>Ödeme blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZOLLD</code></td><td>Gümrük tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZOLLT</code></td><td>Gümrük tarife numarası ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>ZUMSK</code></td><td>Hedef özel defter göstergesi (avans talebinde) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -57,7 +198,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#bsak">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BSAK.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

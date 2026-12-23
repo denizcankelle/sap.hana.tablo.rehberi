@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LFB1 table: Vendor master (company code) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table LFB1: Vendor master (company code). Descriptions and types of its 14 fields: MANDT, LIFNR, BUKRS, AKONT, ZTERM, ZWELS.">
+<meta name="description" content="SAP S/4HANA table LFB1: Vendor master (company code). Descriptions and types of its 65 fields: MANDT, LIFNR, BUKRS, AKONT, ZTERM, ZWELS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFB1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFB1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFB1.html">
@@ -34,6 +34,57 @@
 <tr><td><code>ALTKN</code></td><td>Old vendor number</td><td>CHAR (10)</td></tr>
 <tr><td><code>SPERR</code></td><td>Posting block in the company code</td><td>CHAR (1)</td></tr>
 <tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ASSIGN_TEST</code></td><td>Assignment test group ‡</td><td>-</td></tr>
+<tr><td><code>AVSND</code></td><td>Payment advice is sent by XML (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BASIS_PNT</code></td><td>Basis point ‡</td><td>-</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BLNKZ</code></td><td>Support indicator ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUSAB</code></td><td>Accounting clerk ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CERDT</code></td><td>Date of the minority certificate ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CONFS</code></td><td>Confirmation status of bank or master data changes ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DATLZ</code></td><td>Date of the last interest calculation run ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EIKTO</code></td><td>Account number of the company at the customer or vendor ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>GMVKZK</code></td><td>Vendor is in legal collection (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRICD</code></td><td>Gross income tax activity code (Argentina) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRIDT</code></td><td>Gross income tax distribution type (Argentina) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GUZTE</code></td><td>Payment terms for credit memos ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>INTAD</code></td><td>E-mail address of the accounting clerk ‡</td><td>CHAR (130)</td></tr>
+<tr><td><code>KULTG</code></td><td>Check encashment period (days) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVERM</code></td><td>Account note ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>LNRZB</code></td><td>Alternative payee in this company code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LNRZE</code></td><td>Head office account (filled for branch accounts) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MGRUP</code></td><td>Dunning grouping key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MINDK</code></td><td>Minority-owned company indicator ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>NODEL</code></td><td>Master record cannot be deleted (central) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PREPAY_RELEVANT</code></td><td>Prepayment applies ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QSBGR</code></td><td>Authority that grants the withholding tax exemption ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QSREC</code></td><td>Recipient type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>QSSKZ</code></td><td>Withholding tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>QSZDT</code></td><td>Validity end of the withholding tax exemption certificate ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>QSZNR</code></td><td>Withholding tax exemption certificate number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TLFNS</code></td><td>Telephone of the accounting clerk ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TLFXS</code></td><td>Fax of the accounting clerk ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TOGRR</code></td><td>Invoice verification tolerance group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TOGRU</code></td><td>Tolerance group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>UPDAT</code></td><td>Date on which the change was approved ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UPTIM</code></td><td>Time at which the change was approved ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Payment method supplement ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VZSKZ</code></td><td>Interest calculation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEBTR</code></td><td>Bill of exchange limit ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XAUSZ</code></td><td>Periodic account statement indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XDEZV</code></td><td>Decentralized processing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XEDIP</code></td><td>Payment advice is sent by EDI (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLFZB</code></td><td>There is a list of alternative payees (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPORE</code></td><td>Items are paid separately (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XVERR</code></td><td>Clearing between the customer and vendor accounts (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGRUP</code></td><td>Payment grouping key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZINDT</code></td><td>Reference date of the last interest calculation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZINRT</code></td><td>Interest calculation frequency (months) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZSABE</code></td><td>Accounting clerk at the counterparty ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>ZUAWA</code></td><td>Sort key that fills the assignment field ‡</td><td>CHAR (3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -46,7 +97,7 @@
 <p><code>I_SUPPLIERCOMPANY</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#lfb1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LFB1.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KOND tablosu: Koşul verisi (malzeme belirleme) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA KOND tablosu: Koşul verisi (malzeme belirleme). 34 alanın Türkçe açıklaması ve tipi: MANDT, KNUMD, ZUSKO, KSCHL, ERNAM, ERDAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KOND.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KOND.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KOND.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KOND", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KOND.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>KOND</code> tablosu</h1>
+<p>Koşul verisi (malzeme belirleme) ‡. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, KNUMD, ZUSKO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KNUMD</code></td><td>Koşul kaydı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZUSKO</code></td><td>Ek koşul sayısı</td><td>NUMC (2)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Koşul türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KNUMT</code></td><td>Metin sayısı</td><td>CHAR (10)</td></tr>
+<tr><td><code>STFKZ</code></td><td>Kademe türü (A: Başlangıç, B: Bitiş, D: Aralıklı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBZG</code></td><td>Kademe esası (B: Değer, C: Miktar, D: Brüt ağırlık)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRECH</code></td><td>Hesaplama türü (A: Yüzde, B: Sabit tutar, C: Miktar başına)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KONWA</code></td><td>Para birimi veya %</td><td>CUKY (5)</td></tr>
+<tr><td><code>KMEIN</code></td><td>Koşulun ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>KPEIN</code></td><td>Fiyat birimi</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMZA</code></td><td>Birim çevirme payı</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMNE</code></td><td>Birim çevirme paydası</td><td>DEC (5)</td></tr>
+<tr><td><code>KWAEH</code></td><td>Hiyerarşide koşulun para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>KNTYP</code></td><td>Koşul kategorisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTAT</code></td><td>İstatistiksel koşul (X); tutara girmez</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNPRS</code></td><td>Fiyatlandırma türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRUEK</code></td><td>Tahakkuk koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRELI</code></td><td>Fatura listesi koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KMANU</code></td><td>Elle giriş kuralı</td><td>CHAR (1)</td></tr>
+<tr><td><code>KGRPE</code></td><td>Grup koşulu (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MXWRT</code></td><td>Koşul tutarının alt sınırı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>GKWRT</code></td><td>Koşul tutarının üst sınırı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZNEP</code></td><td>Koşul dışlama göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOUPD</code></td><td>Koşul güncellemesi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABRBG</code></td><td>Hesaplaşma dönemi başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>KVSL1</code></td><td>Hesap anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVSL2</code></td><td>Tahakkuk hesap anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>KSTBS</code></td><td>Kademe matrahı</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KBETR</code></td><td>Koşul tutarı veya oranı</td><td>CURR (11,2)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#kond">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KOND.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

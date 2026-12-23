@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CSKB tablosu: Masraf çeşitleri (kontrol alanı düzeyi) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA CSKB tablosu: Masraf çeşitleri (kontrol alanı düzeyi). 6 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, KSTAR, DATBI, DATAB, KATYP.">
+<meta name="description" content="SAP S/4HANA CSKB tablosu: Masraf çeşitleri (kontrol alanı düzeyi). 14 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, KSTAR, DATBI, DATAB, KATYP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSKB.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSKB.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSKB.html">
@@ -27,12 +27,22 @@
 <tr><td><code>DATBI</code></td><td>Geçerlilik bitişi</td><td>DATS (8)</td></tr>
 <tr><td><code>DATAB</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
 <tr><td><code>KATYP</code></td><td>Masraf çeşidi türü (01: Birincil masraf, 11: Gelir, 21: İç hesaplaşma, 42: Pay dağıtımı, 43: Faaliyet dağıtımı) *</td><td>NUMC (2)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>DEAKT</code></td><td>Pasifleştirme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MGEFL</code></td><td>Miktar da tutulsun (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSEHI</code></td><td>Ölçü birimi (iç gösterim) ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kullanıcı ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="COEJ.html"><code>COEJ</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_GLACCOUNTINCOMPANYCODE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#cskb">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CSKB.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

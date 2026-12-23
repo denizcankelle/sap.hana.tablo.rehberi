@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HRP1008 table: Account assignment of the organizational object (infotype 1008) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table HRP1008: Account assignment of the organizational object (infotype 1008). Descriptions and types of its 12 fields: MANDT, PLVAR, OTYPE, OBJID, ISTAT, BEGDA.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1008.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HRP1008.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1008.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HRP1008", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1008.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m13">Human Resources</a></nav>
+<h1><code>HRP1008</code> table</h1>
+<p>Account assignment of the organizational object (infotype 1008) ‡. Part of the Human Resources module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PLVAR, OTYPE, OBJID, ISTAT, BEGDA, ENDDA</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PLVAR</code></td><td>Plan version (the active plan is usually 01)</td><td>CHAR (2)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person)</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJID</code></td><td>Object number</td><td>NUMC (8)</td></tr>
+<tr><td><code>ISTAT</code></td><td>Planning status (1: Active)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Validity end (9999-12-31 for an open record)</td><td>DATS (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area *</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area *</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERSA</code></td><td>Personnel area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BTRTL</code></td><td>Personnel subarea *</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#hrp1008">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HRP1008.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBRL tablosu: Komisyonculuk belge listesi kalemi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA WBRL tablosu: Komisyonculuk belge listesi kalemi. 19 alanın Türkçe açıklaması ve tipi: MANDT, WBELN, POSNR, WBELN_LF, NETWR, MWSBP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBRL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>WBRL</code> tablosu</h1>
+<p>Komisyonculuk belge listesi kalemi ‡. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, WBELN, POSNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>WBELN</code></td><td>Komisyonculuk belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>WBELN_LF</code></td><td>Listeye alınan belge</td><td>CHAR (10)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net tutar (belge para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>MWSBP</code></td><td>Vergi tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NAVNW</code></td><td>İndirilemeyen vergi tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KWERT_RL</code></td><td>Fatura listesi iskontosu</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MWSBP_RL</code></td><td>Liste koşullarının vergisi</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LIFRE</code></td><td>Faturayı kesen satıcı</td><td>CHAR (10)</td></tr>
+<tr><td><code>LNRZB</code></td><td>Bu şirket kodunda başka ödeme alıcısı</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRE</code></td><td>Faturanın gönderileceği müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRG</code></td><td>Ödeyen müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFTYP</code></td><td>Belge kategorisi</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu</td><td>CHAR (15)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>OBJECT_ID</code></td><td>Dış belge nesnesinin anahtarı</td><td>CHAR (30)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WBELN</code></td><td><a href="WBRK.html"><code>WBRK</code></a></td><td>WBELN eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#wbrl">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WBRL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

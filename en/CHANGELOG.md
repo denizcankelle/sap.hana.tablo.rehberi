@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.4.0 (2026-12-23)
+
+- 1,081 new tables and 6 new modules: product costing and material ledger, system and workflow, treasury, budget and funds, real estate, configuration and change management
+- 7,147 fields added to existing tables, and 230 missing field types filled in
+- Tables and fields from the ECC guide are marked `‡`; tables known to be removed in S/4HANA were left out
+
 ## 1.3.0 (2026-12-23)
 
 - English version added: table and field descriptions, guide pages, 12 ready-made reports and the search page

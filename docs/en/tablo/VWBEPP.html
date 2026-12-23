@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VWBEPP table: Planned flows of securities | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VWBEPP: Planned flows of securities. Descriptions and types of its 42 fields: MANDT, BUKRS, RANL, RLDEPO, DTRANS, TTRANS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VWBEPP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VWBEPP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VWBEPP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VWBEPP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VWBEPP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m19">Treasury and Financial Transactions</a></nav>
+<h1><code>VWBEPP</code> table</h1>
+<p>Planned flows of securities ‡. Part of the Treasury and Financial Transactions module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BUKRS, RANL, RLDEPO, DTRANS, TTRANS, NTRANS</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>RANL</code></td><td>Security number (class)</td><td>CHAR (13)</td></tr>
+<tr><td><code>RLDEPO</code></td><td>Securities account</td><td>CHAR (10)</td></tr>
+<tr><td><code>DTRANS</code></td><td>Flow key: system date</td><td>DATS (8)</td></tr>
+<tr><td><code>TTRANS</code></td><td>Flow key: system time</td><td>TIMS (6)</td></tr>
+<tr><td><code>NTRANS</code></td><td>Flow key: sequence number</td><td>NUMC (4)</td></tr>
+<tr><td><code>TERF</code></td><td>Time of initial entry</td><td>TIMS (6)</td></tr>
+<tr><td><code>SSTATI</code></td><td>Status of the record</td><td>NUMC (2)</td></tr>
+<tr><td><code>SBEWART</code></td><td>Flow type</td><td>CHAR (4)</td></tr>
+<tr><td><code>SBEWZITI</code></td><td>Flow category (interest, principal, charges)</td><td>CHAR (4)</td></tr>
+<tr><td><code>SSOLHAB</code></td><td>Debit or credit indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>DVORGANG</code></td><td>Process date</td><td>DATS (8)</td></tr>
+<tr><td><code>SVORGANG</code></td><td>Security transaction (purchase, sale, coupon)</td><td>CHAR (8)</td></tr>
+<tr><td><code>NVORGANG</code></td><td>Transaction number</td><td>CHAR (3)</td></tr>
+<tr><td><code>SCWHR</code></td><td>Settlement currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ASTUECK</code></td><td>Number of pieces</td><td>DEC (15,5)</td></tr>
+<tr><td><code>BCWHR</code></td><td>Settlement amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BHWHR</code></td><td>Amount in local currency</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KURS2</code></td><td>Exchange rate of the second local currency</td><td>DEC (9,5)</td></tr>
+<tr><td><code>DORDER</code></td><td>Order date</td><td>DATS (8)</td></tr>
+<tr><td><code>DDISPO</code></td><td>Value or planning date</td><td>DATS (8)</td></tr>
+<tr><td><code>BLIMIT</code></td><td>Limit price (quoted per unit)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NORDER</code></td><td>Order number</td><td>NUMC (8)</td></tr>
+<tr><td><code>RBANKK</code></td><td>Bank account</td><td>CHAR (10)</td></tr>
+<tr><td><code>JZINSBAS</code></td><td>Flow is included in the interest base (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BBASIS</code></td><td>Calculation base</td><td>CURR (13,2)</td></tr>
+<tr><td><code>ATAGE</code></td><td>Number of interest days</td><td>NUMC (6)</td></tr>
+<tr><td><code>ABASTAGE</code></td><td>Base number of days for the interest calculation</td><td>NUMC (6)</td></tr>
+<tr><td><code>RHANDPL</code></td><td>Exchange</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKOART</code></td><td>Financial condition type</td><td>NUMC (4)</td></tr>
+<tr><td><code>SBERFIMA</code></td><td>Cash flow calculation category</td><td>CHAR (4)</td></tr>
+<tr><td><code>SVORGKZ</code></td><td>Transaction indicator (debit or credit)</td><td>NUMC (2)</td></tr>
+<tr><td><code>SREFBEW</code></td><td>Reference flow type</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFHA</code></td><td>Financial transaction number</td><td>CHAR (13)</td></tr>
+<tr><td><code>BUSTRANSID</code></td><td>ID of the source business transaction</td><td>RAW (16)</td></tr>
+<tr><td><code>RBELNRFI</code></td><td>Accounting document number</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>RFHA</code></td><td><a href="VTBFHA.html"><code>VTBFHA</code></a></td><td>RFHA is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/20-hazine.md#vwbepp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VWBEPP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

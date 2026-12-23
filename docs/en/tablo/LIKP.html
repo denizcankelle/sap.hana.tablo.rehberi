@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LIKP table: Delivery header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table LIKP: Delivery header. Descriptions and types of its 22 fields: MANDT, VBELN, LFART, VBTYP, ERDAT, ERNAM.">
+<meta name="description" content="SAP S/4HANA table LIKP: Delivery header. Descriptions and types of its 142 fields: MANDT, VBELN, LFART, VBTYP, ERDAT, ERNAM.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LIKP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LIKP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LIKP.html">
@@ -42,6 +42,126 @@
 <tr><td><code>KOSTK</code></td><td>Picking status *</td><td>CHAR (1)</td></tr>
 <tr><td><code>FKSTK</code></td><td>Billing status *</td><td>CHAR (1)</td></tr>
 <tr><td><code>GBSTK</code></td><td>Overall status *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Payment guarantee procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AKKUR</code></td><td>Letter of credit rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortization percentage (financial document) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AKWAE</code></td><td>Letter of credit currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>AMTBL</code></td><td>Credit amount released ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ANZPK</code></td><td>Number of packages in the delivery ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>AULWE</code></td><td>Route schedule ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Order is delivered completely in one delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEROT</code></td><td>Location of the picked items ‡</td><td>-</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BOLNR</code></td><td>Bill of lading number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>BORGR_GRP</code></td><td>Goods receipt delivery group ‡</td><td>-</td></tr>
+<tr><td><code>BZIRK</code></td><td>Sales district ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>CMFRE</code></td><td>Date of release from the credit check ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMNGV</code></td><td>Next date in the credit check ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CMWAE</code></td><td>Credit control area currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CONT_DG</code></td><td>Contains dangerous goods (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CTLPC</code></td><td>Risk category ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DIRTA</code></td><td>Transfer order is created together with the delivery ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DLV_SPLIT_INITIA</code></td><td>Initiator of the delivery split ‡</td><td>-</td></tr>
+<tr><td><code>DLV_VERSION</code></td><td>Delivery version ‡</td><td>-</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Foreign trade data number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXPKZ</code></td><td>Export indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FAKSK</code></td><td>Billing block ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FKAIV</code></td><td>Intercompany billing type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKARV</code></td><td>Default billing type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKDAT</code></td><td>Billing date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FKDIV</code></td><td>Intercompany billing date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FOLAR</code></td><td>Delivery type to be created ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GRULG</code></td><td>Loading or weight group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Cash planning group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Internal ID of the handling unit ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Physical place of handover ‡</td><td>-</td></tr>
+<tr><td><code>IMWRK</code></td><td>Delivery is in the plant (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INCO1</code></td><td>Delivery terms (Incoterms) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INCO2</code></td><td>Place of the delivery terms ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Incoterms location 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Incoterms location 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Incoterms version ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSM_CH</code></td><td>Batch search procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSP</code></td><td>Shipping pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KDGRP</code></td><td>Customer group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KLIEF</code></td><td>Correction delivery (X) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNFAK</code></td><td>Factory calendar of the customer ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Customer account against which the limit is monitored ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMP</code></td><td>Document number of the shipping conditions ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Number of the pricing conditions ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KODAT</code></td><td>Picking date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOUHR</code></td><td>Picking time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>KUNIV</code></td><td>Customer in intercompany billing ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Orders can be combined in one delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWAB</code></td><td>Goods movement indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Financial document (letter of credit) number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LDDAT</code></td><td>Loading date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDUHR</code></td><td>Loading time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LFUHR</code></td><td>Delivery time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>LGBZO</code></td><td>Staging area in the warehouse ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Warehouse number ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGTOR</code></td><td>Warehouse door ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LIFSK</code></td><td>Delivery block ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LISPL</code></td><td>Delivery split by warehouse indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPRIO</code></td><td>Delivery priority ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LSTEL</code></td><td>Loading point ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>PERFK</code></td><td>Billing dates calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PIOIV</code></td><td>Intercompany billing calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PODAT</code></td><td>Proof of delivery date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>POTIM</code></td><td>Proof of delivery time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PROLI</code></td><td>Dangerous goods management profile ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PRTNR</code></td><td>Shipping condition document record ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PRVBE</code></td><td>Production supply area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ROUTE</code></td><td>Route ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SAKES</code></td><td>Storage status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SBGRP</code></td><td>Credit representative group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SDABW</code></td><td>Special processing indicator for shipping ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SPAIV</code></td><td>Division in intercompany billing ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCUR</code></td><td>Statistics exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STWAE</code></td><td>Statistics currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>TCODE</code></td><td>Transaction code ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TDDAT</code></td><td>Transportation planning date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TDUHR</code></td><td>Transportation planning time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>TERNR</code></td><td>Appointment or task number ‡</td><td>-</td></tr>
+<tr><td><code>TPGRP</code></td><td>Means of transport group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TPQUA</code></td><td>Qualification of the means of transport ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TPSID</code></td><td>ID of the external transport system ‡</td><td>-</td></tr>
+<tr><td><code>TRAGR</code></td><td>Transportation group (used in route determination) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TRAID</code></td><td>ID of the means of transport (such as license plate) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>TRATY</code></td><td>Type of the means of transport ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TRMTYP</code></td><td>Means of transport ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>TRSPG</code></td><td>Transportation planning block reason ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TSEGFL</code></td><td>Time segment record exists (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TZONIS</code></td><td>Time zone of the place of delivery ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>TZONRC</code></td><td>Time zone of the place of receipt ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VBEAK</code></td><td>Total shipping processing time ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VERUR</code></td><td>Source document in the distribution ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>VERURSYS</code></td><td>Source system in the distribution ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VGANZ</code></td><td>Number of items in the previous system ‡</td><td>-</td></tr>
+<tr><td><code>VKBUR</code></td><td>Sales office ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKOIV</code></td><td>Sales organization in intercompany billing ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VLSTK</code></td><td>Distribution status to the decentralized warehouse system ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VSART</code></td><td>Insurance type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VSBED</code></td><td>Shipping condition ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VTWIV</code></td><td>Distribution channel in intercompany billing ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WAERK</code></td><td>Document currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WAUHR</code></td><td>Goods issue time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XABLN</code></td><td>Goods receipt/issue slip number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XWOFF</code></td><td>Value account is open (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUKRL</code></td><td>Criterion for combining deliveries ‡</td><td>-</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -54,7 +174,7 @@
 <p><code>I_DELIVERYDOCUMENT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#likp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LIKP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESKL table: Distribution of the service to account assignments | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table ESKL: Distribution of the service to account assignments. Descriptions and types of its 11 fields: MANDT, PACKNO, INTROW, NUMKN, ZEKKN, MENGE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ESKL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ESKL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ESKL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ESKL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ESKL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m6">Purchasing and Invoice Verification</a></nav>
+<h1><code>ESKL</code> table</h1>
+<p>Distribution of the service to account assignments ‡. Part of the Purchasing and Invoice Verification module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PACKNO, INTROW, NUMKN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Service package number</td><td>NUMC (10)</td></tr>
+<tr><td><code>INTROW</code></td><td>Internal number of the row</td><td>NUMC (10)</td></tr>
+<tr><td><code>NUMKN</code></td><td>Account assignment sequence of the service</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZEKKN</code></td><td>Account assignment sequence number</td><td>NUMC (2)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WPROZ</code></td><td>Distribution percentage</td><td>DEC (4,1)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency)</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ACT_MENGE</code></td><td>Actual quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ACT_WERT</code></td><td>Actual amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#eskl">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ESKL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

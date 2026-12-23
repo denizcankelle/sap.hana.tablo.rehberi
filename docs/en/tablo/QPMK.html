@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>QPMK table: Master inspection characteristics | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table QPMK: Master inspection characteristics. Descriptions and types of its 13 fields: MANDT, ZAEHLER, MKMNR, VERSION, GUELTIGAB, SORTFELD.">
+<meta name="description" content="SAP S/4HANA table QPMK: Master inspection characteristics. Descriptions and types of its 57 fields: MANDT, ZAEHLER, MKMNR, VERSION, GUELTIGAB, SORTFELD.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QPMK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QPMK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QPMK.html">
@@ -33,6 +33,50 @@
 <tr><td><code>TOLERANZUN</code></td><td>Lower tolerance limit</td><td>FLTP (16,16)</td></tr>
 <tr><td><code>ATINN</code></td><td>Internal number of the characteristic</td><td>NUMC (10)</td></tr>
 <tr><td><code>LOEKZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEAUT</code></td><td>Changed by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUTOR</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CHARACT_ID1</code></td><td>General (global) name of the characteristic ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>CODE9O</code></td><td>Defect code for upper limit violations ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CODE9U</code></td><td>Defect code for lower limit violations ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CODEGR9O</code></td><td>Defect code group for upper limit violations ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>CODEGR9U</code></td><td>Defect code group for lower limit violations ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>CODEGRQUAL</code></td><td>Defect code group for rejection ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>CODEQUAL</code></td><td>Defect code for rejection ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DATAE</code></td><td>Change date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DATES</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DUMMY10</code></td><td>Information field 1 ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DUMMY20</code></td><td>Information field 2 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>DUMMY40</code></td><td>Information field 3 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EEANTVERF</code></td><td>Estimation method for the share of nonconforming units ‡</td><td>-</td></tr>
+<tr><td><code>GRENZEOB1</code></td><td>First upper specification limit ‡</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>GRENZEOB2</code></td><td>Second upper specification limit ‡</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>GRENZEUN1</code></td><td>First lower specification limit ‡</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>GRENZEUN2</code></td><td>Second lower specification limit ‡</td><td>FLTP (16,16)</td></tr>
+<tr><td><code>GRENZOB1NI</code></td><td>First upper limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRENZOB2NI</code></td><td>Second upper limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRENZUN1NI</code></td><td>First lower limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRENZUN2NI</code></td><td>Second lower limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INPPROC</code></td><td>Result entry method ‡</td><td>-</td></tr>
+<tr><td><code>KONSISTENT</code></td><td>Consistent copy or reference model indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MERKGEW</code></td><td>Weight of the characteristic ‡</td><td>-</td></tr>
+<tr><td><code>PLAUSIOBEN</code></td><td>Upper plausibility limit ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>PLAUSIOBNI</code></td><td>Upper plausibility limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLAUSIUNNI</code></td><td>Lower plausibility limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLAUSIUNTE</code></td><td>Lower plausibility limit ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>PRFQL</code></td><td>Qualification of the inspector ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>QAUTH</code></td><td>Authorization group for quality master data ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SOLLWNI</code></td><td>Target value is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STEUERKZ</code></td><td>Characteristic control indicators ‡</td><td>-</td></tr>
+<tr><td><code>TOLERANZSL</code></td><td>Tolerance key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TOLERWAB</code></td><td>Validity start of the tolerance change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TOLERWBIS</code></td><td>Validity end of the tolerance change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TOLERWEIOB</code></td><td>Change in the upper limit ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>TOLERWEIUN</code></td><td>Change in the lower limit ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>TOLOBNI</code></td><td>Upper tolerance limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TOLUNNI</code></td><td>Lower tolerance limit is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TOLWOBNI</code></td><td>Upper limit change is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TOLWUNNI</code></td><td>Lower limit change is defined (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -42,7 +86,7 @@
 <p><code>I_INSPSPECIFICATIONVERSION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qpmk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QPMK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

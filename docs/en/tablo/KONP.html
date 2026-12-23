@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KONP table: Condition (price) record item | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KONP: Condition (price) record item. Descriptions and types of its 9 fields: MANDT, KNUMH, KOPOS, KSCHL, KBETR, KONWA.">
+<meta name="description" content="SAP S/4HANA table KONP: Condition (price) record item. Descriptions and types of its 34 fields: MANDT, KNUMH, KOPOS, KSCHL, KBETR, KONWA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KONP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KONP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KONP.html">
@@ -29,18 +29,43 @@
 <tr><td><code>KPEIN</code></td><td>Price unit</td><td>DEC (5)</td></tr>
 <tr><td><code>KMEIN</code></td><td>Unit of measure</td><td>UNIT (3)</td></tr>
 <tr><td><code>LOEVM_KO</code></td><td>Deletion flag</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZAUF</code></td><td>Maximum number of orders for which the condition is valid ‡</td><td>-</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KFRST</code></td><td>Release status (blank: Released) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLF_KAL</code></td><td>Interval scale calculation line ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLF_STG</code></td><td>Interval scale line ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNUMT</code></td><td>Number of the condition text ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOMXWRT</code></td><td>Maximum condition value ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KONMS</code></td><td>Unit of measure of the scale ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>KONWS</code></td><td>Currency of the scale ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>KRECH</code></td><td>Calculation type (A: Percentage, B: Fixed amount, C: Per quantity) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSTBM</code></td><td>Scale quantity ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>KSTBW</code></td><td>Scale value ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KUMNE</code></td><td>Denominator of the unit conversion ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>KUMZA</code></td><td>Numerator of the unit conversion ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>KWAEH</code></td><td>Currency of the condition in the hierarchy ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>KZBZG</code></td><td>Scale basis (B: Value, C: Quantity, D: Gross weight) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZNEP</code></td><td>Condition exclusion indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MIKBAS</code></td><td>Minimum condition base value ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>MWSK1</code></td><td>Tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Withholding tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MXKBAS</code></td><td>Maximum condition base value ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>STFKZ</code></td><td>Scale type (A: From, B: To, D: Interval) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALTG</code></td><td>Additional value days ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Payment terms ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>KNUMH</code></td><td><a href="KONH.html"><code>KONH</code></a></td><td>KNUMH is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="KONM.html"><code>KONM</code></a>, <a href="A018.html"><code>A018</code></a></p>
+<p><a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="KONM.html"><code>KONM</code></a>, <a href="A004.html"><code>A004</code></a>, <a href="A304.html"><code>A304</code></a>, <a href="KONW.html"><code>KONW</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="A016.html"><code>A016</code></a>, <a href="A017.html"><code>A017</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_SLSPRCGCONDITIONRECORD</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#konp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KONP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

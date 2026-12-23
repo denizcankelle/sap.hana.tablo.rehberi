@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PB4002 tablosu: Adayın açık pozisyona atanması | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA PB4002 tablosu: Adayın açık pozisyona atanması. 21 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PB4002.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PB4002.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PB4002.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PB4002", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PB4002.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m13">İnsan Kaynakları</a></nav>
+<h1><code>PB4002</code> tablosu</h1>
+<p>Adayın açık pozisyona atanması ‡. SAP S/4HANA veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA, BEGDA, SEQNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>SUBTY</code></td><td>Alt tür</td><td>CHAR (4)</td></tr>
+<tr><td><code>OBJPS</code></td><td>Nesne kimliği</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPRPS</code></td><td>Kilit göstergesi (X: Kilitli)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENDDA</code></td><td>Geçerlilik bitişi (açık kayıtta 31.12.9999)</td><td>DATS (8)</td></tr>
+<tr><td><code>BEGDA</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>SEQNR</code></td><td>Aynı anahtardaki kaydın sırası</td><td>NUMC (3)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>APRIO</code></td><td>Atamanın önceliği</td><td>CHAR (4)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi)</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJID</code></td><td>Açık pozisyon</td><td>NUMC (8)</td></tr>
+<tr><td><code>STREA</code></td><td>Durumun nedeni</td><td>NUMC (2)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PERNR</code></td><td><a href="PA0001.html"><code>PA0001</code></a></td><td>PERNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pb4002">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PB4002.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

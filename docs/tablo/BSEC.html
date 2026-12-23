@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BSEC tablosu: Tek seferlik müşteri/satıcı bilgileri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA BSEC tablosu: Tek seferlik müşteri/satıcı bilgileri. 14 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, BELNR, GJAHR, BUZEI, NAME1.">
+<meta name="description" content="SAP S/4HANA BSEC tablosu: Tek seferlik müşteri/satıcı bilgileri. 26 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, BELNR, GJAHR, BUZEI, NAME1.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSEC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSEC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSEC.html">
@@ -25,7 +25,7 @@
 <tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
 <tr><td><code>BUZEI</code></td><td>Belge içindeki kalem numarası</td><td>NUMC (3)</td></tr>
-<tr><td><code>NAME1</code></td><td>Ad / unvan 1</td><td>-</td></tr>
+<tr><td><code>NAME1</code></td><td>Ad / unvan 1</td><td>CHAR (35)</td></tr>
 <tr><td><code>STRAS</code></td><td>Sokak ve kapı numarası</td><td>CHAR (35)</td></tr>
 <tr><td><code>PSTLZ</code></td><td>Posta kodu</td><td>CHAR (10)</td></tr>
 <tr><td><code>ORT01</code></td><td>Şehir</td><td>CHAR (35)</td></tr>
@@ -34,6 +34,18 @@
 <tr><td><code>BANKS</code></td><td>Banka ülke anahtarı</td><td>CHAR (3)</td></tr>
 <tr><td><code>BANKL</code></td><td>Banka anahtarı</td><td>CHAR (15)</td></tr>
 <tr><td><code>BANKN</code></td><td>Banka hesap numarası</td><td>CHAR (18)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NAME2</code></td><td>Ad / unvan 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Ad 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Ad 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>Posta kutusu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Posta kutusunun posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REGIO</code></td><td>Bölge / il kodu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>STCD2</code></td><td>Vergi numarası 2 ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>STCD3</code></td><td>Vergi numarası 3 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD4</code></td><td>Vergi numarası 4 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCDT</code></td><td>Vergi numarası türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STKZN</code></td><td>Gerçek kişi (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -45,7 +57,7 @@
 <p><code>I_ONETIMEACCOUNTCUSTOMER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#bsec">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BSEC.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

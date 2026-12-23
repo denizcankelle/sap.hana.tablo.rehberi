@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COST table: Activity prices | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table COST: Activity prices. Descriptions and types of its 11 fields: MANDT, LEDNR, OBJNR, GJAHR, WRTTP, VERSN.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COST", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>COST</code> table</h1>
+<p>Activity prices ‡. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, LEDNR, OBJNR, GJAHR, WRTTP, VERSN, TARKZ, PERBL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>LEDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Value type (04: Actual, 11: Statistical actual)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version</td><td>CHAR (3)</td></tr>
+<tr><td><code>TARKZ</code></td><td>Price indicator</td><td>CHAR (3)</td></tr>
+<tr><td><code>PERBL</code></td><td>Period block</td><td>NUMC (3)</td></tr>
+<tr><td><code>VRGNG</code></td><td>Business transaction</td><td>CHAR (4)</td></tr>
+<tr><td><code>TKG001</code></td><td>Total price of period 1</td><td>CURR (11,2)</td></tr>
+<tr><td><code>TKF001</code></td><td>Fixed part of the price in period 1</td><td>CURR (11,2)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#cost">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFKO tablosu: Üretim siparişi başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA AFKO tablosu: Üretim siparişi başlığı. 23 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, PLNBEZ, GAMNG, GMEIN, GSTRP.">
+<meta name="description" content="SAP S/4HANA AFKO tablosu: Üretim siparişi başlığı. 140 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, PLNBEZ, GAMNG, GMEIN, GSTRP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFKO.html">
@@ -43,6 +43,123 @@
 <tr><td><code>PLNAL</code></td><td>Grup sayacı</td><td>CHAR (2)</td></tr>
 <tr><td><code>STLNR</code></td><td>Ürün ağacı numarası</td><td>CHAR (8)</td></tr>
 <tr><td><code>STLAL</code></td><td>Alternatif ürün ağacı</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABARB</code></td><td>İşleme derecesi (yüzde) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>AENNR</code></td><td>Değişiklik numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>APLZT</code></td><td>Ağ aktivitesinin sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>APRIO</code></td><td>Sipariş önceliği ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ARSNR</code></td><td>Bonus hesaplaşma rezervasyonu ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ARSPS</code></td><td>Bonus hesaplaşma rezervasyonu kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>AUFLD</code></td><td>Ürün ağacı ve iş planı açılım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AUFNT</code></td><td>Alt ağ olduğu aktivitenin ağı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPT</code></td><td>Üst ağ aktivitesinin plan numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>BEDID</code></td><td>Kapasite ihtiyacı numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>BMENGE</code></td><td>İş planı temel miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BREAKS</code></td><td>Mola saatleri tam hesaba katılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHSCH</code></td><td>Parti belirleme şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>CH_PROC</code></td><td>Değişiklik işlem türü ‡</td><td>-</td></tr>
+<tr><td><code>COLORDPROC</code></td><td>Toplu sipariş işlemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COSTUPD</code></td><td>Sipariş maliyetleri güncellenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CSPLIT</code></td><td>Ortak maliyet bölüştürme yapısı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Sınıflandırma nesnesinin iç numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>CY_SEQNR</code></td><td>Siparişin sıra numarası ‡</td><td>NUMC (14)</td></tr>
+<tr><td><code>FHORI</code></td><td>Terminleme tolerans anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FLG_AOB</code></td><td>Dış ilişkiler var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLG_ARBEI</code></td><td>İş (süre) verisi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FREIZ</code></td><td>Serbest bırakma ufku (gün) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>FTRMP</code></td><td>Planlanan serbest bırakma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FTRMS</code></td><td>Planlanan serbest bırakma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FTRPS</code></td><td>Çizelgelenen serbest bırakma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GASMG</code></td><td>Siparişin toplam fire miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GEUZI</code></td><td>Fiili bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLTPP</code></td><td>Tahmini bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GLTPS</code></td><td>Tahmini çizelgelenen bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GLTRI</code></td><td>Fiili bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GLUPP</code></td><td>Tahmini bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLUPS</code></td><td>Tahmini çizelgelenen bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLUZP</code></td><td>Temel bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLUZS</code></td><td>Çizelgelenen bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSBTR</code></td><td>Siparişin toplam taahhüdü ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GSTPP</code></td><td>Tahmini başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GSTPS</code></td><td>Tahmini çizelgelenen başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GSUPP</code></td><td>Tahmini başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUPS</code></td><td>Tahmini çizelgelenen başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUZI</code></td><td>Fiili başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUZP</code></td><td>Temel başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUZS</code></td><td>Çizelgelenen başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>KAPT_SICHZ</code></td><td>Üretim sonrası kalan emniyet süresi ‡</td><td>-</td></tr>
+<tr><td><code>KAPT_VORGZ</code></td><td>Üretim öncesi kalan emniyet süresi ‡</td><td>-</td></tr>
+<tr><td><code>KAPVERSA</code></td><td>Kapasite planlama sürümü ‡</td><td>-</td></tr>
+<tr><td><code>KBED</code></td><td>Kapasite ihtiyacı hesaplanmaz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KKALKR</code></td><td>Maliyetlendirme tamamlandı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLVARI</code></td><td>Fiili maliyetin maliyetleme varyantı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KLVARP</code></td><td>Planlanan maliyetin maliyetleme varyantı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZERB</code></td><td>Proje özetlemesinde ana veriden okunur ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEAD_AUFNR</code></td><td>Sipariş ağında en üstteki sipariş ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>LKNOT</code></td><td>Sipariş ağında sol düğüm ‡</td><td>-</td></tr>
+<tr><td><code>LODIV</code></td><td>Parti büyüklüğü böleni ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>MAUFNR</code></td><td>Üst sipariş ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>MAX_GAMNG</code></td><td>Azami toplam miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MZAEHL</code></td><td>Üst sipariş aktivitesinin sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>NAUCOST</code></td><td>Otomatik maliyetlendirme yapılmaz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAUTERM</code></td><td>Otomatik çizelgeleme yapılmaz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NETZKONT</code></td><td>Ağın hesap tayini (başlık veya aktivite) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NOPCOST</code></td><td>Planlı maliyet hesaplanmaz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NO_DISP</code></td><td>Malzeme planlama etkinliği göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NTZUE</code></td><td>Üst ağ ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>İş nesnesi türü ‡</td><td>-</td></tr>
+<tr><td><code>PAENR</code></td><td>İş planının değişiklik numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PDATV</code></td><td>Önceki tahminin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PLART</code></td><td>Planlama türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLAUF</code></td><td>İş planı açılım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PLGRP</code></td><td>Üretim planlama grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PLNAW</code></td><td>İş planı uygulaması ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNME</code></td><td>İş planı ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PLSVB</code></td><td>İş planının geçerli olduğu üst parti sınırı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PLSVN</code></td><td>İş planının geçerli olduğu alt parti sınırı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PRODNET</code></td><td>Toplu sipariş (sipariş ağı) parçası (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROFID</code></td><td>Ağ profili ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>PRONR</code></td><td>Proje tanımı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PRUEFLOS</code></td><td>Kontrol partisi numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>PVERW</code></td><td>İş planı kullanımı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RDKZP</code></td><td>Tahmin çizelgesinde süre kısaltma göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REDKZ</code></td><td>Süre kısaltma göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REVLV</code></td><td>Malzeme revizyon düzeyi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RGEKZ</code></td><td>Geriye dönük malzeme düşme (backflush) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RKNOT</code></td><td>Sipariş ağında sağ düğüm ‡</td><td>-</td></tr>
+<tr><td><code>RMANR</code></td><td>Onarım veya iade satış belgesi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RMNGA</code></td><td>Yeniden işlenecek miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RMZHL</code></td><td>Teyit sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RSHID</code></td><td>Kaynak ağacının üst nesnesi ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RUECK</code></td><td>Teyit numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SAENR</code></td><td>Ürün ağacının değişiklik numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>SBMEH</code></td><td>Ürün ağacı temel birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>SBMNG</code></td><td>Ürün ağacı temel miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SDATV</code></td><td>Ürün ağacının geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SFCPF</code></td><td>Üretim çizelgeleme profili ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SICHZ</code></td><td>Üretim sonrası tolerans (gün) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>SICHZ_TRM</code></td><td>Çizelgelenen üretim sonrası emniyet süresi ‡</td><td>-</td></tr>
+<tr><td><code>SLSBS</code></td><td>Ürün ağacının geçerli olduğu üst parti sınırı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SLSVN</code></td><td>Ürün ağacının geçerli olduğu alt parti sınırı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPLSTAT</code></td><td>Sipariş bölme durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STLAN</code></td><td>Ürün ağacı kullanımı (1: Üretim, 5: Satış) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STLBEZ</code></td><td>Ürün ağacı malzemesi ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STLST</code></td><td>Ürün ağacı durumu ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>STLTY</code></td><td>Ürün ağacı kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STUFE</code></td><td>Düzey ‡</td><td>-</td></tr>
+<tr><td><code>TERHW</code></td><td>Çizelgeleme notu ‡</td><td>-</td></tr>
+<tr><td><code>TERKZ</code></td><td>Çizelgeleme türü (ileri, geri) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TRKZP</code></td><td>Tahmin için çizelgeleme türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TRMDT</code></td><td>Son çizelgeleme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UPTER</code></td><td>Alt sipariş tarihleri elle değiştirildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VFMNG</code></td><td>Teyit edilen miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VORGZ</code></td><td>Üretim öncesi tolerans (gün) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>VORGZ_TRM</code></td><td>Çizelgelenen üretim öncesi emniyet süresi ‡</td><td>-</td></tr>
+<tr><td><code>VORUE</code></td><td>Üst aktivite ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSNMR_V</code></td><td>Satış belgesi sürüm numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VWEGX</code></td><td>Sipariş ağı yolu ‡</td><td>-</td></tr>
+<tr><td><code>WEGXX</code></td><td>Çok düzeyli koşulun yolu ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Sayaç ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZKRIZ</code></td><td>Ek ölçüt sayacı ‡</td><td>NUMC (7)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -56,7 +173,7 @@
 <p><code>I_MANUFACTURINGORDER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#afko">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AFKO.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBRP tablosu: Komisyonculuk (acente) belgesi kalemi | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA WBRP tablosu: Komisyonculuk (acente) belgesi kalemi. 70 alanın Türkçe açıklaması ve tipi: MANDT, WBELN, POSNR, MATNR, MATKL, WERKS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBRP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>WBRP</code> tablosu</h1>
+<p>Komisyonculuk (acente) belgesi kalemi ‡. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, WBELN, POSNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>WBELN</code></td><td>Komisyonculuk belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Mal grubu</td><td>CHAR (9)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Stopaj kodu</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRSDT</code></td><td>Fiyatlandırma ve kur tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>NETPR</code></td><td>Net fiyat</td><td>CURR (11,2)</td></tr>
+<tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için)</td><td>DEC (5)</td></tr>
+<tr><td><code>WFKME</code></td><td>Miktarın birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Sipariş biriminden temel birime çevrim payı</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREN</code></td><td>Sipariş biriminden temel birime çevrim paydası</td><td>DEC (5)</td></tr>
+<tr><td><code>FPRME</code></td><td>Fiyat birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>FPUMZ</code></td><td>Fiyat birimi çevrim payı</td><td>DEC (5)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net ağırlık</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Brüt ağırlık</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Ağırlık birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Hacim</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Hacim birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>STAFO</code></td><td>İstatistik güncelleme grubu</td><td>CHAR (6)</td></tr>
+<tr><td><code>MTART</code></td><td>Malzeme türü (ROH: Hammadde, HALB: Yarı mamul, FERT: Mamul, HIBE: İşletme malzemesi)</td><td>CHAR (4)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net tutar (belge para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>BRTWR</code></td><td>Brüt tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KZWI1</code></td><td>Fiyatlandırma şemasından ara toplam 1</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI2</code></td><td>Fiyatlandırma şemasından ara toplam 2</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI3</code></td><td>Fiyatlandırma şemasından ara toplam 3</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI4</code></td><td>Fiyatlandırma şemasından ara toplam 4</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI5</code></td><td>Fiyatlandırma şemasından ara toplam 5</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI6</code></td><td>Fiyatlandırma şemasından ara toplam 6</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BONBA</code></td><td>Prim matrahı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EFFWR</code></td><td>Kalemin koşullar sonrası etkin değeri</td><td>CURR (13,2)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZET</code></td><td>Oluşturulma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>KOWRR</code></td><td>Kalem tutarı toplama girmez (istatistiksel) göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>SKTOF</code></td><td>İskonto (peşin ödeme) uygulanabilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SKFBP</code></td><td>İskontoya esas tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NETWRD</code></td><td>Müşteri tarafı net tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>BRTWRD</code></td><td>Müşteri tarafı brüt tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WBELNV</code></td><td>Önceki belge</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFTYPV</code></td><td>Önceki belgenin kategorisi</td><td>CHAR (2)</td></tr>
+<tr><td><code>GJAHRV</code></td><td>Önceki belgenin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>AKTNR</code></td><td>Kampanya numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>ARKTX</code></td><td>Kalem tanımı</td><td>CHAR (40)</td></tr>
+<tr><td><code>INFNR</code></td><td>Bilgi kaydı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>IDNLF</code></td><td>Satıcının malzeme numarası</td><td>CHAR (35)</td></tr>
+<tr><td><code>MWSBP</code></td><td>Vergi tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu</td><td>CHAR (15)</td></tr>
+<tr><td><code>EBONF</code></td><td>Dönem sonu primiyle ilgili (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BONUS</code></td><td>Satınalma bonus hesaplaşma grubu 1</td><td>CHAR (2)</td></tr>
+<tr><td><code>EBON2</code></td><td>Dönem sonu primi hesaplaşma grubu 2</td><td>CHAR (2)</td></tr>
+<tr><td><code>EBON3</code></td><td>Dönem sonu primi hesaplaşma grubu 3</td><td>CHAR (2)</td></tr>
+<tr><td><code>LTSNR</code></td><td>Satıcı alt grubu</td><td>CHAR (6)</td></tr>
+<tr><td><code>EKKOL</code></td><td>Satıcıyla koşul grubu</td><td>CHAR (4)</td></tr>
+<tr><td><code>PUNEI</code></td><td>Puan birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>ANZPU</code></td><td>Bonus puanı sayısı</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KOLIF</code></td><td>Önceki satıcı</td><td>CHAR (10)</td></tr>
+<tr><td><code>NAVNW</code></td><td>İndirilemeyen vergi tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Değerleme kategorisi (ayrı değerleme)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Parti numarası</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+<tr><td><code>WBELN</code></td><td><a href="WBRK.html"><code>WBRK</code></a></td><td>WBELN eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#wbrp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WBRP.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

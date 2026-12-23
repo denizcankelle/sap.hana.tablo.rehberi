@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FAGLFLEXT tablosu: Yeni genel muhasebe: dönem toplamları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA FAGLFLEXT tablosu: Yeni genel muhasebe: dönem toplamları. 23 alanın Türkçe açıklaması ve tipi: RCLNT, RYEAR, OBJNR00, OBJNR01, OBJNR02, OBJNR03.">
+<meta name="description" content="SAP S/4HANA FAGLFLEXT tablosu: Yeni genel muhasebe: dönem toplamları. 62 alanın Türkçe açıklaması ve tipi: RCLNT, RYEAR, OBJNR00, OBJNR01, OBJNR02, OBJNR03.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FAGLFLEXT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FAGLFLEXT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FAGLFLEXT.html">
@@ -23,15 +23,15 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>RCLNT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
 <tr><td><code>RYEAR</code></td><td>Defterin mali yılı</td><td>NUMC (4)</td></tr>
-<tr><td><code>OBJNR00</code></td><td>Teknik nesne anahtarı 0</td><td>-</td></tr>
-<tr><td><code>OBJNR01</code></td><td>Teknik nesne anahtarı 1</td><td>-</td></tr>
-<tr><td><code>OBJNR02</code></td><td>Teknik nesne anahtarı 2</td><td>-</td></tr>
-<tr><td><code>OBJNR03</code></td><td>Teknik nesne anahtarı 3</td><td>-</td></tr>
-<tr><td><code>OBJNR04</code></td><td>Teknik nesne anahtarı 4</td><td>-</td></tr>
-<tr><td><code>OBJNR05</code></td><td>Teknik nesne anahtarı 5</td><td>-</td></tr>
-<tr><td><code>OBJNR06</code></td><td>Teknik nesne anahtarı 6</td><td>-</td></tr>
-<tr><td><code>OBJNR07</code></td><td>Teknik nesne anahtarı 7</td><td>-</td></tr>
-<tr><td><code>OBJNR08</code></td><td>Teknik nesne anahtarı 8</td><td>-</td></tr>
+<tr><td><code>OBJNR00</code></td><td>Teknik nesne anahtarı 0</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR01</code></td><td>Teknik nesne anahtarı 1</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR02</code></td><td>Teknik nesne anahtarı 2</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR03</code></td><td>Teknik nesne anahtarı 3</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR04</code></td><td>Teknik nesne anahtarı 4</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR05</code></td><td>Teknik nesne anahtarı 5</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR06</code></td><td>Teknik nesne anahtarı 6</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR07</code></td><td>Teknik nesne anahtarı 7</td><td>INT4 (10)</td></tr>
+<tr><td><code>OBJNR08</code></td><td>Teknik nesne anahtarı 8</td><td>INT4 (10)</td></tr>
 <tr><td><code>DRCRK</code></td><td>Borç/alacak göstergesi (S: Borç, H: Alacak)</td><td>CHAR (1)</td></tr>
 <tr><td><code>RPMAX</code></td><td>Dönem bloğu (son dönem)</td><td>NUMC (3)</td></tr>
 <tr><td><code>RLDNR</code></td><td>Defter</td><td>CHAR (2)</td></tr>
@@ -44,10 +44,49 @@
 <tr><td><code>RFAREA</code></td><td>Fonksiyonel alan</td><td>CHAR (16)</td></tr>
 <tr><td><code>HSLVT</code></td><td>Devreden bakiye (şirket kodu para birimi)</td><td>CURR</td></tr>
 <tr><td><code>HSL01</code></td><td>1. dönem toplamı (şirket kodu para birimi)</td><td>CURR</td></tr>
+<tr><td><code>RRCTY</code></td><td>Kayıt türü (0: Fiili, 1: Plan) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RVERS</code></td><td>Sürüm (001: Fiili) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RBUSA</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TSLVT</code></td><td>Devreden bakiye (işlem para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>TSL01</code></td><td>1. dönem toplamı (işlem para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL02</code></td><td>2. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL03</code></td><td>3. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL04</code></td><td>4. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL05</code></td><td>5. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL06</code></td><td>6. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL07</code></td><td>7. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL08</code></td><td>8. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL09</code></td><td>9. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL10</code></td><td>10. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL11</code></td><td>11. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL12</code></td><td>12. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL13</code></td><td>13. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL14</code></td><td>14. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL15</code></td><td>15. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>HSL16</code></td><td>16. dönem toplamı (şirket kodu para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>ACTIV</code></td><td>İş işlemi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Referans işlem (belgeyi oluşturan işlem türü) ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>COST_ELEM</code></td><td>Masraf çeşidi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSL01</code></td><td>1. dönem toplamı (global para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>KSLVT</code></td><td>Devreden bakiye (global para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MSL01</code></td><td>Dönem 1 toplam miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MSLVT</code></td><td>Devreden miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>OSL01</code></td><td>Dönem 1 toplam tutar (dördüncü para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>OSLVT</code></td><td>Devreden tutar (dördüncü para birimi) ‡</td><td>CURR (23,2)</td></tr>
+<tr><td><code>PPRCTR</code></td><td>Karşı kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSEGMENT</code></td><td>Karşı bölüm (segment) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RASSC</code></td><td>Ticari ortak şirket ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>RMVCT</code></td><td>Hareket türü (konsolidasyon) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RUNIT</code></td><td>Miktarın ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>SBUSA</code></td><td>Karşı iş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SCNTR</code></td><td>Gönderen masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TIMESTAMP</code></td><td>Kaydın zaman damgası ‡</td><td>DEC (15)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#faglflext">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FAGLFLEXT.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

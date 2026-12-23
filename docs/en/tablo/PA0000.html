@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0000 table: Personnel actions (infotype 0000) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0000: Personnel actions (infotype 0000). Descriptions and types of its 11 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0000: Personnel actions (infotype 0000). Descriptions and types of its 22 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0000.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0000.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0000.html">
@@ -32,10 +32,21 @@
 <tr><td><code>MASSN</code></td><td>Action type (such as hiring, leaving)</td><td>CHAR (2)</td></tr>
 <tr><td><code>MASSG</code></td><td>Reason for action</td><td>CHAR (2)</td></tr>
 <tr><td><code>STAT2</code></td><td>Employment status (0: Left the company, 1: Inactive, 2: Retired, 3: Active) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>STAT1</code></td><td>Customer-specific personnel status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STAT3</code></td><td>Special payment status ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0000">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0000.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FMIFIIT table: Funds management: actual line items from accounting | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table FMIFIIT: Funds management: actual line items from accounting. Descriptions and types of its 61 fields: MANDT, FMBELNR, FIKRS, FMBUZEI, BTART, RLDNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMIFIIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMIFIIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMIFIIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FMIFIIT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMIFIIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m20">Budget and Funds Management</a></nav>
+<h1><code>FMIFIIT</code> table</h1>
+<p>Funds management: actual line items from accounting ‡. Part of the Budget and Funds Management module in the SAP S/4HANA database.</p>
+<p class="not">Shows actuals by funds center, fund and commitment item. Commitments (<code>FMIOI</code>) must be read separately; invoice and payment can appear under different value types for the same expense, so separate them by <code>WRTTP</code> when adding up.</p>
+<p>Primary key: <code>MANDT, FMBELNR, FIKRS, FMBUZEI, BTART, RLDNR, GJAHR, STUNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>FMBELNR</code></td><td>Funds management document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Financial management area</td><td>CHAR (4)</td></tr>
+<tr><td><code>FMBUZEI</code></td><td>Funds management document line</td><td>NUMC (3)</td></tr>
+<tr><td><code>BTART</code></td><td>Amount type (0100: Original, 0200: Reduction)</td><td>CHAR (4)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>STUNR</code></td><td>Sequence number that makes the row unique</td><td>CHAR (16)</td></tr>
+<tr><td><code>ZHLDT</code></td><td>Payment date</td><td>DATS (8)</td></tr>
+<tr><td><code>GNJHR</code></td><td>Year of the cash effect</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERIO</code></td><td>Period</td><td>NUMC (3)</td></tr>
+<tr><td><code>CFSTAT</code></td><td>Year-end carryforward status</td><td>NUMC (2)</td></tr>
+<tr><td><code>CFSTATSV</code></td><td>Backup of the year-end carryforward status</td><td>NUMC (2)</td></tr>
+<tr><td><code>CFCNT</code></td><td>Number of year-end carryforwards</td><td>NUMC (2)</td></tr>
+<tr><td><code>OBJNRZ</code></td><td>Account assignment object number</td><td>CHAR (22)</td></tr>
+<tr><td><code>TRBTR</code></td><td>Amount in transaction currency</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FKBTR</code></td><td>Amount in financial management area currency</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center</td><td>CHAR (16)</td></tr>
+<tr><td><code>FONDS</code></td><td>Fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPEX</code></td><td>Commitment item</td><td>CHAR (24)</td></tr>
+<tr><td><code>FAREA</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>MEASURE</code></td><td>Funded program</td><td>CHAR (24)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant</td><td>CHAR (20)</td></tr>
+<tr><td><code>BUS_AREA</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Value type (54: Invoice, 57: Payment, 58: Down payment request, 61: Down payment, 66: Transfer posting)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VRGNG</code></td><td>Business transaction</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>STATS</code></td><td>Statistical posting indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>TWAER</code></td><td>Transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>CFLEV</code></td><td>Carryforward level</td><td>CHAR (1)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text</td><td>CHAR (50)</td></tr>
+<tr><td><code>FMVOR</code></td><td>Class of the document line</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period</td><td>CHAR (10)</td></tr>
+<tr><td><code>HKONT</code></td><td>G/L account</td><td>CHAR (10)</td></tr>
+<tr><td><code>VOBUKRS</code></td><td>Company code of the payment document</td><td>CHAR (4)</td></tr>
+<tr><td><code>VOGJAHR</code></td><td>Fiscal year of the payment document</td><td>NUMC (4)</td></tr>
+<tr><td><code>VOBELNR</code></td><td>Number of the payment document</td><td>CHAR (10)</td></tr>
+<tr><td><code>VOBUZEI</code></td><td>Item of the payment document</td><td>NUMC (3)</td></tr>
+<tr><td><code>KNGJAHR</code></td><td>Fiscal year of the accounting document</td><td>NUMC (4)</td></tr>
+<tr><td><code>KNBELNR</code></td><td>Number of the accounting document</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNBUZEI</code></td><td>Item of the accounting document</td><td>NUMC (3)</td></tr>
+<tr><td><code>SKNTO</code></td><td>Cash discount amount (company code currency)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>RDIFF</code></td><td>Realized exchange rate difference (local currency)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PAYFLG</code></td><td>Payment status</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company</td><td>CHAR (6)</td></tr>
+<tr><td><code>XREF3</code></td><td>Reference key 3</td><td>CHAR (20)</td></tr>
+<tr><td><code>PUMETH</code></td><td>Payment update method</td><td>CHAR (4)</td></tr>
+<tr><td><code>VREFBT</code></td><td>Category of the preceding document</td><td>NUMC (3)</td></tr>
+<tr><td><code>VREFBN</code></td><td>Number of the preceding document</td><td>CHAR (10)</td></tr>
+<tr><td><code>VRFORG</code></td><td>Organization of the preceding document</td><td>CHAR (10)</td></tr>
+<tr><td><code>VRFPOS</code></td><td>Item of the preceding document</td><td>NUMC (5)</td></tr>
+<tr><td><code>VRFKNT</code></td><td>Account assignment of the preceding document</td><td>NUMC (5)</td></tr>
+<tr><td><code>VRFTYP</code></td><td>Reference transaction type</td><td>CHAR (5)</td></tr>
+<tr><td><code>VRFSYS</code></td><td>Logical system of the preceding document</td><td>CHAR (10)</td></tr>
+<tr><td><code>FMXDOCNR</code></td><td>Funds management reference document</td><td>CHAR (10)</td></tr>
+<tr><td><code>FMXYEAR</code></td><td>Funds management reference year</td><td>NUMC (4)</td></tr>
+<tr><td><code>FMXDOCLN</code></td><td>Line of the funds management reference document</td><td>NUMC (6)</td></tr>
+<tr><td><code>FMXZEKKN</code></td><td>Funds management reference account assignment sequence</td><td>NUMC (5)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>GRANT_NBR</code></td><td><a href="GMGR.html"><code>GMGR</code></a></td><td>GRANT_NBR is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>FIKRS</code></td><td><a href="FM01.html"><code>FM01</code></a></td><td>FIKRS is equal</td></tr>
+<tr><td><code>FIKRS, FISTL</code></td><td><a href="FMFCTR.html"><code>FMFCTR</code></a></td><td>FIKRS is equal, FISTL = FMFCTR.FICTR</td></tr>
+<tr><td><code>FIKRS, FIPEX</code></td><td><a href="FMCI.html"><code>FMCI</code></a></td><td>All fields are equal</td></tr>
+<tr><td><code>KNBELNR, KNGJAHR, BUKRS</code></td><td><a href="BKPF.html"><code>BKPF</code></a></td><td>KNBELNR = BKPF.BELNR, KNGJAHR = BKPF.GJAHR, BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/21-butce-fon.md#fmifiit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FMIFIIT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

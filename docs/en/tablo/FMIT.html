@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FMIT table: Funds management period totals | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table FMIT: Funds management period totals. Descriptions and types of its 24 fields: RCLNT, RLDNR, RRCTY, RVERS, RYEAR, ROBJNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FMIT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m20">Budget and Funds Management</a></nav>
+<h1><code>FMIT</code> table</h1>
+<p>Funds management period totals ‡. Part of the Budget and Funds Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>RCLNT, RLDNR, RRCTY, RVERS, RYEAR, ROBJNR, COBJNR, SOBJNR, RTCUR, RPMAX</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>RCLNT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Ledger</td><td>CHAR (2)</td></tr>
+<tr><td><code>RRCTY</code></td><td>Record type (0: Actual)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RVERS</code></td><td>Version (001: Actual)</td><td>CHAR (3)</td></tr>
+<tr><td><code>RYEAR</code></td><td>Fiscal year of the ledger</td><td>NUMC (4)</td></tr>
+<tr><td><code>ROBJNR</code></td><td>Internal number of the receiver object</td><td>CHAR (18)</td></tr>
+<tr><td><code>COBJNR</code></td><td>Internal number of the third dimension</td><td>CHAR (18)</td></tr>
+<tr><td><code>SOBJNR</code></td><td>Internal number of the sender object</td><td>CHAR (18)</td></tr>
+<tr><td><code>RTCUR</code></td><td>Transaction currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>RPMAX</code></td><td>Period block (last period)</td><td>NUMC (3)</td></tr>
+<tr><td><code>RBUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>RFISTL</code></td><td>Funds center</td><td>CHAR (16)</td></tr>
+<tr><td><code>RFONDS</code></td><td>Fund</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFIPEX</code></td><td>Commitment item</td><td>CHAR (24)</td></tr>
+<tr><td><code>RFAREA</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant</td><td>CHAR (20)</td></tr>
+<tr><td><code>RBUSA</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period</td><td>CHAR (10)</td></tr>
+<tr><td><code>TSLVT</code></td><td>Balance carried forward (transaction currency)</td><td>CURR (17,2)</td></tr>
+<tr><td><code>TSL01</code></td><td>Total of period 1 (transaction currency)</td><td>CURR (17,2)</td></tr>
+<tr><td><code>HSLVT</code></td><td>Balance carried forward (company code currency)</td><td>CURR (17,2)</td></tr>
+<tr><td><code>HSL01</code></td><td>Total of period 1 (company code currency)</td><td>CURR (17,2)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Financial management area</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>GRANT_NBR</code></td><td><a href="GMGR.html"><code>GMGR</code></a></td><td>GRANT_NBR is equal</td></tr>
+<tr><td><code>FIKRS</code></td><td><a href="FM01.html"><code>FM01</code></a></td><td>FIKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/21-butce-fon.md#fmit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FMIT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

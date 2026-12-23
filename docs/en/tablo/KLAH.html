@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KLAH table: Class header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KLAH: Class header. Descriptions and types of its 4 fields: MANDT, CLINT, KLART, CLASS.">
+<meta name="description" content="SAP S/4HANA table KLAH: Class header. Descriptions and types of its 49 fields: MANDT, CLINT, KLART, CLASS, ADATU, ANAME.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KLAH.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KLAH.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KLAH.html">
@@ -24,12 +24,57 @@
 <tr><td><code>CLINT</code></td><td>Internal number of the class</td><td>NUMC (10)</td></tr>
 <tr><td><code>KLART</code></td><td>Class type (001: Material, 023: Batch) *</td><td>CHAR (3)</td></tr>
 <tr><td><code>CLASS</code></td><td>Class name</td><td>CHAR (18)</td></tr>
+<tr><td><code>ADATU</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANAME</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANZUO</code></td><td>Number of objects assigned to the class ‡</td><td>-</td></tr>
+<tr><td><code>AUSGD</code></td><td>Publication date of the standard ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BGRKL</code></td><td>Classification authorization group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BGRKP</code></td><td>Authorization group for class maintenance ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BGRSE</code></td><td>Object search authorization group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BISDT</code></td><td>Validity end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BNAME</code></td><td>User name ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CLALT</code></td><td>Alternatives are shown in the class item (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLMOD</code></td><td>Default values can be changed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLMUL</code></td><td>Several objects can be selected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLOBK</code></td><td>Component selection is required (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CVIEW</code></td><td>Organizational area for the class ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DINKZ</code></td><td>DIN class (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DISST</code></td><td>Low-level code in the BOM ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKAR</code></td><td>Document type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKNR</code></td><td>Document number ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>DOKTL</code></td><td>Document part ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKVR</code></td><td>Document version ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATALOG</code></td><td>Catalog ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>KDOKAZ</code></td><td>Documents are shown in the classification (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLAGR</code></td><td>Class group ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNOBJ</code></td><td>Number of the object to which the dependency is assigned ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>LEIST</code></td><td>Characteristic table ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOCLA</code></td><td>Local class (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>NNORM</code></td><td>Standards organization ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>NORMB</code></td><td>Industry standard description ‡</td><td>-</td></tr>
+<tr><td><code>NORMN</code></td><td>Standard number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>NRMT1</code></td><td>Standard heading, line 1 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NRMT2</code></td><td>Standard heading, line 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>POTPR</code></td><td>Resulting item category in the class item ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAUS</code></td><td>Same classification check indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SICHT</code></td><td>Allowed organizational areas ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPART</code></td><td>Division ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STATU</code></td><td>Classification status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VDATU</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VERSD</code></td><td>Version date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VERSI</code></td><td>Plan version; blank for actual postings ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VERWE</code></td><td>Work center category ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VONDT</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VWPLA</code></td><td>Can be used in the routing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VWSTL</code></td><td>Can be used in the BOM (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WWSKZ</code></td><td>Retail class type ‡</td><td>-</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="KSSK.html"><code>KSSK</code></a>, <a href="KSML.html"><code>KSML</code></a>, <a href="SWOR.html"><code>SWOR</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#klah">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KLAH.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BSEC table: One-time customer/vendor data | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table BSEC: One-time customer/vendor data. Descriptions and types of its 14 fields: MANDT, BUKRS, BELNR, GJAHR, BUZEI, NAME1.">
+<meta name="description" content="SAP S/4HANA table BSEC: One-time customer/vendor data. Descriptions and types of its 26 fields: MANDT, BUKRS, BELNR, GJAHR, BUZEI, NAME1.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSEC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSEC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSEC.html">
@@ -25,7 +25,7 @@
 <tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
 <tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
 <tr><td><code>BUZEI</code></td><td>Line item number within the document</td><td>NUMC (3)</td></tr>
-<tr><td><code>NAME1</code></td><td>Name 1</td><td>-</td></tr>
+<tr><td><code>NAME1</code></td><td>Name 1</td><td>CHAR (35)</td></tr>
 <tr><td><code>STRAS</code></td><td>Street and house number</td><td>CHAR (35)</td></tr>
 <tr><td><code>PSTLZ</code></td><td>Postal code</td><td>CHAR (10)</td></tr>
 <tr><td><code>ORT01</code></td><td>City</td><td>CHAR (35)</td></tr>
@@ -34,6 +34,18 @@
 <tr><td><code>BANKS</code></td><td>Bank country key</td><td>CHAR (3)</td></tr>
 <tr><td><code>BANKL</code></td><td>Bank key</td><td>CHAR (15)</td></tr>
 <tr><td><code>BANKN</code></td><td>Bank account number</td><td>CHAR (18)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>STCD2</code></td><td>Tax number 2 ‡</td><td>CHAR (11)</td></tr>
+<tr><td><code>STCD3</code></td><td>Tax number 3 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD4</code></td><td>Tax number 4 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCDT</code></td><td>Tax number type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STKZN</code></td><td>Natural person (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -45,7 +57,7 @@
 <p><code>I_ONETIMEACCOUNTCUSTOMER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#bsec">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BSEC.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

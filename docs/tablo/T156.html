@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T156 tablosu: Hareket türleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA T156 tablosu: Hareket türleri. 4 alanın Türkçe açıklaması ve tipi: MANDT, BWART, SHKZG, XSTBW.">
+<meta name="description" content="SAP S/4HANA T156 tablosu: Hareket türleri. 27 alanın Türkçe açıklaması ve tipi: MANDT, BWART, SHKZG, XSTBW, BUSTR, KZBWA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T156.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T156.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T156.html">
@@ -24,6 +24,29 @@
 <tr><td><code>BWART</code></td><td>Hareket türü</td><td>CHAR (3)</td></tr>
 <tr><td><code>SHKZG</code></td><td>Borç/alacak göstergesi (S: Giriş, H: Çıkış)</td><td>CHAR (1)</td></tr>
 <tr><td><code>XSTBW</code></td><td>Ters (iptal) hareket türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUSTR</code></td><td>Kayıt dizisi referansı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZBWA</code></td><td>Hareket türü kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZCLA</code></td><td>Parti sınıflandırma zorunluluğu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDIR</code></td><td>Hareketin yönü (giriş, çıkış, transfer) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZDRU</code></td><td>Kalem basılabilir göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZGRU</code></td><td>Hareket nedeni girişi kontrolü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKON</code></td><td>Hesap tayini alanı kontrolü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZMHD</code></td><td>Raf ömrü kontrolü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZSTR</code></td><td>İstatistikle ilgili kayıt ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWES</code></td><td>Bloke stoka mal girişi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZZDE</code></td><td>Durum bakımı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QSSBW</code></td><td>Kalite kontrol partisi oluşturulmaz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RSTYP</code></td><td>Rezervasyonun hesap tayini kategorisi ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>RULES</code></td><td>Stok belirleme kuralı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SELPA</code></td><td>Seçim parametresi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>XINVB</code></td><td>Sayım belgesi kendiliğinden oluşur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKCFC</code></td><td>Genişletilmiş sınıflandırma (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKOKO</code></td><td>Masraf çeşidi hesabına izin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLAUT</code></td><td>Depo yeri verisi kendiliğinden oluşturulur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNEBE</code></td><td>Sipariş kendiliğinden oluşturulur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XOARC</code></td><td>Belge optik arşivde saklanır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XPBED</code></td><td>Bağımsız ihtiyaç düşülür (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWSBR</code></td><td>Fatura girilmiş olsa da mal girişi ters kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="T156T.html"><code>T156T</code></a>, <a href="RKPF.html"><code>RKPF</code></a></p>
@@ -31,7 +54,7 @@
 <p><code>I_GOODSMOVEMENTTYPE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#t156">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/T156.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

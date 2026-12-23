@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMAK table: Appropriation requests | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table IMAK: Appropriation requests. Descriptions and types of its 38 fields: MANDT, POSNR, IVART, POSID, OBJNR, WAERS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMAK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IMAK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMAK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IMAK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IMAK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m11">Projects</a></nav>
+<h1><code>IMAK</code> table</h1>
+<p>Appropriation requests ‡. Part of the Projects module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, POSNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>POSNR</code></td><td>Internal number of the appropriation request</td><td>CHAR (12)</td></tr>
+<tr><td><code>IVART</code></td><td>Appropriation request type</td><td>CHAR (2)</td></tr>
+<tr><td><code>POSID</code></td><td>Appropriation request number</td><td>CHAR (24)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>VKOKRS</code></td><td>Controlling area of the responsible cost center</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABUKRS</code></td><td>Requesting company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBUKRS</code></td><td>Responsible company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Functional location</td><td>CHAR (30)</td></tr>
+<tr><td><code>WDATU</code></td><td>Desired confirmation date</td><td>DATS (8)</td></tr>
+<tr><td><code>PRIORI</code></td><td>Priority</td><td>CHAR (1)</td></tr>
+<tr><td><code>VKOSTL</code></td><td>Responsible cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>VPRCTR</code></td><td>Responsible profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSPNR</code></td><td>Internal number of the project definition</td><td>NUMC (8)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>ARCOMP</code></td><td>Requesting company</td><td>CHAR (6)</td></tr>
+<tr><td><code>VRCOMP</code></td><td>Responsible company</td><td>CHAR (6)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area</td><td>CHAR (16)</td></tr>
+<tr><td><code>VGSBER</code></td><td>Responsible business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>XEXTRN</code></td><td>Investment required by the authorities (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUART</code></td><td>Order or document type</td><td>CHAR (4)</td></tr>
+<tr><td><code>PROFIDPROJ</code></td><td>Project profile</td><td>CHAR (7)</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company</td><td>CHAR (6)</td></tr>
+<tr><td><code>GDATU</code></td><td>Planned confirmation date</td><td>DATS (8)</td></tr>
+<tr><td><code>STORT</code></td><td>Location of the asset</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRART</code></td><td>Project type</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>XWFLOW</code></td><td>Workflow was started (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Object class (OCOST: Overhead, PRODT: Production, INVST: Investment)</td><td>CHAR (2)</td></tr>
+<tr><td><code>USR00</code></td><td>User field: text 1</td><td>CHAR (20)</td></tr>
+<tr><td><code>STRATFLG</code></td><td>Strategic appropriation request (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>TPLNR</code></td><td><a href="IFLOT.html"><code>IFLOT</code></a></td><td>TPLNR is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="IMAKT.html"><code>IMAKT</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/12-proje.md#imak">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IMAK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

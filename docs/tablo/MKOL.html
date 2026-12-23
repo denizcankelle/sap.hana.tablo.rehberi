@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MKOL tablosu: Satıcıya ait konsinye stok | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MKOL tablosu: Satıcıya ait konsinye stok. 12 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
+<meta name="description" content="SAP S/4HANA MKOL tablosu: Satıcıya ait konsinye stok. 35 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MKOL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MKOL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MKOL.html">
@@ -33,6 +33,29 @@
 <tr><td><code>SLABS</code></td><td>Serbest konsinye stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>SINSM</code></td><td>Kalite kontroldeki konsinye stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>SSPEM</code></td><td>Bloke konsinye stok</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LVORM</code></td><td>Silme işareti (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SEINM</code></td><td>Kısıtlı kullanım stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPERS</code></td><td>Sayım blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SVMLA</code></td><td>Önceki dönem: serbest stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SVMIN</code></td><td>Önceki dönem: kalite stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SVMSP</code></td><td>Önceki dönem: bloke stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AMENG</code></td><td>Önceki miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>KODLL</code></td><td>Son sayım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOJIN</code></td><td>Cari sayım göstergesinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KZISE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZISL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZISQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZISS</code></td><td>Bloke stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVSE</code></td><td>Kısıtlı kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVSL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZVSQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVSS</code></td><td>Bloke stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MMENG</code></td><td>Asgari sipariş miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SVMEI</code></td><td>Önceki dönemde kısıtlı konsinye stoku ‡</td><td>QUAN (13,3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -43,7 +66,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mkol">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MKOL.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

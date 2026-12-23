@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ANLA tablosu: Duran varlık ana kaydı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA ANLA tablosu: Duran varlık ana kaydı. 18 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, ANLN1, ANLN2, ANLKL, TXT50.">
+<meta name="description" content="SAP S/4HANA ANLA tablosu: Duran varlık ana kaydı. 99 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, ANLN1, ANLN2, ANLKL, TXT50.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ANLA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ANLA.html">
@@ -38,6 +38,87 @@
 <tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>XLOEV</code></td><td>Silme işareti</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ABGDT</code></td><td>Planlanan çıkış tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AIBDT</code></td><td>Yatırım siparişi kapandığında varlığın aktifleştirme tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AIBN1</code></td><td>Varlığın aktarıldığı orijinal varlık ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AIBN2</code></td><td>Varlığın aktarıldığı orijinal alt numara ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AIMMO</code></td><td>Yatırım yönetimi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANEQK</code></td><td>Orijinal alımın gerçekleştiği varlık kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANEQS</code></td><td>Varlığın ekipmana eşlenme biçimi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANLAR</code></td><td>Varlık türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANTEI</code></td><td>Varlıktaki kendi payı (yüzde) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ANUPD</code></td><td>Varlık metninin güncelleme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUFLA</code></td><td>Tapu devir (alım) tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTDT</code></td><td>Sipariş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EAUFN</code></td><td>Yatırım siparişi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EHWNR</code></td><td>Emlak değerinin vergi dairesi dosya numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>EHWRT</code></td><td>Emlak vergi değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EHWZU</code></td><td>Emlak vergi değerinin tespit tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EIGKZ</code></td><td>Mülkiyet göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FEINS</code></td><td>Alan ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>FIAMT</code></td><td>Bağlı vergi dairesi ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>FLURK</code></td><td>Kadastro harita (pafta) numarası ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>FLURN</code></td><td>Parsel numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GPLAB</code></td><td>Planlanan çıkış tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GRBLT</code></td><td>Tapu yaprağı ‡</td><td>-</td></tr>
+<tr><td><code>GRBND</code></td><td>Tapu cildi ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>GREIN</code></td><td>Tapu kayıt tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GRLFD</code></td><td>Tapu sıra numarası ‡</td><td>-</td></tr>
+<tr><td><code>GRUFL</code></td><td>Alan (yüzölçümü) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GRUND</code></td><td>Hareket nedeni ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>GRUVO</code></td><td>Tapu devir tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HERST</code></td><td>Üretici ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>INKEN</code></td><td>Envanter listesine girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INVZU</code></td><td>Envanter notu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>IVDAT</code></td><td>Son sayım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IZWEK</code></td><td>Yatırım nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LAND1</code></td><td>Ülke anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LBASW</code></td><td>Kiralama baz değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LEABG</code></td><td>Kira sözleşmesinin başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LEAFI</code></td><td>Kiralayan şirket (satıcı) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LEANZ</code></td><td>Kira ödemesi sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LEART</code></td><td>Kiralama türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LEJAR</code></td><td>Sözleşme süresi (yıl) ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LEPER</code></td><td>Sözleşme süresi (dönem) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>LETXT</code></td><td>Kiralama notu ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>LIEFE</code></td><td>Satıcı adı ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>LKAUF</code></td><td>Kira sonunda satın alma bedeli ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LKDAT</code></td><td>Sözleşmenin fesih tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LRYTH</code></td><td>Kira ödeme aralığı (ay) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>LTZBW</code></td><td>Kira ödemelerinin bugünkü değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LVDAT</code></td><td>Kira sözleşmesinin imza tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LVTNR</code></td><td>Kira sözleşmesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LZINS</code></td><td>Yıllık faiz oranı ‡</td><td>DEC (7,4)</td></tr>
+<tr><td><code>MCOA1</code></td><td>Arama terimi ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar) ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>ORD41</code></td><td>Varlık değerlendirme grubu 1 (şirketin tanımladığı) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ORD42</code></td><td>Varlık değerlendirme grubu 2 (şirketin tanımladığı) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ORD43</code></td><td>Varlık değerlendirme grubu 3 (şirketin tanımladığı) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ORD44</code></td><td>Varlık değerlendirme grubu 4 (şirketin tanımladığı) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STADT</code></td><td>Başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TYPBZ</code></td><td>Üretici modeli ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>UMWKZ</code></td><td>Çevre yatırımı göstergesi ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>URJHR</code></td><td>Orijinal alım yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>URWRT</code></td><td>Orijinal alım değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VMGLI</code></td><td>Varlık vergisi sınıfı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WRTMA</code></td><td>Emlak değeriyle ilgili not ‡</td><td>-</td></tr>
+<tr><td><code>XAFABCH</code></td><td>Amortisman anahtarı değiştirilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XAKTIV</code></td><td>Etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XANLGR</code></td><td>Grup varlığı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XHERID</code></td><td>Menşe bilgisi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XINVM</code></td><td>Yatırım tedbiri için varlık (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XLTXID</code></td><td>Uzun metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XOPVW</code></td><td>Açık kalem yönetimi (X: Var) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPEB</code></td><td>Kayda kapalı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUAWA</code></td><td>Atama alanını dolduran sıralama anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ZUJHR</code></td><td>Giriş yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZUPER</code></td><td>İlk kaydın dönemi ‡</td><td>NUMC (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -46,10 +127,10 @@
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="ANLZ.html"><code>ANLZ</code></a>, <a href="ANLB.html"><code>ANLB</code></a>, <a href="ANLC.html"><code>ANLC</code></a>, <a href="FAAT_DOC_IT.html"><code>FAAT_DOC_IT</code></a>, <a href="FAAT_PLAN_VALUES.html"><code>FAAT_PLAN_VALUES</code></a>, <a href="ANEK.html"><code>ANEK</code></a></p>
+<p><a href="VBSEGA.html"><code>VBSEGA</code></a>, <a href="ANLZ.html"><code>ANLZ</code></a>, <a href="ANLB.html"><code>ANLB</code></a>, <a href="ANLC.html"><code>ANLC</code></a>, <a href="FAAT_DOC_IT.html"><code>FAAT_DOC_IT</code></a>, <a href="FAAT_PLAN_VALUES.html"><code>FAAT_PLAN_VALUES</code></a>, <a href="ANEK.html"><code>ANEK</code></a>, <a href="ANLE.html"><code>ANLE</code></a>, <a href="ANLK.html"><code>ANLK</code></a>, <a href="ANLW.html"><code>ANLW</code></a>, <a href="ANLBZA.html"><code>ANLBZA</code></a>, <a href="IMAKA.html"><code>IMAKA</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/04-duran-varlik.md#anla">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ANLA.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

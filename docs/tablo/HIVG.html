@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIVG tablosu: Geçmiş bakım siparişi operasyonu | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA HIVG tablosu: Geçmiş bakım siparişi operasyonu. 55 alanın Türkçe açıklaması ve tipi: MANDT, AUFNR, VORNR, UVORN, AUFPL, APLZL.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HIVG.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HIVG.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HIVG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HIVG", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HIVG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m10">Bakım</a></nav>
+<h1><code>HIVG</code> tablosu</h1>
+<p>Geçmiş bakım siparişi operasyonu ‡. SAP S/4HANA veritabanında, Bakım modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, AUFNR, VORNR, UVORN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım)</td><td>CHAR (12)</td></tr>
+<tr><td><code>VORNR</code></td><td>Operasyon numarası</td><td>CHAR (4)</td></tr>
+<tr><td><code>UVORN</code></td><td>Alt operasyon</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Siparişteki operasyon planı numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operasyon sayacı</td><td>NUMC (8)</td></tr>
+<tr><td><code>STEUS</code></td><td>Kontrol anahtarı</td><td>CHAR (4)</td></tr>
+<tr><td><code>ARBID</code></td><td>İş yerinin iç numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operasyon tanımı</td><td>CHAR (40)</td></tr>
+<tr><td><code>ARBEI</code></td><td>İş yükü</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>ARBEH</code></td><td>İş yükünün birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISMNW</code></td><td>Fiili iş</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PLNTY</code></td><td>İş planı türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>İş planı grubu</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNKN</code></td><td>Operasyon düğümü</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Sayaç</td><td>NUMC (8)</td></tr>
+<tr><td><code>ARBPL</code></td><td>İş yeri</td><td>CHAR (8)</td></tr>
+<tr><td><code>KTSCH</code></td><td>Standart metin anahtarı</td><td>CHAR (7)</td></tr>
+<tr><td><code>ANLZU</code></td><td>Bakımda sistemin durumu (çalışır, duruşta)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ISTRU</code></td><td>Bakım montaj grubu</td><td>CHAR (18)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>ANZZL</code></td><td>Gereken kapasite sayısı</td><td>INT1 (3)</td></tr>
+<tr><td><code>ISMNE</code></td><td>İşin birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISDD</code></td><td>Gerçekleşen başlangıç</td><td>DATS (8)</td></tr>
+<tr><td><code>ISDZ</code></td><td>Operasyonun fiili başlangıç saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>IEDD</code></td><td>Gerçekleşen bitiş</td><td>DATS (8)</td></tr>
+<tr><td><code>IEDZ</code></td><td>Operasyonun fiili bitiş saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Ücret grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOART</code></td><td>Ücret türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOANZ</code></td><td>Basılacak ücret fişi sayısı</td><td>DEC (3)</td></tr>
+<tr><td><code>QUALF</code></td><td>Gereken nitelik</td><td>CHAR (2)</td></tr>
+<tr><td><code>RUECK</code></td><td>Teyit numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>RMZHL</code></td><td>Teyit sayacı</td><td>NUMC (8)</td></tr>
+<tr><td><code>MGVRG</code></td><td>Operasyonun planlanan miktarı</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternatif ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>PREIS</code></td><td>Değerleme fiyatı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için)</td><td>DEC (5)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planlanan teslim süresi (gün)</td><td>DEC (3)</td></tr>
+<tr><td><code>SAKTO</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>MATKL</code></td><td>Mal grubu</td><td>CHAR (9)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>ESOKZ</code></td><td>Bilgi kaydı kategorisi (0: Standart, 2: Konsinye, 3: Fason)</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFNR</code></td><td>Bilgi kaydı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Satıcı numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>SORTL</code></td><td>Arama terimi</td><td>CHAR (10)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>OTYPE</code></td><td>Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi)</td><td>CHAR (2)</td></tr>
+<tr><td><code>SLWID</code></td><td>Kullanıcı alanları anahtarı</td><td>CHAR (7)</td></tr>
+<tr><td><code>USR00</code></td><td>Kullanıcı alanı: metin 1</td><td>CHAR (20)</td></tr>
+<tr><td><code>AUFKT</code></td><td>Bakım operasyonunun yapılma katsayısı</td><td>DEC (3)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Teknik birim</td><td>CHAR (30)</td></tr>
+<tr><td><code>EQUNR</code></td><td>Ekipman numarası</td><td>CHAR (18)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR eşit</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/11-bakim.md#hivg">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HIVG.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

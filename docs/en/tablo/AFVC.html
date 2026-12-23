@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFVC table: Order operations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table AFVC: Order operations. Descriptions and types of its 11 fields: MANDT, AUFPL, APLZL, VORNR, ARBID, WERKS.">
+<meta name="description" content="SAP S/4HANA table AFVC: Order operations. Descriptions and types of its 148 fields: MANDT, AUFPL, APLZL, VORNR, ARBID, WERKS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFVC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFVC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFVC.html">
@@ -31,6 +31,143 @@
 <tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
 <tr><td><code>RUECK</code></td><td>Confirmation number</td><td>NUMC (10)</td></tr>
 <tr><td><code>LIFNR</code></td><td>Subcontractor</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ABLIPKZ</code></td><td>Teardown and waiting can take place at the same time (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADRN2</code></td><td>Number of the delivery address entered manually ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AFNAM</code></td><td>Requester ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANFKO</code></td><td>Requesting cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFKOKRS</code></td><td>Controlling area of the requesting cost center ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANLZU</code></td><td>System condition during maintenance (operating, shut down) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZMA</code></td><td>Number of employees ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ANZZL</code></td><td>Number of capacities required ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>APLFL</code></td><td>Operation sequence (serial, parallel, alternative) ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ARBII</code></td><td>Object number of the external work center ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFAK</code></td><td>Operation scrap factor ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>BANFN</code></td><td>Purchase requisition number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEDID</code></td><td>Capacity requirement number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>BEDNR</code></td><td>Requirement tracking number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEDZL</code></td><td>Requirements counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>BNFPO</code></td><td>Purchase requisition item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CH_PROC</code></td><td>Change transaction type ‡</td><td>-</td></tr>
+<tr><td><code>DDEHN</code></td><td>Flexible duration (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EBELN</code></td><td>Purchasing document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Purchasing document item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>EBORT</code></td><td>Installation point ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EQUNR</code></td><td>Equipment number ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>ESOKZ</code></td><td>Info record category (0: Standard, 2: Consignment, 3: Subcontracting) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EVGEW</code></td><td>Weight of the percentage of completion ‡</td><td>DEC (8)</td></tr>
+<tr><td><code>FLIES</code></td><td>Continuous flow production indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FORDN</code></td><td>Framework order number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FORDP</code></td><td>Framework order item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>FPLNR</code></td><td>Billing plan number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FRDLB</code></td><td>Operation is subcontracted (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRSP</code></td><td>Scheduling by earliest or latest date ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRUNV</code></td><td>External processing data is incomplete (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>INDET</code></td><td>Key for calculating duration and work ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFNR</code></td><td>Info record number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ISTRU</code></td><td>Maintenance assembly ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>KALID</code></td><td>Factory calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Costing variant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNOBJ</code></td><td>Number of the object to which the dependency is assigned ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>KTSCH</code></td><td>Standard text key ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>KUNN2</code></td><td>Customer number of the partner ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZFIX</code></td><td>Price of external processing is fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZLGF</code></td><td>Batch increase in external processing indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAR01</code></td><td>Activity type of the first standard value ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LARNT</code></td><td>Activity type ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LEK01</code></td><td>No remaining work for the first activity (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEKNW</code></td><td>No remaining work (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOANZ</code></td><td>Number of time tickets to print ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LOART</code></td><td>Wage type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Deletion indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Pay scale group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LTXA2</code></td><td>Second line of the operation description ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>MAT_PRKST</code></td><td>Planned material cost of the activity ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MLSTN</code></td><td>Milestone usage ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>NETZKONT</code></td><td>Account assignment of the network (header or activity) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NO_DISP</code></td><td>Material planning effectiveness indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NPRIO</code></td><td>Priority of the network activity ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NPTXTKY</code></td><td>Network text number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>Business object type ‡</td><td>-</td></tr>
+<tr><td><code>OTYPE</code></td><td>Object type (O: Organizational unit, S: Position, C: Job, P: Person) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>OWAER</code></td><td>Object currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Service package number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PDEST</code></td><td>Printer for shop floor papers ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PEINH</code></td><td>Price unit (number of units the price is for) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personnel number ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PHFLG</code></td><td>Phase indicator (process order) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHSEQ</code></td><td>Destination of the control recipe ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Group counter ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLNFL</code></td><td>Operation sequence ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PLNKN</code></td><td>Operation node ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPRIO</code></td><td>Priority ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PREIS</code></td><td>Valuation price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>PRKST</code></td><td>Planned overhead of the activity ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PROD_ACT</code></td><td>Production activity (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRZ01</code></td><td>Business process ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PRZNT</code></td><td>Cash discount percentage for external processing ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PSPNR</code></td><td>WBS element (internal number) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>QKZPRFREI</code></td><td>Inspection points are free (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZPRMENG</code></td><td>Inspection points are quantity-based (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZPRZEIT</code></td><td>Inspection points are time-based (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZTLSBEST</code></td><td>Partial lot assignment confirmation ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZZTMG1</code></td><td>Partial lot assignment indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QLKAPAR</code></td><td>Personnel capacity category ‡</td><td>-</td></tr>
+<tr><td><code>QPPKTABS</code></td><td>Inspection point completion indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QUALF</code></td><td>Required qualification ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RASCH</code></td><td>Setup type key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RFGRP</code></td><td>Setup group category ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFIPPNT</code></td><td>Interim point reference ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>RFPNT</code></td><td>Reference point ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>RFSCH</code></td><td>Setup group key ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RMZHL</code></td><td>Confirmation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RSANZ</code></td><td>Number of confirmation slips to print ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>RSTRA</code></td><td>Reduction strategy ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RSTUF</code></td><td>Reduction level ‡</td><td>-</td></tr>
+<tr><td><code>SAKTO</code></td><td>G/L account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SCHED_END</code></td><td>Purchase requisition date is based on the finish date (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Object class (OCOST: Overhead, PRODT: Production, INVST: Investment) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SELKZ</code></td><td>Costing indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SORTL</code></td><td>Search term ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPANZ</code></td><td>Number of splits ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>SPLIM</code></td><td>Maximum number of splits ‡</td><td>-</td></tr>
+<tr><td><code>SPMUS</code></td><td>Splitting required (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUBSYS</code></td><td>Quality data subsystem ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SUMNR</code></td><td>Node of the superior operation ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standard variant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Functional location ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>UEKAN</code></td><td>Optional overlap (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEMUS</code></td><td>Required overlapping (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERTL</code></td><td>Work distribution key ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VGWTS</code></td><td>Standard value key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VINTV</code></td><td>Operation number increment ‡</td><td>-</td></tr>
+<tr><td><code>VPLAL</code></td><td>Counter of the reference task list group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VPLFL</code></td><td>Reference operation sequence ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VPLNR</code></td><td>Reference task list group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VPLTY</code></td><td>Reference task list type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Person receiving the goods ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WERKI</code></td><td>Plant of the external work center ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WKURS</code></td><td>Exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZCODE</code></td><td>Reference of the standard value code ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZERMA</code></td><td>Standard value calculation type ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>ZGDAT</code></td><td>Date on which the standard value was calculated ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZULNR</code></td><td>Basis of the standard value calculation ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -40,12 +177,12 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="AFKO.html"><code>AFKO</code></a>, <a href="AFVV.html"><code>AFVV</code></a></p>
+<p><a href="AFKO.html"><code>AFKO</code></a>, <a href="AFVV.html"><code>AFVV</code></a>, <a href="AFVU.html"><code>AFVU</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_MANUFACTURINGORDEROPERATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#afvc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFVC.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

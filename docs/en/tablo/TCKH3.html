@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TCKH3 table: Cost components | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table TCKH3: Cost components. Descriptions and types of its 14 fields: MANDT, ELEHK, ELEMT, EL_HV, EL_HF, EGRUP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TCKH3.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TCKH3.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TCKH3.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TCKH3", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TCKH3.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m17">Product Costing and Material Ledger</a></nav>
+<h1><code>TCKH3</code> table</h1>
+<p>Cost components ‡. Part of the Product Costing and Material Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, ELEHK, ELEMT</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>ELEHK</code></td><td>Cost component structure</td><td>CHAR (2)</td></tr>
+<tr><td><code>ELEMT</code></td><td>Cost component number</td><td>NUMC (3)</td></tr>
+<tr><td><code>EL_HV</code></td><td>Field to which the total cost is written</td><td>NUMC (3)</td></tr>
+<tr><td><code>EL_HF</code></td><td>Field to which the fixed cost is written</td><td>NUMC (3)</td></tr>
+<tr><td><code>EGRUP</code></td><td>Component group</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZUSCH</code></td><td>Included in the primary cost split (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VV_GK</code></td><td>Included in sales and administration costs (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>HERKO</code></td><td>Included in the cost of goods manufactured (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BESBW</code></td><td>Used in stock valuation (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>INVHR</code></td><td>Used in the commercial inventory value (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>INVSR</code></td><td>Used in the inventory value for tax purposes (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GEWZS</code></td><td>Included in the transfer price surcharge (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAELZ</code></td><td>Rolled up to the higher level (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/18-maliyet-malzeme-defteri.md#tckh3">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TCKH3.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

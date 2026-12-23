@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T006 table: Units of measure | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table T006: Units of measure. Descriptions and types of its 6 fields: MANDT, MSEHI, DIMID, ZAEHL, NENNR, ISOCODE.">
+<meta name="description" content="SAP S/4HANA table T006: Units of measure. Descriptions and types of its 23 fields: MANDT, MSEHI, DIMID, ZAEHL, NENNR, ISOCODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T006.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T006.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T006.html">
@@ -26,6 +26,23 @@
 <tr><td><code>ZAEHL</code></td><td>Numerator for conversion to the base unit of the dimension</td><td>INT4 (10)</td></tr>
 <tr><td><code>NENNR</code></td><td>Denominator for conversion to the base unit of the dimension</td><td>INT4 (10)</td></tr>
 <tr><td><code>ISOCODE</code></td><td>ISO code</td><td>CHAR (3)</td></tr>
+<tr><td><code>ADDKO</code></td><td>Constant added in the conversion to the base unit ‡</td><td>DEC (9,6)</td></tr>
+<tr><td><code>ANDEC</code></td><td>Number of decimal places for rounding ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>DECAN</code></td><td>Number of decimal places to display ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>EXP10</code></td><td>Base-10 exponent in the display ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>EXPON</code></td><td>Base-10 exponent in the conversion ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>FAMUNIT</code></td><td>Unit of measure family ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZ1EH</code></td><td>Unit indicator 1 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZ2EH</code></td><td>Unit indicator 2 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZEX3</code></td><td>There is a three-character code in the external display (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZEX6</code></td><td>There is a six-character code in the external display (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKEH</code></td><td>Commercial unit of measure (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWOB</code></td><td>Value-based commitment indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRESS_UNIT</code></td><td>Pressure unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PRESS_VAL</code></td><td>Pressure value ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>PRIMARY</code></td><td>Primary unit of the ISO code (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TEMP_UNIT</code></td><td>Temperature unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>TEMP_VALUE</code></td><td>Temperature ‡</td><td>FLTP (16)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="T006A.html"><code>T006A</code></a></p>
@@ -33,7 +50,7 @@
 <p><code>I_UNITOFMEASURE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#t006">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T006.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

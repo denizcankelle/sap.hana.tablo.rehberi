@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BUT0BK table: Bank accounts of the business partner | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table BUT0BK: Bank accounts of the business partner. Descriptions and types of its 8 fields: MANDT, PARTNER, BKVID, BANKS, BANKL, BANKN.">
+<meta name="description" content="SAP S/4HANA table BUT0BK: Bank accounts of the business partner. Descriptions and types of its 20 fields: MANDT, PARTNER, BKVID, BANKS, BANKL, BANKN.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0BK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BUT0BK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BUT0BK.html">
@@ -28,6 +28,18 @@
 <tr><td><code>BANKN</code></td><td>Bank account number</td><td>CHAR (18)</td></tr>
 <tr><td><code>IBAN</code></td><td>IBAN</td><td>CHAR (34)</td></tr>
 <tr><td><code>KOINH</code></td><td>Account holder</td><td>CHAR (60)</td></tr>
+<tr><td><code>ACCNAME</code></td><td>Account name ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ACCOUNT_ID</code></td><td>Account ID in account management ‡</td><td>-</td></tr>
+<tr><td><code>ACCOUNT_TYPE</code></td><td>Account type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BKEXT</code></td><td>Bank details ID in the external system ‡</td><td>-</td></tr>
+<tr><td><code>BKONT</code></td><td>Bank control key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BKREF</code></td><td>Reference text for the bank account ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>BK_MOVE_DATE</code></td><td>Date on which the bank details were moved ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BK_VALID_FROM</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BK_VALID_TO</code></td><td>Validity end ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CHECK_DIGIT</code></td><td>Control key ‡</td><td>-</td></tr>
+<tr><td><code>MOVE_BKVID</code></td><td>ID of the replacement bank details ‡</td><td>-</td></tr>
+<tr><td><code>XEZER</code></td><td>Direct debit authorization exists (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -36,7 +48,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#but0bk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BUT0BK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

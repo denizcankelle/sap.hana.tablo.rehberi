@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DD03L table: Table fields | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table DD03L: Table fields. Descriptions and types of its 14 fields: TABNAME, FIELDNAME, AS4LOCAL, AS4VERS, POSITION, KEYFLAG.">
+<meta name="description" content="SAP S/4HANA table DD03L: Table fields. Descriptions and types of its 29 fields: TABNAME, FIELDNAME, AS4LOCAL, AS4VERS, POSITION, KEYFLAG.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD03L.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/DD03L.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/DD03L.html">
@@ -35,6 +35,21 @@
 <tr><td><code>DECIMALS</code></td><td>Decimal places</td><td>NUMC (6)</td></tr>
 <tr><td><code>REFTABLE</code></td><td>Table of the currency or unit of measure</td><td>CHAR (30)</td></tr>
 <tr><td><code>REFFIELD</code></td><td>Field of the currency or unit of measure</td><td>CHAR (30)</td></tr>
+<tr><td><code>ADMINFIELD</code></td><td>Admin field level (nested include depth) ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>COMPTYPE</code></td><td>Component type (E: Data element, S: Structure, R: Reference) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CONROUT</code></td><td>Check module ‡</td><td>CHAR (32)</td></tr>
+<tr><td><code>DBPOSITION</code></td><td>Position in the database table ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>DEPTH</code></td><td>Nested structure depth ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>INTLEN</code></td><td>Internal length (bytes) ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>INTTYPE</code></td><td>ABAP data type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LANGUFLAG</code></td><td>Text language field (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANDATORY</code></td><td>Mandatory field (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NOTNULL</code></td><td>NOT NULL in the database (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OUTPUTSTYLE</code></td><td>Display format of decimal floating-point numbers ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>PRECFIELD</code></td><td>Name of the included structure ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>REFTYPE</code></td><td>Type of the displayed object ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SHLPORIGIN</code></td><td>Origin of the search help ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TABLETYPE</code></td><td>Type of the table the field comes from ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -42,7 +57,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#dd03l">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DD03L.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

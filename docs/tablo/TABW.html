@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TABW tablosu: Varlık hareket türleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA TABW tablosu: Varlık hareket türleri. 3 alanın Türkçe açıklaması ve tipi: MANDT, BWASL, BWAGRP.">
+<meta name="description" content="SAP S/4HANA TABW tablosu: Varlık hareket türleri. 22 alanın Türkçe açıklaması ve tipi: MANDT, BWASL, BWAGRP, ANSHKZ, BLART, BWAKON.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TABW.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TABW.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TABW.html">
@@ -23,6 +23,25 @@
 <tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
 <tr><td><code>BWASL</code></td><td>Hareket türü</td><td>CHAR (3)</td></tr>
 <tr><td><code>BWAGRP</code></td><td>Hareket türü grubu</td><td>CHAR (2)</td></tr>
+<tr><td><code>ANSHKZ</code></td><td>Borç veya alacak göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BLART</code></td><td>Belge türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BWAKON</code></td><td>Hareket türünün konsolidasyon hareket türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWASLG</code></td><td>Karşı hareket türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWASLN</code></td><td>İzleyen yıl için hareket türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>GITTGR</code></td><td>Döküm gösterim grubu ‡</td><td>-</td></tr>
+<tr><td><code>XABGMM</code></td><td>Malzeme yönetiminde varlık çıkışı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XABUCH</code></td><td>Otomatik ters kayıt göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XAKTIV</code></td><td>Etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XAVERB</code></td><td>Bağlı şirketle işlem (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XCOOBJ</code></td><td>Kontrol nesnesi ataması (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XDEAKT</code></td><td>Varlık devre dışı bırakılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XERLOS</code></td><td>Gelirli çıkış (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XIFREL</code></td><td>Yatırım tedbiri için geçerli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUMBHI</code></td><td>Hesap düzeyinde aktarım (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUMJA</code></td><td>Geçmiş yıl aktarımı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUSBWA</code></td><td>Hareket türü elle kullanılmaz (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XVERGA</code></td><td>Önceki yıl alımının çıkışı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZUGBR</code></td><td>Brüt alım (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -32,7 +51,7 @@
 <p><a href="TABWT.html"><code>TABWT</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/04-duran-varlik.md#tabw">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TABW.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

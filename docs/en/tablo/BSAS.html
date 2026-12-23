@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BSAS table: Cleared items of G/L accounts | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table BSAS: Cleared items of G/L accounts. Descriptions and types of its 14 fields: MANDT, BUKRS, HKONT, AUGDT, AUGBL, ZUONR.">
+<meta name="description" content="SAP S/4HANA table BSAS: Cleared items of G/L accounts. Descriptions and types of its 21 fields: MANDT, BUKRS, HKONT, AUGDT, AUGBL, ZUONR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BSAS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BSAS.html">
@@ -35,6 +35,13 @@
 <tr><td><code>DMBTR</code></td><td>Amount in company code currency (unsigned)</td><td>CURR</td></tr>
 <tr><td><code>SHKZG</code></td><td>Debit/credit indicator (S: Debit, H: Credit)</td><td>CHAR (1)</td></tr>
 <tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>WRBTR</code></td><td>Amount in document currency (unsigned) ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Item text ‡</td><td>CHAR (50)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Order number (internal, production or maintenance) ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -44,7 +51,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#bsas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BSAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

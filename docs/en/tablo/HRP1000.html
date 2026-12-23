@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HRP1000 table: Organizational objects | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table HRP1000: Organizational objects. Descriptions and types of its 11 fields: MANDT, PLVAR, OTYPE, OBJID, ISTAT, BEGDA.">
+<meta name="description" content="SAP S/4HANA table HRP1000: Organizational objects. Descriptions and types of its 22 fields: MANDT, PLVAR, OTYPE, OBJID, ISTAT, BEGDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1000.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/HRP1000.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/HRP1000.html">
@@ -31,12 +31,23 @@
 <tr><td><code>SEQNR</code></td><td>Sequence number of the record with the same key *</td><td>NUMC (3)</td></tr>
 <tr><td><code>SHORT</code></td><td>Short name *</td><td>CHAR (12)</td></tr>
 <tr><td><code>STEXT</code></td><td>Object name *</td><td>CHAR (40)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GDATE</code></td><td>Date of the new object in the historical record ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFTY</code></td><td>Infotype ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ITXNR</code></td><td>Text module of the infotype ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>MC_SEARK</code></td><td>Search term (upper case) ‡</td><td>CHAR (52)</td></tr>
+<tr><td><code>MC_SHORT</code></td><td>Short name (upper case) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>MC_STEXT</code></td><td>Object name (upper case) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>OTJID</code></td><td>Combination of object type and ID ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REASN</code></td><td>Reason for the posting ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="PA0001.html"><code>PA0001</code></a>, <a href="HRP1001.html"><code>HRP1001</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#hrp1000">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HRP1000.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

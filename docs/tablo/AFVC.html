@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFVC tablosu: Sipariş operasyonları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA AFVC tablosu: Sipariş operasyonları. 11 alanın Türkçe açıklaması ve tipi: MANDT, AUFPL, APLZL, VORNR, ARBID, WERKS.">
+<meta name="description" content="SAP S/4HANA AFVC tablosu: Sipariş operasyonları. 148 alanın Türkçe açıklaması ve tipi: MANDT, AUFPL, APLZL, VORNR, ARBID, WERKS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFVC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFVC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFVC.html">
@@ -31,6 +31,143 @@
 <tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
 <tr><td><code>RUECK</code></td><td>Teyit numarası</td><td>NUMC (10)</td></tr>
 <tr><td><code>LIFNR</code></td><td>Fason satıcısı</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Boşaltma noktası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ABLIPKZ</code></td><td>Söküm ile bekleme aynı anda yapılabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADRN2</code></td><td>Elle girilen teslimat adresinin numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AENNR</code></td><td>Değişiklik numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AFNAM</code></td><td>Talep eden kişi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANFKO</code></td><td>Talep eden masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFKOKRS</code></td><td>Talep eden masraf yerinin kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANLZU</code></td><td>Bakımda sistemin durumu (çalışır, duruşta) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZMA</code></td><td>Çalışan sayısı ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ANZZL</code></td><td>Gereken kapasite sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>APLFL</code></td><td>Operasyon sırası (seri, paralel, alternatif) ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ARBII</code></td><td>Dış iş yerinin nesne numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFAK</code></td><td>Operasyon fire katsayısı ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>BANFN</code></td><td>Satınalma talebi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEDID</code></td><td>Kapasite ihtiyacı numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>BEDNR</code></td><td>İhtiyaç takip numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BEDZL</code></td><td>İhtiyaç sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>BNFPO</code></td><td>Satınalma talebi kalemi ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CH_PROC</code></td><td>Değişiklik işlem türü ‡</td><td>-</td></tr>
+<tr><td><code>DDEHN</code></td><td>Esnek süre (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EBELN</code></td><td>Satınalma belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EBELP</code></td><td>Satınalma belge kalemi ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>EBORT</code></td><td>Montaj noktası ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EQUNR</code></td><td>Ekipman numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>ESOKZ</code></td><td>Bilgi kaydı kategorisi (0: Standart, 2: Konsinye, 3: Fason) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EVGEW</code></td><td>Tamamlanma yüzdesi ağırlığı ‡</td><td>DEC (8)</td></tr>
+<tr><td><code>FLIES</code></td><td>Sürekli akış üretimi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FORDN</code></td><td>Çerçeve sipariş numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FORDP</code></td><td>Çerçeve sipariş kalemi ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>FPLNR</code></td><td>Fatura planı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FRDLB</code></td><td>Operasyon fasonda yapılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRSP</code></td><td>En erken veya en geç tarihe göre çizelgeleme ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRUNV</code></td><td>Dış işlem verisi eksik (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>INDET</code></td><td>Süre ve iş hesaplama anahtarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INFNR</code></td><td>Bilgi kaydı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ISTRU</code></td><td>Bakım montaj grubu ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>KALID</code></td><td>Fabrika takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KALNR</code></td><td>Maliyet tahmini numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KLVAR</code></td><td>Maliyetleme varyantı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNOBJ</code></td><td>Bağımlılık atanan nesnenin numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>KTSCH</code></td><td>Standart metin anahtarı ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>KUNN2</code></td><td>Muhatap müşterinin numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZFIX</code></td><td>Dış işlemin fiyatı sabit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZLGF</code></td><td>Dış işlemede parti artışı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAR01</code></td><td>Birinci standart değerin faaliyet türü ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LARNT</code></td><td>Faaliyet türü ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LEK01</code></td><td>Birinci faaliyet için kalan iş yok (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEKNW</code></td><td>Kalan iş yok (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOANZ</code></td><td>Basılacak ücret fişi sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LOART</code></td><td>Ücret türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Silme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Ücret grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LTXA2</code></td><td>Operasyon açıklamasının ikinci satırı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Mal grubu ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>MAT_PRKST</code></td><td>Aktivitenin planlı malzeme maliyeti ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>MLSTN</code></td><td>Kilometre taşı kullanımı ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>NETZKONT</code></td><td>Ağın hesap tayini (başlık veya aktivite) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NO_DISP</code></td><td>Malzeme planlama etkinliği göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NPRIO</code></td><td>Ağ aktivitesinin önceliği ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NPTXTKY</code></td><td>Ağ metin numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>İş nesnesi türü ‡</td><td>-</td></tr>
+<tr><td><code>OTYPE</code></td><td>Nesne türü (O: Organizasyon birimi, S: Pozisyon, C: İş, P: Kişi) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>OWAER</code></td><td>Nesne para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Hizmet paketi numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PDEST</code></td><td>Atölye belgelerinin yazıcısı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>PERNR</code></td><td>Personel numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PHFLG</code></td><td>Faz göstergesi (süreç siparişi, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PHSEQ</code></td><td>Kontrol reçetesinin hedefi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Grup sayacı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLNFL</code></td><td>Operasyon dizisi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PLNKN</code></td><td>Operasyon düğümü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PLNNR</code></td><td>İş planı grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>İş planı türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPRIO</code></td><td>Öncelik ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PREIS</code></td><td>Değerleme fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>PRKST</code></td><td>Aktivitenin planlı genel maliyeti ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PROD_ACT</code></td><td>Üretim aktivitesi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRZ01</code></td><td>İş süreci ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PRZNT</code></td><td>Dış işlem iskonto yüzdesi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PSPNR</code></td><td>PYP öğesi (iç numara) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>QKZPRFREI</code></td><td>Kontrol noktaları serbest (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZPRMENG</code></td><td>Kontrol noktaları miktara bağlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZPRZEIT</code></td><td>Kontrol noktaları zamana bağlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZTLSBEST</code></td><td>Kısmi parti ataması teyidi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QKZZTMG1</code></td><td>Kısmi parti ataması göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QLKAPAR</code></td><td>Personel kapasite kategorisi ‡</td><td>-</td></tr>
+<tr><td><code>QPPKTABS</code></td><td>Kontrol noktası tamamlama göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>QUALF</code></td><td>Gereken nitelik ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RASCH</code></td><td>Hazırlık türü anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RFGRP</code></td><td>Hazırlık grubu kategorisi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFIPPNT</code></td><td>Ara nokta referansı ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>RFPNT</code></td><td>Referans nokta ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>RFSCH</code></td><td>Hazırlık grubu anahtarı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RMZHL</code></td><td>Teyit sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RSANZ</code></td><td>Basılacak teyit fişi sayısı ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>RSTRA</code></td><td>Süre kısaltma stratejisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RSTUF</code></td><td>Süre kısaltma düzeyi ‡</td><td>-</td></tr>
+<tr><td><code>SAKTO</code></td><td>Ana hesap ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SCHED_END</code></td><td>Satınalma talebi tarihi bitişe göre alınır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SCOPE</code></td><td>Nesne sınıfı (OCOST: Genel gider, PRODT: Üretim, INVST: Yatırım) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SELKZ</code></td><td>Maliyetlendirme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SORTL</code></td><td>Arama terimi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPANZ</code></td><td>Bölünme sayısı ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>SPLIM</code></td><td>Azami bölünme sayısı ‡</td><td>-</td></tr>
+<tr><td><code>SPMUS</code></td><td>Bölme zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUBSYS</code></td><td>Kalite verisi alt sistemi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SUMNR</code></td><td>Üst operasyonun düğümü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standart varyant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Teknik birim ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>UEKAN</code></td><td>İsteğe bağlı örtüşme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEMUS</code></td><td>Zorunlu örtüşme (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERTL</code></td><td>İş dağıtım anahtarı ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VGWTS</code></td><td>Standart değer anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VINTV</code></td><td>Operasyon numarası artışı ‡</td><td>-</td></tr>
+<tr><td><code>VPLAL</code></td><td>Referans iş planı grubunun sayacı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VPLFL</code></td><td>Referans operasyon sırası ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VPLNR</code></td><td>Referans iş planı grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VPLTY</code></td><td>Referans iş planı türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Malı teslim alan kişi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WERKI</code></td><td>Dış iş yerinin üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WKURS</code></td><td>Kur ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Sayaç ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZCODE</code></td><td>Standart değer kodunun referansı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZERMA</code></td><td>Standart değer hesaplama türü ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>ZGDAT</code></td><td>Standart değerin hesaplandığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZULNR</code></td><td>Standart değer hesaplama dayanağı ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -40,12 +177,12 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="AFKO.html"><code>AFKO</code></a>, <a href="AFVV.html"><code>AFVV</code></a></p>
+<p><a href="AFKO.html"><code>AFKO</code></a>, <a href="AFVV.html"><code>AFVV</code></a>, <a href="AFVU.html"><code>AFVU</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_MANUFACTURINGORDEROPERATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#afvc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AFVC.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

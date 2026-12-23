@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CSKS tablosu: Masraf yerleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA CSKS tablosu: Masraf yerleri. 15 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, KOSTL, DATBI, DATAB, BUKRS.">
+<meta name="description" content="SAP S/4HANA CSKS tablosu: Masraf yerleri. 68 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, KOSTL, DATBI, DATAB, BUKRS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSKS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSKS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSKS.html">
@@ -36,6 +36,59 @@
 <tr><td><code>BKZKP</code></td><td>Birincil fiili kayıt kilidi</td><td>CHAR (1)</td></tr>
 <tr><td><code>BKZKS</code></td><td>İkincil fiili kayıt kilidi</td><td>CHAR (1)</td></tr>
 <tr><td><code>OBJNR</code></td><td>Nesne numarası (durum ve maliyet kayıtlarına bağlar)</td><td>CHAR (22)</td></tr>
+<tr><td><code>ABTEI</code></td><td>Bölüm ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AFUNK</code></td><td>Masraf yerinin alternatif fonksiyonu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANRED</code></td><td>Hitap (Bay, Bayan, Firma) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BKZER</code></td><td>Fiili gelir kaydı kilitli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BKZOB</code></td><td>Taahhüt güncellemesine kapalı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CCKEY</code></td><td>Maliyet toplayıcı anahtarı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CPD_TEMPL</code></td><td>Faaliyete bağlı formül planlama şablonu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CPI_TEMPL</code></td><td>Faaliyetten bağımsız formül planlama şablonu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DATLT</code></td><td>Veri iletişim hattı numarası ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>DRNAM</code></td><td>Rapor yazıcısı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FUNC_AREA</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FUNKT</code></td><td>Görev ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Uygulama (V: Satış, M: Satınalma) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KOMPL</code></td><td>Kayıt tamamlandı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSZSCHL</code></td><td>Genel gider anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KVEWE</code></td><td>Koşul tablosu kullanımı (A: Fiyatlandırma) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAND1</code></td><td>Ülke anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MGEFL</code></td><td>Miktar da tutulsun (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAME1</code></td><td>Ad / unvan 1 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME2</code></td><td>Ad / unvan 2 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME3</code></td><td>Ad 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Ad 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NKOST</code></td><td>Yerine geçen masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT01</code></td><td>Şehir ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>ORT02</code></td><td>Semt veya ilçe ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>Posta kutusu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PKZER</code></td><td>Gelir planı kilitli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PKZKP</code></td><td>Birincil maliyet planı kilitli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PKZKS</code></td><td>İkincil maliyet planı kilitli (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Posta kutusunun posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>REGIO</code></td><td>Bölge / il kodu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SCD_TEMPL</code></td><td>Faaliyete bağlı dağıtım şablonu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SCI_TEMPL</code></td><td>Faaliyetten bağımsız dağıtım şablonu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKD_TEMPL</code></td><td>Fiili istatistiki gösterge şablonu (faaliyete bağlı) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKI_TEMPL</code></td><td>Fiili istatistiki gösterge şablonu (faaliyetten bağımsız) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STAKZ</code></td><td>İstatistiki masraf yeri göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STRAS</code></td><td>Sokak ve kapı numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>TELBX</code></td><td>Telebox numarası ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telefon ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELF2</code></td><td>İkinci telefon numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELFX</code></td><td>Faks numarası ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teleteks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Teleks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>USNAM</code></td><td>Kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VERAK_USER</code></td><td>Sorumlunun kullanıcı adı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VMETH</code></td><td>İzin verilen dağıtım yöntemleri ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -44,12 +97,12 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="CSKT.html"><code>CSKT</code></a>, <a href="RKPF.html"><code>RKPF</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="CSKT.html"><code>CSKT</code></a>, <a href="AUAA.html"><code>AUAA</code></a>, <a href="CBPR.html"><code>CBPR</code></a>, <a href="ANLQ.html"><code>ANLQ</code></a>, <a href="ANIA.html"><code>ANIA</code></a>, <a href="WBRP.html"><code>WBRP</code></a>, <a href="RKPF.html"><code>RKPF</code></a>, <a href="AFRV.html"><code>AFRV</code></a>, <a href="IMPR.html"><code>IMPR</code></a>, <a href="PA0017.html"><code>PA0017</code></a>, <a href="PPDIT.html"><code>PPDIT</code></a>, <a href="USR03.html"><code>USR03</code></a>, <a href="VWBEKI.html"><code>VWBEKI</code></a>, <a href="VWBEPP.html"><code>VWBEPP</code></a>, <a href="VWORDE.html"><code>VWORDE</code></a>, <a href="VDBEPI.html"><code>VDBEPI</code></a>, <a href="VDBEPP.html"><code>VDBEPP</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_COSTCENTER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#csks">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CSKS.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

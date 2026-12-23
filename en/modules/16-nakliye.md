@@ -1,6 +1,6 @@
 # Transportation
 
-[← Home](../README.md) · [Türkçe](../../moduller/16-nakliye.md) · 13 tables
+[← Home](../README.md) · [Türkçe](../../moduller/16-nakliye.md) · 17 tables
 
 | Table | Description |
 |---|---|
@@ -17,6 +17,10 @@
 | [`T173T`](#t173t) | Shipping type names |
 | [`TVROT`](#tvrot) | Route names |
 | [`TVTKT`](#tvtkt) | Shipment type names |
+| [`T173`](#t173) | Shipping types (modes of transport) ‡ |
+| [`TTDS`](#ttds) | Transportation planning points ‡ |
+| [`TTDST`](#ttdst) | Transportation planning point names ‡ |
+| [`TVTK`](#tvtk) | Shipment types ‡ |
 
 ## /SCMTMS/D_TORROT
 
@@ -301,3 +305,76 @@ Shipment type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `SHTYP` | CHAR | 4 | Shipment or shipping type |
 | `BEZEI` | CHAR | 20 | Description |
+
+## T173
+
+Shipping types (modes of transport) ‡
+
+**Primary key:** `MANDT, VSART`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `VSART` | CHAR | 2 | Shipping type |
+| `VKTRA` | CHAR | 2 | Mode of transport |
+| `VSGRP` | CHAR | 4 | Shipping type group |
+
+## TTDS
+
+Transportation planning points ‡
+
+**Primary key:** `MANDT, TPLST`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `TPLST` | CHAR | 4 | Transportation planning point |
+| `BUKRS` | CHAR | 4 | Company code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TPLST` | [`TTDST`](#ttdst) | TPLST is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+
+## TTDST
+
+Transportation planning point names ‡
+
+**Primary key:** `MANDT, SPRAS, TPLST`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+| `TPLST` | CHAR | 4 | Transportation planning point |
+| `BEZEI` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TPLST` | [`TTDS`](#ttds) | TPLST is equal |
+
+## TVTK
+
+Shipment types ‡
+
+**Primary key:** `MANDT, SHTYP`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `SHTYP` | CHAR | 4 | Shipment or shipping type |
+| `VSART` | CHAR | 2 | Shipping type |
+| `LAUFK` | CHAR | 1 | Leg indicator (preliminary, main, subsequent leg) |
+| `ABFER` | CHAR | 1 | How the shipment is processed |

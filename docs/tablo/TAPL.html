@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAPL tablosu: Teknik birimin iş planlarına bağlantısı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA TAPL tablosu: Teknik birimin iş planlarına bağlantısı. 15 alanın Türkçe açıklaması ve tipi: MANDT, TPLNR, PLNTY, PLNNR, PLNAL, ZKRIZ.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TAPL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TAPL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TAPL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TAPL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TAPL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m10">Bakım</a></nav>
+<h1><code>TAPL</code> tablosu</h1>
+<p>Teknik birimin iş planlarına bağlantısı ‡. SAP S/4HANA veritabanında, Bakım modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, TPLNR, PLNTY, PLNNR, PLNAL, ZKRIZ, ZAEHL</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>TPLNR</code></td><td>Teknik birim</td><td>CHAR (30)</td></tr>
+<tr><td><code>PLNTY</code></td><td>İş planı türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>İş planı grubu</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Grup sayacı</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZKRIZ</code></td><td>Ek ölçüt sayacı</td><td>NUMC (7)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Sayaç</td><td>NUMC (8)</td></tr>
+<tr><td><code>IWERK</code></td><td>Bakım planlama yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>DATUV</code></td><td>Geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Silme göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>AENNR</code></td><td>Değişiklik numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı</td><td>CHAR (12)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TPLNR</code></td><td><a href="IFLOT.html"><code>IFLOT</code></a></td><td>TPLNR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/11-bakim.md#tapl">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TAPL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

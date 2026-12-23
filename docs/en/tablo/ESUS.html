@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESUS table: Summary of unplanned limits in the service order | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table ESUS: Summary of unplanned limits in the service order. Descriptions and types of its 9 fields: MANDT, PACKNO, INTROW, LBNUM, AUSGB, LIMIT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ESUS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ESUS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ESUS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ESUS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ESUS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m6">Purchasing and Invoice Verification</a></nav>
+<h1><code>ESUS</code> table</h1>
+<p>Summary of unplanned limits in the service order ‡. Part of the Purchasing and Invoice Verification module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, PACKNO, INTROW</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Service package number</td><td>NUMC (10)</td></tr>
+<tr><td><code>INTROW</code></td><td>Internal number of the row</td><td>NUMC (10)</td></tr>
+<tr><td><code>LBNUM</code></td><td>Service type key</td><td>CHAR (3)</td></tr>
+<tr><td><code>AUSGB</code></td><td>Service type edition</td><td>NUMC (4)</td></tr>
+<tr><td><code>LIMIT</code></td><td>Limit amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NOLIMIT</code></td><td>Unlimited (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ACTVALUE</code></td><td>Amount used</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KTEXT1</code></td><td>Short text</td><td>CHAR (40)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#esus">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ESUS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

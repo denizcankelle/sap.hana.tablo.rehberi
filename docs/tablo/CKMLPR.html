@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CKMLPR tablosu: Malzeme defteri: gelecek ve geçmiş fiyatlar | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA CKMLPR tablosu: Malzeme defteri: gelecek ve geçmiş fiyatlar. 28 alanın Türkçe açıklaması ve tipi: MANDT, KALNR, CURTP, PEINH, ZPRSDAT, ZKPRS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKMLPR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKMLPR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKMLPR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CKMLPR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKMLPR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m17">Ürün Maliyeti ve Malzeme Defteri</a></nav>
+<h1><code>CKMLPR</code> tablosu</h1>
+<p>Malzeme defteri: gelecek ve geçmiş fiyatlar ‡. SAP S/4HANA veritabanında, Ürün Maliyeti ve Malzeme Defteri modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, KALNR, CURTP</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KALNR</code></td><td>Maliyet tahmini numarası</td><td>NUMC (12)</td></tr>
+<tr><td><code>CURTP</code></td><td>Para birimi türü (10: Şirket kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için)</td><td>DEC (5)</td></tr>
+<tr><td><code>ZPRSDAT</code></td><td>Gelecek fiyatın geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>ZKPRS</code></td><td>Gelecek planlanan fiyat</td><td>CURR (11,2)</td></tr>
+<tr><td><code>KALKZ</code></td><td>Gelecek maliyet tahmini göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPRDZ</code></td><td>Gelecek tahminin dönemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>PDATZ</code></td><td>Gelecek tahminin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZPLPR</code></td><td>Gelecek maliyet tahmininin fiyatı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>KALKL</code></td><td>Geçerli maliyet tahmini göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPRDL</code></td><td>Geçerli tahminin dönemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>PDATL</code></td><td>Geçerli tahminin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>LPLPR</code></td><td>Geçerli maliyet tahmininin fiyatı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>KALKV</code></td><td>Önceki maliyet tahmini göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPRDV</code></td><td>Önceki tahminin dönemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>PDATV</code></td><td>Önceki tahminin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>VPLPR</code></td><td>Önceki maliyet tahmininin fiyatı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWVA1</code></td><td>Gelecek planlı maliyetin değerleme varyantı</td><td>CHAR (3)</td></tr>
+<tr><td><code>VERS1</code></td><td>Gelecek maliyet tahmininin sürümü</td><td>NUMC (2)</td></tr>
+<tr><td><code>FPLPX</code></td><td>Gelecek planlı fiyatın sabit kısmı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWVA2</code></td><td>Cari planlı maliyetin değerleme varyantı</td><td>CHAR (3)</td></tr>
+<tr><td><code>VERS2</code></td><td>Cari maliyet tahmininin sürümü</td><td>NUMC (2)</td></tr>
+<tr><td><code>LPLPX</code></td><td>Cari planlı fiyatın sabit kısmı</td><td>CURR (11,2)</td></tr>
+<tr><td><code>LBWST</code></td><td>Cari planlı fiyatın değerleme stratejisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWVA3</code></td><td>Önceki planlı maliyetin değerleme varyantı</td><td>CHAR (3)</td></tr>
+<tr><td><code>VERS3</code></td><td>Önceki maliyet tahmininin sürümü</td><td>NUMC (2)</td></tr>
+<tr><td><code>VPLPX</code></td><td>Önceki planlı fiyatın sabit kısmı</td><td>CURR (11,2)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/18-maliyet-malzeme-defteri.md#ckmlpr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CKMLPR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0007 table: Planned working time (infotype 0007) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0007: Planned working time (infotype 0007). Descriptions and types of its 13 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0007: Planned working time (infotype 0007). Descriptions and types of its 38 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0007.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0007.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0007.html">
@@ -33,10 +33,35 @@
 <tr><td><code>ARBST</code></td><td>Daily working hours</td><td>DEC (5,2)</td></tr>
 <tr><td><code>WOSTD</code></td><td>Weekly working hours</td><td>DEC (5,2)</td></tr>
 <tr><td><code>MOSTD</code></td><td>Working hours per month</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZTERF</code></td><td>Time management status (0: Not included, 1: Actual time, 9: Planned time) ‡</td><td>NUMC (1)</td></tr>
+<tr><td><code>WKWDY</code></td><td>Number of workdays per week ‡</td><td>DEC (4,2)</td></tr>
+<tr><td><code>JRSTD</code></td><td>Annual working hours ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>TEILK</code></td><td>Part-time employee (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MINTA</code></td><td>Minimum working hours per day ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MAXTA</code></td><td>Maximum working hours per day ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MINWO</code></td><td>Minimum working hours per week ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MAXWO</code></td><td>Maximum working hours per week ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MINMO</code></td><td>Minimum working hours per month ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MAXMO</code></td><td>Maximum working hours per month ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MINJA</code></td><td>Minimum working hours per year ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>MAXJA</code></td><td>Maximum working hours per year ‡</td><td>DEC (7,2)</td></tr>
+<tr><td><code>DYSCH</code></td><td>Daily work schedule is generated dynamically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZTIM</code></td><td>Additional indicator for time management ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WWEEK</code></td><td>Working week definition ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Reference transaction (transaction type that created the document) ‡</td><td>CHAR (5)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0007">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0007.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNVV tablosu: Müşteri ana verileri (satış alanı) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA KNVV tablosu: Müşteri ana verileri (satış alanı). 24 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, VKORG, VTWEG, SPART, VKBUR.">
+<meta name="description" content="SAP S/4HANA KNVV tablosu: Müşteri ana verileri (satış alanı). 77 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, VKORG, VTWEG, SPART, VKBUR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNVV.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNVV.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVV.html">
@@ -44,6 +44,59 @@
 <tr><td><code>LIFSD</code></td><td>Teslimat blokajı</td><td>CHAR (2)</td></tr>
 <tr><td><code>FAKSD</code></td><td>Fatura blokajı</td><td>CHAR (2)</td></tr>
 <tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AGREL</code></td><td>Komisyonculuk (acente) iş akışıyla ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANTLF</code></td><td>Kalem başına izin verilen azami kısmi teslimat sayısı ‡</td><td>DEC (1)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Sipariş tek seferde tam teslim edilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWAHR</code></td><td>Siparişin gerçekleşme olasılığı (yüzde) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BLIND</code></td><td>Belge dizini etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BOIDT</code></td><td>Bonus dizininin güncel olduğu tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BOKRE</code></td><td>Müşteri bonus anlaşmasına uygundur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CARRIER_NOTIF</code></td><td>Taşıyıcıya bildirim yapılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CASSD</code></td><td>Bütün satış alanları için sipariş blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CHSPL</code></td><td>Parti bölmeye izin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EIKTO</code></td><td>Şirketin müşteri veya satıcıdaki hesap numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Teslim şekli yeri 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Teslim şekli yeri 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Teslim şekli (Incoterms) sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KABSS</code></td><td>Ödeme garantisi şeması ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KKBER</code></td><td>Kredi kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KLABC</code></td><td>Müşterinin ABC sınıfı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KURST</code></td><td>Kur türü (M: Ortalama) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KVAKZ</code></td><td>Maliyet tahmini göstergesi (müşteri hizmetleri) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KVAWT</code></td><td>Azami maliyet tahmini tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KVGR2</code></td><td>Müşteri grubu 2 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR3</code></td><td>Müşteri grubu 3 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR4</code></td><td>Müşteri grubu 4 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR5</code></td><td>Müşteri grubu 5 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Siparişler tek teslimatta birleştirilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZTLF</code></td><td>Kalem düzeyinde kısmi teslimat (boş: izinli, C: yalnızca tam) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPRIO</code></td><td>Teslimat önceliği ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Ölçü birimi grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MRNKZ</code></td><td>Fatura sonradan elle işlenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERFK</code></td><td>Fatura tarihleri takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERRL</code></td><td>Fatura listesi takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PODKZ</code></td><td>Teslim teyidi (POD) aranır ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PODTG</code></td><td>Teslimat onayı (POD) süresi ‡</td><td>-</td></tr>
+<tr><td><code>PRAT1</code></td><td>Ürün özelliği 1 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT2</code></td><td>Ürün özelliği 2 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT3</code></td><td>Ürün özelliği 3 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT4</code></td><td>Ürün özelliği 4 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT5</code></td><td>Ürün özelliği 5 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT6</code></td><td>Ürün özelliği 6 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT7</code></td><td>Ürün özelliği 7 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT8</code></td><td>Ürün özelliği 8 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT9</code></td><td>Ürün özelliği 9 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRATA</code></td><td>Ürün özelliği 10 (satışta filtre olarak kullanılır) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRFRE</code></td><td>Fiyatlandırmaya girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PVKSM</code></td><td>Müşterinin ürün önerisi şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>RDOFF</code></td><td>Miktar yuvarlaması kapalı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTK</code></td><td>Sınırsız fazla teslimat (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Fazla teslim toleransı (%) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UNTTO</code></td><td>Eksik teslimat toleransı (yüzde) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>VERSG</code></td><td>Malzeme istatistik grubu ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -55,7 +108,7 @@
 <p><code>I_CUSTOMERSALESAREA</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#knvv">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KNVV.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

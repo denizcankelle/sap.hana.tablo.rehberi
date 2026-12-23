@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIBDBE table: Business entity (site) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VIBDBE: Business entity (site). Descriptions and types of its 18 fields: MANDT, INTRENO, BUKRS, SWENR, OBJNR, IMKEY.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VIBDBE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VIBDBE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VIBDBE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VIBDBE", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VIBDBE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m21">Real Estate Management</a></nav>
+<h1><code>VIBDBE</code> table</h1>
+<p>Business entity (site) ‡. Part of the Real Estate Management module in the SAP S/4HANA database.</p>
+<p class="not">Master data of flexible real estate management (RE-FX). The <code>VIOB*</code> and <code>VIMI*</code> tables are the counterparts of the same concepts in the classic real estate module.</p>
+<p>Primary key: <code>MANDT, INTRENO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>INTRENO</code></td><td>Internal code of the real estate object</td><td>CHAR (13)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>SWENR</code></td><td>Business entity number</td><td>CHAR (8)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object</td><td>CHAR (8)</td></tr>
+<tr><td><code>CREATIONTYPE</code></td><td>How the object was created</td><td>CHAR (1)</td></tr>
+<tr><td><code>TERF</code></td><td>Time of initial entry</td><td>TIMS (6)</td></tr>
+<tr><td><code>RESPONSIBLE</code></td><td>Person responsible</td><td>CHAR (12)</td></tr>
+<tr><td><code>USEREXCLUSIVE</code></td><td>Only this user is allowed to make changes</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUTHGRP</code></td><td>Authorization group</td><td>CHAR (40)</td></tr>
+<tr><td><code>VALIDFROM</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>VALIDTO</code></td><td>Validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>FEINS</code></td><td>Area unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>SINSTBEZ</code></td><td>Maintenance district</td><td>NUMC (5)</td></tr>
+<tr><td><code>SECCO</code></td><td>Section code</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUPLA</code></td><td>Business place (for tax)</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VIBDBU.html"><code>VIBDBU</code></a>, <a href="VIBDPR.html"><code>VIBDPR</code></a>, <a href="VIBDRO.html"><code>VIBDRO</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/22-gayrimenkul.md#vibdbe">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VIBDBE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

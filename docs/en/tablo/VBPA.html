@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBPA table: Sales document partners | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table VBPA: Sales document partners. Descriptions and types of its 9 fields: MANDT, VBELN, POSNR, PARVW, KUNNR, LIFNR.">
+<meta name="description" content="SAP S/4HANA table VBPA: Sales document partners. Descriptions and types of its 22 fields: MANDT, VBELN, POSNR, PARVW, KUNNR, LIFNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBPA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBPA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBPA.html">
@@ -30,6 +30,19 @@
 <tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
 <tr><td><code>PARNR</code></td><td>Contact person number</td><td>NUMC (10)</td></tr>
 <tr><td><code>ADRNR</code></td><td>Address number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ADRDA</code></td><td>Origin of the address (master record or document-specific) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADRNP</code></td><td>Address number of the home address ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BOKRE</code></td><td>Customer is eligible for rebate agreements (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HISTUNR</code></td><td>Customer hierarchy level ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>HITYP</code></td><td>Hierarchy type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HZUOR</code></td><td>Customer hierarchy assignment ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>KNREF</code></td><td>Name or number of the partner at the customer (warehouse, dock) ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LZONE</code></td><td>Zone ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRFRE</code></td><td>Relevant to pricing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XCPDK</code></td><td>One-time customer ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -39,7 +52,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbpa">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBPA.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

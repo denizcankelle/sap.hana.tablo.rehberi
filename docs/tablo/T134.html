@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T134 tablosu: Malzeme türleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA T134 tablosu: Malzeme türleri. 6 alanın Türkçe açıklaması ve tipi: MANDT, MTART, MTREF, NUMKI, NUMKE, KKREF.">
+<meta name="description" content="SAP S/4HANA T134 tablosu: Malzeme türleri. 31 alanın Türkçe açıklaması ve tipi: MANDT, MTART, MTREF, NUMKI, NUMKE, KKREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T134.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T134.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T134.html">
@@ -22,18 +22,45 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
 <tr><td><code>MTART</code></td><td>Malzeme türü (ROH: Hammadde, HALB: Yarı mamul, FERT: Mamul, HIBE: İşletme malzemesi)</td><td>CHAR (4)</td></tr>
-<tr><td><code>MTREF</code></td><td>Referans malzeme türü</td><td>-</td></tr>
+<tr><td><code>MTREF</code></td><td>Referans malzeme türü</td><td>CHAR (4)</td></tr>
 <tr><td><code>NUMKI</code></td><td>İç numara aralığı</td><td>CHAR (2)</td></tr>
 <tr><td><code>NUMKE</code></td><td>Dış numara aralığı</td><td>CHAR (2)</td></tr>
 <tr><td><code>KKREF</code></td><td>Hesap kategorisi referansı</td><td>CHAR (4)</td></tr>
+<tr><td><code>ARANZ</code></td><td>Yalnızca görüntüleme yetkisi (malzeme, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ARDEL</code></td><td>Silinmeden önce geçecek süre ‡</td><td>-</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSEXT</code></td><td>Dış tedarike izin verilir ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSINT</code></td><td>Kendi üretimine izin verilir ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLASS</code></td><td>Kullanıcı grubu ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>CTYPE</code></td><td>Sınıf türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKALR</code></td><td>Malzeme miktar yapısıyla maliyetlendirilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENVOP</code></td><td>Dış numara kontrolsüz verilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLREF</code></td><td>Alan referansı ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>KZGRP</code></td><td>Gruplama göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKFG</code></td><td>Malzeme konfigüre edilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZMPN</code></td><td>Üretici parçası malzeme türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPIP</code></td><td>Boru hattı (pipeline) malzemesi zorunlu göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPRC</code></td><td>Süreç malzemesi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZRAC</code></td><td>İade edilebilir ambalaj lojistiği zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVPR</code></td><td>Fiyat kontrolü türü zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MBREF</code></td><td>Ekran referansı: malzeme türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSTAE</code></td><td>Üretim yerleri arası malzeme durumu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRDRU</code></td><td>Fiyat etikete basılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Bakımı yapılan görünümler ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VMTPO</code></td><td>Önerilen kalem kategorisi grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPRSV</code></td><td>Fiyat kontrolü (S: Standart fiyat, V: Hareketli ortalama) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VTYPE</code></td><td>Sürüm kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WMAKG</code></td><td>Malzeme türü kimliği ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>MTART</code></td><td><a href="T134T.html"><code>T134T</code></a></td><td>MTART eşit</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="T134M.html"><code>T134M</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#t134">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/T134.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

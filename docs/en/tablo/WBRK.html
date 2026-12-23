@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBRK table: Agency business document header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table WBRK: Agency business document header. Descriptions and types of its 70 fields: MANDT, WBELN, LFART, LFTYP, WRART, WBTYP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBRK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>WBRK</code> table</h1>
+<p>Agency business document header ‡. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, WBELN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>WBELN</code></td><td>Agency business document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFART</code></td><td>Agency business document type</td><td>CHAR (4)</td></tr>
+<tr><td><code>LFTYP</code></td><td>Document category</td><td>CHAR (2)</td></tr>
+<tr><td><code>WRART</code></td><td>Payment type</td><td>CHAR (4)</td></tr>
+<tr><td><code>WBTYP</code></td><td>Settlement request type</td><td>CHAR (1)</td></tr>
+<tr><td><code>WRTYP</code></td><td>Entry category</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABART</code></td><td>Settlement type</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSMD</code></td><td>Pricing procedure on the customer side</td><td>CHAR (6)</td></tr>
+<tr><td><code>WFDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>RFBSK</code></td><td>Status of transfer to accounting (C: Transferred)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LIFRE</code></td><td>Vendor that issues the invoice</td><td>CHAR (10)</td></tr>
+<tr><td><code>LNRZB</code></td><td>Alternative payee in this company code</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRE</code></td><td>Bill-to party</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRG</code></td><td>Payer</td><td>CHAR (10)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number</td><td>CHAR (16)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field</td><td>CHAR (18)</td></tr>
+<tr><td><code>WAERL</code></td><td>Document currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>WKURS</code></td><td>Exchange rate</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STCUR</code></td><td>Statistics exchange rate</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KUFIX</code></td><td>Exchange rate is fixed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BRTWR</code></td><td>Gross amount</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Payment terms</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZBD1T</code></td><td>Cash discount period 1 (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>Cash discount percentage 1</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2T</code></td><td>Cash discount period 2 (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>Cash discount percentage 2</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD3T</code></td><td>Net payment period (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>NETWRD</code></td><td>Net amount on the customer side</td><td>CURR (15,2)</td></tr>
+<tr><td><code>BRTWRD</code></td><td>Gross amount on the customer side</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZTERMD</code></td><td>Payment terms of the customer</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZBD1TD</code></td><td>Cash discount period 1 of the customer (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD1PD</code></td><td>Cash discount percentage 1 of the customer</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2TD</code></td><td>Cash discount period 2 of the customer (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2PD</code></td><td>Cash discount percentage 2 of the customer</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD3TD</code></td><td>Net due period of the customer (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZLSCHD</code></td><td>Payment method of the customer</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSKTOD</code></td><td>Amount eligible for cash discount on the customer side</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GSKTO</code></td><td>Amount eligible for cash discount on the vendor side</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FKSTO</code></td><td>Billing document is canceled (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Number of the pricing conditions</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMVD</code></td><td>Condition number on the customer side</td><td>CHAR (10)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group</td><td>CHAR (6)</td></tr>
+<tr><td><code>LFAKS</code></td><td>Document was canceled indicator</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMA</code></td><td>Agreement number</td><td>CHAR (10)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group</td><td>CHAR (3)</td></tr>
+<tr><td><code>VALTG</code></td><td>Additional value days</td><td>NUMC (2)</td></tr>
+<tr><td><code>VALDT</code></td><td>Fixed value date</td><td>DATS (8)</td></tr>
+<tr><td><code>MWSBK</code></td><td>Tax amount (document currency)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system</td><td>CHAR (10)</td></tr>
+<tr><td><code>DIEKZ</code></td><td>Service indicator (balance of payments)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LANDL</code></td><td>Country that supplies the goods or service</td><td>CHAR (3)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Central bank reporting indicator</td><td>CHAR (3)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KIDNO</code></td><td>Payment reference</td><td>CHAR (30)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average)</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EKORG</code></td><td><a href="T024E.html"><code>T024E</code></a></td><td>EKORG is equal</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="WBRP.html"><code>WBRP</code></a>, <a href="WBRL.html"><code>WBRL</code></a>, <a href="WBRC.html"><code>WBRC</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#wbrk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WBRK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

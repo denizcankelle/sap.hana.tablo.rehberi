@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBRK tablosu: Komisyonculuk (acente) belgesi başlığı | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA WBRK tablosu: Komisyonculuk (acente) belgesi başlığı. 70 alanın Türkçe açıklaması ve tipi: MANDT, WBELN, LFART, LFTYP, WRART, WBTYP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBRK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
+<h1><code>WBRK</code> tablosu</h1>
+<p>Komisyonculuk (acente) belgesi başlığı ‡. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, WBELN</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>WBELN</code></td><td>Komisyonculuk belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFART</code></td><td>Komisyonculuk belge türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>LFTYP</code></td><td>Belge kategorisi</td><td>CHAR (2)</td></tr>
+<tr><td><code>WRART</code></td><td>Ödeme türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>WBTYP</code></td><td>Hesaplaşma talebi türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>WRTYP</code></td><td>Giriş kategorisi</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABART</code></td><td>Hesaplaşma türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması</td><td>CHAR (6)</td></tr>
+<tr><td><code>KALSMD</code></td><td>Müşteri tarafı fiyatlandırma şeması</td><td>CHAR (6)</td></tr>
+<tr><td><code>WFDAT</code></td><td>Kayıt tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>RFBSK</code></td><td>Muhasebeye aktarım durumu (C: Aktarıldı)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LIFRE</code></td><td>Faturayı kesen satıcı</td><td>CHAR (10)</td></tr>
+<tr><td><code>LNRZB</code></td><td>Bu şirket kodunda başka ödeme alıcısı</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRE</code></td><td>Faturanın gönderileceği müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUNRG</code></td><td>Ödeyen müşteri</td><td>CHAR (10)</td></tr>
+<tr><td><code>EKORG</code></td><td>Satınalma organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERZET</code></td><td>Oluşturulma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Referans belge numarası</td><td>CHAR (16)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı</td><td>CHAR (18)</td></tr>
+<tr><td><code>WAERL</code></td><td>Belge para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>WKURS</code></td><td>Kur</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STCUR</code></td><td>İstatistik kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KUFIX</code></td><td>Kur sabit (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BRTWR</code></td><td>Brüt tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZTERM</code></td><td>Ödeme koşulu</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZBD1T</code></td><td>1. iskonto süresi (gün)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>İskonto yüzdesi 1</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2T</code></td><td>2. iskonto süresi (gün)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>İskonto yüzdesi 2</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD3T</code></td><td>Net ödeme süresi (gün)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net tutar (belge para birimi)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>NETWRD</code></td><td>Müşteri tarafı net tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>BRTWRD</code></td><td>Müşteri tarafı brüt tutar</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZTERMD</code></td><td>Müşterinin ödeme koşulu</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZBD1TD</code></td><td>Müşterinin iskonto süresi 1 (gün)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD1PD</code></td><td>Müşterinin iskonto yüzdesi 1</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2TD</code></td><td>Müşterinin iskonto süresi 2 (gün)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2PD</code></td><td>Müşterinin iskonto yüzdesi 2</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD3TD</code></td><td>Müşterinin net vadesi (gün)</td><td>DEC (3)</td></tr>
+<tr><td><code>ZLSCHD</code></td><td>Müşterinin ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSKTOD</code></td><td>Müşteri tarafı iskontoya esas tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GSKTO</code></td><td>Satıcı tarafı iskontoya esas tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FKSTO</code></td><td>İptal edilmiş fatura (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Uygulama (V: Satış, M: Satınalma)</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMVD</code></td><td>Müşteri tarafı koşul numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>STAFO</code></td><td>İstatistik güncelleme grubu</td><td>CHAR (6)</td></tr>
+<tr><td><code>LFAKS</code></td><td>Belge iptal edildi göstergesi</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMA</code></td><td>Anlaşma numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>VALTG</code></td><td>Ek valör günü</td><td>NUMC (2)</td></tr>
+<tr><td><code>VALDT</code></td><td>Sabit valör tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>MWSBK</code></td><td>Vergi tutarı (belge para birimi)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Mantıksal sistem</td><td>CHAR (10)</td></tr>
+<tr><td><code>DIEKZ</code></td><td>Hizmet göstergesi (ödemeler dengesi)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LANDL</code></td><td>Mal veya hizmeti sağlayan ülke</td><td>CHAR (3)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Merkez bankası bildirim göstergesi</td><td>CHAR (3)</td></tr>
+<tr><td><code>KKBER</code></td><td>Kredi kontrol alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>KIDNO</code></td><td>Ödeme referansı</td><td>CHAR (30)</td></tr>
+<tr><td><code>KURST</code></td><td>Kur türü (M: Ortalama)</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>EKORG</code></td><td><a href="T024E.html"><code>T024E</code></a></td><td>EKORG eşit</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG eşit</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="WBRP.html"><code>WBRP</code></a>, <a href="WBRL.html"><code>WBRL</code></a>, <a href="WBRC.html"><code>WBRC</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#wbrk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WBRK.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

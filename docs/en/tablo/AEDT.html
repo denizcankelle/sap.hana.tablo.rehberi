@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEDT table: Alternative validity dates of the change | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AEDT: Alternative validity dates of the change. Descriptions and types of its 10 fields: MANDT, AENNR, AEDTZ, DATUV, ANDAT, ANNAM.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AEDT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AEDT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AEDT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AEDT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AEDT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m22">Configuration, Change and Document Management</a></nav>
+<h1><code>AEDT</code> table</h1>
+<p>Alternative validity dates of the change ‡. Part of the Configuration, Change and Document Management module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, AENNR, AEDTZ</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDTZ</code></td><td>Counter of the alternative date</td><td>NUMC (3)</td></tr>
+<tr><td><code>DATUV</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDTN</code></td><td>External key of the alternative date</td><td>CHAR (18)</td></tr>
+<tr><td><code>AEDTO</code></td><td>Object is assigned (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AENNR</code></td><td><a href="AENR.html"><code>AENR</code></a></td><td>AENNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/23-siniflandirma-degisiklik.md#aedt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AEDT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

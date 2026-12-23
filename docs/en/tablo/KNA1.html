@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNA1 table: Customer master (general) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KNA1: Customer master (general). Descriptions and types of its 27 fields: MANDT, KUNNR, NAME1, NAME2, SORTL, KTOKD.">
+<meta name="description" content="SAP S/4HANA table KNA1: Customer master (general). Descriptions and types of its 133 fields: MANDT, KUNNR, NAME1, NAME2, SORTL, KTOKD.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNA1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNA1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNA1.html">
@@ -47,18 +47,124 @@
 <tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABRVW</code></td><td>Usage indicator ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ANRED</code></td><td>Form of address (Mr., Ms., Company) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BAHNE</code></td><td>Express train station ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BAHNS</code></td><td>Railway station ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BBBNR</code></td><td>International location number (GLN), part 1 ‡</td><td>NUMC (7)</td></tr>
+<tr><td><code>BBSNR</code></td><td>International location number (GLN), part 2 ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN1</code></td><td>Industry code 1 ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BRAN2</code></td><td>Industry code 2 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN3</code></td><td>Industry code 3 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN4</code></td><td>Industry code 4 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN5</code></td><td>Industry code 5 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUBKZ</code></td><td>Check digit of the international location number ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CASSD</code></td><td>Order block for all sales areas ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CIVVE</code></td><td>Predominantly civilian use (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COMSIZE</code></td><td>Company size ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CONFS</code></td><td>Confirmation status of bank or master data changes ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DATLT</code></td><td>Data communication line number ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>DEAR1</code></td><td>Competitor (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR2</code></td><td>Sales partner (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR3</code></td><td>Prospect (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR4</code></td><td>Customer type 4 (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR5</code></td><td>Default sold-to party (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR6</code></td><td>Consumer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Electronic payment advice key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Electronic payment instruction key ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DUNS</code></td><td>D-U-N-S number ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>DUNS4</code></td><td>Four-digit suffix of the D-U-N-S number ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKONT</code></td><td>First contact ‡</td><td>-</td></tr>
+<tr><td><code>ETIKG</code></td><td>Labeling group of the customer ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EXABL</code></td><td>The customer has unloading points (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FAKSD</code></td><td>Billing block ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FISKN</code></td><td>Partner whose tax address is kept in another master record ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FITYP</code></td><td>Tax liability type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GFORM</code></td><td>Legal status (company type) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HZUOR</code></td><td>Customer hierarchy assignment ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>INSPATDEBI</code></td><td>Quality inspection is carried out after delivery ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INSPBYDEBI</code></td><td>Quality inspection is carried out by the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>JMJAH</code></td><td>Year to which the number of employees refers ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>JMZAH</code></td><td>Annual number of employees ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KATR1</code></td><td>Customer attribute 1 (defined by the company) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR10</code></td><td>Customer attribute 10 (defined by the company) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR2</code></td><td>Customer attribute 2 (defined by the company) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR3</code></td><td>Customer attribute 3 (defined by the company) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR4</code></td><td>Customer attribute 4 (defined by the company) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR5</code></td><td>Customer attribute 5 (defined by the company) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR6</code></td><td>Customer attribute 6 (defined by the company) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR7</code></td><td>Customer attribute 7 (defined by the company) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR8</code></td><td>Customer attribute 8 (defined by the company) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR9</code></td><td>Customer attribute 9 (defined by the company) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KDKG1</code></td><td>Customer condition group 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG2</code></td><td>Customer condition group 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG3</code></td><td>Customer condition group 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG4</code></td><td>Customer condition group 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG5</code></td><td>Customer condition group 5 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNAZK</code></td><td>Working calendar of the customer ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNRZA</code></td><td>Alternative payer for all company codes ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNURL</code></td><td>Internet address ‡</td><td>CHAR (132)</td></tr>
+<tr><td><code>KONZS</code></td><td>Group (corporate group) key ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTOCD</code></td><td>Reference account group for one-time accounts ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFSD</code></td><td>Delivery block ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOCCO</code></td><td>City center location code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LZONE</code></td><td>Zone ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MCOD1</code></td><td>Search term: name 1 ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MCOD2</code></td><td>Search term: name 2 ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MCOD3</code></td><td>Search term: city ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MILVE</code></td><td>Predominantly military use (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAME3</code></td><td>Name 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Name 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NIELS</code></td><td>Nielsen region ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NODEL</code></td><td>Master record cannot be deleted (central) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORT02</code></td><td>District ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PERIV</code></td><td>Fiscal year variant ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PFORT</code></td><td>City of the PO box ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Postal code of the PO box ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPMKR</code></td><td>Regional market ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPERZ</code></td><td>Payment block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STCD4</code></td><td>Tax number 4 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD5</code></td><td>Tax number 5 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCD6</code></td><td>Tax number 6 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCDT</code></td><td>Tax number type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STKZA</code></td><td>Subject to equalization tax (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZN</code></td><td>Natural person (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZU</code></td><td>Liable for VAT (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TELBX</code></td><td>Telebox number ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TELF2</code></td><td>Second telephone number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELFX</code></td><td>Fax number ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teletex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Telex number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TXLW1</code></td><td>ICMS tax law code (Brazil) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TXLW2</code></td><td>IPI tax law code (Brazil) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>UMJAH</code></td><td>Year to which the annual sales refer ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>UMSA1</code></td><td>Annual sales ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>UMSAT</code></td><td>Annual sales (old field) ‡</td><td>CURR (8)</td></tr>
+<tr><td><code>UPDAT</code></td><td>Date on which the change was approved ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UPTIM</code></td><td>Time at which the change was approved ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UWAER</code></td><td>Currency of the sales amount ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XICMS</code></td><td>Exempt from ICMS tax (X, Brazil) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKNZA</code></td><td>There is a list of alternative payers allowed in the document (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSUBT</code></td><td>Tax substitution customer group (Brazil) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XXIPI</code></td><td>Exempt from IPI tax (X, Brazil) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZEMP</code></td><td>An alternative payer can be entered in the document (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="VBSEGD.html"><code>VBSEGD</code></a>, <a href="CVI_CUST_LINK.html"><code>CVI_CUST_LINK</code></a>, <a href="KNB1.html"><code>KNB1</code></a>, <a href="KNVV.html"><code>KNVV</code></a>, <a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVK.html"><code>KNVK</code></a>, <a href="LFA1.html"><code>LFA1</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSAD.html"><code>BSAD</code></a>, <a href="KNB5.html"><code>KNB5</code></a>, <a href="KNBK.html"><code>KNBK</code></a>, <a href="KNBW.html"><code>KNBW</code></a>, <a href="KNC1.html"><code>KNC1</code></a>, <a href="KNC3.html"><code>KNC3</code></a>, <a href="KNKK.html"><code>KNKK</code></a>, <a href="KNVH.html"><code>KNVH</code></a>, <a href="KNVI.html"><code>KNVI</code></a>, <a href="KNZA.html"><code>KNZA</code></a>, <a href="T077D.html"><code>T077D</code></a>, <a href="REGUH.html"><code>REGUH</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="PAYR.html"><code>PAYR</code></a>, <a href="VBAK.html"><code>VBAK</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="VBRK.html"><code>VBRK</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="QDQL.html"><code>QDQL</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="VBSEGD.html"><code>VBSEGD</code></a>, <a href="BSEGC.html"><code>BSEGC</code></a>, <a href="BSIW.html"><code>BSIW</code></a>, <a href="BSBW.html"><code>BSBW</code></a>, <a href="BFOD_A.html"><code>BFOD_A</code></a>, <a href="BWPOS.html"><code>BWPOS</code></a>, <a href="BSIX.html"><code>BSIX</code></a>, <a href="CVI_CUST_LINK.html"><code>CVI_CUST_LINK</code></a>, <a href="KNB1.html"><code>KNB1</code></a>, <a href="KNVV.html"><code>KNVV</code></a>, <a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVK.html"><code>KNVK</code></a>, <a href="LFA1.html"><code>LFA1</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSAD.html"><code>BSAD</code></a>, <a href="KNB5.html"><code>KNB5</code></a>, <a href="KNBK.html"><code>KNBK</code></a>, <a href="KNBW.html"><code>KNBW</code></a>, <a href="KNC1.html"><code>KNC1</code></a>, <a href="KNC3.html"><code>KNC3</code></a>, <a href="KNKK.html"><code>KNKK</code></a>, <a href="KNVH.html"><code>KNVH</code></a>, <a href="KNVI.html"><code>KNVI</code></a>, <a href="KNZA.html"><code>KNZA</code></a>, <a href="T077D.html"><code>T077D</code></a>, <a href="KNAS.html"><code>KNAS</code></a>, <a href="KNB4.html"><code>KNB4</code></a>, <a href="KNVA.html"><code>KNVA</code></a>, <a href="KNVD.html"><code>KNVD</code></a>, <a href="KNVL.html"><code>KNVL</code></a>, <a href="KNVS.html"><code>KNVS</code></a>, <a href="KNEX.html"><code>KNEX</code></a>, <a href="KNEA.html"><code>KNEA</code></a>, <a href="REGUH.html"><code>REGUH</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="PAYR.html"><code>PAYR</code></a>, <a href="MHND.html"><code>MHND</code></a>, <a href="MHNK.html"><code>MHNK</code></a>, <a href="REGUHH.html"><code>REGUHH</code></a>, <a href="VBAK.html"><code>VBAK</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="VBRK.html"><code>VBRK</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="KNMTK.html"><code>KNMTK</code></a>, <a href="VEPVG.html"><code>VEPVG</code></a>, <a href="VKDFS.html"><code>VKDFS</code></a>, <a href="VBPK.html"><code>VBPK</code></a>, <a href="VKAOF.html"><code>VKAOF</code></a>, <a href="KOND.html"><code>KOND</code></a>, <a href="TVKN.html"><code>TVKN</code></a>, <a href="WALE.html"><code>WALE</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="COFP.html"><code>COFP</code></a>, <a href="PPDIT.html"><code>PPDIT</code></a>, <a href="VWBEPI.html"><code>VWBEPI</code></a>, <a href="VWBEPP.html"><code>VWBEPP</code></a>, <a href="VDBEPI.html"><code>VDBEPI</code></a>, <a href="VDBEPP.html"><code>VDBEPP</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="FMEP.html"><code>FMEP</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_CUSTOMER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#kna1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KNA1.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

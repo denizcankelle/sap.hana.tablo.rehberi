@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>QALS table: Inspection lots | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table QALS: Inspection lots. Descriptions and types of its 22 fields: MANDANT, PRUEFLOS, WERK, ART, HERKUNFT, OBJNR.">
+<meta name="description" content="SAP S/4HANA table QALS: Inspection lots. Descriptions and types of its 145 fields: MANDANT, PRUEFLOS, WERK, ART, HERKUNFT, OBJNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QALS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/QALS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/QALS.html">
@@ -43,6 +43,129 @@
 <tr><td><code>EBELN</code></td><td>Purchasing document number</td><td>CHAR (10)</td></tr>
 <tr><td><code>EBELP</code></td><td>Purchasing document item *</td><td>NUMC (5)</td></tr>
 <tr><td><code>MBLNR</code></td><td>Material document *</td><td>CHAR (10)</td></tr>
+<tr><td><code>AENDERDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENDERER</code></td><td>Last changed by ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENDERZEIT</code></td><td>Time of the last change ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ANLN1</code></td><td>Main asset number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Asset subnumber ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ANTEIL</code></td><td>Share of defects in the lot ‡</td><td>FLTP (16)</td></tr>
+<tr><td><code>ANZGEB</code></td><td>Number of containers ‡</td><td>-</td></tr>
+<tr><td><code>ANZSN</code></td><td>Number of serial numbers ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFNR_CO</code></td><td>Order that collects the quality costs ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUFPS</code></td><td>Order item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWART</code></td><td>Movement or transaction type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>CHARGNEU</code></td><td>New batch to which the stock was transferred ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DYNHEAD</code></td><td>Dynamic modification level of the inspection ‡</td><td>-</td></tr>
+<tr><td><code>DYNREGEL</code></td><td>Dynamic modification rule ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EIN</code></td><td>The lot can have serial numbers (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EINHPROBE</code></td><td>Unit of the sample quantity ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EMATNR</code></td><td>Manufacturer part number ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ENTSTEZEIT</code></td><td>Time at which the batch was created ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERSTELDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERSTELLER</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERSTELZEIT</code></td><td>Creation time of the record ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ETENR</code></td><td>Schedule line number ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>GEBEH</code></td><td>Container unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GESSTICHPR</code></td><td>Total sample quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GUELTIGAB</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HERSTELLER</code></td><td>Manufacturer ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HPZ</code></td><td>100% inspection (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stock type (blank or F: Unrestricted-use, X or 2: Quality inspection, S or 3: Blocked) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INSP_DOC_NUMBER</code></td><td>External inspection document number ‡</td><td>-</td></tr>
+<tr><td><code>KDAUF</code></td><td>Sales order ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KDPOS</code></td><td>Sales order item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KNTTP</code></td><td>Account assignment category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KONTO</code></td><td>Customer or vendor number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONT_KDAUF</code></td><td>Sales order for costing ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONT_KDPOS</code></td><td>Sales order item for costing ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KONT_PSPNR</code></td><td>WBS element for costing ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTEXTLOS</code></td><td>Inspection lot short text ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KTEXTMAT</code></td><td>Short text of the inspection object ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZSKIPLOT</code></td><td>Lot was skipped, no inspection was made (skip lot) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Consumption indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAGORTVORG</code></td><td>Proposed storage location ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Warehouse number ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGPLA</code></td><td>Storage bin ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LGTYP</code></td><td>Storage type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LICHN</code></td><td>Vendor&#x27;s batch number ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>LMENGEIST</code></td><td>Actual lot quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGELZ</code></td><td>Sample quantity for long-term characteristics ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGEPR</code></td><td>Quantity actually inspected ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGESCH</code></td><td>Quantity found defective ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGEZER</code></td><td>Quantity destroyed during inspection ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LMENGEZUB</code></td><td>Quantity to be posted to stock ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LS_ABRVW</code></td><td>Usage indicator of the delivery ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LS_KDAUF</code></td><td>Sales order ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LS_KDMAT</code></td><td>Customer&#x27;s material number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>LS_KDPOS</code></td><td>Sales order item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>LS_KUNAG</code></td><td>Sold-to party ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LS_LLAND</code></td><td>Country of destination ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LS_POSNR</code></td><td>Delivery item ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>LS_ROUTE</code></td><td>Route ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LS_VBELN</code></td><td>Delivery number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LS_VKORG</code></td><td>Sales organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATNRNEU</code></td><td>New material to which the stock was transferred ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Material document year ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Network number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBTYP</code></td><td>Object category ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>OFFENNLZMK</code></td><td>Number of open short-term characteristics ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>OFFEN_LZMK</code></td><td>Number of open long-term characteristics ‡</td><td>INT2 (5)</td></tr>
+<tr><td><code>PAENDTERM</code></td><td>End date of the inspection ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PAENDZEIT</code></td><td>End time of the inspection ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PASTRTERM</code></td><td>Start date of the inspection ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PASTRZEIT</code></td><td>Start time of the inspection ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Group counter ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPLVERW</code></td><td>Usage of the inspection plan ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PRBNAVERF</code></td><td>Sample-drawing procedure ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>PRBNAVV</code></td><td>Version of the sample-drawing procedure ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRIO_PUNKTE</code></td><td>Inspection priority points ‡</td><td>-</td></tr>
+<tr><td><code>PRSCHAERFE</code></td><td>Inspection severity level ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PRSTUFE</code></td><td>Inspection stage ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PSTYP</code></td><td>Item category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>QMATAUTH</code></td><td>Quality authorization group of the material ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>QPMATLOS</code></td><td>Allowed share of defects in the lot ‡</td><td>-</td></tr>
+<tr><td><code>REVLV</code></td><td>Material revision level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SA_AUFNR</code></td><td>Repetitive manufacturing (run schedule) order ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>SELHERST</code></td><td>Manufacturer in plan selection ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SELKUNNR</code></td><td>Customer in plan selection ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SELLIFNR</code></td><td>Vendor in plan selection ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SELMATNR</code></td><td>Material in plan selection ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>SELPPLVERW</code></td><td>Usage in plan selection ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SELREVLV</code></td><td>Revision level in plan selection ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SELWERK</code></td><td>Plant in plan selection ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERNP</code></td><td>Serial number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SIGNSTRAT_UD</code></td><td>Signature strategy for the usage decision ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>SIGN_TYPE_UD</code></td><td>Signature type for the usage decision ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SLWBEZ</code></td><td>Inspection point identifier ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRACHE</code></td><td>Language key ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STAT01</code></td><td>Batch was created automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STPRVER</code></td><td>Sampling procedure ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STRAT</code></td><td>Maintenance strategy ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STSMA</code></td><td>Status profile ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VERID</code></td><td>Production version ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>WAPOS</code></td><td>Maintenance item ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>WARPL</code></td><td>Maintenance plan number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>WERKVORG</code></td><td>Proposed plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XCHPF</code></td><td>Batch management (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZEILE</code></td><td>Material document item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZUSMKZAEHL</code></td><td>Number of additional characteristics recorded ‡</td><td>INT2 (5)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -56,7 +179,7 @@
 <p><code>I_INSPECTIONLOT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/10-kalite.md#qals">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QALS.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

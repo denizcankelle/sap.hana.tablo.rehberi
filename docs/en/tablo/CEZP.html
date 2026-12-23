@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEZP table: Reporting point items | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CEZP: Reporting point items. Descriptions and types of its 27 fields: MANDT, BELNR, BUZEI, GJAHR, PERIO, OBJNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CEZP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CEZP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CEZP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CEZP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CEZP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>CEZP</code> table</h1>
+<p>Reporting point items ‡. Part of the Production module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, BELNR, BUZEI</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Line item number within the document</td><td>NUMC (3)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERIO</code></td><td>Period</td><td>NUMC (3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>F_OBJNR</code></td><td>Object for which the quantity is counted</td><td>CHAR (22)</td></tr>
+<tr><td><code>PLNKN</code></td><td>Operation node</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Counter</td><td>NUMC (8)</td></tr>
+<tr><td><code>VORNE</code></td><td>Reporting point operation</td><td>CHAR (4)</td></tr>
+<tr><td><code>PLNFL</code></td><td>Operation sequence</td><td>CHAR (6)</td></tr>
+<tr><td><code>VRGNG</code></td><td>Business transaction</td><td>CHAR (4)</td></tr>
+<tr><td><code>MEINH</code></td><td>Alternative unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Numerator for conversion from order unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREN</code></td><td>Denominator for conversion from order unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>PLNME</code></td><td>Task list unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>LMVRG</code></td><td>Yield quantity recorded</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>BUDAT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUDT</code></td><td>System entry date</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUTM</code></td><td>System entry time</td><td>TIMS (6)</td></tr>
+<tr><td><code>USNAM</code></td><td>User</td><td>CHAR (12)</td></tr>
+<tr><td><code>STFLG</code></td><td>Reversal document indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>STOKZ</code></td><td>Was reversed</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFBN</code></td><td>Source document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>REFBT</code></td><td>Type of the reference document</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#cezp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CEZP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

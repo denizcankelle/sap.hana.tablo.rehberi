@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PCL2 table: Payroll results cluster | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PCL2: Payroll results cluster. Descriptions and types of its 8 fields: CLIENT, RELID, SRTFD, SRTF2, AEDTM, UNAME.">
+<meta name="description" content="SAP S/4HANA table PCL2: Payroll results cluster. Descriptions and types of its 11 fields: CLIENT, RELID, SRTFD, SRTF2, AEDTM, UNAME.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PCL2.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PCL2.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PCL2.html">
@@ -28,10 +28,13 @@
 <tr><td><code>UNAME</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
 <tr><td><code>CLUSTR</code></td><td>Data length in the row</td><td>INT2 (5)</td></tr>
 <tr><td><code>CLUSTD</code></td><td>Compressed content; cannot be read with direct SQL</td><td>LRAW (3900)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PGMID</code></td><td>Program that wrote the record ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version ‡</td><td>CHAR (2)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pcl2">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PCL2.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

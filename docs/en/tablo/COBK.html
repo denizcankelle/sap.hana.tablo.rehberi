@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>COBK table: Controlling document header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table COBK: Controlling document header. Descriptions and types of its 13 fields: MANDT, KOKRS, BELNR, GJAHR, BUDAT, BLDAT.">
+<meta name="description" content="SAP S/4HANA table COBK: Controlling document header. Descriptions and types of its 39 fields: MANDT, KOKRS, BELNR, GJAHR, BUDAT, BLDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COBK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COBK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COBK.html">
@@ -33,12 +33,38 @@
 <tr><td><code>VERSN</code></td><td>Version</td><td>CHAR (3)</td></tr>
 <tr><td><code>REFBN</code></td><td>Source document number</td><td>CHAR (10)</td></tr>
 <tr><td><code>STOKZ</code></td><td>Was reversed</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Reference transaction ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>PERAB</code></td><td>Period ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>ALEBN</code></td><td>Source document received by ALE ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWORG</code></td><td>Reference organizational units ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWSYS</code></td><td>Source logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLART</code></td><td>Document type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CPUTM</code></td><td>System entry time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>CTYP1</code></td><td>Currency type 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP2</code></td><td>Currency type 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP3</code></td><td>Currency type 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP4</code></td><td>Currency type 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DELBZ</code></td><td>Number of document lines deleted ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KWAER</code></td><td>Account currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORGVG</code></td><td>Original controlling transaction ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERBI</code></td><td>End period of the document ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>REFBK</code></td><td>Company code of the reference document ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REFBT</code></td><td>Type of the reference document (such as requisition, order, earmarked funds) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFGJ</code></td><td>Fiscal year of the reference document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>STFLG</code></td><td>Document was reversed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUMBZ</code></td><td>Number of document lines summarized ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>TIMESTMP</code></td><td>Time stamp of the record ‡</td><td>DEC (16)</td></tr>
+<tr><td><code>VALDT</code></td><td>Fixed value date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VARNR</code></td><td>Entry screen variant ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WSDAT</code></td><td>Valuation (exchange rate) date ‡</td><td>DATS (8)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="COEP.html"><code>COEP</code></a></p>
+<p><a href="COEP.html"><code>COEP</code></a>, <a href="COEJ.html"><code>COEJ</code></a>, <a href="COEJL.html"><code>COEJL</code></a>, <a href="COEJR.html"><code>COEJR</code></a>, <a href="COEPL.html"><code>COEPL</code></a>, <a href="COEPR.html"><code>COEPR</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#cobk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COBK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

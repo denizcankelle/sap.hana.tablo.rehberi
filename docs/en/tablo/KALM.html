@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KALM table: Costing run materials | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table KALM: Costing run materials. Descriptions and types of its 46 fields: MANDT, KALAID, KALADAT, TVERS, KALST, KALVZAE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KALM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KALM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KALM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KALM", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KALM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m17">Product Costing and Material Ledger</a></nav>
+<h1><code>KALM</code> table</h1>
+<p>Costing run materials ‡. Part of the Product Costing and Material Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KALAID, KALADAT, TVERS, KALST, KALVZAE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KALAID</code></td><td>Costing run</td><td>CHAR (8)</td></tr>
+<tr><td><code>KALADAT</code></td><td>Date of the costing run</td><td>DATS (8)</td></tr>
+<tr><td><code>TVERS</code></td><td>Costing version</td><td>NUMC (2)</td></tr>
+<tr><td><code>KALST</code></td><td>Costing level</td><td>NUMC (4)</td></tr>
+<tr><td><code>KALVZAE</code></td><td>Material counter</td><td>INT4 (10)</td></tr>
+<tr><td><code>DISST</code></td><td>Low-level code in the BOM</td><td>CHAR (3)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number</td><td>NUMC (12)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type</td><td>CHAR (10)</td></tr>
+<tr><td><code>VERID</code></td><td>Production version</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>PSPNR</code></td><td>WBS element (internal number)</td><td>NUMC (8)</td></tr>
+<tr><td><code>STLAN</code></td><td>BOM usage (1: Production, 5: Sales)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALTSL</code></td><td>BOM selection method (order quantity, date, production version)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNTY</code></td><td>Task list type</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>Task list group</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Group counter</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOSGR</code></td><td>Costing lot size</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AUSSS</code></td><td>Assembly scrap (percent)</td><td>DEC (5,2)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>KADAT</code></td><td>Costing start date</td><td>DATS (8)</td></tr>
+<tr><td><code>BIDAT</code></td><td>Cost estimate validity end</td><td>DATS (8)</td></tr>
+<tr><td><code>ALDAT</code></td><td>Quantity structure date</td><td>DATS (8)</td></tr>
+<tr><td><code>BEDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>BWDAT</code></td><td>Valuation date</td><td>DATS (8)</td></tr>
+<tr><td><code>DISPO</code></td><td>MRP controller</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group</td><td>CHAR (3)</td></tr>
+<tr><td><code>LABOR</code></td><td>Laboratory / design office</td><td>CHAR (3)</td></tr>
+<tr><td><code>SOBSL</code></td><td>Special procurement type</td><td>CHAR (2)</td></tr>
+<tr><td><code>SOBES</code></td><td>Special procurement indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>SOWRK</code></td><td>Special procurement plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>SBDKZ</code></td><td>Dependent requirements individual (1) or collective (2)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BESKZ</code></td><td>Procurement type (E: In-house production, F: External procurement, X: Both)</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSGR</code></td><td>Overhead group</td><td>CHAR (10)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Internal number of the classification object</td><td>NUMC (18)</td></tr>
+<tr><td><code>TYPE</code></td><td>Configured material (variant)</td><td>CHAR (18)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Can be a co-product (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>FXPRU</code></td><td>Fixed-price co-product (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLMAA</code></td><td>Material ledger is active (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERFNM</code></td><td>Entered by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>MTART</code></td><td>Material type (ROH: Raw material, HALB: Semifinished product, FERT: Finished product, HIBE: Operating supplies)</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN is equal</td></tr>
+<tr><td><code>PSPNR</code></td><td><a href="PRPS.html"><code>PRPS</code></a></td><td>PSPNR is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/18-maliyet-malzeme-defteri.md#kalm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KALM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

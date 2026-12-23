@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAGL_SPLINFO_VAL tablosu: Belge bölmenin tutarları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA FAGL_SPLINFO_VAL tablosu: Belge bölmenin tutarları. 9 alanın Türkçe açıklaması ve tipi: MANDT, BELNR, GJAHR, BUKRS, BUZEI, SPL_NO.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FAGL_SPLINFO_VAL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FAGL_SPLINFO_VAL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FAGL_SPLINFO_VAL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FAGL_SPLINFO_VAL", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FAGL_SPLINFO_VAL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
+<h1><code>FAGL_SPLINFO_VAL</code> tablosu</h1>
+<p>Belge bölmenin tutarları ‡. SAP S/4HANA veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, BELNR, GJAHR, BUKRS, BUZEI, SPL_NO, CURTP</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>BELNR</code></td><td>Belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUZEI</code></td><td>Belge içindeki kalem numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>SPL_NO</code></td><td>Bölme kaleminin numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>CURTP</code></td><td>Para birimi türü (10: Şirket kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>WRBTR</code></td><td>Belge para biriminde tutar (işaretsiz)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#fagl_splinfo_val">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FAGL_SPLINFO_VAL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

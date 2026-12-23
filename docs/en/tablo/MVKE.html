@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MVKE table: Sales data of the material | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MVKE: Sales data of the material. Descriptions and types of its 11 fields: MANDT, MATNR, VKORG, VTWEG, VRKME, MTPOS.">
+<meta name="description" content="SAP S/4HANA table MVKE: Sales data of the material. Descriptions and types of its 59 fields: MANDT, MATNR, VKORG, VTWEG, VRKME, MTPOS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MVKE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MVKE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MVKE.html">
@@ -31,6 +31,54 @@
 <tr><td><code>DWERK</code></td><td>Delivering plant</td><td>CHAR (4)</td></tr>
 <tr><td><code>PRODH</code></td><td>Product hierarchy</td><td>CHAR (18)</td></tr>
 <tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUMNG</code></td><td>Minimum order quantity in base unit of measure ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BONUS</code></td><td>Volume rebate group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EFMNG</code></td><td>Minimum quantity for make-to-order production ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KONDM</code></td><td>Material pricing group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LDBFL</code></td><td>Last date in the assortment at stores ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDBZL</code></td><td>Last date in the assortment at distribution centers ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDVFL</code></td><td>Date of entry into the assortment at stores ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LDVZL</code></td><td>Date of entry into the assortment at distribution centers ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LFMAX</code></td><td>Maximum delivery quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFMNG</code></td><td>Minimum delivery quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LSTAK</code></td><td>Assortment listing is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LSTFL</code></td><td>Listing procedure for stores ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LSTVZ</code></td><td>Listing procedure for distribution centers ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MATKC</code></td><td>Competition characteristic ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Unit of measure group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MVGR1</code></td><td>Material group 1 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR2</code></td><td>Material group 2 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR3</code></td><td>Material group 3 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR4</code></td><td>Material group 4 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MVGR5</code></td><td>Material group 5 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PBIND</code></td><td>Price fixing indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PFLKS</code></td><td>External assortment priority ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLGTP</code></td><td>Price band category ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PMATN</code></td><td>Material on which pricing is based ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PRAT1</code></td><td>Product attribute 1 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT2</code></td><td>Product attribute 2 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT3</code></td><td>Product attribute 3 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT4</code></td><td>Product attribute 4 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT5</code></td><td>Product attribute 5 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT6</code></td><td>Product attribute 6 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT7</code></td><td>Product attribute 7 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT8</code></td><td>Product attribute 8 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT9</code></td><td>Product attribute 9 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRATA</code></td><td>Product attribute 10 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROVG</code></td><td>Commission group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PVMSO</code></td><td>Sort order in the product proposal ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RDPRF</code></td><td>Rounding profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SCHME</code></td><td>Unit of measure of the delivery unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>SCMNG</code></td><td>Delivery unit (the quantity is a multiple of this number) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SKTOF</code></td><td>Cash discount can be applied (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SSTUF</code></td><td>Assortment grade ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VAVME</code></td><td>Variable sales unit is not allowed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VDBFL</code></td><td>Last date on which it is sold in stores ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VDBZL</code></td><td>Last date on which it is sold from the distribution center ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VDVFL</code></td><td>Start date of sales in stores ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VDVZL</code></td><td>Start date of sales from the distribution center ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VERSG</code></td><td>Material statistics group ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VMSTD</code></td><td>Start date of the distribution-chain-specific status ‡</td><td>DATS (8)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -38,7 +86,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mvke">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MVKE.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

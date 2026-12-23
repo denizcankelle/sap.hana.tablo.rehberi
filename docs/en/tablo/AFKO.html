@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFKO table: Production order header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table AFKO: Production order header. Descriptions and types of its 23 fields: MANDT, AUFNR, PLNBEZ, GAMNG, GMEIN, GSTRP.">
+<meta name="description" content="SAP S/4HANA table AFKO: Production order header. Descriptions and types of its 140 fields: MANDT, AUFNR, PLNBEZ, GAMNG, GMEIN, GSTRP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFKO.html">
@@ -43,6 +43,123 @@
 <tr><td><code>PLNAL</code></td><td>Group counter</td><td>CHAR (2)</td></tr>
 <tr><td><code>STLNR</code></td><td>BOM number</td><td>CHAR (8)</td></tr>
 <tr><td><code>STLAL</code></td><td>Alternative BOM</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABARB</code></td><td>Degree of processing (percent) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>APLZT</code></td><td>Counter of the network activity ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>APRIO</code></td><td>Order priority ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ARSNR</code></td><td>Rebate settlement reservation ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ARSPS</code></td><td>Rebate settlement reservation item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>AUFLD</code></td><td>BOM and routing explosion date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AUFNT</code></td><td>Network of the activity to which it is a subnetwork ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFPT</code></td><td>Routing number of the superior network activity ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>BEDID</code></td><td>Capacity requirement number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>BMENGE</code></td><td>Base quantity of the task list ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BREAKS</code></td><td>Break times are fully taken into account (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHSCH</code></td><td>Batch determination procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>CH_PROC</code></td><td>Change transaction type ‡</td><td>-</td></tr>
+<tr><td><code>COLORDPROC</code></td><td>Collective order processing ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COSTUPD</code></td><td>Order costs are updated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CSPLIT</code></td><td>Cost apportionment structure ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Internal number of the classification object ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>CY_SEQNR</code></td><td>Sequence number of the order ‡</td><td>NUMC (14)</td></tr>
+<tr><td><code>FHORI</code></td><td>Scheduling margin key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>FLG_AOB</code></td><td>There are external relationships (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLG_ARBEI</code></td><td>There is work (time) data (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FREIZ</code></td><td>Release horizon (days) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>FTRMP</code></td><td>Planned release date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FTRMS</code></td><td>Planned release date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FTRPS</code></td><td>Scheduled release date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GASMG</code></td><td>Total scrap quantity of the order ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GEUZI</code></td><td>Actual finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLTPP</code></td><td>Forecast finish date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GLTPS</code></td><td>Forecast scheduled finish date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GLTRI</code></td><td>Actual finish date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GLUPP</code></td><td>Forecast finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLUPS</code></td><td>Forecast scheduled finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLUZP</code></td><td>Basic finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GLUZS</code></td><td>Scheduled finish time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSBTR</code></td><td>Total commitment of the order ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GSTPP</code></td><td>Forecast start date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GSTPS</code></td><td>Forecast scheduled start date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GSUPP</code></td><td>Forecast start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUPS</code></td><td>Forecast scheduled start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUZI</code></td><td>Actual start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUZP</code></td><td>Basic start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GSUZS</code></td><td>Scheduled start time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>KAPT_SICHZ</code></td><td>Remaining float after production ‡</td><td>-</td></tr>
+<tr><td><code>KAPT_VORGZ</code></td><td>Remaining float before production ‡</td><td>-</td></tr>
+<tr><td><code>KAPVERSA</code></td><td>Capacity planning version ‡</td><td>-</td></tr>
+<tr><td><code>KBED</code></td><td>Capacity requirements are not calculated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KKALKR</code></td><td>Costing completed indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLVARI</code></td><td>Costing variant of the actual cost ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KLVARP</code></td><td>Costing variant of the planned cost ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZERB</code></td><td>Read from master data in project summarization ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEAD_AUFNR</code></td><td>Topmost order in the order network ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>LKNOT</code></td><td>Left node in the order network ‡</td><td>-</td></tr>
+<tr><td><code>LODIV</code></td><td>Lot size divisor ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>MAUFNR</code></td><td>Superior order ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>MAX_GAMNG</code></td><td>Maximum total quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MZAEHL</code></td><td>Counter of the superior order activity ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>NAUCOST</code></td><td>No automatic costing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAUTERM</code></td><td>No automatic scheduling (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NETZKONT</code></td><td>Account assignment of the network (header or activity) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NOPCOST</code></td><td>Planned costs are not calculated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NO_DISP</code></td><td>Material planning effectiveness indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NTZUE</code></td><td>Superior network ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OBJTYPE</code></td><td>Business object type ‡</td><td>-</td></tr>
+<tr><td><code>PAENR</code></td><td>Change number of the routing ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PDATV</code></td><td>Fiscal year of the previous estimate ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PLART</code></td><td>Planning type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLAUF</code></td><td>Routing explosion date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PLGRP</code></td><td>Production planning group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PLNAW</code></td><td>Task list application ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNME</code></td><td>Task list unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>PLSVB</code></td><td>Upper lot size limit for which the routing is valid ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PLSVN</code></td><td>Lower lot size limit for which the routing is valid ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>PRODNET</code></td><td>Part of a collective order (order network) (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROFID</code></td><td>Network profile ‡</td><td>CHAR (7)</td></tr>
+<tr><td><code>PRONR</code></td><td>Project definition ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PRUEFLOS</code></td><td>Inspection lot number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>PVERW</code></td><td>Task list usage ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RDKZP</code></td><td>Reduction indicator in the forecast schedule ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REDKZ</code></td><td>Reduction indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REVLV</code></td><td>Material revision level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RGEKZ</code></td><td>Backflush indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RKNOT</code></td><td>Right node in the order network ‡</td><td>-</td></tr>
+<tr><td><code>RMANR</code></td><td>Sales document of the repair or return ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RMNGA</code></td><td>Quantity to be reworked ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RMZHL</code></td><td>Confirmation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RSHID</code></td><td>Parent object of the resource network ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RUECK</code></td><td>Confirmation number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SAENR</code></td><td>Change number of the BOM ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>SBMEH</code></td><td>Base unit of the BOM ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>SBMNG</code></td><td>Base quantity of the BOM ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SDATV</code></td><td>Validity start of the BOM ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>SFCPF</code></td><td>Production scheduling profile ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>SICHZ</code></td><td>Float after production (days) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>SICHZ_TRM</code></td><td>Scheduled float after production ‡</td><td>-</td></tr>
+<tr><td><code>SLSBS</code></td><td>Upper lot size limit for which the BOM is valid ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SLSVN</code></td><td>Lower lot size limit for which the BOM is valid ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPLSTAT</code></td><td>Order split status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STLAN</code></td><td>BOM usage (1: Production, 5: Sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STLBEZ</code></td><td>BOM material ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STLST</code></td><td>BOM status ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>STLTY</code></td><td>BOM category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STUFE</code></td><td>Level ‡</td><td>-</td></tr>
+<tr><td><code>TERHW</code></td><td>Scheduling note ‡</td><td>-</td></tr>
+<tr><td><code>TERKZ</code></td><td>Scheduling type (forward, backward) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TRKZP</code></td><td>Scheduling type for the forecast ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TRMDT</code></td><td>Last scheduling date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UPTER</code></td><td>Suborder dates were changed manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VFMNG</code></td><td>Confirmed quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VORGZ</code></td><td>Float before production (days) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>VORGZ_TRM</code></td><td>Scheduled float before production ‡</td><td>-</td></tr>
+<tr><td><code>VORUE</code></td><td>Superior activity ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VSNMR_V</code></td><td>Sales document version number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VWEGX</code></td><td>Path in the order network ‡</td><td>-</td></tr>
+<tr><td><code>WEGXX</code></td><td>Path of the multilevel condition ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>ZAEHL</code></td><td>Counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZKRIZ</code></td><td>Additional criterion counter ‡</td><td>NUMC (7)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -56,7 +173,7 @@
 <p><code>I_MANUFACTURINGORDER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#afko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

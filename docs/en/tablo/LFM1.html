@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LFM1 table: Vendor master (purchasing organization) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table LFM1: Vendor master (purchasing organization). Descriptions and types of its 12 fields: MANDT, LIFNR, EKORG, WAERS, ZTERM, EKGRP.">
+<meta name="description" content="SAP S/4HANA table LFM1: Vendor master (purchasing organization). Descriptions and types of its 39 fields: MANDT, LIFNR, EKORG, WAERS, ZTERM, EKGRP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFM1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LFM1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LFM1.html">
@@ -32,6 +32,33 @@
 <tr><td><code>PLIFZ</code></td><td>Planned delivery time (days) *</td><td>DEC (3)</td></tr>
 <tr><td><code>SPERM</code></td><td>Purchasing block</td><td>CHAR (1)</td></tr>
 <tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted) *</td><td>CHAR (1)</td></tr>
+<tr><td><code>AGREL</code></td><td>Relevant to agency business workflow (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BOLRE</code></td><td>Included in rebate settlement (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTAE</code></td><td>Confirmation control key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EIKTO</code></td><td>Account number of the company at the customer or vendor ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EXPVZ</code></td><td>Mode of transport at the border ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INCO2</code></td><td>Place of the delivery terms ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>KALSK</code></td><td>Procedure group of the vendor ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KZABS</code></td><td>Order confirmation is required (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZAUT</code></td><td>Order can be created automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZRET</code></td><td>Returns vendor (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEBRE</code></td><td>Service-based invoice verification (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFABC</code></td><td>ABC class of the vendor ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFRHY</code></td><td>MRP planning cycle ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Unit of measure group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MEPRF</code></td><td>Pricing date category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MINBW</code></td><td>Minimum order value ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NRGEW</code></td><td>Vendor grants free goods (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PAPRF</code></td><td>Stock and sales data transfer profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRFRE</code></td><td>Relevant to pricing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RDPRF</code></td><td>Rounding profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telephone ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>UMSAE</code></td><td>Sales comparison with the vendor is required (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSBED</code></td><td>Shipping condition ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>XERSR</code></td><td>Automatic goods receipt settlement for returns (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XERSY</code></td><td>Evaluated receipt settlement (ERS) is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNBWY</code></td><td>Revaluation is allowed (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -43,7 +70,7 @@
 <p><code>I_SUPPLIERPURCHASINGORG</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#lfm1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LFM1.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

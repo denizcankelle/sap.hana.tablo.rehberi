@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ILOA tablosu: Teknik nesnenin yeri ve hesap tayini | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA ILOA tablosu: Teknik nesnenin yeri ve hesap tayini. 9 alanın Türkçe açıklaması ve tipi: MANDT, ILOAN, TPLNR, SWERK, STORT, ABCKZ.">
+<meta name="description" content="SAP S/4HANA ILOA tablosu: Teknik nesnenin yeri ve hesap tayini. 46 alanın Türkçe açıklaması ve tipi: MANDT, ILOAN, TPLNR, SWERK, STORT, ABCKZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ILOA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ILOA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ILOA.html">
@@ -29,6 +29,43 @@
 <tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
 <tr><td><code>KOKRS</code></td><td>Kontrol alanı</td><td>CHAR (4)</td></tr>
 <tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABCKZI</code></td><td>ABC göstergesinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNRI</code></td><td>Adresin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANLNR</code></td><td>Şirket aracının varlık numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANLNRI</code></td><td>Varlığın kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANLUN</code></td><td>Varlık alt numarası ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AUFNRI</code></td><td>Hesaplaşma siparişinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEBER</code></td><td>Tesis bölümü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BEBERI</code></td><td>İşletme alanının kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRSI</code></td><td>Şirket kodunun kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CR_OBJTY</code></td><td>İş yerinin nesne türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DAUFN</code></td><td>Sürekli (daimi) sipariş ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>DAUFNI</code></td><td>Sürekli siparişin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EQFNR</code></td><td>Sıralama alanı ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>EQFNRI</code></td><td>Sıralama alanının kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GSBERI</code></td><td>İş alanının kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOKRSI</code></td><td>Kontrol alanının kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSTLI</code></td><td>Masraf yerinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSGRP</code></td><td>Oda ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MSGRPI</code></td><td>Odanın kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OWNER</code></td><td>Adresin sahibi olan kullanım (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PPSID</code></td><td>Üretim iş yerinin nesne numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PPSIDI</code></td><td>Üretim iş yerinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PROID</code></td><td>Bağlı PYP öğesi ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>PROIDI</code></td><td>PYP öğesinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPARTI</code></td><td>Bölümün kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SWERKI</code></td><td>Bakım üretim yerinin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TPLNRI</code></td><td>Fonksiyonel yerin kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VKBUR</code></td><td>Satış bürosu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKGRP</code></td><td>Satış grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VKORG</code></td><td>Satış organizasyonu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKORGI</code></td><td>Satış organizasyonunun kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Dağıtım kanalı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VTWEGI</code></td><td>Dağıtım kanalının kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -39,7 +76,7 @@
 <p><a href="EQUZ.html"><code>EQUZ</code></a>, <a href="IFLOT.html"><code>IFLOT</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/11-bakim.md#iloa">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ILOA.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

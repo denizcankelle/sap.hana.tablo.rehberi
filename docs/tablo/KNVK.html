@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNVK tablosu: Müşteri ve satıcının ilgili kişileri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA KNVK tablosu: Müşteri ve satıcının ilgili kişileri. 9 alanın Türkçe açıklaması ve tipi: MANDT, PARNR, KUNNR, LIFNR, NAMEV, NAME1.">
+<meta name="description" content="SAP S/4HANA KNVK tablosu: Müşteri ve satıcının ilgili kişileri. 72 alanın Türkçe açıklaması ve tipi: MANDT, PARNR, KUNNR, LIFNR, NAMEV, NAME1.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNVK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNVK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVK.html">
@@ -29,6 +29,69 @@
 <tr><td><code>PAFKT</code></td><td>Görevi</td><td>CHAR (2)</td></tr>
 <tr><td><code>ABTNR</code></td><td>Bölümü</td><td>CHAR (4)</td></tr>
 <tr><td><code>TELF1</code></td><td>Telefon</td><td>CHAR (16)</td></tr>
+<tr><td><code>ABTPA</code></td><td>Yetkilinin müşterideki bölümü ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ADRND</code></td><td>İş adresinin adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNP</code></td><td>Ev adresinin adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AKVER</code></td><td>Satınalma alışkanlığı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ANRED</code></td><td>Hitap (Bay, Bayan, Firma) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BRYTH</code></td><td>Ziyaret sıklığı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DIAB1</code></td><td>Salı sabah görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DIAB2</code></td><td>Salı öğleden sonra görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DIBI1</code></td><td>Salı sabah görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DIBI2</code></td><td>Salı öğleden sonra görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOAB1</code></td><td>Perşembe sabah görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOAB2</code></td><td>Perşembe öğleden sonra görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOBI1</code></td><td>Perşembe sabah görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DOBI2</code></td><td>Perşembe öğleden sonra görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FAMST</code></td><td>Medeni durum ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRAB1</code></td><td>Cuma sabah görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FRAB2</code></td><td>Cuma öğleden sonra görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FRBI1</code></td><td>Cuma sabah görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>FRBI2</code></td><td>Cuma öğleden sonra görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>GBDAT</code></td><td>Doğum tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KZHERK</code></td><td>Kaydın kaynağı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MIAB1</code></td><td>Çarşamba sabah görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MIAB2</code></td><td>Çarşamba öğleden sonra görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MIBI1</code></td><td>Çarşamba sabah görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MIBI2</code></td><td>Çarşamba öğleden sonra görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOAB1</code></td><td>Pazartesi sabah görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOAB2</code></td><td>Pazartesi öğleden sonra görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOBI1</code></td><td>Pazartesi sabah görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>MOBI2</code></td><td>Pazartesi öğleden sonra görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>NMAIL</code></td><td>Reklam gönderimi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORT01</code></td><td>Şehir ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PAKN1</code></td><td>Yetkili özelliği 6 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN2</code></td><td>Yetkili özelliği 7 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN3</code></td><td>Yetkili özelliği 8 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN4</code></td><td>Yetkili özelliği 9 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAKN5</code></td><td>Yetkili özelliği 10 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PARAU</code></td><td>Yetkiliyle ilgili notlar ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PARGE</code></td><td>Cinsiyet (1: Erkek, 2: Kadın) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PARH1</code></td><td>Yetkili özelliği 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH2</code></td><td>Yetkili özelliği 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH3</code></td><td>Yetkili özelliği 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH4</code></td><td>Yetkili özelliği 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARH5</code></td><td>Yetkili özelliği 5 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PARLA</code></td><td>Yetkilinin dili ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>PARVO</code></td><td>Yetkilinin imza yetkisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PAVIP</code></td><td>Önemli kişi (VIP) göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRSNR</code></td><td>Adres yönetimindeki kişi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAAB1</code></td><td>Cumartesi sabah görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SAAB2</code></td><td>Cumartesi öğleden sonra görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SABI1</code></td><td>Cumartesi sabah görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SABI2</code></td><td>Cumartesi öğleden sonra görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOAB1</code></td><td>Pazar sabah görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOAB2</code></td><td>Pazar öğleden sonra görüşme saatlerinin başlangıcı ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOBI1</code></td><td>Pazar sabah görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SOBI2</code></td><td>Pazar öğleden sonra görüşme saatlerinin bitişi ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>SORTL</code></td><td>Arama terimi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPNAM</code></td><td>Bilinen adı (takma ad) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TITEL_AP</code></td><td>Yetkilinin unvanı ‡</td><td>-</td></tr>
+<tr><td><code>UEPAR</code></td><td>Bağlı olduğu yetkili ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>VRTNR</code></td><td>Satış temsilcisi numarası ‡</td><td>NUMC (8)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -39,7 +102,7 @@
 <p><code>I_CONTACTPERSON</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#knvk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KNVK.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

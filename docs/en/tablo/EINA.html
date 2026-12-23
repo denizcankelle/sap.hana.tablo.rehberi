@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EINA table: Purchasing info record (general) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EINA: Purchasing info record (general). Descriptions and types of its 9 fields: MANDT, INFNR, MATNR, MATKL, LIFNR, IDNLF.">
+<meta name="description" content="SAP S/4HANA table EINA: Purchasing info record (general). Descriptions and types of its 34 fields: MANDT, INFNR, MATNR, MATKL, LIFNR, IDNLF.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EINA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EINA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EINA.html">
@@ -29,6 +29,31 @@
 <tr><td><code>MEINS</code></td><td>Order unit of measure</td><td>UNIT (3)</td></tr>
 <tr><td><code>URZLA</code></td><td>Country of origin *</td><td>CHAR (3)</td></tr>
 <tr><td><code>LOEKZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZPU</code></td><td>Number of bonus points ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KOLIF</code></td><td>Previous vendor ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LMEIN</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>LTSNR</code></td><td>Vendor subrange ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LTSSF</code></td><td>Sequence number of the vendor subrange ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>MAHN1</code></td><td>Days until reminder 1 ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MAHN2</code></td><td>Days until reminder 2 ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MAHN3</code></td><td>Days until reminder 3 ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MFRNR</code></td><td>Manufacturer number (LFA1) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PUNEI</code></td><td>Score unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RELIF</code></td><td>Regular vendor (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RUECK</code></td><td>Confirmation number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telephone ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TXZ01</code></td><td>Short text ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>UMREN</code></td><td>Denominator for conversion from order unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Numerator for conversion from order unit to base unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>URZDT</code></td><td>Validity end of the certificate of origin ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>URZNR</code></td><td>Certificate of origin number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>URZTP</code></td><td>Certificate of origin category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>URZZT</code></td><td>Additional class number for the certificate of origin ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VABME</code></td><td>Variable purchase order unit is active ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERKF</code></td><td>Salesperson at the vendor ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>WGLIF</code></td><td>Vendor&#x27;s material group ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -41,7 +66,7 @@
 <p><code>I_PURCHASINGINFORECORDAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#eina">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EINA.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

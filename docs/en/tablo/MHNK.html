@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MHNK table: Dunned accounts | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table MHNK: Dunned accounts. Descriptions and types of its 33 fields: MANDT, LAUFD, LAUFI, KOART, BUKRS, KUNNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MHNK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MHNK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MHNK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MHNK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MHNK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m4">Banking and Payments</a></nav>
+<h1><code>MHNK</code> table</h1>
+<p>Dunned accounts ‡. Part of the Banking and Payments module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, LAUFD, LAUFI, KOART, BUKRS, KUNNR, LIFNR, CPDKY, SKNRZE, SMABER, SMAHSK, BUSAB</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>LAUFD</code></td><td>Run date</td><td>DATS (8)</td></tr>
+<tr><td><code>LAUFI</code></td><td>Run ID</td><td>CHAR (6)</td></tr>
+<tr><td><code>KOART</code></td><td>Account type (D: Customer, K: Vendor, S: G/L account, A: Asset, M: Material)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
+<tr><td><code>CPDKY</code></td><td>Sort field for one-time accounts</td><td>CHAR (16)</td></tr>
+<tr><td><code>SKNRZE</code></td><td>Number of the head office account</td><td>CHAR (10)</td></tr>
+<tr><td><code>SMABER</code></td><td>Dunning area</td><td>CHAR (2)</td></tr>
+<tr><td><code>SMAHSK</code></td><td>Dunning level (sort field)</td><td>NUMC (1)</td></tr>
+<tr><td><code>BUSAB</code></td><td>Dunning clerk</td><td>CHAR (2)</td></tr>
+<tr><td><code>AUSDT</code></td><td>Date on which the dunning notice was issued</td><td>DATS (8)</td></tr>
+<tr><td><code>GRDAT</code></td><td>Documents entered up to this date were included</td><td>DATS (8)</td></tr>
+<tr><td><code>GMVDT</code></td><td>Date on which the legal dunning proceedings started</td><td>DATS (8)</td></tr>
+<tr><td><code>MAHNA</code></td><td>Dunning procedure</td><td>CHAR (4)</td></tr>
+<tr><td><code>MAHNS</code></td><td>Dunning level</td><td>NUMC (1)</td></tr>
+<tr><td><code>VZSKZ</code></td><td>Interest calculation indicator</td><td>CHAR (2)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>MANSP</code></td><td>Dunning block</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZINS</code></td><td>Interest indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>MGRUP</code></td><td>Dunning grouping key</td><td>CHAR (2)</td></tr>
+<tr><td><code>VERTN</code></td><td>Contract number</td><td>CHAR (13)</td></tr>
+<tr><td><code>VERTT</code></td><td>Contract type</td><td>CHAR (1)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Internal key of the real estate object</td><td>CHAR (8)</td></tr>
+<tr><td><code>PSTLZ</code></td><td>Postal code</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORT01</code></td><td>City</td><td>CHAR (35)</td></tr>
+<tr><td><code>STRAS</code></td><td>Street and house number</td><td>CHAR (35)</td></tr>
+<tr><td><code>PFACH</code></td><td>PO box</td><td>CHAR (10)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>AVSID</code></td><td>Payment advice number</td><td>CHAR (16)</td></tr>
+<tr><td><code>SWENR</code></td><td>Business entity number</td><td>CHAR (8)</td></tr>
+<tr><td><code>SMENR</code></td><td>Rental object (unit) number</td><td>CHAR (8)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#mhnk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MHNK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

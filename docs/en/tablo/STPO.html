@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STPO table: BOM item | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table STPO: BOM item. Descriptions and types of its 13 fields: MANDT, STLTY, STLNR, STLKN, STPOZ, IDNRK.">
+<meta name="description" content="SAP S/4HANA table STPO: BOM item. Descriptions and types of its 115 fields: MANDT, STLTY, STLNR, STLKN, STPOZ, IDNRK.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STPO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/STPO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/STPO.html">
@@ -33,6 +33,108 @@
 <tr><td><code>AUSCH</code></td><td>Component scrap (%)</td><td>DEC (5,2)</td></tr>
 <tr><td><code>DATUV</code></td><td>Validity start</td><td>DATS (8)</td></tr>
 <tr><td><code>LKENZ</code></td><td>Deletion indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Unloading point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ALEKZ</code></td><td>Distribution by ALE indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALPGR</code></td><td>Alternative item group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ALPOS</code></td><td>Alternative item (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALPRF</code></td><td>Priority in the alternative item group ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ALPST</code></td><td>Alternative item selection strategy ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>AVOAU</code></td><td>Operation scrap (percent) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AWAKZ</code></td><td>Selection indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEIKZ</code></td><td>Material provision indicator (to the vendor or from the customer) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CADPO</code></td><td>Item came from a CAD system (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLALT</code></td><td>Alternatives are shown in the class item (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLASS</code></td><td>User group ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>CLMUL</code></td><td>Several objects can be selected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLOBK</code></td><td>Component selection is required (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLSZU</code></td><td>Class assignment indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CSSTR</code></td><td>Material purity (percent) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>CVIEW</code></td><td>Organizational area for the class ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DOKAR</code></td><td>Document type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKNR</code></td><td>Document number ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>DOKTL</code></td><td>Document part ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKVR</code></td><td>Document version ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DSPST</code></td><td>Explosion type (phantom assembly, planning) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DVDAT</code></td><td>Date on which the dates were moved ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DVNAM</code></td><td>User who moved the dates ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ECN_TO</code></td><td>Change number that ends the validity ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ERSKZ</code></td><td>Spare part indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EWAHR</code></td><td>Usage probability of the alternative item (percent) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>FMENG</code></td><td>Quantity is fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FUNCID</code></td><td>Function ID ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>IDHIS</code></td><td>Item change history counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>IDPOS</code></td><td>Item group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>IDVAR</code></td><td>Component variant ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>INSKZ</code></td><td>Instance indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INTRM</code></td><td>Intra material in the process (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITMID</code></td><td>Line item ID ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>ITSOB</code></td><td>Special procurement type for the item ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KLART</code></td><td>Class type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KNDBZ</code></td><td>Object dependency was changed indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNDVB</code></td><td>Manual change indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KNOBJ</code></td><td>Number of the object to which the dependency is assigned ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>KSTKN</code></td><td>Node of the copied item ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KSTNR</code></td><td>BOM of the copied item ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KSTPZ</code></td><td>Counter of the copied item ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KSTTY</code></td><td>Cost center categories for which the activity type is valid ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KZCLB</code></td><td>Class is used as a selection condition (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Can be a co-product (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZNFP</code></td><td>Follow-up item (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFZT</code></td><td>Delivery time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>LTXSP</code></td><td>Language of the long text ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>NETAU</code></td><td>Scrap is calculated net (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NFEAG</code></td><td>Discontinuation group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NFGRP</code></td><td>Follow-up group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NLFMV</code></td><td>Unit of the operation offset time ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>NLFZT</code></td><td>Lead time offset (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>NLFZV</code></td><td>Offset time relative to the operation ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>OBJTY</code></td><td>Object type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PEINH</code></td><td>Price unit (number of units the price is for) ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>POTPR</code></td><td>Resulting item category in the class item ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POTX1</code></td><td>Item text, line 1 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>POTX2</code></td><td>Item text, line 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PREIS</code></td><td>Valuation price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>PRVBE</code></td><td>Production supply area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PSWRK</code></td><td>Issuing plant of the component ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REKRI</code></td><td>Recursive BOM (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REKRS</code></td><td>Recursion is allowed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RFORM</code></td><td>Formula key of the variable-size item ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RFPNT</code></td><td>Reference point ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>ROANZ</code></td><td>Number of variable-size parts ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMEI</code></td><td>Unit of measure of the dimensions ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ROMEN</code></td><td>Quantity of the variable-size part ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS1</code></td><td>Dimension 1 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS2</code></td><td>Dimension 2 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ROMS3</code></td><td>Dimension 3 ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>RVREL</code></td><td>Sales-relevant item indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SAKTO</code></td><td>G/L account ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SANFE</code></td><td>Production-related (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANIN</code></td><td>Maintenance-related (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANKA</code></td><td>Costing inclusion indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANKO</code></td><td>Relevant to engineering or design (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SANVS</code></td><td>Relevant to high-level configuration (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SCHGT</code></td><td>Bulk material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SORTF</code></td><td>Sort number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>STKKZ</code></td><td>Maintenance assembly (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STVKN</code></td><td>BOM item node (inherited) ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>TECHV</code></td><td>Start of the technical status ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>UPSKZ</code></td><td>Has subitems (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALID_TO</code></td><td>Validity end (time stamp) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VGKNT</code></td><td>Previous item node ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>VGPZL</code></td><td>Previous item counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Goods receipt processing time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Person receiving the goods ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -42,7 +144,7 @@
 <p><a href="STAS.html"><code>STAS</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#stpo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STPO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

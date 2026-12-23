@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KLAH tablosu: Sınıf başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA KLAH tablosu: Sınıf başlığı. 4 alanın Türkçe açıklaması ve tipi: MANDT, CLINT, KLART, CLASS.">
+<meta name="description" content="SAP S/4HANA KLAH tablosu: Sınıf başlığı. 49 alanın Türkçe açıklaması ve tipi: MANDT, CLINT, KLART, CLASS, ADATU, ANAME.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KLAH.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KLAH.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KLAH.html">
@@ -24,12 +24,57 @@
 <tr><td><code>CLINT</code></td><td>Sınıfın iç numarası</td><td>NUMC (10)</td></tr>
 <tr><td><code>KLART</code></td><td>Sınıf türü (001: Malzeme, 023: Parti) *</td><td>CHAR (3)</td></tr>
 <tr><td><code>CLASS</code></td><td>Sınıf adı</td><td>CHAR (18)</td></tr>
+<tr><td><code>ADATU</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANAME</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANZUO</code></td><td>Sınıfa atanan nesne sayısı ‡</td><td>-</td></tr>
+<tr><td><code>AUSGD</code></td><td>Standardın yayım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BGRKL</code></td><td>Sınıflandırma yetki grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BGRKP</code></td><td>Sınıf bakımı yetki grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BGRSE</code></td><td>Nesne arama yetki grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BISDT</code></td><td>Geçerlilik bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BNAME</code></td><td>Kullanıcı adı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CLALT</code></td><td>Sınıf kaleminde alternatif gösterilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLMOD</code></td><td>Varsayılan değerler değiştirilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLMUL</code></td><td>Birden çok nesne seçilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLOBK</code></td><td>Bileşen seçimi zorunlu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CVIEW</code></td><td>Sınıf için organizasyon alanı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DINKZ</code></td><td>DIN sınıfı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DISST</code></td><td>Ürün ağacındaki en alt düzey kodu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKAR</code></td><td>Doküman türü ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKNR</code></td><td>Doküman numarası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>DOKTL</code></td><td>Doküman parçası ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DOKVR</code></td><td>Doküman sürümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATALOG</code></td><td>Katalog ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>KDOKAZ</code></td><td>Sınıflandırmada belgeler gösterilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KLAGR</code></td><td>Sınıf grubu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNOBJ</code></td><td>Bağımlılık atanan nesnenin numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>LEIST</code></td><td>Karakteristik tablosu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOCLA</code></td><td>Yerel sınıf (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>NNORM</code></td><td>Standart kuruluşu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>NORMB</code></td><td>Sektör standardı tanımı ‡</td><td>-</td></tr>
+<tr><td><code>NORMN</code></td><td>Standart numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>NRMT1</code></td><td>Standart başlığı, satır 1 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NRMT2</code></td><td>Standart başlığı, satır 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>POTPR</code></td><td>Sınıf kaleminde ortaya çıkan kalem kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAUS</code></td><td>Aynı sınıflandırma kontrolü göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SICHT</code></td><td>İzin verilen organizasyon alanları ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STATU</code></td><td>Sınıflandırma durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VDATU</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VERSD</code></td><td>Sürüm tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VERSI</code></td><td>Plan sürümü; fiili kayıtta boş ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>VERWE</code></td><td>İş yeri kategorisi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VONDT</code></td><td>Geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VWPLA</code></td><td>İş planında kullanılabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VWSTL</code></td><td>Ürün ağacında kullanılabilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WWSKZ</code></td><td>Perakende sınıf türü ‡</td><td>-</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="KSSK.html"><code>KSSK</code></a>, <a href="KSML.html"><code>KSML</code></a>, <a href="SWOR.html"><code>SWOR</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#klah">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KLAH.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

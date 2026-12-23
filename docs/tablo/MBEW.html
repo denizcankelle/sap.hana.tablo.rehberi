@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MBEW tablosu: Malzeme değerlemesi | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MBEW tablosu: Malzeme değerlemesi. 13 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, BWKEY, BWTAR, BKLAS, VPRSV.">
+<meta name="description" content="SAP S/4HANA MBEW tablosu: Malzeme değerlemesi. 107 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, BWKEY, BWTAR, BKLAS, VPRSV.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MBEW.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MBEW.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MBEW.html">
@@ -34,6 +34,100 @@
 <tr><td><code>SALK3</code></td><td>Değerlenmiş stokun tutarı</td><td>CURR</td></tr>
 <tr><td><code>KALN1</code></td><td>Maliyet tahmini numarası</td><td>NUMC (12)</td></tr>
 <tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Değerleme verisinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Değerleme verisinin dönemi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Değerleme kategorisi (ayrı değerleme) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SALKV</code></td><td>Hareketli ortalamaya göre stok tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VMKUM</code></td><td>Önceki dönem stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VMSAL</code></td><td>Önceki dönem stok tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VMVPR</code></td><td>Önceki dönem fiyat kontrolü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VMVER</code></td><td>Önceki dönem hareketli ortalama fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VMSTP</code></td><td>Önceki dönem standart fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VMPEI</code></td><td>Önceki dönem fiyat birimi ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VJKUM</code></td><td>Önceki yıl stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VJSAL</code></td><td>Önceki yıl stok tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VJVER</code></td><td>Önceki yıl hareketli ortalama fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VJSTP</code></td><td>Önceki yıl standart fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>STPRV</code></td><td>Önceki standart fiyat ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>LAEPR</code></td><td>Son fiyat değişikliği tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZKPRS</code></td><td>Gelecek planlanan fiyat ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZKDAT</code></td><td>Gelecek fiyatın geçerlilik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PDATL</code></td><td>Geçerli maliyet tahmininin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PPRDL</code></td><td>Geçerli maliyet tahmininin dönemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KALNR</code></td><td>Malzeme defteri nesne numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>EKLAS</code></td><td>Müşteri siparişi stoku değerleme sınıfı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QKLAS</code></td><td>Proje stoku değerleme sınıfı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MLAST</code></td><td>Malzeme defteri fiyat belirleme (2: İşlem, 3: Tek/çok düzeyli) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLMAA</code></td><td>Malzeme defteri etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Menşe grubu ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>HKMAT</code></td><td>Menşe malzemeyle izlenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWPRS</code></td><td>Vergi fiyatı 1 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWPRH</code></td><td>Ticari fiyat 1 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VKSAL</code></td><td>Satış fiyatıyla stok değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>XBEWM</code></td><td>Değerleme parti biriminden (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABCIW</code></td><td>Değer bazlı dönemsel sayım göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABWKZ</code></td><td>En düşük değer yönteminde değer düşüklüğü göstergesi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>BWPEI</code></td><td>Vergi ve ticari fiyatların fiyat birimi ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>BWPH1</code></td><td>Ticari bilanço değerleme fiyatı, düzey 2 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWPS1</code></td><td>Vergi bilançosu değerleme fiyatı, düzey 2 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>BWSPA</code></td><td>Satış fiyatıyla değerlemede kâr payı ‡</td><td>DEC (6,2)</td></tr>
+<tr><td><code>BWVA1</code></td><td>Gelecek planlı maliyetin değerleme varyantı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWVA2</code></td><td>Cari planlı maliyetin değerleme varyantı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWVA3</code></td><td>Önceki planlı maliyetin değerleme varyantı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKALR</code></td><td>Malzeme miktar yapısıyla maliyetlendirilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FBWST</code></td><td>Gelecek değerleme stratejisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FPLPX</code></td><td>Gelecek planlı fiyatın sabit kısmı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>KALKL</code></td><td>Geçerli maliyet tahmini göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALKV</code></td><td>Önceki maliyet tahmini göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALKZ</code></td><td>Maliyet hesabına girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KALSC</code></td><td>Genel gider anahtarı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KOSGR</code></td><td>Genel gider grubu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZIWL</code></td><td>Değer bazlı malzemede sayım göstergesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LBWST</code></td><td>Cari değerleme stratejisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPLPR</code></td><td>Geçerli maliyet tahmininin fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>LPLPX</code></td><td>Cari planlı fiyatın sabit kısmı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>MTORG</code></td><td>Malzemenin menşei (Brezilya: 0 yerli, 1 ithal) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MTUSE</code></td><td>Malzemenin kullanım amacı (Brezilya) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MYPOL</code></td><td>LIFO havuz numarası ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>OKLAS</code></td><td>Satıcıdaki özel stok için değerleme sınıfı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>OWNPR</code></td><td>Kendi üretimi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PDATV</code></td><td>Önceki tahminin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PDATZ</code></td><td>Gelecek tahminin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>PPERL</code></td><td>Cari standart maliyetin dönemi ‡</td><td>ACCP (6)</td></tr>
+<tr><td><code>PPERV</code></td><td>Önceki standart maliyetin dönemi ‡</td><td>ACCP (6)</td></tr>
+<tr><td><code>PPERZ</code></td><td>Gelecek standart maliyetin dönemi ‡</td><td>ACCP (6)</td></tr>
+<tr><td><code>PPRDV</code></td><td>Önceki tahminin dönemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PPRDZ</code></td><td>Gelecek tahminin dönemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Bakımı yapılan görünümler ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>SPERW</code></td><td>Sayım nedeniyle bloke (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TIMESTAMP</code></td><td>Kaydın zaman damgası ‡</td><td>DEC (15)</td></tr>
+<tr><td><code>VBWST</code></td><td>Önceki değerleme stratejisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERS1</code></td><td>Gelecek maliyet tahmininin sürümü ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VERS2</code></td><td>Cari maliyet tahmininin sürümü ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VERS3</code></td><td>Önceki maliyet tahmininin sürümü ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VJBKL</code></td><td>Önceki yıldaki değerleme sınıfı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VJBWH</code></td><td>Ticari bilanço değerleme fiyatı, düzey 3 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VJBWS</code></td><td>Vergi bilançosu değerleme fiyatı, düzey 3 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VJPEI</code></td><td>Önceki yıldaki fiyat birimi ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>VJSAV</code></td><td>Önceki yılda toplam stok ve standart fiyattan hesaplanan değer ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VJVPR</code></td><td>Önceki yıldaki fiyat kontrolü (S veya V) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VMBKL</code></td><td>Önceki dönemdeki değerleme sınıfı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VMSAV</code></td><td>Önceki dönemde toplam stok ve standart fiyattan hesaplanan değer ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VPLPR</code></td><td>Önceki maliyet tahmininin fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VPLPX</code></td><td>Önceki planlı fiyatın sabit kısmı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>VVJLB</code></td><td>Bir önceki yıldan önceki toplam stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VVJSL</code></td><td>Bir önceki yıldan önceki toplam değer ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>VVMLB</code></td><td>Bir önceki dönemden önceki toplam stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VVSAL</code></td><td>Bir önceki dönemden önceki toplam değer ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WLINL</code></td><td>Son sayım tarihi (değer bazlı) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XLIFO</code></td><td>LIFO veya FIFO değerlemesine girer (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZPLD1</code></td><td>Planlı fiyat 1&#x27;in geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZPLD2</code></td><td>Planlı fiyat 2&#x27;nin geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZPLD3</code></td><td>Planlı fiyat 3&#x27;ün geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZPLP1</code></td><td>Elle girilen planlı fiyat 1 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZPLP2</code></td><td>Elle girilen planlı fiyat 2 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZPLP3</code></td><td>Elle girilen planlı fiyat 3 ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>ZPLPR</code></td><td>Gelecek maliyet tahmininin fiyatı ‡</td><td>CURR (11,2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -44,7 +138,7 @@
 <p><a href="CKMLHD.html"><code>CKMLHD</code></a>, <a href="EBEW.html"><code>EBEW</code></a>, <a href="OBEW.html"><code>OBEW</code></a>, <a href="QBEW.html"><code>QBEW</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mbew">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MBEW.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

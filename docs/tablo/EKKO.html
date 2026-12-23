@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKKO tablosu: Satınalma belgesi başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EKKO tablosu: Satınalma belgesi başlığı. 24 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, BSTYP, BSART, BUKRS, EKORG.">
+<meta name="description" content="SAP S/4HANA EKKO tablosu: Satınalma belgesi başlığı. 95 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, BSTYP, BSART, BUKRS, EKORG.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKKO.html">
@@ -44,6 +44,77 @@
 <tr><td><code>PROCSTAT</code></td><td>İşlem durumu</td><td>CHAR (2)</td></tr>
 <tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>KONNR</code></td><td>Bağlı sözleşme</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABGRU</code></td><td>Ret nedeni; doluysa kalem reddedilmiş ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABSGR</code></td><td>Ret nedeni (teklif) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Adres numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANGDT</code></td><td>Teklif geçerlilik başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANGNR</code></td><td>Satıcının teklif numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUSNR</code></td><td>İhale numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Sipariş tek seferde tam teslim edilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BNDDT</code></td><td>Teklif geçerlilik bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSAKZ</code></td><td>Belge kontrol göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWBDT</code></td><td>Teklif isteğinde son başvuru tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DPAMT</code></td><td>Avans tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DPDAT</code></td><td>Avansın vade tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DPPCT</code></td><td>Avans yüzdesi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>DPTYP</code></td><td>Avans kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Dış ticaret verisi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXTERNALREFERENCEID</code></td><td>Dış sistemdeki referans kimliği ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>EXTERNALSYSTEM</code></td><td>Dış referans sisteminin kimliği ‡</td><td>-</td></tr>
+<tr><td><code>FIXPO</code></td><td>Kesin alım göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRGGR</code></td><td>Onay grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FRGRL</code></td><td>Serbest bırakma onayı tamamlanmadı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRGSX</code></td><td>Onay stratejisi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GWLDT</code></td><td>Müşteri garantisinin başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Fiziksel teslim yeri ‡</td><td>-</td></tr>
+<tr><td><code>HIERARCHY_EXISTS</code></td><td>Sözleşme hiyerarşisinin parçası (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IHRAN</code></td><td>Satıcının teklif tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Karşı tarafın referansı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>INCO2</code></td><td>Teslim koşulu yeri ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Teslim şekli yeri 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Teslim şekli yeri 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Teslim şekli (Incoterms) sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Fiyatlandırma şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KORNR</code></td><td>Düzeltme numarası (çeşitli karşılıklar) ‡</td><td>-</td></tr>
+<tr><td><code>KTWRT</code></td><td>Sözleşme başlığındaki hedef tutar ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KUFIX</code></td><td>Kur sabit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LANDS</code></td><td>Vergi beyan ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LBLIF</code></td><td>Malı alacak satıcı veya müşteri (fason) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LIFRE</code></td><td>Faturayı kesen satıcı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LLIEF</code></td><td>Malı fiilen gönderen satıcı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOGSY</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LPHIS</code></td><td>Teslimat planı dökümü tutulur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPONR</code></td><td>Son kalem numarası ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>MEMORY</code></td><td>Sipariş eksik, beklemeye alındı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEMORYTYPE</code></td><td>Bekletme kategorisi (eksik, taslak) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PINCR</code></td><td>Kalem numarası artışı ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>REASON_CODE</code></td><td>Neden kodu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RELEASE_DATE</code></td><td>Sözleşmenin serbest bırakılma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RETPC</code></td><td>Teminat kesintisi yüzdesi ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>RETTP</code></td><td>Teminat kesintisi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REVNO</code></td><td>Belge sürümü ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>RLWRT</code></td><td>Onay anındaki toplam tutar ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SHIPCOND</code></td><td>Sevkiyat koşulu ‡</td><td>-</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STAFO</code></td><td>İstatistik güncelleme grubu ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STAKO</code></td><td>Koşullar zamana bağlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STATU</code></td><td>Sınıflandırma durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCEG</code></td><td>KDV kayıt numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STCEG_L</code></td><td>Vergi hedef ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SUBMI</code></td><td>Toplu numara (ihale veya kampanya) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TELF1</code></td><td>Telefon ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>UNSEZ</code></td><td>Şirketin kendi referansı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>UPINC</code></td><td>Alt kalem numarası artışı ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>VERKF</code></td><td>Satıcıdaki satış sorumlusu ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>VSART</code></td><td>Sigorta türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VZSKZ</code></td><td>Faiz hesaplama göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEAKT</code></td><td>Mal giriş bildirimi istenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZBD1P</code></td><td>İskonto yüzdesi 1 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD1T</code></td><td>1. iskonto süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD2P</code></td><td>İskonto yüzdesi 2 ‡</td><td>DEC (5,3)</td></tr>
+<tr><td><code>ZBD2T</code></td><td>2. iskonto süresi (gün) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ZBD3T</code></td><td>Net ödeme süresi (gün) ‡</td><td>DEC (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -52,12 +123,12 @@
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="EKPO.html"><code>EKPO</code></a>, <a href="EKEK.html"><code>EKEK</code></a>, <a href="ESLH.html"><code>ESLH</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKAB.html"><code>EKAB</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPA.html"><code>EKPA</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ESSR.html"><code>ESSR</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="VFKP.html"><code>VFKP</code></a></p>
+<p><a href="AUPO.html"><code>AUPO</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKEK.html"><code>EKEK</code></a>, <a href="ESLH.html"><code>ESLH</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKAB.html"><code>EKAB</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPA.html"><code>EKPA</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="EKRS.html"><code>EKRS</code></a>, <a href="ESSR.html"><code>ESSR</code></a>, <a href="EKAN.html"><code>EKAN</code></a>, <a href="EKBEH.html"><code>EKBEH</code></a>, <a href="EKBZH.html"><code>EKBZH</code></a>, <a href="EKEH.html"><code>EKEH</code></a>, <a href="EKETH.html"><code>EKETH</code></a>, <a href="ESUC.html"><code>ESUC</code></a>, <a href="EKUB.html"><code>EKUB</code></a>, <a href="EKBO.html"><code>EKBO</code></a>, <a href="EKPB.html"><code>EKPB</code></a>, <a href="EKDF.html"><code>EKDF</code></a>, <a href="EKEKH.html"><code>EKEKH</code></a>, <a href="EKEHH.html"><code>EKEHH</code></a>, <a href="EKRSDC.html"><code>EKRSDC</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="PKHD.html"><code>PKHD</code></a>, <a href="PKPS.html"><code>PKPS</code></a>, <a href="AFRV.html"><code>AFRV</code></a>, <a href="RSDB.html"><code>RSDB</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="QCPR.html"><code>QCPR</code></a>, <a href="SER08.html"><code>SER08</code></a>, <a href="COFP.html"><code>COFP</code></a>, <a href="VFKP.html"><code>VFKP</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="FMEP.html"><code>FMEP</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PURCHASEORDERAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#ekko">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EKKO.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

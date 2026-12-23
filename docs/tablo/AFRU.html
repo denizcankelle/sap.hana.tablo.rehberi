@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFRU tablosu: Üretim teyitleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA AFRU tablosu: Üretim teyitleri. 19 alanın Türkçe açıklaması ve tipi: MANDT, RUECK, RMZHL, AUFNR, VORNR, BUDAT.">
+<meta name="description" content="SAP S/4HANA AFRU tablosu: Üretim teyitleri. 107 alanın Türkçe açıklaması ve tipi: MANDT, RUECK, RMZHL, AUFNR, VORNR, BUDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFRU.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFRU.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRU.html">
@@ -39,6 +39,94 @@
 <tr><td><code>STZHL</code></td><td>İptal eden veya edilen teyidin sayacı</td><td>NUMC (8)</td></tr>
 <tr><td><code>PERNR</code></td><td>Personel numarası</td><td>NUMC (8)</td></tr>
 <tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABARB</code></td><td>İşleme derecesi (yüzde) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANZMA</code></td><td>Çalışan sayısı ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>APLFL</code></td><td>Operasyon sırası (seri, paralel, alternatif) ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operasyon sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ARBID</code></td><td>İş yerinin iç numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Siparişteki operasyon planı numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUSOR</code></td><td>Açık rezervasyonlar kapatılır (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Muhasebe göstergesi (garanti, iyi niyet gibi) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CANUM</code></td><td>Kapasite sayacı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>CATSBELNR</code></td><td>Zaman çizelgesi (CATS) belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CATSPEINH</code></td><td>CATS fiyat birimi ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>CATSPRICE</code></td><td>CATS fiyatı ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>CATSTCURR</code></td><td>CATS işlem para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>ERZET</code></td><td>Oluşturulma saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXERD</code></td><td>Dış sistemde oluşturma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EXERZ</code></td><td>Dış sistemde oluşturma saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXNAM</code></td><td>Dış sistemde oluşturan kişi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EXTID</code></td><td>Dış anahtar ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GMEIN</code></td><td>Sipariş ölçü birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GMNGA</code></td><td>Teyit edilen iyi miktar (temel birim) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GRUND</code></td><td>Hareket nedeni ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>IDAUE</code></td><td>Fiili sürenin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>IDAUR</code></td><td>Fiili süre ‡</td><td>QUAN (5,1)</td></tr>
+<tr><td><code>IEBD</code></td><td>İşlemenin fiili bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEBZ</code></td><td>İşlemenin fiili bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IEDD</code></td><td>Gerçekleşen bitiş ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEDZ</code></td><td>Operasyonun fiili bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IERD</code></td><td>Hazırlığın fiili bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IERZ</code></td><td>Hazırlığın fiili bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISAD</code></td><td>Sökümün fiili başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISAZ</code></td><td>Sökümün fiili başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISBD</code></td><td>İşlemenin fiili başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISBZ</code></td><td>İşlemenin fiili başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISDD</code></td><td>Gerçekleşen başlangıç ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISDZ</code></td><td>Operasyonun fiili başlangıç saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISERH</code></td><td>Teyit edilen mola süresi ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ISMNE</code></td><td>İşin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISMNU</code></td><td>Fiili iş biriminin sayaç birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISMNW</code></td><td>Fiili iş ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>KAPID</code></td><td>Kapasite numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KAPTPROG</code></td><td>Vardiya ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LEARR</code></td><td>Faaliyet türü ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LEK01</code></td><td>Birinci faaliyet için kalan iş yok (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEKNW</code></td><td>Kalan iş yok (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LICHA</code></td><td>Satıcının parti numarası ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>LOART</code></td><td>Ücret türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Ücret grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operasyon tanımı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MANUR</code></td><td>Teyidin yapılış biçimi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEILR</code></td><td>Dönüm noktası teyidi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MYEAR</code></td><td>Malzeme belgesinin yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>NODAT</code></td><td>Tarihler güncellenmez (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBCHA</code></td><td>Orijinal parti ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>OBMAT</code></td><td>Orijinal partinin malzemesi ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ODAUE</code></td><td>Kalan sürenin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ODAUR</code></td><td>Kalan süre ‡</td><td>QUAN (5,1)</td></tr>
+<tr><td><code>OFE01</code></td><td>Kalan standart değerin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>OFM01</code></td><td>Birinci faaliyet için kalan tahmini değer ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>OFMNE</code></td><td>Kalan işin birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>OFMNU</code></td><td>Tahmini iş birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>OFMNW</code></td><td>Kalan tahmini iş ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>ORIGF</code></td><td>Kaydın kaynağı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORIND</code></td><td>Teyidin geldiği uygulama ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Hizmet paketi numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PDSNR</code></td><td>Zaman kaydı numarası ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>PEDD</code></td><td>Teyitten gelen tahmini bitiş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PEDZ</code></td><td>Teyitten gelen tahmini bitiş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PRZ01</code></td><td>İş süreci ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>QUALF</code></td><td>Gereken nitelik ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RMZHL_MST</code></td><td>Asıl teyidin sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RUECK_MST</code></td><td>Asıl teyidin numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SATZA</code></td><td>Olay türü (giriş, çıkış gibi) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SCHGRUP</code></td><td>Vardiya grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SKOKRS</code></td><td>Gönderen masraf yerinin kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SKOSTL</code></td><td>Gönderen masraf yeri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SMENG</code></td><td>Fiyatlandırma kademe miktarı ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPLIT</code></td><td>Bölünme numarası ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>STNDR</code></td><td>Standart teyit (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUMNR</code></td><td>Üst operasyonun düğümü ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>UCCHA</code></td><td>Süreç partisi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>UCMAT</code></td><td>Orijinal parti için referans malzeme ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>WABLNR</code></td><td>Malzeme belgesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WEBLNR</code></td><td>Hatalı hareket kaydının numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZAUSW</code></td><td>Zaman kartı numarası ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZCODE</code></td><td>Standart değer kodunun referansı ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZEIER</code></td><td>Mola süresi birimi ‡</td><td>UNIT (3)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -49,7 +137,7 @@
 <p><code>I_MFGORDERCONFIRMATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#afru">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AFRU.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

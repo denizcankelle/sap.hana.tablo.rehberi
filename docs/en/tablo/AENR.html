@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AENR table: Engineering change master record | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AENR: Engineering change master record. Descriptions and types of its 27 fields: MANDT, AENNR, AENST, AENBE, DATUV, TECHV.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AENR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AENR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AENR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AENR", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AENR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m22">Configuration, Change and Document Management</a></nav>
+<h1><code>AENR</code> table</h1>
+<p>Engineering change master record ‡. Part of the Configuration, Change and Document Management module in the SAP S/4HANA database.</p>
+<p class="not">Holds the validity date of changes to bills of material, routings and materials. Fields such as <code>STPO.AENNR</code> link to this number.</p>
+<p>Primary key: <code>MANDT, AENNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>AENNR</code></td><td>Change number</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENST</code></td><td>Status of the change number</td><td>NUMC (2)</td></tr>
+<tr><td><code>AENBE</code></td><td>Authorization group</td><td>CHAR (4)</td></tr>
+<tr><td><code>DATUV</code></td><td>Validity start</td><td>DATS (8)</td></tr>
+<tr><td><code>TECHV</code></td><td>Start of the technical status</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>AETXT</code></td><td>Description of the change number</td><td>CHAR (40)</td></tr>
+<tr><td><code>LTXSP</code></td><td>Language of the long text</td><td>LANG (1)</td></tr>
+<tr><td><code>AEGRU</code></td><td>Reason for change</td><td>CHAR (40)</td></tr>
+<tr><td><code>CCART</code></td><td>Change type</td><td>NUMC (3)</td></tr>
+<tr><td><code>DYDAT</code></td><td>Validity date is determined dynamically (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEFUN</code></td><td>Function of the change number (request, order, package)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UESTR</code></td><td>Can be overwritten in case of conflicting changes (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RLKEY</code></td><td>Release key</td><td>NUMC (2)</td></tr>
+<tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLINT</code></td><td>Internal number of the class</td><td>NUMC (10)</td></tr>
+<tr><td><code>AERNG</code></td><td>Rank of the change number</td><td>NUMC (2)</td></tr>
+<tr><td><code>RLDAT</code></td><td>Date on which the release key was changed</td><td>DATS (8)</td></tr>
+<tr><td><code>RLTIM</code></td><td>Time at which the release key was changed</td><td>TIMS (6)</td></tr>
+<tr><td><code>TEREL</code></td><td>Technical release was made (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUDAT</code></td><td>End of the statutory transition period</td><td>DATS (8)</td></tr>
+<tr><td><code>FLUSE</code></td><td>A change number was used (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERLED</code></td><td>Document completed (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VBSN.html"><code>VBSN</code></a>, <a href="AFFV.html"><code>AFFV</code></a>, <a href="AENV.html"><code>AENV</code></a>, <a href="AEOI.html"><code>AEOI</code></a>, <a href="AEDT.html"><code>AEDT</code></a>, <a href="AEEF.html"><code>AEEF</code></a>, <a href="CUCO.html"><code>CUCO</code></a>, <a href="CUOB.html"><code>CUOB</code></a>, <a href="CUKB.html"><code>CUKB</code></a>, <a href="CUKN.html"><code>CUKN</code></a>, <a href="CUXREF.html"><code>CUXREF</code></a>, <a href="IBIN.html"><code>IBIN</code></a>, <a href="IBST.html"><code>IBST</code></a>, <a href="IBSP.html"><code>IBSP</code></a></p>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/23-siniflandirma-degisiklik.md#aenr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AENR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBKD tablosu: Satış belgesi ticari verileri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA VBKD tablosu: Satış belgesi ticari verileri. 11 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, ZTERM, INCO1, FKDAT.">
+<meta name="description" content="SAP S/4HANA VBKD tablosu: Satış belgesi ticari verileri. 79 alanın Türkçe açıklaması ve tipi: MANDT, VBELN, POSNR, ZTERM, INCO1, FKDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBKD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBKD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBKD.html">
@@ -32,6 +32,74 @@
 <tr><td><code>BSTKD</code></td><td>Müşterinin sipariş numarası</td><td>CHAR (35)</td></tr>
 <tr><td><code>KDGRP</code></td><td>Müşteri grubu</td><td>CHAR (2)</td></tr>
 <tr><td><code>BZIRK</code></td><td>Satış bölgesi</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABSSC</code></td><td>Ödeme garantisi şeması ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ABTNR</code></td><td>Bölümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ACDATV</code></td><td>Tahakkuk dönemi başlangıç kuralı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AKKUR</code></td><td>Akreditif kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>AKPRZ</code></td><td>Amortisman yüzdesi (finansal belge) ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>AKWAE</code></td><td>Akreditif para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Muhasebe göstergesi (garanti, iyi niyet gibi) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSARK</code></td><td>Müşteri siparişi türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSARK_E</code></td><td>Teslim alanın sipariş türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTDK</code></td><td>Müşteri sipariş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTDK_E</code></td><td>Teslim alanın sipariş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BSTKD_E</code></td><td>Teslim alanın sipariş numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>BSTKD_M</code></td><td>Müşteri sipariş numarası (arama terimi) ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>DELCO</code></td><td>Teslim süresi anahtarı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EMPST</code></td><td>Teslim alma noktası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>FAKTF</code></td><td>Faturalama biçimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FBUDA</code></td><td>Hizmetin verildiği tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FFPRF</code></td><td>Kaynak kalem profili (DIP, kaynak kullanımlı faturalama) ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FPLNR</code></td><td>Fatura planı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>IHREZ</code></td><td>Karşı tarafın referansı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>IHREZ_E</code></td><td>Teslim alanın referansı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>INCO2</code></td><td>Teslim koşulu yeri ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Teslim şekli yeri 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Teslim şekli yeri 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Teslim şekli (Incoterms) sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KDKG1</code></td><td>Müşteri koşul grubu 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG2</code></td><td>Müşteri koşul grubu 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG3</code></td><td>Müşteri koşul grubu 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG4</code></td><td>Müşteri koşul grubu 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG5</code></td><td>Müşteri koşul grubu 5 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KONDA</code></td><td>Fiyat grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KTGRD</code></td><td>Hesap tayin grubu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KURRF_DAT</code></td><td>Muhasebe kurunun tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KURSK_DAT</code></td><td>Fiyatlandırma kurunun tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Siparişler tek teslimatta birleştirilebilir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Finansal belge (akreditif) numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MANSP</code></td><td>İhtar blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MNDID</code></td><td>SEPA talimat numarası ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>MRNKZ</code></td><td>Fatura sonradan elle işlenir (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSCHL</code></td><td>İhtar anahtarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERFK</code></td><td>Fatura tarihleri takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERRL</code></td><td>Fatura listesi takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PLTYP</code></td><td>Fiyat listesi türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PODKZ</code></td><td>Teslim teyidi (POD) aranır ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POPER</code></td><td>Kayıt dönemi (3 hane) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>POSEX_E</code></td><td>Teslim alanın siparişindeki kalem numarası ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>PRSDT</code></td><td>Fiyatlandırma ve kur tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>REVEVTYP</code></td><td>Gelir olayı türü ‡</td><td>-</td></tr>
+<tr><td><code>REVSP</code></td><td>Gelir dağıtım türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RRREL</code></td><td>Gelir tanıma kategorisi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SDABW</code></td><td>Özel sevkiyat göstergesi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SEPON</code></td><td>SEPA ile ilgili (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCUR</code></td><td>İstatistik kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>STEUC</code></td><td>Gümrük tarife (GTİP) kodu ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TRATY</code></td><td>Taşıma aracı türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TRMTYP</code></td><td>Taşıma aracı ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>VALDT</code></td><td>Sabit valör tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VALTG</code></td><td>Ek valör günü ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VKONT</code></td><td>Aralığın ilk hesabı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VSART</code></td><td>Sigorta türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VTREF</code></td><td>Karşı sözleşme numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>WAKTION</code></td><td>Promosyon numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WKKUR</code></td><td>Değer sözleşmesinin kuru ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>WKWAE</code></td><td>Değer sözleşmesinin para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WMINR</code></td><td>Ürün kataloğu numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -41,7 +109,7 @@
 <p><code>I_SALESDOCUMENT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbkd">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VBKD.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

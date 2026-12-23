@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>COBK tablosu: Kontrol belgesi başlığı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA COBK tablosu: Kontrol belgesi başlığı. 13 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, BELNR, GJAHR, BUDAT, BLDAT.">
+<meta name="description" content="SAP S/4HANA COBK tablosu: Kontrol belgesi başlığı. 39 alanın Türkçe açıklaması ve tipi: MANDT, KOKRS, BELNR, GJAHR, BUDAT, BLDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COBK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/COBK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/COBK.html">
@@ -33,12 +33,38 @@
 <tr><td><code>VERSN</code></td><td>Sürüm</td><td>CHAR (3)</td></tr>
 <tr><td><code>REFBN</code></td><td>Kaynak belge numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>STOKZ</code></td><td>Ters kaydı yapılmış</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWTYP</code></td><td>Referans işlem ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>PERAB</code></td><td>Dönem ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>ALEBN</code></td><td>ALE ile gelen kaynak belge ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWORG</code></td><td>Referans organizasyon birimleri ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AWSYS</code></td><td>Kaynak mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLART</code></td><td>Belge türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CPUTM</code></td><td>Sisteme giriş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>CTYP1</code></td><td>Para birimi türü 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP2</code></td><td>Para birimi türü 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP3</code></td><td>Para birimi türü 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CTYP4</code></td><td>Para birimi türü 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DELBZ</code></td><td>Silinen belge satırı sayısı ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KURST</code></td><td>Kur türü (M: Ortalama) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KWAER</code></td><td>Hesap para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>LOGSYSTEM</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ORGVG</code></td><td>Orijinal kontrol işlemi ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>PERBI</code></td><td>Belgenin bitiş dönemi ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>REFBK</code></td><td>Referans belgenin şirket kodu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REFBT</code></td><td>Referans belgenin türü (talep, sipariş, fon ayırma gibi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFGJ</code></td><td>Referans belgenin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>STFLG</code></td><td>Belge ters kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUMBZ</code></td><td>Özetlenen belge satırı sayısı ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>TIMESTMP</code></td><td>Kaydın zaman damgası ‡</td><td>DEC (16)</td></tr>
+<tr><td><code>VALDT</code></td><td>Sabit valör tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VARNR</code></td><td>Giriş ekranı varyantı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WSDAT</code></td><td>Değerleme (kur) tarihi ‡</td><td>DATS (8)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="COEP.html"><code>COEP</code></a></p>
+<p><a href="COEP.html"><code>COEP</code></a>, <a href="COEJ.html"><code>COEJ</code></a>, <a href="COEJL.html"><code>COEJL</code></a>, <a href="COEJR.html"><code>COEJR</code></a>, <a href="COEPL.html"><code>COEPL</code></a>, <a href="COEPR.html"><code>COEPR</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/03-kontrol.md#cobk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/COBK.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MSKA tablosu: Müşteri siparişi stoku | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MSKA tablosu: Müşteri siparişi stoku. 11 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
+<meta name="description" content="SAP S/4HANA MSKA tablosu: Müşteri siparişi stoku. 31 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, LGORT, CHARG, SOBKZ.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MSKA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MSKA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MSKA.html">
@@ -32,6 +32,26 @@
 <tr><td><code>KALAB</code></td><td>Serbest kullanılabilir stok</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KAINS</code></td><td>Kalite kontrol stoku</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KASPE</code></td><td>Bloke stok</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Stok verisinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFMON</code></td><td>Stok verisinin dönemi ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KAEIN</code></td><td>Kısıtlı kullanım stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KASPR</code></td><td>Sayım blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLA</code></td><td>Önceki dönem: serbest stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAVIN</code></td><td>Önceki dönem: kalite stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAVSP</code></td><td>Önceki dönem: bloke stok ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KADLL</code></td><td>Son sayım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KAFLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (sonraki yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAFLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (sonraki yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAFLS</code></td><td>Bloke stok için sayım göstergesi (sonraki yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILL</code></td><td>Serbest kullanım stoku için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAILS</code></td><td>Bloke stok için sayım göstergesi (cari yıl) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAJIN</code></td><td>Cari sayım göstergesinin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>KAVEI</code></td><td>Önceki dönemde kısıtlı kullanım stoku ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KAVLL</code></td><td>Serbest kullanım stoku için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLQ</code></td><td>Kalite kontroldeki stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KAVLS</code></td><td>Bloke stok için sayım göstergesi (önceki dönem) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -45,7 +65,7 @@
 <p><code>I_MATERIALSTOCK</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#mska">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MSKA.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

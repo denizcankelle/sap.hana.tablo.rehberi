@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADRC tablosu: Merkezi adresler | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA ADRC tablosu: Merkezi adresler. 14 alanın Türkçe açıklaması ve tipi: CLIENT, ADDRNUMBER, DATE_FROM, NATION, NAME1, NAME2.">
+<meta name="description" content="SAP S/4HANA ADRC tablosu: Merkezi adresler. 92 alanın Türkçe açıklaması ve tipi: CLIENT, ADDRNUMBER, DATE_FROM, NATION, NAME1, NAME2.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ADRC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ADRC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ADRC.html">
@@ -34,12 +34,90 @@
 <tr><td><code>REGION</code></td><td>Bölge / il kodu</td><td>CHAR (3)</td></tr>
 <tr><td><code>COUNTRY</code></td><td>Ülke anahtarı</td><td>CHAR (3)</td></tr>
 <tr><td><code>TEL_NUMBER</code></td><td>Telefon</td><td>CHAR (30)</td></tr>
+<tr><td><code>ADDR_GROUP</code></td><td>Adres grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ADRC_UUID</code></td><td>Adresin benzersiz kimliği (UUID) ‡</td><td>RAW (16)</td></tr>
+<tr><td><code>BUILDING</code></td><td>Bina numarası veya kodu ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>CHCKSTATUS</code></td><td>Adresin şehir dosyasına göre kontrol durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CITYH_CODE</code></td><td>Farklı ikamet şehrinin kodu ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CITYP_CODE</code></td><td>Semt kodu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>CITY_CODE</code></td><td>Şehir kodu ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CITY_CODE2</code></td><td>Posta kutusu için şehir kodu ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>COUNTY</code></td><td>İlçe ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>COUNTY_CODE</code></td><td>İlçe kodu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>DATE_TO</code></td><td>Geçerlilik bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DEFLT_COMM</code></td><td>Tercih edilen iletişim yöntemi (INT: E-posta, FAX, LET: Mektup) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>DELI_SERV_NUMBER</code></td><td>Dağıtım hizmeti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DELI_SERV_TYPE</code></td><td>Dağıtım hizmeti türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DONT_USE_P</code></td><td>Posta kutusu adresine teslim edilemez nedeni ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DONT_USE_S</code></td><td>Sokak adresine teslim edilemez nedeni ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EXTENSION1</code></td><td>Ek iletişim bilgisi (veri hattı) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EXTENSION2</code></td><td>Ek iletişim bilgisi (telebox) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>FAX_EXTENS</code></td><td>Faks dahilisi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FAX_NUMBER</code></td><td>Faks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>FLAGCOMM10</code></td><td>Yazıcı tanımlı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM11</code></td><td>SSF imza adresi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM12</code></td><td>İnternet veya FTP adresi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM13</code></td><td>Çağrı cihazı var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM2</code></td><td>Telefon numarası var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM3</code></td><td>Faks numarası var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM4</code></td><td>Teleteks numarası var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM5</code></td><td>Teleks numarası var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM6</code></td><td>E-posta adresi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM7</code></td><td>SAP içi posta adresi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM8</code></td><td>X.400 adresi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLAGCOMM9</code></td><td>RFC hedefi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLOOR</code></td><td>Kat ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HOME_CITY</code></td><td>Posta şehrinden farklı ikamet şehri ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>HOUSE_NUM2</code></td><td>Kapı numarası eki ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>HOUSE_NUM3</code></td><td>Kapı numarası aralığı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LANGU</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>LANGU_CREA</code></td><td>Adresin oluşturulduğu dil ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>LOCATION</code></td><td>Sokak satırı 5 (yer tarifi) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MC_CITY1</code></td><td>Arama terimi: şehir ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_COUNTY</code></td><td>Arama terimi: ilçe ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_NAME1</code></td><td>Arama terimi: ad ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_STREET</code></td><td>Arama terimi: sokak ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MC_TOWNSHIP</code></td><td>Arama terimi: bucak ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>NAME3</code></td><td>Ad 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Ad 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME_CO</code></td><td>Eliyle (c/o) adı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>NAME_TEXT</code></td><td>Birleştirilmiş ad ‡</td><td>CHAR (80)</td></tr>
+<tr><td><code>PCODE1_EXT</code></td><td>Şehir posta kodunun eki ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PCODE2_EXT</code></td><td>Posta kutusu posta kodunun eki ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PCODE3_EXT</code></td><td>Kurum posta kodunun eki ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PERS_ADDR</code></td><td>Kişisel adres (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>POSTALAREA</code></td><td>Posta dağıtım bölgesi ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>POST_CODE2</code></td><td>Posta kutusunun posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>POST_CODE3</code></td><td>Kuruma özel posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PO_BOX</code></td><td>Posta kutusu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PO_BOX_CTY</code></td><td>Posta kutusunun ülkesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>PO_BOX_LOBBY</code></td><td>Posta kutusu merkezi ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PO_BOX_LOC</code></td><td>Posta kutusunun şehri ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>PO_BOX_NUM</code></td><td>Numarasız posta kutusu (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PO_BOX_REG</code></td><td>Posta kutusunun bölgesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>REGIOGROUP</code></td><td>Bölgesel yapı grubu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>ROOMNUMBER</code></td><td>Oda veya daire numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SORT1</code></td><td>Arama terimi 1 ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT2</code></td><td>Toplu basımda ikinci sıralama ölçütü ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>SORT_PHN</code></td><td>Ses benzerliğine göre arama alanı ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STREETABBR</code></td><td>Sokak adının kısaltması ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STREETCODE</code></td><td>Sokak kodu ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>STR_SUPPL1</code></td><td>Sokak satırı 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STR_SUPPL2</code></td><td>Sokak satırı 3 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STR_SUPPL3</code></td><td>Sokak satırı 4 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>TAXJURCODE</code></td><td>Vergi bölgesi kodu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TEL_EXTENS</code></td><td>Dahili numara ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TIME_ZONE</code></td><td>Saat dilimi ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>TITLE</code></td><td>Hitap anahtarı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>TOWNSHIP</code></td><td>Bucak ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>TOWNSHIP_CODE</code></td><td>Bucak kodu ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>TRANSPZONE</code></td><td>Taşıma bölgesi (rota belirlemede) ‡</td><td>CHAR (10)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="BUT020.html"><code>BUT020</code></a>, <a href="ADR6.html"><code>ADR6</code></a>, <a href="ADR12.html"><code>ADR12</code></a>, <a href="ADR2.html"><code>ADR2</code></a>, <a href="ADR3.html"><code>ADR3</code></a>, <a href="BUT021_FS.html"><code>BUT021_FS</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="USR21.html"><code>USR21</code></a></p>
+<p><a href="BUT020.html"><code>BUT020</code></a>, <a href="ADR6.html"><code>ADR6</code></a>, <a href="ADR12.html"><code>ADR12</code></a>, <a href="ADR2.html"><code>ADR2</code></a>, <a href="ADR3.html"><code>ADR3</code></a>, <a href="BUT021_FS.html"><code>BUT021_FS</code></a>, <a href="ADCP.html"><code>ADCP</code></a>, <a href="ADRCT.html"><code>ADRCT</code></a>, <a href="BUT052.html"><code>BUT052</code></a>, <a href="ADRU.html"><code>ADRU</code></a>, <a href="ADR7.html"><code>ADR7</code></a>, <a href="ADR9.html"><code>ADR9</code></a>, <a href="ADR10.html"><code>ADR10</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="USR21.html"><code>USR21</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#adrc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ADRC.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

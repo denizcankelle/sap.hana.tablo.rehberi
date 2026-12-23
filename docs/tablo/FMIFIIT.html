@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FMIFIIT tablosu: Fon yönetimi: muhasebeden gelen fiili kalemler | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA FMIFIIT tablosu: Fon yönetimi: muhasebeden gelen fiili kalemler. 61 alanın Türkçe açıklaması ve tipi: MANDT, FMBELNR, FIKRS, FMBUZEI, BTART, RLDNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMIFIIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMIFIIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FMIFIIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FMIFIIT", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FMIFIIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m20">Bütçe ve Fon Yönetimi</a></nav>
+<h1><code>FMIFIIT</code> tablosu</h1>
+<p>Fon yönetimi: muhasebeden gelen fiili kalemler ‡. SAP S/4HANA veritabanında, Bütçe ve Fon Yönetimi modülünde yer alır.</p>
+<p class="not">Mali merkez, fon ve bütçe kalemi bazında gerçekleşmeleri verir. Taahhütler (<code>FMIOI</code>) ayrıca okunmalıdır; fatura ve ödeme aynı harcama için ayrı değer türlerinde yer alabilir, toplarken <code>WRTTP</code> alanına göre ayırın.</p>
+<p>Birincil anahtar: <code>MANDT, FMBELNR, FIKRS, FMBUZEI, BTART, RLDNR, GJAHR, STUNR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>FMBELNR</code></td><td>Fon yönetimi belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Mali yönetim alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>FMBUZEI</code></td><td>Fon yönetimi belge satırı</td><td>NUMC (3)</td></tr>
+<tr><td><code>BTART</code></td><td>Tutar türü (0100: Orijinal, 0200: Azaltma)</td><td>CHAR (4)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Defter</td><td>CHAR (2)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Mali yıl</td><td>NUMC (4)</td></tr>
+<tr><td><code>STUNR</code></td><td>Satırı benzersiz yapan sıra numarası</td><td>CHAR (16)</td></tr>
+<tr><td><code>ZHLDT</code></td><td>Ödeme tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>GNJHR</code></td><td>Nakit etkisinin yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERIO</code></td><td>Dönem</td><td>NUMC (3)</td></tr>
+<tr><td><code>CFSTAT</code></td><td>Yıl sonu devir durumu</td><td>NUMC (2)</td></tr>
+<tr><td><code>CFSTATSV</code></td><td>Yıl sonu devir durumunun yedeği</td><td>NUMC (2)</td></tr>
+<tr><td><code>CFCNT</code></td><td>Yıl sonu devir sayısı</td><td>NUMC (2)</td></tr>
+<tr><td><code>OBJNRZ</code></td><td>Hesap tayini nesne numarası</td><td>CHAR (22)</td></tr>
+<tr><td><code>TRBTR</code></td><td>İşlem para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FKBTR</code></td><td>Mali yönetim alanı para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>FISTL</code></td><td>Mali merkez</td><td>CHAR (16)</td></tr>
+<tr><td><code>FONDS</code></td><td>Fon</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIPEX</code></td><td>Bütçe kalemi (taahhüt kalemi)</td><td>CHAR (24)</td></tr>
+<tr><td><code>FAREA</code></td><td>Fonksiyonel alan</td><td>CHAR (16)</td></tr>
+<tr><td><code>MEASURE</code></td><td>Fonlanan program</td><td>CHAR (24)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe</td><td>CHAR (20)</td></tr>
+<tr><td><code>BUS_AREA</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Değer türü (54: Fatura, 57: Ödeme, 58: Avans talebi, 61: Avans, 66: Aktarım kaydı)</td><td>CHAR (2)</td></tr>
+<tr><td><code>VRGNG</code></td><td>İşlem (iş hareketi)</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>STATS</code></td><td>İstatistiki kayıt göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>TWAER</code></td><td>İşlem para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>CFLEV</code></td><td>Devir düzeyi</td><td>CHAR (1)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>FMVOR</code></td><td>Belge satırının sınıfı</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Bütçe dönemi</td><td>CHAR (10)</td></tr>
+<tr><td><code>HKONT</code></td><td>Ana hesap</td><td>CHAR (10)</td></tr>
+<tr><td><code>VOBUKRS</code></td><td>Ödeme belgesinin şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>VOGJAHR</code></td><td>Ödeme belgesinin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>VOBELNR</code></td><td>Ödeme belgesinin numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>VOBUZEI</code></td><td>Ödeme belgesinin kalemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>KNGJAHR</code></td><td>Muhasebe belgesinin mali yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>KNBELNR</code></td><td>Muhasebe belgesinin numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNBUZEI</code></td><td>Muhasebe belgesinin kalemi</td><td>NUMC (3)</td></tr>
+<tr><td><code>SKNTO</code></td><td>İskonto tutarı (şirket kodu para birimi)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>RDIFF</code></td><td>Gerçekleşen kur farkı (yerel para birimi)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>PAYFLG</code></td><td>Ödeme durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>VBUND</code></td><td>Ticari ortak şirket</td><td>CHAR (6)</td></tr>
+<tr><td><code>XREF3</code></td><td>Referans anahtarı 3</td><td>CHAR (20)</td></tr>
+<tr><td><code>PUMETH</code></td><td>Ödeme güncelleme yöntemi</td><td>CHAR (4)</td></tr>
+<tr><td><code>VREFBT</code></td><td>Önceki belgenin kategorisi</td><td>NUMC (3)</td></tr>
+<tr><td><code>VREFBN</code></td><td>Önceki belgenin numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>VRFORG</code></td><td>Önceki belgenin organizasyonu</td><td>CHAR (10)</td></tr>
+<tr><td><code>VRFPOS</code></td><td>Önceki belgenin kalemi</td><td>NUMC (5)</td></tr>
+<tr><td><code>VRFKNT</code></td><td>Önceki belgenin hesap tayini</td><td>NUMC (5)</td></tr>
+<tr><td><code>VRFTYP</code></td><td>Referans işlem türü</td><td>CHAR (5)</td></tr>
+<tr><td><code>VRFSYS</code></td><td>Önceki belgenin mantıksal sistemi</td><td>CHAR (10)</td></tr>
+<tr><td><code>FMXDOCNR</code></td><td>Fon yönetimi referans belgesi</td><td>CHAR (10)</td></tr>
+<tr><td><code>FMXYEAR</code></td><td>Fon yönetimi referans yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>FMXDOCLN</code></td><td>Fon yönetimi referans belgesinin satırı</td><td>NUMC (6)</td></tr>
+<tr><td><code>FMXZEKKN</code></td><td>Fon yönetimi referans hesap tayini sırası</td><td>NUMC (5)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>GRANT_NBR</code></td><td><a href="GMGR.html"><code>GMGR</code></a></td><td>GRANT_NBR eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>FIKRS</code></td><td><a href="FM01.html"><code>FM01</code></a></td><td>FIKRS eşit</td></tr>
+<tr><td><code>FIKRS, FISTL</code></td><td><a href="FMFCTR.html"><code>FMFCTR</code></a></td><td>FIKRS eşit, FISTL = FMFCTR.FICTR</td></tr>
+<tr><td><code>FIKRS, FIPEX</code></td><td><a href="FMCI.html"><code>FMCI</code></a></td><td>Alanların hepsi eşit</td></tr>
+<tr><td><code>KNBELNR, KNGJAHR, BUKRS</code></td><td><a href="BKPF.html"><code>BKPF</code></a></td><td>KNBELNR = BKPF.BELNR, KNGJAHR = BKPF.GJAHR, BUKRS eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/21-butce-fon.md#fmifiit">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FMIFIIT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

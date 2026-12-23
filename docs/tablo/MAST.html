@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MAST tablosu: Malzeme ile ürün ağacı bağlantısı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA MAST tablosu: Malzeme ile ürün ağacı bağlantısı. 8 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, STLAN, STLNR, STLAL.">
+<meta name="description" content="SAP S/4HANA MAST tablosu: Malzeme ile ürün ağacı bağlantısı. 13 alanın Türkçe açıklaması ve tipi: MANDT, MATNR, WERKS, STLAN, STLNR, STLAL.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MAST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MAST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MAST.html">
@@ -28,6 +28,11 @@
 <tr><td><code>STLAL</code></td><td>Alternatif ürün ağacı</td><td>CHAR (2)</td></tr>
 <tr><td><code>LOSVN</code></td><td>Lot aralığı başlangıcı</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>LOSBS</code></td><td>Lot aralığı bitişi</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANNAM</code></td><td>Oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>CSLTY</code></td><td>Konfigüre edilmiş malzeme (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -39,7 +44,7 @@
 <p><a href="MKAL.html"><code>MKAL</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/09-uretim.md#mast">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MAST.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

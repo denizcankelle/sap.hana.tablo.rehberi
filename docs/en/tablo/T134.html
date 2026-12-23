@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>T134 table: Material types | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table T134: Material types. Descriptions and types of its 6 fields: MANDT, MTART, MTREF, NUMKI, NUMKE, KKREF.">
+<meta name="description" content="SAP S/4HANA table T134: Material types. Descriptions and types of its 31 fields: MANDT, MTART, MTREF, NUMKI, NUMKE, KKREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T134.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T134.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T134.html">
@@ -22,18 +22,45 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
 <tr><td><code>MTART</code></td><td>Material type (ROH: Raw material, HALB: Semifinished product, FERT: Finished product, HIBE: Operating supplies)</td><td>CHAR (4)</td></tr>
-<tr><td><code>MTREF</code></td><td>Reference material type</td><td>-</td></tr>
+<tr><td><code>MTREF</code></td><td>Reference material type</td><td>CHAR (4)</td></tr>
 <tr><td><code>NUMKI</code></td><td>Internal number range</td><td>CHAR (2)</td></tr>
 <tr><td><code>NUMKE</code></td><td>External number range</td><td>CHAR (2)</td></tr>
 <tr><td><code>KKREF</code></td><td>Account category reference</td><td>CHAR (4)</td></tr>
+<tr><td><code>ARANZ</code></td><td>Display authorization only (material) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ARDEL</code></td><td>Time to pass before deletion ‡</td><td>-</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSEXT</code></td><td>External procurement is allowed ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSINT</code></td><td>In-house production is allowed ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CLASS</code></td><td>User group ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>CTYPE</code></td><td>Class type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKALR</code></td><td>Material is costed with a quantity structure (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ENVOP</code></td><td>External numbers can be assigned without a check (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FLREF</code></td><td>Field reference ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>KZGRP</code></td><td>Grouping indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKFG</code></td><td>Material is configurable (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZMPN</code></td><td>Material type of the manufacturer part ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPIP</code></td><td>Pipeline material mandatory indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZPRC</code></td><td>Process material indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZRAC</code></td><td>Returnable packaging logistics is mandatory (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVPR</code></td><td>Price control type is mandatory (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MBREF</code></td><td>Screen reference: material type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSTAE</code></td><td>Cross-plant material status ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRDRU</code></td><td>Price is printed on the label (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PSTAT</code></td><td>Maintained views ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>VMTPO</code></td><td>Proposed item category group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VPRSV</code></td><td>Price control (S: Standard price, V: Moving average) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VTYPE</code></td><td>Version category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WMAKG</code></td><td>Material type ID ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>MTART</code></td><td><a href="T134T.html"><code>T134T</code></a></td><td>MTART is equal</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="T134M.html"><code>T134M</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#t134">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T134.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

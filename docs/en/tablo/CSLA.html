@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CSLA table: Activity types | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table CSLA: Activity types. Descriptions and types of its 8 fields: MANDT, KOKRS, LSTAR, DATBI, DATAB, LEINH.">
+<meta name="description" content="SAP S/4HANA table CSLA: Activity types. Descriptions and types of its 22 fields: MANDT, KOKRS, LSTAR, DATBI, DATAB, LEINH.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSLA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CSLA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CSLA.html">
@@ -28,6 +28,20 @@
 <tr><td><code>LEINH</code></td><td>Activity unit of measure</td><td>UNIT (3)</td></tr>
 <tr><td><code>LATYP</code></td><td>Activity type category</td><td>CHAR (1)</td></tr>
 <tr><td><code>VKSTA</code></td><td>Secondary cost element used to allocate the activity</td><td>CHAR (10)</td></tr>
+<tr><td><code>AUSEH</code></td><td>Unit of measure for output ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>AUSFK</code></td><td>Output factor ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>ERSDA</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FIXVO</code></td><td>Fixed costs are pre-distributed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Cost origin ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>KSTTY</code></td><td>Cost center categories for which the activity type is valid ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>LATYPI</code></td><td>Activity type category for actual postings ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANIST</code></td><td>Actual quantity is entered manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MANPLAN</code></td><td>Planned quantity is entered manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRKZ</code></td><td>Activity type is locked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TARKZ</code></td><td>Price indicator ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TARKZ_I</code></td><td>Determination method of the actual allocation price ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>USNAM</code></td><td>User ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>YRATE</code></td><td>Average price is used within the year (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -40,7 +54,7 @@
 <p><code>I_COSTCENTERACTIVITYTYPE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#csla">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CSLA.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

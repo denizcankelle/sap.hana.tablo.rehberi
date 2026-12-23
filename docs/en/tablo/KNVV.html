@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNVV table: Customer master (sales area) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KNVV: Customer master (sales area). Descriptions and types of its 24 fields: MANDT, KUNNR, VKORG, VTWEG, SPART, VKBUR.">
+<meta name="description" content="SAP S/4HANA table KNVV: Customer master (sales area). Descriptions and types of its 77 fields: MANDT, KUNNR, VKORG, VTWEG, SPART, VKBUR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVV.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNVV.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNVV.html">
@@ -44,6 +44,59 @@
 <tr><td><code>LIFSD</code></td><td>Delivery block</td><td>CHAR (2)</td></tr>
 <tr><td><code>FAKSD</code></td><td>Billing block</td><td>CHAR (2)</td></tr>
 <tr><td><code>LOEVM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AGREL</code></td><td>Relevant to agency business workflow (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANTLF</code></td><td>Maximum number of partial deliveries allowed per item ‡</td><td>DEC (1)</td></tr>
+<tr><td><code>AUTLF</code></td><td>Order is delivered completely in one delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AWAHR</code></td><td>Probability that the order will be realized (percent) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BLIND</code></td><td>Document index is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BOIDT</code></td><td>Date up to which the rebate index is current ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BOKRE</code></td><td>Customer is eligible for rebate agreements (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CARRIER_NOTIF</code></td><td>Carrier is notified (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CASSD</code></td><td>Order block for all sales areas ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CHSPL</code></td><td>Batch split is allowed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EIKTO</code></td><td>Account number of the company at the customer or vendor ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Incoterms location 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Incoterms location 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Incoterms version ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KABSS</code></td><td>Payment guarantee procedure ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KLABC</code></td><td>ABC class of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KVAKZ</code></td><td>Quotation indicator (customer service) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KVAWT</code></td><td>Maximum quotation amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KVGR2</code></td><td>Customer group 2 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR3</code></td><td>Customer group 3 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR4</code></td><td>Customer group 4 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KVGR5</code></td><td>Customer group 5 ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KZAZU</code></td><td>Orders can be combined in one delivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZTLF</code></td><td>Partial delivery at item level (blank: Allowed, C: Only complete) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPRIO</code></td><td>Delivery priority ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>MEGRU</code></td><td>Unit of measure group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MRNKZ</code></td><td>Invoice is post-processed manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PERFK</code></td><td>Billing dates calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PERRL</code></td><td>Invoice list calendar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PODKZ</code></td><td>Proof of delivery (POD) is required ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PODTG</code></td><td>Proof of delivery (POD) period ‡</td><td>-</td></tr>
+<tr><td><code>PRAT1</code></td><td>Product attribute 1 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT2</code></td><td>Product attribute 2 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT3</code></td><td>Product attribute 3 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT4</code></td><td>Product attribute 4 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT5</code></td><td>Product attribute 5 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT6</code></td><td>Product attribute 6 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT7</code></td><td>Product attribute 7 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT8</code></td><td>Product attribute 8 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRAT9</code></td><td>Product attribute 9 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRATA</code></td><td>Product attribute 10 (used as a filter in sales) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRFRE</code></td><td>Relevant to pricing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PVKSM</code></td><td>Product proposal procedure of the customer ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>RDOFF</code></td><td>Quantity rounding is off (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTK</code></td><td>Unlimited overdelivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UEBTO</code></td><td>Overdelivery tolerance (%) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UNTTO</code></td><td>Underdelivery tolerance (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>VERSG</code></td><td>Material statistics group ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -55,7 +108,7 @@
 <p><code>I_CUSTOMERSALESAREA</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/02-is-ortagi.md#knvv">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KNVV.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

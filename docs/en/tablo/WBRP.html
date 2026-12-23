@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WBRP table: Agency business document item | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table WBRP: Agency business document item. Descriptions and types of its 70 fields: MANDT, WBELN, POSNR, MATNR, MATKL, WERKS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/WBRP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WBRP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/WBRP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>WBRP</code> table</h1>
+<p>Agency business document item ‡. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, WBELN, POSNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>WBELN</code></td><td>Agency business document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>MATNR</code></td><td>Material number</td><td>CHAR (40)</td></tr>
+<tr><td><code>MATKL</code></td><td>Material group</td><td>CHAR (9)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code)</td><td>CHAR (2)</td></tr>
+<tr><td><code>MWSK2</code></td><td>Withholding tax code</td><td>CHAR (2)</td></tr>
+<tr><td><code>PRSDT</code></td><td>Pricing and exchange rate date</td><td>DATS (8)</td></tr>
+<tr><td><code>MENGE</code></td><td>Quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>NETPR</code></td><td>Net price</td><td>CURR (11,2)</td></tr>
+<tr><td><code>PEINH</code></td><td>Price unit (number of units the price is for)</td><td>DEC (5)</td></tr>
+<tr><td><code>WFKME</code></td><td>Unit of the quantity</td><td>UNIT (3)</td></tr>
+<tr><td><code>UMREZ</code></td><td>Numerator for conversion from order unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>UMREN</code></td><td>Denominator for conversion from order unit to base unit</td><td>DEC (5)</td></tr>
+<tr><td><code>FPRME</code></td><td>Price unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>FPUMZ</code></td><td>Numerator of the price unit conversion</td><td>DEC (5)</td></tr>
+<tr><td><code>MEINS</code></td><td>Base unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Gross weight</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group</td><td>CHAR (6)</td></tr>
+<tr><td><code>MTART</code></td><td>Material type (ROH: Raw material, HALB: Semifinished product, FERT: Finished product, HIBE: Operating supplies)</td><td>CHAR (4)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net amount (document currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>BRTWR</code></td><td>Gross amount</td><td>CURR (15,2)</td></tr>
+<tr><td><code>KZWI1</code></td><td>Subtotal 1 from the pricing procedure</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI2</code></td><td>Subtotal 2 from the pricing procedure</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI3</code></td><td>Subtotal 3 from the pricing procedure</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI4</code></td><td>Subtotal 4 from the pricing procedure</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI5</code></td><td>Subtotal 5 from the pricing procedure</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI6</code></td><td>Subtotal 6 from the pricing procedure</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BONBA</code></td><td>Rebate base</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EFFWR</code></td><td>Effective value of the item after conditions</td><td>CURR (13,2)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>KOWRR</code></td><td>Item amount is not included in the total (statistical) indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>SKTOF</code></td><td>Cash discount can be applied (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SKFBP</code></td><td>Amount eligible for cash discount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NETWRD</code></td><td>Net amount on the customer side</td><td>CURR (15,2)</td></tr>
+<tr><td><code>BRTWRD</code></td><td>Gross amount on the customer side</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WBELNV</code></td><td>Preceding document</td><td>CHAR (10)</td></tr>
+<tr><td><code>LFTYPV</code></td><td>Category of the preceding document</td><td>CHAR (2)</td></tr>
+<tr><td><code>GJAHRV</code></td><td>Fiscal year of the preceding document</td><td>NUMC (4)</td></tr>
+<tr><td><code>AKTNR</code></td><td>Promotion number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ARKTX</code></td><td>Item description</td><td>CHAR (40)</td></tr>
+<tr><td><code>INFNR</code></td><td>Info record number</td><td>CHAR (10)</td></tr>
+<tr><td><code>IDNLF</code></td><td>Vendor&#x27;s material number</td><td>CHAR (35)</td></tr>
+<tr><td><code>MWSBP</code></td><td>Tax amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code</td><td>CHAR (15)</td></tr>
+<tr><td><code>EBONF</code></td><td>Relevant to volume rebate (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BONUS</code></td><td>Purchasing rebate settlement group 1</td><td>CHAR (2)</td></tr>
+<tr><td><code>EBON2</code></td><td>Volume rebate settlement group 2</td><td>CHAR (2)</td></tr>
+<tr><td><code>EBON3</code></td><td>Volume rebate settlement group 3</td><td>CHAR (2)</td></tr>
+<tr><td><code>LTSNR</code></td><td>Vendor subrange</td><td>CHAR (6)</td></tr>
+<tr><td><code>EKKOL</code></td><td>Condition group with the vendor</td><td>CHAR (4)</td></tr>
+<tr><td><code>PUNEI</code></td><td>Score unit</td><td>UNIT (3)</td></tr>
+<tr><td><code>ANZPU</code></td><td>Number of bonus points</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KOLIF</code></td><td>Previous vendor</td><td>CHAR (10)</td></tr>
+<tr><td><code>NAVNW</code></td><td>Nondeductible tax amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Valuation category (split valuation)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GSBER</code></td><td>Business area</td><td>CHAR (4)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number</td><td>NUMC (10)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Cost center</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number</td><td>CHAR (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+<tr><td><code>WBELN</code></td><td><a href="WBRK.html"><code>WBRK</code></a></td><td>WBELN is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#wbrp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WBRP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

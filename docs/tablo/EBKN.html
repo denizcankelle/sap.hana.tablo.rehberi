@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EBKN tablosu: Satınalma talebinin hesap tayini | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EBKN tablosu: Satınalma talebinin hesap tayini. 10 alanın Türkçe açıklaması ve tipi: MANDT, BANFN, BNFPO, ZEBKN, MENGE, SAKTO.">
+<meta name="description" content="SAP S/4HANA EBKN tablosu: Satınalma talebinin hesap tayini. 39 alanın Türkçe açıklaması ve tipi: MANDT, BANFN, BNFPO, ZEBKN, MENGE, SAKTO.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EBKN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EBKN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EBKN.html">
@@ -30,6 +30,35 @@
 <tr><td><code>AUFNR</code></td><td>Sipariş numarası (iç, üretim veya bakım) *</td><td>CHAR (12)</td></tr>
 <tr><td><code>PS_PSP_PNR</code></td><td>PYP öğesi (iç numara)</td><td>NUMC (8)</td></tr>
 <tr><td><code>ANLN1</code></td><td>Ana varlık numarası</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABLAD</code></td><td>Boşaltma noktası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ANLN2</code></td><td>Varlık alt numarası ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operasyon sayacı ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Siparişteki operasyon planı numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>DABRZ</code></td><td>Mutabakat referans tarihi (alıcı) ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Bütçe kalemi (taahhüt kalemi) ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Mali merkez ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FKBER</code></td><td>Fonksiyonel alan ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fon ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Hibe ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>IMKEY</code></td><td>Gayrimenkul nesnesinin iç anahtarı ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Fon ayırma (taahhüt) belgesi numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Kontrol alanı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KSTRG</code></td><td>Maliyet nesnesi ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>LOEKZ</code></td><td>Silme göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LSTAR</code></td><td>Faaliyet türü ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>NETWR</code></td><td>Net tutar (belge para birimi) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>NPLNR</code></td><td>Ağ planı numarası ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Kârlılık segmenti numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PRZNR</code></td><td>İş süreci (faaliyet tabanlı maliyetleme) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBELP</code></td><td>Satış belgesi kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>VETEN</code></td><td>Satış belgesi termin satırı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>VPROZ</code></td><td>Dağıtım yüzdesi ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>VPTNR</code></td><td>Karşı ortak (ortak girişim) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WEMPF</code></td><td>Malı teslim alan kişi ‡</td><td>CHAR (12)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -39,7 +68,7 @@
 <p><code>I_PURREQNACCTASSGMTAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#ebkn">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EBKN.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

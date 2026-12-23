@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0006 table: Addresses (infotype 0006) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table PA0006: Addresses (infotype 0006). Descriptions and types of its 13 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA table PA0006: Addresses (infotype 0006). Descriptions and types of its 40 fields: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0006.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0006.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0006.html">
@@ -33,10 +33,37 @@
 <tr><td><code>ORT01</code></td><td>City</td><td>CHAR (40)</td></tr>
 <tr><td><code>PSTLZ</code></td><td>Postal code</td><td>CHAR (10)</td></tr>
 <tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Historical record indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Text exists for the infotype (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Reference fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Confirmation fields exist (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Screen view of the infotype ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Reason for master data change ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Grouping value for personnel assignments ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NAME2</code></td><td>Name 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ORT02</code></td><td>District ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>TELNR</code></td><td>Telephone number ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>ENTKM</code></td><td>Distance to the workplace (km) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WKWNG</code></td><td>Lives in company housing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUSRT</code></td><td>Bus route ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOCAT</code></td><td>Second address line ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ADR03</code></td><td>Address line 3 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ADR04</code></td><td>Address line 4 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STATE</code></td><td>State or region ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HSNMR</code></td><td>House number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSTA</code></td><td>Apartment number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLDNG</code></td><td>Building number or code ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FLOOR</code></td><td>Floor ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>STRDS</code></td><td>Street abbreviation ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ENTK2</code></td><td>Second distance to the workplace (km) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>COM01</code></td><td>Communication type 1 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NUM01</code></td><td>Communication number 1 ‡</td><td>CHAR (20)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/14-insan-kaynaklari.md#pa0006">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA0006.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

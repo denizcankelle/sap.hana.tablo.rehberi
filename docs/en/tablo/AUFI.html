@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUFI table: Allocation table, store line | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table AUFI: Allocation table, store line. Descriptions and types of its 30 fields: MANDT, ABELN, ABELP, ABELG, ABELF, FILNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AUFI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AUFI", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AUFI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>AUFI</code> table</h1>
+<p>Allocation table, store line ‡. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, ABELN, ABELP, ABELG, ABELF</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>ABELN</code></td><td>Allocation table number</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABELP</code></td><td>Allocation table item</td><td>NUMC (5)</td></tr>
+<tr><td><code>ABELG</code></td><td>Subitem number of the plant group</td><td>NUMC (5)</td></tr>
+<tr><td><code>ABELF</code></td><td>Store subitem number</td><td>NUMC (5)</td></tr>
+<tr><td><code>FILNR</code></td><td>Customer number of the store</td><td>CHAR (10)</td></tr>
+<tr><td><code>FIWRK</code></td><td>Store (plant)</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group</td><td>CHAR (3)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>BEDAT</code></td><td>Document date</td><td>DATS (8)</td></tr>
+<tr><td><code>LEWED</code></td><td>Latest goods receipt date</td><td>DATS (8)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planned delivery time (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Goods receipt processing time (days)</td><td>DEC (3)</td></tr>
+<tr><td><code>VKORG</code></td><td>Sales organization</td><td>CHAR (4)</td></tr>
+<tr><td><code>VTWEG</code></td><td>Distribution channel</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPART</code></td><td>Division</td><td>CHAR (2)</td></tr>
+<tr><td><code>BSTMG</code></td><td>Order quantity</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BSTME</code></td><td>Order unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>LFMNG</code></td><td>Quantity allocated after the goods receipt</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>VRKME</code></td><td>Sales unit of measure</td><td>UNIT (3)</td></tr>
+<tr><td><code>SPERR</code></td><td>Store line is blocked (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LABST</code></td><td>Unrestricted-use stock</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>ELIKZ</code></td><td>Delivery completed (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EKORG</code></td><td><a href="T024E.html"><code>T024E</code></a></td><td>EKORG is equal</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG is equal</td></tr>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>ABELN</code></td><td><a href="AUKO.html"><code>AUKO</code></a></td><td>ABELN is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#aufi">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AUFI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

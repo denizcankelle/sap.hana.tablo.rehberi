@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T064S table: Stock levels for sample-based inventory | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table T064S: Stock levels for sample-based inventory. Descriptions and types of its 9 fields: MANDT, WERKS, LGORT, MTART, LGNUM, LGTYP.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T064S.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/T064S.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T064S.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "T064S", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/T064S.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m7">Materials and Inventory</a></nav>
+<h1><code>T064S</code> table</h1>
+<p>Stock levels for sample-based inventory ‡. Part of the Materials and Inventory module in the SAP S/4HANA database.</p>
+<p class="not">A pooled table: its rows are stored inside a table pool in the database. It cannot be read by this name with direct SQL; use ABAP Open SQL or SE16.</p>
+<p>Primary key: <code>MANDT, WERKS, LGORT, MTART, LGNUM, LGTYP</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location</td><td>CHAR (4)</td></tr>
+<tr><td><code>MTART</code></td><td>Material type (ROH: Raw material, HALB: Semifinished product, FERT: Finished product, HIBE: Operating supplies)</td><td>CHAR (4)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Warehouse number</td><td>CHAR (3)</td></tr>
+<tr><td><code>LGTYP</code></td><td>Storage type</td><td>CHAR (3)</td></tr>
+<tr><td><code>BSTAR</code></td><td>Stock type</td><td>CHAR (1)</td></tr>
+<tr><td><code>STICH</code></td><td>Inventory sampling is possible (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>GRUPP</code></td><td>Group that combines stock levels</td><td>CHAR (2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>LGNUM</code></td><td><a href="T300.html"><code>T300</code></a></td><td>LGNUM is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#t064s">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/T064S.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

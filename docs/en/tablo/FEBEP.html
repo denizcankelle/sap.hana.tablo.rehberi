@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FEBEP table: Electronic bank statement items | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table FEBEP: Electronic bank statement items. Descriptions and types of its 14 fields: MANDT, KUKEY, ESNUM, EPVOZ, KWBTR, KWAER.">
+<meta name="description" content="SAP S/4HANA table FEBEP: Electronic bank statement items. Descriptions and types of its 17 fields: MANDT, KUKEY, ESNUM, EPVOZ, KWBTR, KWAER.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FEBEP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/FEBEP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/FEBEP.html">
@@ -34,6 +34,9 @@
 <tr><td><code>BELNR</code></td><td>Accounting document created</td><td>CHAR (10)</td></tr>
 <tr><td><code>GJAHR</code></td><td>Fiscal year *</td><td>NUMC (4)</td></tr>
 <tr><td><code>EPERL</code></td><td>Item completed *</td><td>CHAR (1)</td></tr>
+<tr><td><code>VGINT</code></td><td>Posting rule ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XBLNR</code></td><td>Reference document number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -41,7 +44,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/05-banka-odeme.md#febep">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FEBEP.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

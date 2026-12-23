@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IFLOT table: Functional locations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table IFLOT: Functional locations. Descriptions and types of its 10 fields: MANDT, TPLNR, FLTYP, TPLMA, ILOAN, IWERK.">
+<meta name="description" content="SAP S/4HANA table IFLOT: Functional locations. Descriptions and types of its 48 fields: MANDT, TPLNR, FLTYP, TPLMA, ILOAN, IWERK.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IFLOT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/IFLOT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/IFLOT.html">
@@ -30,6 +30,44 @@
 <tr><td><code>IEQUI</code></td><td>Equipment can be installed</td><td>CHAR (1)</td></tr>
 <tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted) *</td><td>CHAR (1)</td></tr>
 <tr><td><code>AEDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANSDT</code></td><td>Acquisition date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANSWT</code></td><td>Acquisition value ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BAUJJ</code></td><td>Year of construction ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BAUMM</code></td><td>Month of manufacture ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Authorization group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Gross weight ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>DATAB</code></td><td>Validity start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EINZL</code></td><td>Only one piece of equipment can be installed at a time (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EINZLI</code></td><td>Origin of the single installation indicator (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMATN</code></td><td>Manufacturer part material (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EQART</code></td><td>Object type ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GROES</code></td><td>Size or dimensions (free text) ‡</td><td>CHAR (32)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Internal ID of the handling unit ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>HERST</code></td><td>Manufacturer ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>IEQUII</code></td><td>Origin of the equipment installation permission (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INGRP</code></td><td>Planner group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INGRPI</code></td><td>Origin of the planner group (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INVNR</code></td><td>Inventory number ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ISTYP</code></td><td>Functional location installation type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IWERKI</code></td><td>Origin of the planning plant (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAPAR</code></td><td>Manufacturer part number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>MAPARI</code></td><td>Origin of the part number (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLANG</code></td><td>Original language ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>PM_OBJTY</code></td><td>Object type of the work center ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>RBNR</code></td><td>Catalog profile ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>RBNR_I</code></td><td>Origin of the catalog profile (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERGE</code></td><td>Manufacturer serial number ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>SUBMT</code></td><td>Construction type ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>SUBMTI</code></td><td>Origin of the construction type (inheritance indicator) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TPLKZ</code></td><td>Structure indicator ‡</td><td>CHAR (5)</td></tr>
+<tr><td><code>TRPNR</code></td><td>Reference functional location ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TYPBZ</code></td><td>Manufacturer&#x27;s model ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency ‡</td><td>CUKY (5)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -37,10 +75,10 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="ILOA.html"><code>ILOA</code></a>, <a href="IFLOTX.html"><code>IFLOTX</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="ILOA.html"><code>ILOA</code></a>, <a href="IFLOTX.html"><code>IFLOTX</code></a>, <a href="T352R.html"><code>T352R</code></a>, <a href="IFLOS.html"><code>IFLOS</code></a>, <a href="TAPL.html"><code>TAPL</code></a>, <a href="TPST.html"><code>TPST</code></a>, <a href="IHSG.html"><code>IHSG</code></a>, <a href="IMAK.html"><code>IMAK</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#iflot">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IFLOT.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

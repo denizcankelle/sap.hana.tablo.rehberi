@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VBRK table: Billing document header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table VBRK: Billing document header. Descriptions and types of its 25 fields: MANDT, VBELN, FKART, VBTYP, FKDAT, BUKRS.">
+<meta name="description" content="SAP S/4HANA table VBRK: Billing document header. Descriptions and types of its 101 fields: MANDT, VBELN, FKART, VBTYP, FKDAT, BUKRS.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBRK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBRK.html">
@@ -45,6 +45,82 @@
 <tr><td><code>XBLNR</code></td><td>Reference document number</td><td>CHAR (16)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AKKUR</code></td><td>Letter of credit rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>AKWAE</code></td><td>Letter of credit currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>BSTNK_VF</code></td><td>Customer purchase order number (billing header) ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>BUPLA</code></td><td>Business place (for tax) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BVTYP</code></td><td>Partner bank type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BZIRK</code></td><td>Sales district ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>CMKUF</code></td><td>Exchange rate for credit data ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>CMWAE</code></td><td>Credit control area currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>CPKUR</code></td><td>Exchange rate was fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXNUM</code></td><td>Foreign trade data number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EXPKZ</code></td><td>Export indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKART_AB</code></td><td>Accrual billing type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKART_RL</code></td><td>Invoice list type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FKDAT_RL</code></td><td>Date of the invoice list ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FKTYP</code></td><td>Billing category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKTYP_CRM</code></td><td>CRM billing category ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>HITYP_PR</code></td><td>Hierarchy type used in pricing ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INCO1</code></td><td>Delivery terms (Incoterms) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INCO2</code></td><td>Place of the delivery terms ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Incoterms location 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Incoterms location 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCOV</code></td><td>Incoterms version ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALSM</code></td><td>Pricing procedure ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>KAPPL</code></td><td>Application (V: Sales, M: Purchasing) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDGRP</code></td><td>Customer group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KIDNO</code></td><td>Payment reference ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>KKBER</code></td><td>Credit control area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNKLI</code></td><td>Customer account against which the limit is monitored ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNUMA</code></td><td>Agreement number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONDA</code></td><td>Price group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KTGRD</code></td><td>Account assignment group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KURRF_DAT</code></td><td>Date of the accounting exchange rate ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LANDTX</code></td><td>Tax reporting country ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LCNUM</code></td><td>Financial document (letter of credit) number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LOGSYS</code></td><td>Logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MABER</code></td><td>Dunning area ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>MANSP</code></td><td>Dunning block ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MNDID</code></td><td>SEPA mandate number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>MRNKZ</code></td><td>Invoice is post-processed manually (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MSCHL</code></td><td>Dunning key ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NUMPG</code></td><td>Number of pages ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PLTYP</code></td><td>Price list type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>POPER</code></td><td>Posting period (3 digits) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>REGIO</code></td><td>Region / state code ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RPLNR</code></td><td>Payment card plan number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SEPON</code></td><td>SEPA-relevant (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STCEG</code></td><td>VAT registration number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>STCEG_H</code></td><td>Origin of the tax number ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STCEG_L</code></td><td>Tax destination country ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>STGRD</code></td><td>Reversal reason ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STWAE</code></td><td>Statistics currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>TAXK1</code></td><td>Alternative tax classification 1 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK2</code></td><td>Alternative tax classification 2 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK3</code></td><td>Alternative tax classification 3 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK4</code></td><td>Alternative tax classification 4 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK5</code></td><td>Alternative tax classification 5 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK6</code></td><td>Alternative tax classification 6 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK7</code></td><td>Alternative tax classification 7 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK8</code></td><td>Alternative tax classification 8 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TAXK9</code></td><td>Alternative tax classification 9 of the customer ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VALDT</code></td><td>Fixed value date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VALTG</code></td><td>Additional value days ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>VBTYP_EXT</code></td><td>Document category extension ‡</td><td>-</td></tr>
+<tr><td><code>VBUND</code></td><td>Trading partner company ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>VKONT</code></td><td>First account of the interval ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>VSBED</code></td><td>Shipping condition ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>VTREF</code></td><td>Partner contract number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XEGDR</code></td><td>EU triangular deal (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUKRI</code></td><td>Criterion for combining invoices ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field ‡</td><td>CHAR (18)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -58,7 +134,7 @@
 <p><code>I_BILLINGDOCUMENTBASIC</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbrk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBRK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

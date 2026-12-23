@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LTAK table: Transfer order header (WM) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table LTAK: Transfer order header (WM). Descriptions and types of its 12 fields: MANDT, LGNUM, TANUM, BDATU, BZEIT, BNAME.">
+<meta name="description" content="SAP S/4HANA table LTAK: Transfer order header (WM). Descriptions and types of its 17 fields: MANDT, LGNUM, TANUM, BDATU, BZEIT, BNAME.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LTAK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LTAK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LTAK.html">
@@ -33,12 +33,17 @@
 <tr><td><code>KQUIT</code></td><td>Completely confirmed (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>QDATU</code></td><td>Confirmation date</td><td>DATS (8)</td></tr>
 <tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BENUM</code></td><td>Document number that is the source of the requisition ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BETYP</code></td><td>Source document type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Material document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Material document year ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>TBNUM</code></td><td>Transfer requirement number ‡</td><td>NUMC (10)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="LTAP.html"><code>LTAP</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/13-depo.md#ltak">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LTAK.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

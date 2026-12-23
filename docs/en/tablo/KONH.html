@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KONH table: Condition (price) record header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table KONH: Condition (price) record header. Descriptions and types of its 10 fields: MANDT, KNUMH, KOTABNR, KAPPL, KSCHL, VAKEY.">
+<meta name="description" content="SAP S/4HANA table KONH: Condition (price) record header. Descriptions and types of its 12 fields: MANDT, KNUMH, KOTABNR, KAPPL, KSCHL, VAKEY.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KONH.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KONH.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KONH.html">
@@ -30,14 +30,16 @@
 <tr><td><code>DATBI</code></td><td>Validity end</td><td>DATS (8)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>User who created the record</td><td>CHAR (12)</td></tr>
+<tr><td><code>LICDT</code></td><td>Date of the tax exemption certificate ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LICNO</code></td><td>Number of the tax exemption certificate ‡</td><td>CHAR (20)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="PRCD_ELEMENTS.html"><code>PRCD_ELEMENTS</code></a>, <a href="KONP.html"><code>KONP</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="KONM.html"><code>KONM</code></a>, <a href="A018.html"><code>A018</code></a></p>
+<p><a href="PRCD_ELEMENTS.html"><code>PRCD_ELEMENTS</code></a>, <a href="KONP.html"><code>KONP</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="KONM.html"><code>KONM</code></a>, <a href="KONDD.html"><code>KONDD</code></a>, <a href="KONDN.html"><code>KONDN</code></a>, <a href="KONDH.html"><code>KONDH</code></a>, <a href="KONDP.html"><code>KONDP</code></a>, <a href="KOND3.html"><code>KOND3</code></a>, <a href="KONDR.html"><code>KONDR</code></a>, <a href="WBRF.html"><code>WBRF</code></a>, <a href="A018.html"><code>A018</code></a>, <a href="A016.html"><code>A016</code></a>, <a href="A017.html"><code>A017</code></a>, <a href="EBOX.html"><code>EBOX</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_SLSPRCGCONDITIONRECORD</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#konh">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KONH.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

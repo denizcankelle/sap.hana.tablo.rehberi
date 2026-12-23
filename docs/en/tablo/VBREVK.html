@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBREVK table: Revenue recognition: control lines | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VBREVK: Revenue recognition: control lines. Descriptions and types of its 26 fields: MANDT, VBELN, POSNR, SAKRR, SAKRRK, ACC_VALUE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBREVK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VBREVK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBREVK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VBREVK", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VBREVK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
+<h1><code>VBREVK</code> table</h1>
+<p>Revenue recognition: control lines ‡. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, VBELN, POSNR, SAKRR, SAKRRK</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>VBELN</code></td><td>Sales and distribution document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Item number</td><td>NUMC (6)</td></tr>
+<tr><td><code>SAKRR</code></td><td>Accrued revenue account</td><td>CHAR (10)</td></tr>
+<tr><td><code>SAKRRK</code></td><td>Key of the offsetting account</td><td>CHAR (10)</td></tr>
+<tr><td><code>ACC_VALUE</code></td><td>Total accrual amount</td><td>CURR (19,2)</td></tr>
+<tr><td><code>WRBTR</code></td><td>Amount in document currency (unsigned)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>RVAMT</code></td><td>Revenue amount</td><td>CURR (19,2)</td></tr>
+<tr><td><code>WAERK</code></td><td>Document currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>BDJPOPER</code></td><td>Posting year and period</td><td>NUMC (7)</td></tr>
+<tr><td><code>ACCPD</code></td><td>Accrual period</td><td>DEC (10,5)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNAG</code></td><td>Sold-to party</td><td>CHAR (10)</td></tr>
+<tr><td><code>LAND1</code></td><td>Country key</td><td>CHAR (3)</td></tr>
+<tr><td><code>AUART</code></td><td>Order or document type</td><td>CHAR (4)</td></tr>
+<tr><td><code>RRREL</code></td><td>Revenue recognition category</td><td>CHAR (1)</td></tr>
+<tr><td><code>RRSTA</code></td><td>Revenue recognition status</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number</td><td>NUMC (10)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Profit center</td><td>CHAR (10)</td></tr>
+<tr><td><code>PS_PSP_PNR</code></td><td>WBS element (internal number)</td><td>NUMC (8)</td></tr>
+<tr><td><code>DMBTR</code></td><td>Amount in company code currency (unsigned)</td><td>CURR (13,2)</td></tr>
+<tr><td><code>HWAER</code></td><td>Company code currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>KSTAT</code></td><td>Statistical condition; not included in the amount</td><td>CHAR (1)</td></tr>
+<tr><td><code>KRUEK</code></td><td>Accrual condition (X)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#vbrevk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VBREVK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

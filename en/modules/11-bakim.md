@@ -1,6 +1,6 @@
 # Maintenance
 
-[← Home](../README.md) · [Türkçe](../../moduller/11-bakim.md) · 32 tables
+[← Home](../README.md) · [Türkçe](../../moduller/11-bakim.md) · 70 tables
 
 | Table | Description |
 |---|---|
@@ -36,6 +36,44 @@
 | [`T370F_T`](#t370f_t) | Functional location category names |
 | [`T370K_T`](#t370k_t) | Technical object type names |
 | [`T370U`](#t370u) | Equipment category names |
+| [`EAPL`](#eapl) | Assignment of equipment to task lists ‡ |
+| [`EQBS`](#eqbs) | Stock data of the serial number ‡ |
+| [`EQST`](#eqst) | BOM link of the equipment ‡ |
+| [`IFLOS`](#iflos) | Alternative labels of the functional location ‡ |
+| [`IRLOT`](#irlot) | Reference functional locations ‡ |
+| [`IRLOTX`](#irlotx) | Reference functional location names ‡ |
+| [`PLWP`](#plwp) | Maintenance task list: maintenance packages of the operations ‡ |
+| [`PMCO`](#pmco) | Cost of the maintenance order by value category ‡ |
+| [`SER02`](#ser02) | Serial numbers in the sales document (header) ‡ |
+| [`T351P`](#t351p) | Packages of the maintenance strategy ‡ |
+| [`T351X`](#t351x) | Maintenance package names ‡ |
+| [`T353I`](#t353i) | Maintenance activity types ‡ |
+| [`T356`](#t356) | Maintenance priorities ‡ |
+| [`T356A`](#t356a) | Priority types ‡ |
+| [`T356A_T`](#t356a_t) | Priority type names ‡ |
+| [`T370K`](#t370k) | Technical object types ‡ |
+| [`T370S`](#t370s) | Functional location structure indicators ‡ |
+| [`T370T`](#t370t) | Equipment categories ‡ |
+| [`T399I`](#t399i) | Maintenance planning plants ‡ |
+| [`T499S`](#t499s) | Locations in the plant ‡ |
+| [`TAPL`](#tapl) | Assignment of the functional location to task lists ‡ |
+| [`TPST`](#tpst) | BOM link of the functional location ‡ |
+| [`HIKO`](#hiko) | Historical maintenance order header ‡ |
+| [`HIVG`](#hivg) | Historical maintenance order operation ‡ |
+| [`SER04`](#ser04) | Inspection lot serial number header ‡ |
+| [`SER05`](#ser05) | Production order serial number header ‡ |
+| [`SER06`](#ser06) | Handling unit serial number header ‡ |
+| [`SER07`](#ser07) | Physical inventory document serial number header ‡ |
+| [`SER08`](#ser08) | Purchase order serial number header ‡ |
+| [`SER09`](#ser09) | Purchase requisition serial number header ‡ |
+| [`SERI`](#seri) | Serial numbers ‡ |
+| [`BGMS`](#bgms) | Warranty master record item texts ‡ |
+| [`BGMT`](#bgmt) | Warranty master record texts ‡ |
+| [`BGMZ`](#bgmz) | Warranty counters ‡ |
+| [`IHSG`](#ihsg) | Work permits of the maintenance object ‡ |
+| [`HIMA`](#hima) | Maintenance order history: materials ‡ |
+| [`INET`](#inet) | Links between maintenance objects (network) ‡ |
+| [`INETX`](#inetx) | Names of maintenance object links ‡ |
 
 ## EQUI
 
@@ -62,6 +100,41 @@ Equipment master record
 | `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) |
 | `ERDAT` | DATS | 8 | Creation date |
 | `ERNAM` | CHAR | 12 | User who created the record |
+| `AEDAT` | DATS | 8 | Date of the last change ‡ |
+| `AENAM` | CHAR | 12 | User who made the last change ‡ |
+| `ANSDT` | DATS | 8 | Acquisition date ‡ |
+| `ANSWT` | CURR | 13,2 | Acquisition value ‡ |
+| `AULDT` | DATS | 8 | Date of delivery to site ‡ |
+| `BAUJJ` | CHAR | 4 | Year of construction ‡ |
+| `BAUMM` | CHAR | 2 | Month of manufacture ‡ |
+| `BEGRU` | CHAR | 4 | Authorization group ‡ |
+| `BEGRUI` | CHAR | 1 | Origin of the authorization group (inheritance indicator) ‡ |
+| `BRGEW` | QUAN | 15,3 | Gross weight ‡ |
+| `BSTVP` | CHAR | 1 | Stock type of the last stock movement ‡ |
+| `CHARGE` | CHAR | 10 | Batch number ‡ |
+| `CUOBJ` | NUMC | 18 | Internal number of the classification object ‡ |
+| `DATLWB` | DATS | 8 | Date of the last goods movement ‡ |
+| `ELIEF` | CHAR | 10 | Vendor ‡ |
+| `EMATN` | CHAR | 40 | Manufacturer part material (MPN) ‡ |
+| `EQASP` | LANG | 1 | Language of the short text ‡ |
+| `EQLFN` | NUMC | 3 | Order within the same day ‡ |
+| `EQSNR` | CHAR | 18 | Serial number version of the equipment ‡ |
+| `GEWEI` | UNIT | 3 | Weight unit ‡ |
+| `GROES` | CHAR | 32 | Size or dimensions (free text) ‡ |
+| `GWLDT` | DATS | 8 | Start date of the customer warranty ‡ |
+| `GWLDV` | DATS | 8 | Start of the vendor warranty ‡ |
+| `GWLEN` | DATS | 8 | Warranty end ‡ |
+| `HANDLE` | CHAR | 22 | Internal ID of the handling unit ‡ |
+| `INVNR` | CHAR | 25 | Inventory number ‡ |
+| `KMATN` | CHAR | 40 | Configuration material ‡ |
+| `KRFKZ` | CHAR | 1 | Configuration indicator ‡ |
+| `KUNDE` | CHAR | 10 | Customer (partner) number ‡ |
+| `MGANR` | CHAR | 20 | Master warranty number ‡ |
+| `REVLV` | CHAR | 2 | Material revision level ‡ |
+| `SERGE` | CHAR | 30 | Manufacturer serial number ‡ |
+| `WAERS` | CUKY | 5 | Currency ‡ |
+| `WDBWT` | CURR | 13,2 | Replacement value ‡ |
+| `WERK` | CHAR | 4 | Plant ‡ |
 
 **Related tables**
 
@@ -112,6 +185,32 @@ Time segments of the equipment
 | `INGRP` | CHAR | 3 | Planner group |
 | `GEWRK` | NUMC | 8 | Responsible work center (internal number) * |
 | `HEQUI` | CHAR | 18 | Superior equipment |
+| `AEDAT` | DATS | 8 | Date of the last change ‡ |
+| `AENAM` | CHAR | 12 | User who made the last change ‡ |
+| `BLDAT` | DATS | 8 | Document date ‡ |
+| `EQUZN` | NUMC | 3 | Order of usage records on the same day ‡ |
+| `ERDAT` | DATS | 8 | Creation date ‡ |
+| `ERNAM` | CHAR | 12 | User who created the record ‡ |
+| `FUNCID` | CHAR | 40 | Function ID ‡ |
+| `GEWRKI` | CHAR | 1 | Origin of the main work center (inheritance indicator) ‡ |
+| `HEQNR` | CHAR | 4 | Position in the superior equipment ‡ |
+| `IBLNR` | CHAR | 10 | Physical inventory document number ‡ |
+| `INGRPI` | CHAR | 1 | Origin of the planner group (inheritance indicator) ‡ |
+| `IWERKI` | CHAR | 1 | Origin of the planning plant (inheritance indicator) ‡ |
+| `KUND1` | CHAR | 10 | Customer ‡ |
+| `KUND2` | CHAR | 10 | Final customer ‡ |
+| `KUND3` | CHAR | 10 | Operator ‡ |
+| `LIZNR` | CHAR | 20 | License number ‡ |
+| `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) ‡ |
+| `MAPAR` | CHAR | 30 | Manufacturer part number ‡ |
+| `PM_OBJTY` | CHAR | 2 | Object type of the work center ‡ |
+| `RBNR` | CHAR | 9 | Catalog profile ‡ |
+| `RBNR_I` | CHAR | 1 | Origin of the catalog profile (inheritance indicator) ‡ |
+| `SUBMT` | CHAR | 18 | Construction type ‡ |
+| `TECHS` | CHAR | 12 | Standard variant ‡ |
+| `TIDNR` | CHAR | 25 | Technical identification number ‡ |
+| `TIDNRI` | CHAR | 1 | Origin of the technical ID (inheritance indicator) ‡ |
+| `TIMBI` | TIMS | 6 | End time of the record ‡ |
 
 **Related tables**
 
@@ -139,6 +238,43 @@ Location and account assignment of the technical object
 | `BUKRS` | CHAR | 4 | Company code |
 | `KOKRS` | CHAR | 4 | Controlling area |
 | `KOSTL` | CHAR | 10 | Cost center |
+| `ABCKZI` | CHAR | 1 | Source of the ABC indicator (inheritance indicator) ‡ |
+| `ADRNR` | CHAR | 10 | Address number ‡ |
+| `ADRNRI` | CHAR | 1 | Origin of the address (inheritance indicator) ‡ |
+| `ANLNR` | CHAR | 12 | Asset number of the company car ‡ |
+| `ANLNRI` | CHAR | 1 | Origin of the asset (inheritance indicator) ‡ |
+| `ANLUN` | CHAR | 4 | Asset subnumber ‡ |
+| `AUFNR` | CHAR | 12 | Order number (internal, production or maintenance) ‡ |
+| `AUFNRI` | CHAR | 1 | Origin of the settlement order (inheritance indicator) ‡ |
+| `BEBER` | CHAR | 3 | Plant section ‡ |
+| `BEBERI` | CHAR | 1 | Origin of the plant section (inheritance indicator) ‡ |
+| `BUKRSI` | CHAR | 1 | Origin of the company code (inheritance indicator) ‡ |
+| `CR_OBJTY` | CHAR | 2 | Object type of the work center ‡ |
+| `DAUFN` | CHAR | 12 | Standing order ‡ |
+| `DAUFNI` | CHAR | 1 | Origin of the standing order (inheritance indicator) ‡ |
+| `EQFNR` | CHAR | 30 | Sort field ‡ |
+| `EQFNRI` | CHAR | 1 | Origin of the sort field (inheritance indicator) ‡ |
+| `GSBER` | CHAR | 4 | Business area ‡ |
+| `GSBERI` | CHAR | 1 | Origin of the business area (inheritance indicator) ‡ |
+| `KOKRSI` | CHAR | 1 | Origin of the controlling area (inheritance indicator) ‡ |
+| `KOSTLI` | CHAR | 1 | Origin of the cost center (inheritance indicator) ‡ |
+| `MSGRP` | CHAR | 8 | Room ‡ |
+| `MSGRPI` | CHAR | 1 | Origin of the room (inheritance indicator) ‡ |
+| `OWNER` | CHAR | 1 | Usage that owns the address (X) ‡ |
+| `PPSID` | NUMC | 8 | Object number of the production work center ‡ |
+| `PPSIDI` | CHAR | 1 | Origin of the production work center (inheritance indicator) ‡ |
+| `PROID` | NUMC | 8 | WBS element to which it belongs ‡ |
+| `PROIDI` | CHAR | 1 | Origin of the WBS element (inheritance indicator) ‡ |
+| `SPART` | CHAR | 2 | Division ‡ |
+| `SPARTI` | CHAR | 1 | Origin of the division (inheritance indicator) ‡ |
+| `SWERKI` | CHAR | 1 | Origin of the maintenance plant (inheritance indicator) ‡ |
+| `TPLNRI` | CHAR | 1 | Origin of the functional location (inheritance indicator) ‡ |
+| `VKBUR` | CHAR | 4 | Sales office ‡ |
+| `VKGRP` | CHAR | 3 | Sales group ‡ |
+| `VKORG` | CHAR | 4 | Sales organization ‡ |
+| `VKORGI` | CHAR | 1 | Origin of the sales organization (inheritance indicator) ‡ |
+| `VTWEG` | CHAR | 2 | Distribution channel ‡ |
+| `VTWEGI` | CHAR | 1 | Origin of the distribution channel (inheritance indicator) ‡ |
 
 **Related tables**
 
@@ -167,6 +303,44 @@ Functional locations
 | `IEQUI` | CHAR | 1 | Equipment can be installed |
 | `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) * |
 | `AEDAT` | DATS | 8 | Date of the last change |
+| `AENAM` | CHAR | 12 | User who made the last change ‡ |
+| `ANSDT` | DATS | 8 | Acquisition date ‡ |
+| `ANSWT` | CURR | 13,2 | Acquisition value ‡ |
+| `BAUJJ` | CHAR | 4 | Year of construction ‡ |
+| `BAUMM` | CHAR | 2 | Month of manufacture ‡ |
+| `BEGRU` | CHAR | 4 | Authorization group ‡ |
+| `BRGEW` | QUAN | 15,3 | Gross weight ‡ |
+| `DATAB` | DATS | 8 | Validity start ‡ |
+| `EINZL` | CHAR | 1 | Only one piece of equipment can be installed at a time (X) ‡ |
+| `EINZLI` | CHAR | 1 | Origin of the single installation indicator (inheritance indicator) ‡ |
+| `EMATN` | CHAR | 40 | Manufacturer part material (MPN) ‡ |
+| `EQART` | CHAR | 10 | Object type ‡ |
+| `ERDAT` | DATS | 8 | Creation date ‡ |
+| `ERNAM` | CHAR | 12 | User who created the record ‡ |
+| `GEWEI` | UNIT | 3 | Weight unit ‡ |
+| `GROES` | CHAR | 32 | Size or dimensions (free text) ‡ |
+| `HANDLE` | CHAR | 22 | Internal ID of the handling unit ‡ |
+| `HERST` | CHAR | 30 | Manufacturer ‡ |
+| `IEQUII` | CHAR | 1 | Origin of the equipment installation permission (inheritance indicator) ‡ |
+| `INGRP` | CHAR | 3 | Planner group ‡ |
+| `INGRPI` | CHAR | 1 | Origin of the planner group (inheritance indicator) ‡ |
+| `INVNR` | CHAR | 25 | Inventory number ‡ |
+| `ISTYP` | CHAR | 1 | Functional location installation type ‡ |
+| `IWERKI` | CHAR | 1 | Origin of the planning plant (inheritance indicator) ‡ |
+| `MAPAR` | CHAR | 30 | Manufacturer part number ‡ |
+| `MAPARI` | CHAR | 1 | Origin of the part number (inheritance indicator) ‡ |
+| `MLANG` | LANG | 1 | Original language ‡ |
+| `PM_OBJTY` | CHAR | 2 | Object type of the work center ‡ |
+| `POSNR` | NUMC | 6 | Item number ‡ |
+| `RBNR` | CHAR | 9 | Catalog profile ‡ |
+| `RBNR_I` | CHAR | 1 | Origin of the catalog profile (inheritance indicator) ‡ |
+| `SERGE` | CHAR | 30 | Manufacturer serial number ‡ |
+| `SUBMT` | CHAR | 18 | Construction type ‡ |
+| `SUBMTI` | CHAR | 1 | Origin of the construction type (inheritance indicator) ‡ |
+| `TPLKZ` | CHAR | 5 | Structure indicator ‡ |
+| `TRPNR` | CHAR | 30 | Reference functional location ‡ |
+| `TYPBZ` | CHAR | 20 | Manufacturer's model ‡ |
+| `WAERS` | CUKY | 5 | Currency ‡ |
 
 **Related tables**
 
@@ -218,6 +392,7 @@ Maintenance order header
 | `QMNUM` | CHAR | 12 | Notification number |
 | `WARPL` | CHAR | 12 | Maintenance plan number |
 | `ADDAT` | DATS | 8 | Reference date * |
+| `ARTPR` | CHAR | 2 | Priority type ‡ |
 
 **Related tables**
 
@@ -245,6 +420,7 @@ Maintenance data of the notification
 | `AUSVN` | DATS | 8 | Malfunction start date |
 | `AUSBS` | DATS | 8 | Malfunction end date |
 | `AUSZT` | FLTP | 16 | Downtime (seconds) * |
+| `INGRP` | CHAR | 3 | Planner group ‡ |
 
 **Related tables**
 
@@ -319,7 +495,7 @@ Master warranty header
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Client |
 | `MGANR` | CHAR | 20 | Master warranty number |
-| `GAART` | - |  | Warranty type |
+| `GAART` | CHAR | 1 | Warranty type |
 | `DATAB` | DATS | 8 | Validity start |
 | `DATBI` | DATS | 8 | Validity end |
 | `ERDAT` | DATS | 8 | Creation date |
@@ -391,7 +567,7 @@ Services covered by the master warranty
 | `POSNM` | NUMC | 6 | Warranty item |
 | `LSTNR` | CHAR | 18 | Service or material number |
 | `PSART` | CHAR | 4 | Type of warranty coverage |
-| `INEXCL` | - |  | Included or excluded |
+| `INEXCL` | CHAR | 1 | Included or excluded |
 | `MENGE` | FLTP | 16 | Quantity |
 | `MSEHI` | UNIT | 3 | Unit of measure (internal display) |
 | `DATUV` | DATS | 8 | Validity start |
@@ -410,9 +586,9 @@ Partners of maintenance objects
 | `MANDT` | CLNT | 3 | Client |
 | `OBJNR` | CHAR | 22 | Object number (links to status and cost records) |
 | `PARVW` | CHAR | 2 | Partner function (AG: Sold-to party, WE: Ship-to party, RE: Bill-to party, RG: Payer) * |
-| `COUNTER` | - |  | Counter |
+| `COUNTER` | NUMC | 6 | Counter |
 | `PARNR` | CHAR | 12 | Partner number |
-| `OBTYP` | - |  | Object category |
+| `OBTYP` | CHAR | 3 | Object category |
 | `ERDAT` | DATS | 8 | Creation date |
 | `ERNAM` | CHAR | 12 | User who created the record |
 
@@ -435,8 +611,8 @@ Measuring points and counters
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Client |
 | `POINT` | CHAR | 12 | Measuring point |
-| `MPOBJ` | - |  | Object to which the measuring point belongs |
-| `PSORT` | - |  | Position of the measuring point |
+| `MPOBJ` | CHAR | 22 | Object to which the measuring point belongs |
+| `PSORT` | CHAR | 20 | Position of the measuring point |
 | `PTTXT` | CHAR | 40 | Name of the measuring point |
 | `MPTYP` | CHAR | 2 | Measuring point category |
 | `INDCT` | CHAR | 1 | Is a counter (X) |
@@ -489,8 +665,8 @@ Objects generated by maintenance plan calls
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Client |
 | `WARPL` | CHAR | 12 | Maintenance plan number |
-| `ABNUM` | - |  | Maintenance plan call number |
-| `WPPOS` | - |  | Maintenance plan item |
+| `ABNUM` | INT4 | 10 | Maintenance plan call number |
+| `WPPOS` | CHAR | 16 | Maintenance plan item |
 | `AUFNR` | CHAR | 12 | Order number (internal, production or maintenance) |
 | `QMNUM` | CHAR | 12 | Notification number |
 | `GSTRP` | DATS | 8 | Basic start date |
@@ -519,7 +695,7 @@ Maintenance plan call history
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Client |
 | `WARPL` | CHAR | 12 | Maintenance plan number |
-| `ABNUM` | - |  | Maintenance plan call number |
+| `ABNUM` | INT4 | 10 | Maintenance plan call number |
 | `ZAEHL` | NUMC | 2 | Counter |
 | `NPLDA` | DATS | 8 | Planned maintenance date |
 | `ABRUD` | DATS | 8 | Call or release date |
@@ -547,7 +723,7 @@ Maintenance plan cycles
 | `ZYKL1` | CHAR | 22 | Cycle length |
 | `ZEIEH` | UNIT | 3 | Cycle unit |
 | `PAK_TEXT` | CHAR | 30 | Text of the cycle |
-| `OFFSET` | - |  | Offset |
+| `OFFSET` | FLTP | 16 | Offset |
 | `POINT` | CHAR | 12 | Measuring point |
 | `INAKTIV` | CHAR | 1 | Not active (X) |
 
@@ -569,7 +745,7 @@ Serial number / equipment object list
 |---|---|---|---|
 | `MANDT` | CLNT | 3 | Client |
 | `OBKNR` | INT4 | 10 | Object list number |
-| `OBZAE` | - |  | Object link counter |
+| `OBZAE` | INT4 | 10 | Object link counter |
 | `EQUNR` | CHAR | 18 | Equipment number |
 | `SERNR` | CHAR | 18 | Serial number |
 | `MATNR` | CHAR | 40 | Material number |
@@ -615,7 +791,7 @@ Maintenance order types
 | `ARTPR` | CHAR | 2 | Priority type |
 | `QMART` | CHAR | 2 | Notification type (for example Q1: Customer complaint, M1: Maintenance request, M2: Malfunction report) * |
 | `SDAUART` | CHAR | 4 | Sales document type |
-| `SERVICE` | - |  | Service order (X) |
+| `SERVICE` | CHAR | 1 | Service order (X) |
 
 ## T351
 
@@ -630,9 +806,9 @@ Maintenance strategies
 | `MANDT` | CLNT | 3 | Client |
 | `STRAT` | CHAR | 6 | Maintenance strategy |
 | `ZEIEH` | UNIT | 3 | Cycle unit |
-| `LEIEH` | - |  | Strategy unit |
-| `TERMK` | - |  | Scheduling indicator |
-| `HORIZ` | - |  | Call horizon (%) |
+| `LEIEH` | UNIT | 3 | Strategy unit |
+| `TERMK` | CHAR | 1 | Scheduling indicator |
+| `HORIZ` | NUMC | 3 | Call horizon (%) |
 | `FABKL` | CHAR | 2 | Factory calendar |
 
 ## T352R
@@ -648,10 +824,10 @@ Maintenance revisions (shutdowns)
 | `MANDT` | CLNT | 3 | Client |
 | `IWERK` | CHAR | 4 | Maintenance planning plant |
 | `REVNR` | CHAR | 8 | Revision number |
-| `REVTX` | - |  | Name of the revision |
+| `REVTX` | CHAR | 40 | Name of the revision |
 | `REVBD` | DATS | 8 | Revision start |
 | `REVED` | DATS | 8 | Revision end |
-| `REVTY` | - |  | Revision type |
+| `REVTY` | CHAR | 2 | Revision type |
 | `REVAB` | CHAR | 1 | Revision completed (X) |
 | `EQUNR` | CHAR | 18 | Equipment number |
 | `TPLNR` | CHAR | 30 | Functional location |
@@ -680,8 +856,8 @@ Plant sections
 | `MANDT` | CLNT | 3 | Client |
 | `WERKS` | CHAR | 4 | Plant |
 | `BEBER` | CHAR | 3 | Plant section |
-| `FING` | - |  | Person responsible |
-| `TELE` | - |  | Telephone |
+| `FING` | CHAR | 14 | Person responsible |
+| `TELE` | CHAR | 12 | Telephone |
 
 **Related tables**
 
@@ -718,7 +894,7 @@ Maintenance activity type names
 | `MANDT` | CLNT | 3 | Client |
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `ILART` | CHAR | 3 | Maintenance activity type |
-| `ILATX` | - |  | Name of the activity type |
+| `ILATX` | CHAR | 30 | Name of the activity type |
 
 ## T356_T
 
@@ -734,7 +910,7 @@ Maintenance priority names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `ARTPR` | CHAR | 2 | Priority type |
 | `PRIOK` | CHAR | 1 | Priority |
-| `PRIOKX` | - |  | Name of the priority |
+| `PRIOKX` | CHAR | 20 | Name of the priority |
 
 ## T370F_T
 
@@ -749,7 +925,7 @@ Functional location category names
 | `MANDT` | CLNT | 3 | Client |
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `FLTYP` | CHAR | 1 | Functional location category |
-| `TYPTX` | - |  | Name of the category |
+| `TYPTX` | CHAR | 30 | Name of the category |
 
 ## T370K_T
 
@@ -764,7 +940,7 @@ Technical object type names
 | `MANDT` | CLNT | 3 | Client |
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `EQART` | CHAR | 10 | Object type |
-| `EARTX` | - |  | Name of the object type |
+| `EARTX` | CHAR | 20 | Name of the object type |
 
 ## T370U
 
@@ -779,4 +955,980 @@ Equipment category names
 | `MANDT` | CLNT | 3 | Client |
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `EQTYP` | CHAR | 1 | Equipment category (M: Machine, S: Serialized) * |
-| `TYPTX` | - |  | Name of the category |
+| `TYPTX` | CHAR | 30 | Name of the category |
+
+## EAPL
+
+Assignment of equipment to task lists ‡
+
+**Primary key:** `MANDT, EQUNR, PLNTY, PLNNR, PLNAL, ZKRIZ, ZAEHL`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `EQUNR` | CHAR | 18 | Equipment number |
+| `PLNTY` | CHAR | 1 | Task list type |
+| `PLNNR` | CHAR | 8 | Task list group |
+| `PLNAL` | CHAR | 2 | Group counter |
+| `ZKRIZ` | NUMC | 7 | Additional criterion counter |
+| `ZAEHL` | NUMC | 8 | Counter |
+| `DATUV` | DATS | 8 | Validity start |
+| `IWERK` | CHAR | 4 | Maintenance planning plant |
+| `SWERK` | CHAR | 4 | Maintenance plant |
+| `LOEKZ` | CHAR | 1 | Deletion indicator |
+| `AENNR` | CHAR | 12 | Change number |
+| `ANDAT` | DATS | 8 | Creation date |
+| `ANNAM` | CHAR | 12 | Created by user |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `AENAM` | CHAR | 12 | User who made the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+
+## EQBS
+
+Stock data of the serial number ‡
+
+**Primary key:** `MANDT, EQUNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `EQUNR` | CHAR | 18 | Equipment number |
+| `B_WERK` | CHAR | 4 | Plant of the stock |
+| `B_LAGER` | CHAR | 4 | Storage location of the stock |
+| `B_CHARGE` | CHAR | 10 | Batch of the stock |
+| `SOBKZ` | CHAR | 1 | Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment) |
+| `LBBSA` | CHAR | 2 | Stock type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+
+## EQST
+
+BOM link of the equipment ‡
+
+**Primary key:** `MANDT, EQUNR, WERKS, STLAN, STLNR, STLAL`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `EQUNR` | CHAR | 18 | Equipment number |
+| `WERKS` | CHAR | 4 | Plant |
+| `STLAN` | CHAR | 1 | BOM usage (1: Production, 5: Sales) |
+| `STLNR` | CHAR | 8 | BOM number |
+| `STLAL` | CHAR | 2 | Alternative BOM |
+| `ANDAT` | DATS | 8 | Creation date |
+| `ANNAM` | CHAR | 12 | Created by user |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `AENAM` | CHAR | 12 | User who made the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+
+## IFLOS
+
+Alternative labels of the functional location ‡
+
+**Primary key:** `MANDT, TPLNR, ALKEY, VERSN`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `TPLNR` | CHAR | 30 | Functional location |
+| `ALKEY` | CHAR | 1 | Labeling system |
+| `VERSN` | NUMC | 3 | Version |
+| `STRNO` | CHAR | 40 | Displayed number of the functional location |
+| `ACTVS` | CHAR | 1 | Active label (X) |
+| `PRKEY` | CHAR | 1 | Primary label (X) |
+| `TPLKZ` | CHAR | 5 | Structure indicator |
+| `ERDAT` | DATS | 8 | Creation date |
+| `ERNAM` | CHAR | 12 | User who created the record |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
+
+## IRLOT
+
+Reference functional locations ‡
+
+**Primary key:** `MANDT, TRPNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `TRPNR` | CHAR | 30 | Reference functional location |
+| `TPLKZ` | CHAR | 5 | Structure indicator |
+| `TRPMA` | CHAR | 30 | Superior reference functional location |
+| `IWERK` | CHAR | 4 | Maintenance planning plant |
+| `INGRP` | CHAR | 3 | Planner group |
+| `RBNR` | CHAR | 9 | Catalog profile |
+| `ERDAT` | DATS | 8 | Creation date |
+| `ERNAM` | CHAR | 12 | User who created the record |
+| `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) |
+
+## IRLOTX
+
+Reference functional location names ‡
+
+**Primary key:** `MANDT, TRPNR, SPRAS`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `TRPNR` | CHAR | 30 | Reference functional location |
+| `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+| `PLTXT` | CHAR | 40 | Functional location description |
+| `KZLTX` | CHAR | 1 | Long text exists (X) |
+
+## PLWP
+
+Maintenance task list: maintenance packages of the operations ‡
+
+**Primary key:** `MANDT, PLNTY, PLNNR, PLNAL, PLNFL, PLNKN, PAKET, ZAEHL`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `PLNTY` | CHAR | 1 | Task list type |
+| `PLNNR` | CHAR | 8 | Task list group |
+| `PLNAL` | CHAR | 2 | Group counter |
+| `PLNFL` | CHAR | 6 | Operation sequence |
+| `PLNKN` | NUMC | 8 | Operation node |
+| `PAKET` | NUMC | 2 | Maintenance package |
+| `ZAEHL` | NUMC | 8 | Counter |
+| `STRAT` | CHAR | 6 | Maintenance strategy |
+| `DATUV` | DATS | 8 | Validity start |
+| `LOEKZ` | CHAR | 1 | Deletion indicator |
+| `AENNR` | CHAR | 12 | Change number |
+| `ANDAT` | DATS | 8 | Creation date |
+| `ANNAM` | CHAR | 12 | Created by user |
+
+## PMCO
+
+Cost of the maintenance order by value category ‡
+
+**Primary key:** `MANDT, OBJNR, COCUR, BELTP, WRTTP, GJAHR, ACPOS, VERSN, PERBL, VORGA, BEMOT, ABKAT`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBJNR` | CHAR | 22 | Object number (links to status and cost records) |
+| `COCUR` | CUKY | 5 | Currency |
+| `BELTP` | NUMC | 1 | Debt type |
+| `WRTTP` | CHAR | 2 | Value type (04: Actual, 11: Statistical actual) |
+| `GJAHR` | NUMC | 4 | Fiscal year |
+| `ACPOS` | CHAR | 14 | Value category |
+| `VERSN` | CHAR | 3 | Version |
+| `PERBL` | NUMC | 3 | Period block |
+| `VORGA` | CHAR | 4 | Budget type |
+| `BEMOT` | CHAR | 2 | Accounting indicator (such as warranty, goodwill) |
+| `ABKAT` | NUMC | 2 | Variance category |
+| `WRT00` | CURR | 15,2 | Period-independent value |
+| `WRT01` | CURR | 15,2 | Value of period 1 |
+
+## SER02
+
+Serial numbers in the sales document (header) ‡
+
+**Primary key:** `MANDT, OBKNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `SDAUFNR` | CHAR | 10 | Sales document number |
+| `POSNR` | NUMC | 6 | Item number |
+| `KUNDE` | CHAR | 10 | Customer (partner) number |
+| `DATUM` | DATS | 8 | Date |
+| `ANZSN` | INT4 | 10 | Number of serial numbers |
+| `VBTYP` | CHAR | 4 | Document category |
+| `SD_AUART` | CHAR | 4 | Sales document type |
+| `VKORG` | CHAR | 4 | Sales organization |
+| `VTWEG` | CHAR | 2 | Distribution channel |
+| `SPART` | CHAR | 2 | Division |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+
+## T351P
+
+Packages of the maintenance strategy ‡
+
+**Primary key:** `MANDT, STRAT, ZAEHL`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `STRAT` | CHAR | 6 | Maintenance strategy |
+| `ZAEHL` | NUMC | 2 | Counter |
+| `ZYKZT` | FLTP | 16 | Time-dependent cycle |
+| `ZEIEH` | UNIT | 3 | Cycle unit |
+| `ZYKLS` | FLTP | 16 | Run-dependent cycle |
+| `LEIEH` | UNIT | 3 | Strategy unit |
+| `OFFZT` | FLTP | 16 | Offset of the first run |
+| `HIERA` | NUMC | 2 | Hierarchy level of the package |
+| `PUFFP` | NUMC | 3 | Previous tolerance |
+| `PUFFN` | NUMC | 3 | Subsequent tolerance |
+
+## T351X
+
+Maintenance package names ‡
+
+**Primary key:** `MANDT, SPRAS, STRAT, PAKET`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+| `STRAT` | CHAR | 6 | Maintenance strategy |
+| `PAKET` | NUMC | 2 | Maintenance package |
+| `KTEX1` | CHAR | 30 | Name of the package |
+| `KZYK1` | CHAR | 2 | Short name of the cycle |
+
+## T353I
+
+Maintenance activity types ‡
+
+**Primary key:** `MANDT, ILART`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `ILART` | CHAR | 3 | Maintenance activity type |
+| `GAR` | CHAR | 1 | Under warranty (X) |
+| `VER` | CHAR | 1 | Insured (X) |
+
+## T356
+
+Maintenance priorities ‡
+
+**Primary key:** `MANDT, ARTPR, PRIOK`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `ARTPR` | CHAR | 2 | Priority type |
+| `PRIOK` | CHAR | 1 | Priority |
+| `TAGBN` | NUMC | 2 | Time remaining until the start |
+| `EHTBG` | UNIT | 3 | Unit of the start time |
+| `TAGEN` | NUMC | 2 | Time remaining until the end |
+| `EHTEN` | UNIT | 3 | Unit of the end time |
+
+## T356A
+
+Priority types ‡
+
+**Primary key:** `MANDT, ARTPR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `ARTPR` | CHAR | 2 | Priority type |
+
+## T356A_T
+
+Priority type names ‡
+
+**Primary key:** `MANDT, SPRAS, ARTPR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+| `ARTPR` | CHAR | 2 | Priority type |
+| `ARTPRX` | CHAR | 20 | Name of the priority type |
+
+## T370K
+
+Technical object types ‡
+
+**Primary key:** `MANDT, EQART`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `EQART` | CHAR | 10 | Object type |
+
+## T370S
+
+Functional location structure indicators ‡
+
+**Primary key:** `MANDT, TPLKZ`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `TPLKZ` | CHAR | 5 | Structure indicator |
+| `EDITM` | CHAR | 40 | Edit mask |
+| `STUFM` | CHAR | 40 | Hierarchy levels |
+
+## T370T
+
+Equipment categories ‡
+
+**Primary key:** `MANDT, EQTYP`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `EQTYP` | CHAR | 1 | Equipment category (M: Machine, S: Serialized) |
+| `NUMKI` | CHAR | 2 | Internal number range |
+| `NUMKE` | CHAR | 2 | External number range |
+| `STSMA` | CHAR | 8 | Status profile |
+| `PARGR` | CHAR | 4 | Partner determination procedure |
+
+## T399I
+
+Maintenance planning plants ‡
+
+**Primary key:** `MANDT, IWERK`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `IWERK` | CHAR | 4 | Maintenance planning plant |
+| `DAUNE` | UNIT | 3 | Unit of the duration |
+| `ARBEH` | UNIT | 3 | Unit of the workload |
+
+## T499S
+
+Locations in the plant ‡
+
+**Primary key:** `MANDT, WERKS, STAND`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `WERKS` | CHAR | 4 | Plant |
+| `STAND` | CHAR | 10 | Location |
+| `KTEXT` | CHAR | 40 | Short name |
+| `ADDRNUM` | CHAR | 10 | Address number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+
+## TAPL
+
+Assignment of the functional location to task lists ‡
+
+**Primary key:** `MANDT, TPLNR, PLNTY, PLNNR, PLNAL, ZKRIZ, ZAEHL`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `TPLNR` | CHAR | 30 | Functional location |
+| `PLNTY` | CHAR | 1 | Task list type |
+| `PLNNR` | CHAR | 8 | Task list group |
+| `PLNAL` | CHAR | 2 | Group counter |
+| `ZKRIZ` | NUMC | 7 | Additional criterion counter |
+| `ZAEHL` | NUMC | 8 | Counter |
+| `IWERK` | CHAR | 4 | Maintenance planning plant |
+| `DATUV` | DATS | 8 | Validity start |
+| `LOEKZ` | CHAR | 1 | Deletion indicator |
+| `AENNR` | CHAR | 12 | Change number |
+| `ANDAT` | DATS | 8 | Creation date |
+| `ANNAM` | CHAR | 12 | Created by user |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `AENAM` | CHAR | 12 | User who made the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
+
+## TPST
+
+BOM link of the functional location ‡
+
+**Primary key:** `MANDT, TPLNR, WERKS, STLAN, STLNR, STLAL`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `TPLNR` | CHAR | 30 | Functional location |
+| `WERKS` | CHAR | 4 | Plant |
+| `STLAN` | CHAR | 1 | BOM usage (1: Production, 5: Sales) |
+| `STLNR` | CHAR | 8 | BOM number |
+| `STLAL` | CHAR | 2 | Alternative BOM |
+| `ANDAT` | DATS | 8 | Creation date |
+| `ANNAM` | CHAR | 12 | Created by user |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `AENAM` | CHAR | 12 | User who made the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+
+## HIKO
+
+Historical maintenance order header ‡
+
+**Primary key:** `MANDT, AUFNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `AUFNR` | CHAR | 12 | Order number (internal, production or maintenance) |
+| `AUART` | CHAR | 4 | Order or document type |
+| `AUTYP` | NUMC | 2 | Order category (01: Internal order, 10: Production, 20: Network, 30: Maintenance, 40: Process) |
+| `KTEXT` | CHAR | 40 | Short name |
+| `BUKRS` | CHAR | 4 | Company code |
+| `WERKS` | CHAR | 4 | Plant |
+| `GSTRP` | DATS | 8 | Basic start date |
+| `GLTRP` | DATS | 8 | Basic finish date |
+| `GSTRI` | DATS | 8 | Actual start |
+| `GETRI` | DATS | 8 | Actual finish date |
+| `ARTPR` | CHAR | 2 | Priority type |
+| `PRIOK` | CHAR | 1 | Priority |
+| `EQUNR` | CHAR | 18 | Equipment number |
+| `BAUTL` | CHAR | 18 | Assembly |
+| `ILOAN` | CHAR | 12 | Location and account assignment record |
+| `IWERK` | CHAR | 4 | Maintenance planning plant |
+| `INGPR` | CHAR | 3 | Planner group |
+| `GEWRK` | NUMC | 8 | Responsible work center (internal number) |
+| `ADDAT` | DATS | 8 | Reference date |
+| `WARPL` | CHAR | 12 | Maintenance plan number |
+| `ILART` | CHAR | 3 | Maintenance activity type |
+| `QMNUM` | CHAR | 12 | Notification number |
+| `HISDA` | DATS | 8 | Date of transfer to history |
+| `LTEXT` | CHAR | 1 | Long text exists (X) |
+| `LOEKZ` | CHAR | 1 | Deletion indicator |
+| `MAUFNR` | CHAR | 12 | Superior order |
+| `LEAD_AUFNR` | CHAR | 12 | Topmost order in the order network |
+| `PLVAR` | CHAR | 2 | Plan version (the active plan is usually 01) |
+| `OBJNR` | CHAR | 22 | Object number (links to status and cost records) |
+| `VAPLZ` | CHAR | 8 | Main work center |
+| `GSBER` | CHAR | 4 | Business area |
+| `KOKRS` | CHAR | 4 | Controlling area |
+| `WAERS` | CUKY | 5 | Currency |
+| `PSPEL` | NUMC | 8 | WBS element to which it belongs (internal number) |
+| `PLNTY` | CHAR | 1 | Task list type |
+| `PLNNR` | CHAR | 8 | Task list group |
+| `PLNAL` | CHAR | 2 | Group counter |
+| `ZAEHL` | NUMC | 8 | Counter |
+| `ERNAM` | CHAR | 12 | User who created the record |
+| `ERDAT` | DATS | 8 | Creation date |
+| `AENAM` | CHAR | 12 | User who made the last change |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `ANLZU` | CHAR | 1 | System condition during maintenance (operating, shut down) |
+| `PM_OBJTY` | CHAR | 2 | Object type of the work center |
+| `KUNUM` | CHAR | 10 | Customer number |
+| `ABNUM` | INT4 | 10 | Maintenance plan call number |
+| `WAPOS` | CHAR | 16 | Maintenance item |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `REVNR` | CHAR | 8 | Revision number |
+| `USER4` | CURR | 11,2 | Estimated total cost |
+| `SERIALNR` | CHAR | 18 | Serial number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+
+## HIVG
+
+Historical maintenance order operation ‡
+
+**Primary key:** `MANDT, AUFNR, VORNR, UVORN`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `AUFNR` | CHAR | 12 | Order number (internal, production or maintenance) |
+| `VORNR` | CHAR | 4 | Operation number |
+| `UVORN` | CHAR | 4 | Suboperation |
+| `AUFPL` | NUMC | 10 | Routing number in the order |
+| `APLZL` | NUMC | 8 | Operation counter |
+| `STEUS` | CHAR | 4 | Control key |
+| `ARBID` | NUMC | 8 | Internal number of the work center |
+| `WERKS` | CHAR | 4 | Plant |
+| `LTXA1` | CHAR | 40 | Operation description |
+| `ARBEI` | QUAN | 7,1 | Workload |
+| `ARBEH` | UNIT | 3 | Unit of the workload |
+| `ISMNW` | QUAN | 13,3 | Actual work |
+| `PLNTY` | CHAR | 1 | Task list type |
+| `PLNNR` | CHAR | 8 | Task list group |
+| `PLNKN` | NUMC | 8 | Operation node |
+| `ZAEHL` | NUMC | 8 | Counter |
+| `ARBPL` | CHAR | 8 | Work center |
+| `KTSCH` | CHAR | 7 | Standard text key |
+| `ANLZU` | CHAR | 1 | System condition during maintenance (operating, shut down) |
+| `ISTRU` | CHAR | 18 | Maintenance assembly |
+| `OBJNR` | CHAR | 22 | Object number (links to status and cost records) |
+| `ANZZL` | INT1 | 3 | Number of capacities required |
+| `ISMNE` | UNIT | 3 | Unit of the work |
+| `ISDD` | DATS | 8 | Actual start |
+| `ISDZ` | TIMS | 6 | Actual start time of the operation |
+| `IEDD` | DATS | 8 | Actual finish |
+| `IEDZ` | TIMS | 6 | Actual finish time of the operation |
+| `LOGRP` | CHAR | 3 | Pay scale group |
+| `LOART` | CHAR | 4 | Wage type |
+| `LOANZ` | DEC | 3 | Number of time tickets to print |
+| `QUALF` | CHAR | 2 | Required qualification |
+| `RUECK` | NUMC | 10 | Confirmation number |
+| `RMZHL` | NUMC | 8 | Confirmation counter |
+| `MGVRG` | QUAN | 13,3 | Planned quantity of the operation |
+| `MEINH` | UNIT | 3 | Alternative unit of measure |
+| `PREIS` | CURR | 11,2 | Valuation price |
+| `PEINH` | DEC | 5 | Price unit (number of units the price is for) |
+| `WAERS` | CUKY | 5 | Currency |
+| `PLIFZ` | DEC | 3 | Planned delivery time (days) |
+| `SAKTO` | CHAR | 10 | G/L account |
+| `MATKL` | CHAR | 9 | Material group |
+| `EKORG` | CHAR | 4 | Purchasing organization |
+| `EKGRP` | CHAR | 3 | Purchasing group |
+| `ESOKZ` | CHAR | 1 | Info record category (0: Standard, 2: Consignment, 3: Subcontracting) |
+| `INFNR` | CHAR | 10 | Info record number |
+| `LIFNR` | CHAR | 10 | Vendor number |
+| `SORTL` | CHAR | 10 | Search term |
+| `PERNR` | NUMC | 8 | Personnel number |
+| `OTYPE` | CHAR | 2 | Object type (O: Organizational unit, S: Position, C: Job, P: Person) |
+| `SLWID` | CHAR | 7 | User fields key |
+| `USR00` | CHAR | 20 | User field: text 1 |
+| `AUFKT` | DEC | 3 | Execution factor of the maintenance operation |
+| `TPLNR` | CHAR | 30 | Functional location |
+| `EQUNR` | CHAR | 18 | Equipment number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+
+## SER04
+
+Inspection lot serial number header ‡
+
+**Primary key:** `MANDT, OBKNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `PRUEFLOS` | NUMC | 12 | Inspection lot number |
+| `DATUM` | DATS | 8 | Date |
+| `UZEIT` | TIMS | 6 | Time / hours |
+| `ANZSN` | INT4 | 10 | Number of serial numbers |
+| `VORGANG` | CHAR | 4 | Serial number procedure |
+
+## SER05
+
+Production order serial number header ‡
+
+**Primary key:** `MANDT, OBKNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `PPAUFNR` | CHAR | 12 | Production order number |
+| `PPPOSNR` | NUMC | 4 | Production order item |
+| `DATUM` | DATS | 8 | Date |
+| `UZEIT` | TIMS | 6 | Time / hours |
+| `ANZSN` | INT4 | 10 | Number of serial numbers |
+| `VORGANG` | CHAR | 4 | Serial number procedure |
+| `PPAUTYP` | NUMC | 2 | Order category |
+| `PPAUFART` | CHAR | 4 | Order type |
+| `PPWERK` | CHAR | 4 | Plant |
+| `PMRSORD` | CHAR | 1 | Repair order indicator |
+
+## SER06
+
+Handling unit serial number header ‡
+
+**Primary key:** `MANDT, OBKNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `VENUM` | CHAR | 10 | Internal number of the handling unit |
+| `VEPOS` | NUMC | 6 | Handling unit item |
+| `EXIDV` | CHAR | 20 | Handling unit number (can be the SSCC on the label) |
+| `DATUM` | DATS | 8 | Date |
+| `UZEIT` | TIMS | 6 | Time / hours |
+| `ANZSN` | INT4 | 10 | Number of serial numbers |
+| `VORGANG` | CHAR | 4 | Serial number procedure |
+
+## SER07
+
+Physical inventory document serial number header ‡
+
+**Primary key:** `MANDT, OBKNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `IBLNR` | CHAR | 10 | Physical inventory document number |
+| `ZEILI` | NUMC | 3 | Physical inventory document item |
+| `MJAHR` | NUMC | 4 | Material document year |
+| `WERK` | CHAR | 4 | Plant |
+| `LAGERORT` | CHAR | 4 | Storage location |
+| `CHARGE` | CHAR | 10 | Batch number |
+| `BSTAR` | CHAR | 1 | Stock type |
+| `ANZSN` | INT4 | 10 | Number of serial numbers |
+| `DATUM` | DATS | 8 | Date |
+
+## SER08
+
+Purchase order serial number header ‡
+
+**Primary key:** `MANDT, OBKNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `EBELN` | CHAR | 10 | Purchasing document number |
+| `EBELP` | NUMC | 5 | Purchasing document item |
+| `ETENR` | NUMC | 4 | Schedule line number |
+| `BSTYP` | CHAR | 1 | Document category |
+| `BSART` | CHAR | 4 | Document type |
+| `PSTYP` | CHAR | 1 | Item category |
+| `SERRU` | CHAR | 1 | Subcontracting type |
+| `WERK` | CHAR | 4 | Plant |
+| `ANZSN` | INT4 | 10 | Number of serial numbers |
+| `DATUM` | DATS | 8 | Date |
+| `LOEKZ` | CHAR | 1 | Deletion indicator |
+| `STAPO` | CHAR | 1 | Item is statistical (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+
+## SER09
+
+Purchase requisition serial number header ‡
+
+**Primary key:** `MANDT, OBKNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBKNR` | INT4 | 10 | Object list number |
+| `BANFN` | CHAR | 10 | Purchase requisition number |
+| `BNFPO` | NUMC | 5 | Purchase requisition item |
+| `ETENR` | NUMC | 4 | Schedule line number |
+| `BSTYP` | CHAR | 1 | Document category |
+| `BSART` | CHAR | 4 | Document type |
+| `PSTYP` | CHAR | 1 | Item category |
+| `WERK` | CHAR | 4 | Plant |
+| `LOEKZ` | CHAR | 1 | Deletion indicator |
+| `ANZSN` | INT4 | 10 | Number of serial numbers |
+| `DATUM` | DATS | 8 | Date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BANFN` | [`EBAN`](07-satinalma.md#eban) | BANFN is equal |
+
+## SERI
+
+Serial numbers ‡
+
+**Primary key:** `MANDT, MATNR, SERNR`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `MATNR` | CHAR | 40 | Material number |
+| `SERNR` | CHAR | 18 | Serial number |
+| `ERNAM` | CHAR | 12 | User who created the record |
+| `ERDAT` | DATS | 8 | Creation date |
+| `AENAM` | CHAR | 12 | User who made the last change |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `EQUNR` | CHAR | 18 | Equipment number |
+| `STATUS` | CHAR | 1 | Status of serial number management |
+| `WERK` | CHAR | 4 | Plant |
+| `LAGER` | CHAR | 4 | Storage location |
+| `CHARGE` | CHAR | 10 | Batch number |
+| `KUNDE` | CHAR | 10 | Customer (partner) number |
+| `BLART` | CHAR | 2 | Document type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+
+## BGMS
+
+Warranty master record item texts ‡
+
+**Primary key:** `MANDT, MGANR, POSNM, SPRAS`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `MGANR` | CHAR | 20 | Master warranty number |
+| `POSNM` | NUMC | 6 | Warranty item |
+| `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+| `POSTX` | CHAR | 40 | Text of the warranty item |
+| `KZLTX` | CHAR | 1 | Long text exists (X) |
+
+## BGMT
+
+Warranty master record texts ‡
+
+**Primary key:** `MANDT, MGANR, SPRAS`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `MGANR` | CHAR | 20 | Master warranty number |
+| `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+| `GAKTX` | CHAR | 40 | Warranty text |
+| `KZLTX` | CHAR | 1 | Long text exists (X) |
+
+## BGMZ
+
+Warranty counters ‡
+
+**Primary key:** `MANDT, MGANR, POSNM, GAZPS`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `MGANR` | CHAR | 20 | Master warranty number |
+| `POSNM` | NUMC | 6 | Warranty item |
+| `GAZPS` | NUMC | 6 | Warranty counter item |
+| `GAZNA` | CHAR | 30 | Warranty counter |
+| `GAZAL` | NUMC | 10 | Internal number of the warranty counter |
+| `RANGF` | CHAR | 6 | Order of the bank |
+| `GAZWT` | FLTP | 16,16 | Limit value of the counter |
+| `RECDU` | UNIT | 3 | Unit of the value entered |
+| `EXPON` | INT2 | 5 | Base-10 exponent in the display |
+
+## IHSG
+
+Work permits of the maintenance object ‡
+
+**Primary key:** `MANDT, OBJNR, COUNTER`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `OBJNR` | CHAR | 22 | Object number (links to status and cost records) |
+| `COUNTER` | NUMC | 6 | Counter |
+| `ERDAT` | DATS | 8 | Creation date |
+| `ERNAM` | CHAR | 12 | User who created the record |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `AENAM` | CHAR | 12 | User who made the last change |
+| `PMSOG` | CHAR | 10 | Work permit key |
+| `K_AF` | CHAR | 1 | Prevents the order from being released (X) |
+| `K_AA` | CHAR | 1 | Prevents the order from being completed (X) |
+| `KZLTX` | CHAR | 1 | Long text exists (X) |
+| `EQUNR` | CHAR | 18 | Equipment number |
+| `TPLNR` | CHAR | 30 | Functional location |
+| `AUFNR` | CHAR | 12 | Order number (internal, production or maintenance) |
+| `VORNR` | CHAR | 4 | Operation number |
+| `CLASS` | CHAR | 18 | Class number |
+| `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) |
+| `PLNTY` | CHAR | 1 | Task list type |
+| `PLNNR` | CHAR | 8 | Task list group |
+| `PLNAL` | CHAR | 2 | Group counter |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+
+## HIMA
+
+Maintenance order history: materials ‡
+
+**Primary key:** `MANDT, AUFNR, VORNR, RSPOS`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `AUFNR` | CHAR | 12 | Order number (internal, production or maintenance) |
+| `VORNR` | CHAR | 4 | Operation number |
+| `RSPOS` | NUMC | 4 | Reservation item |
+| `MATNR` | CHAR | 40 | Material number |
+| `POSNR` | CHAR | 4 | Item number |
+| `POSTP` | CHAR | 1 | Item category (L: Stock, N: Non-stock, T: Text) |
+| `POTX1` | CHAR | 40 | Item text, line 1 |
+| `WERKS` | CHAR | 4 | Plant |
+| `LGORT` | CHAR | 4 | Storage location |
+| `CHARG` | CHAR | 10 | Batch number |
+| `BDMNG` | QUAN | 13,3 | Requirement quantity |
+| `MEINS` | UNIT | 3 | Base unit of measure |
+| `SHKZG` | CHAR | 1 | Debit/credit indicator (S: Debit, H: Credit) |
+| `ENMNG` | QUAN | 13,3 | Quantity withdrawn |
+| `ENWRT` | CURR | 13,2 | Value of the quantity withdrawn |
+| `WAERS` | CUKY | 5 | Currency |
+| `EKGRP` | CHAR | 3 | Purchasing group |
+| `LIFNR` | CHAR | 10 | Vendor number |
+| `LIFZT` | DEC | 3 | Delivery time (days) |
+| `MATKL` | CHAR | 9 | Material group |
+| `GPREIS` | CURR | 15,2 | Price of the component (transaction currency) |
+| `PEINH` | DEC | 5 | Price unit (number of units the price is for) |
+| `SAKNR` | CHAR | 10 | G/L account number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `SAKNR` | [`SKB1`](01-finans.md#skb1) | SAKNR is equal |
+
+## INET
+
+Links between maintenance objects (network) ‡
+
+**Primary key:** `MANDT, KANTE`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `KANTE` | CHAR | 18 | Link number |
+| `MLANG` | LANG | 1 | Original language |
+| `NETID` | CHAR | 8 | Network ID |
+| `KANTYP` | CHAR | 1 | Link category |
+| `TPVON` | CHAR | 30 | Functional location where the link starts |
+| `EQVON` | CHAR | 18 | Equipment where the link starts |
+| `STATUS` | CHAR | 22 | Status object number |
+| `ERDAT` | DATS | 8 | Creation date |
+| `ERNAM` | CHAR | 12 | User who created the record |
+| `AEDAT` | DATS | 8 | Date of the last change |
+| `AENAM` | CHAR | 12 | User who made the last change |
+| `BEGRU` | CHAR | 4 | Authorization group |
+| `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) |
+| `MATNR` | CHAR | 40 | Material number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+
+## INETX
+
+Names of maintenance object links ‡
+
+**Primary key:** `MANDT, KANTE, SPRAS`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MANDT` | CLNT | 3 | Client |
+| `KANTE` | CHAR | 18 | Link number |
+| `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+| `KANXT` | CHAR | 40 | Name of the link |
+| `KZLTX` | CHAR | 1 | Long text exists (X) |

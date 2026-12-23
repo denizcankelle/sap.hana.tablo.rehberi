@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFRU table: Production confirmations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table AFRU: Production confirmations. Descriptions and types of its 19 fields: MANDT, RUECK, RMZHL, AUFNR, VORNR, BUDAT.">
+<meta name="description" content="SAP S/4HANA table AFRU: Production confirmations. Descriptions and types of its 107 fields: MANDT, RUECK, RMZHL, AUFNR, VORNR, BUDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRU.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/AFRU.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/AFRU.html">
@@ -39,6 +39,94 @@
 <tr><td><code>STZHL</code></td><td>Counter of the canceling or canceled confirmation</td><td>NUMC (8)</td></tr>
 <tr><td><code>PERNR</code></td><td>Personnel number</td><td>NUMC (8)</td></tr>
 <tr><td><code>WERKS</code></td><td>Plant</td><td>CHAR (4)</td></tr>
+<tr><td><code>ABARB</code></td><td>Degree of processing (percent) ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANZMA</code></td><td>Number of employees ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>APLFL</code></td><td>Operation sequence (serial, parallel, alternative) ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>APLZL</code></td><td>Operation counter ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ARBID</code></td><td>Internal number of the work center ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>AUFPL</code></td><td>Routing number in the order ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>AUSOR</code></td><td>Open reservations are closed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Accounting indicator (such as warranty, goodwill) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CANUM</code></td><td>Capacity counter ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>CATSBELNR</code></td><td>Time sheet (CATS) document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CATSPEINH</code></td><td>CATS price unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>CATSPRICE</code></td><td>CATS price ‡</td><td>CURR (11,2)</td></tr>
+<tr><td><code>CATSTCURR</code></td><td>CATS transaction currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>ERZET</code></td><td>Creation time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXERD</code></td><td>Creation date in the external system ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EXERZ</code></td><td>Creation time in the external system ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>EXNAM</code></td><td>Person who created it in the external system ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>EXTID</code></td><td>External key ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GMEIN</code></td><td>Order unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GMNGA</code></td><td>Confirmed yield quantity (base unit) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>GRUND</code></td><td>Movement reason ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>IDAUE</code></td><td>Unit of the actual duration ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>IDAUR</code></td><td>Actual duration ‡</td><td>QUAN (5,1)</td></tr>
+<tr><td><code>IEBD</code></td><td>Actual finish date of processing ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEBZ</code></td><td>Actual finish time of processing ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IEDD</code></td><td>Actual finish ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IEDZ</code></td><td>Actual finish time of the operation ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>IERD</code></td><td>Actual finish date of the setup ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>IERZ</code></td><td>Actual finish time of the setup ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISAD</code></td><td>Actual start date of teardown ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISAZ</code></td><td>Actual start time of teardown ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISBD</code></td><td>Actual start date of processing ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISBZ</code></td><td>Actual start time of processing ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISDD</code></td><td>Actual start ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ISDZ</code></td><td>Actual start time of the operation ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ISERH</code></td><td>Confirmed break time ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>ISMNE</code></td><td>Unit of the work ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISMNU</code></td><td>Unit of the actual work ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ISMNW</code></td><td>Actual work ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>KAPID</code></td><td>Capacity number ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>KAPTPROG</code></td><td>Shift ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LEARR</code></td><td>Activity type ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>LEK01</code></td><td>No remaining work for the first activity (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEKNW</code></td><td>No remaining work (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LICHA</code></td><td>Vendor&#x27;s batch number ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>LOART</code></td><td>Wage type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LOGRP</code></td><td>Pay scale group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LTXA1</code></td><td>Operation description ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MANUR</code></td><td>How the confirmation was made ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MEILR</code></td><td>Milestone confirmation (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MYEAR</code></td><td>Year of the material document ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>NODAT</code></td><td>Dates are not updated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OBCHA</code></td><td>Original batch ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>OBMAT</code></td><td>Material of the original batch ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ODAUE</code></td><td>Unit of the remaining duration ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>ODAUR</code></td><td>Remaining duration ‡</td><td>QUAN (5,1)</td></tr>
+<tr><td><code>OFE01</code></td><td>Unit of the remaining standard value ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>OFM01</code></td><td>Estimated remaining value for the first activity ‡</td><td>QUAN (9,3)</td></tr>
+<tr><td><code>OFMNE</code></td><td>Unit of the remaining work ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>OFMNU</code></td><td>Unit of the forecast work ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>OFMNW</code></td><td>Estimated remaining work ‡</td><td>QUAN (7,1)</td></tr>
+<tr><td><code>ORIGF</code></td><td>Origin of the record ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORIND</code></td><td>Application from which the confirmation came ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Service package number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PDSNR</code></td><td>Time record number ‡</td><td>NUMC (12)</td></tr>
+<tr><td><code>PEDD</code></td><td>Forecast finish date from the confirmation ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PEDZ</code></td><td>Forecast finish time from the confirmation ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>PRZ01</code></td><td>Business process ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>QUALF</code></td><td>Required qualification ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RMZHL_MST</code></td><td>Counter of the original confirmation ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>RUECK_MST</code></td><td>Number of the original confirmation ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SATZA</code></td><td>Event type (such as arrival, departure) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SCHGRUP</code></td><td>Shift group ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SKOKRS</code></td><td>Controlling area of the sender cost center ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SKOSTL</code></td><td>Sender cost center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SMENG</code></td><td>Scale quantity for pricing ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>SPLIT</code></td><td>Split number ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>STNDR</code></td><td>Standard confirmation (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SUMNR</code></td><td>Node of the superior operation ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>UCCHA</code></td><td>Process batch ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>UCMAT</code></td><td>Reference material for the original batch ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>WABLNR</code></td><td>Material document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>WEBLNR</code></td><td>Number of the incorrect movement record ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ZAUSW</code></td><td>Time card number ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>ZCODE</code></td><td>Reference of the standard value code ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZEIER</code></td><td>Unit of the break time ‡</td><td>UNIT (3)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -49,7 +137,7 @@
 <p><code>I_MFGORDERCONFIRMATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/09-uretim.md#afru">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AFRU.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

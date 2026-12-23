@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TVST tablosu: Sevkiyat yerleri | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA TVST tablosu: Sevkiyat yerleri. 5 alanın Türkçe açıklaması ve tipi: MANDT, VSTEL, ADRNR, ALAND, FABKL.">
+<meta name="description" content="SAP S/4HANA TVST tablosu: Sevkiyat yerleri. 31 alanın Türkçe açıklaması ve tipi: MANDT, VSTEL, ADRNR, ALAND, FABKL, ALW_SW.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TVST.html">
@@ -25,18 +25,44 @@
 <tr><td><code>ADRNR</code></td><td>Adres numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>ALAND</code></td><td>Ülke anahtarı</td><td>CHAR (3)</td></tr>
 <tr><td><code>FABKL</code></td><td>Fabrika takvimi</td><td>CHAR (2)</td></tr>
+<tr><td><code>ALW_SW</code></td><td>Rota programı etkin (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ANZAL</code></td><td>Basılacak kopya sayısı ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>AZONE</code></td><td>Çıkış bölgesi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KOMSU</code></td><td>Toplama için alt sistem ‡</td><td>-</td></tr>
+<tr><td><code>KOQUI</code></td><td>Toplama onaya tabi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KSCHL</code></td><td>Koşul türü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LAZBS</code></td><td>Yükleme süresi belirleme yöntemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAZZT</code></td><td>Varsayılan yükleme süresi ‡</td><td>-</td></tr>
+<tr><td><code>LOADTG</code></td><td>Yükleme süresi (iş günü) ‡</td><td>DEC (11)</td></tr>
+<tr><td><code>LOADTN</code></td><td>Yükleme süresi (çalışma saati) ‡</td><td>DEC (11)</td></tr>
+<tr><td><code>NACHA</code></td><td>Gönderim yolu (1: Yazıcı, 5: Harici, 6: EDI) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PIPATG</code></td><td>Toplama ve paketleme süresi (iş günü) ‡</td><td>DEC (11)</td></tr>
+<tr><td><code>PIPATN</code></td><td>Toplama ve paketleme süresi (çalışma saati) ‡</td><td>DEC (11)</td></tr>
+<tr><td><code>RIZBS</code></td><td>Toplama ve paketleme süresi belirleme yöntemi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RIZZT</code></td><td>Varsayılan toplama ve paketleme süresi ‡</td><td>-</td></tr>
+<tr><td><code>ROUNDG</code></td><td>Yuvarlama (iş günü) ‡</td><td>-</td></tr>
+<tr><td><code>ROUNDN</code></td><td>Yuvarlama (çalışma saati) ‡</td><td>-</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>TSTRID</code></td><td>Çalışma saatleri takvimi ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>TXNAM_ADR</code></td><td>Adres metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_FUS</code></td><td>Alt bilgi metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_GRU</code></td><td>Kapanış (selamlama) metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_KOP</code></td><td>Mektup başlığı metninin adı ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_SDB</code></td><td>Güvenlik bilgi formunda gönderen metni ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>VSZTP</code></td><td>Gönderim zamanı (1: İş ile, 2: Zamanlı iş, 3: Elle, 4: Kayıtta hemen) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VTRZT</code></td><td>Çizelgelemede yukarı yuvarlama süresi ‡</td><td>-</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>VSTEL</code></td><td><a href="TVSTT.html"><code>TVSTT</code></a></td><td>VSTEL eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="VTTS.html"><code>VTTS</code></a></p>
+<p><a href="TVSTZ.html"><code>TVSTZ</code></a>, <a href="VTTS.html"><code>VTTS</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_SHIPPINGPOINT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#tvst">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TVST.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

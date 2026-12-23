@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PA0006 tablosu: Adresler (bilgi tipi 0006) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA PA0006 tablosu: Adresler (bilgi tipi 0006). 13 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
+<meta name="description" content="SAP S/4HANA PA0006 tablosu: Adresler (bilgi tipi 0006). 40 alanın Türkçe açıklaması ve tipi: MANDT, PERNR, SUBTY, OBJPS, SPRPS, ENDDA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0006.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PA0006.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PA0006.html">
@@ -33,10 +33,37 @@
 <tr><td><code>ORT01</code></td><td>Şehir</td><td>CHAR (40)</td></tr>
 <tr><td><code>PSTLZ</code></td><td>Posta kodu</td><td>CHAR (10)</td></tr>
 <tr><td><code>LAND1</code></td><td>Ülke anahtarı</td><td>CHAR (3)</td></tr>
+<tr><td><code>AEDTM</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UNAME</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HISTO</code></td><td>Geçmiş kaydı göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITXEX</code></td><td>Bilgi tipi için metin var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>REFEX</code></td><td>Referans alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORDEX</code></td><td>Onay alanları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITBLD</code></td><td>Bilgi tipinin ekran görünümü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PREAS</code></td><td>Ana veri değişiklik nedeni ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRPVL</code></td><td>Personel atamaları için gruplama değeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NAME2</code></td><td>Ad / unvan 2 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ORT02</code></td><td>Semt veya ilçe ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>TELNR</code></td><td>Telefon numarası ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>ENTKM</code></td><td>İş yerine uzaklık (km) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WKWNG</code></td><td>Şirket lojmanında oturur (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUSRT</code></td><td>Servis (otobüs) güzergâhı ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LOCAT</code></td><td>İkinci adres satırı ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ADR03</code></td><td>Adres satırı 3 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ADR04</code></td><td>Adres satırı 4 ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>STATE</code></td><td>İl veya bölge ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HSNMR</code></td><td>Kapı numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSTA</code></td><td>Daire numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLDNG</code></td><td>Bina numarası veya kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FLOOR</code></td><td>Kat ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>STRDS</code></td><td>Sokak adının kısaltması ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>ENTK2</code></td><td>İş yerine ikinci uzaklık (km) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>COM01</code></td><td>İletişim türü 1 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NUM01</code></td><td>İletişim numarası 1 ‡</td><td>CHAR (20)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/14-insan-kaynaklari.md#pa0006">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA0006.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

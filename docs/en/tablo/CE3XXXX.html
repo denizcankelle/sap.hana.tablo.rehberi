@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CE3XXXX table: Profitability analysis: period totals | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CE3XXXX: Profitability analysis: period totals. Descriptions and types of its 13 fields: PALEDGER, VRGAR, VERSI, PAOBJNR, PASUBNR, MANDT.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CE3XXXX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CE3XXXX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CE3XXXX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CE3XXXX", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CE3XXXX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m2">Controlling (Cost Accounting)</a></nav>
+<h1><code>CE3XXXX</code> table</h1>
+<p>Profitability analysis: period totals ‡. Part of the Controlling (Cost Accounting) module in the SAP S/4HANA database.</p>
+<p class="not">The <code>001</code> at the end of the value fields is the period. Check the key in your own system.</p>
+<p>Primary key: <code>PALEDGER, VRGAR, VERSI, PAOBJNR, PASUBNR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PALEDGER</code></td><td>Currency type</td><td>CHAR (2)</td></tr>
+<tr><td><code>VRGAR</code></td><td>Record type (A: Incoming order, F: Billing document)</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERSI</code></td><td>Plan version; blank for actual postings</td><td>CHAR (3)</td></tr>
+<tr><td><code>PAOBJNR</code></td><td>Profitability segment number</td><td>NUMC (10)</td></tr>
+<tr><td><code>PASUBNR</code></td><td>Change sequence of the profitability segment</td><td>NUMC (4)</td></tr>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>PERBL</code></td><td>Period block</td><td>NUMC (3)</td></tr>
+<tr><td><code>HRKFT</code></td><td>Cost origin</td><td>CHAR (14)</td></tr>
+<tr><td><code>PLIKZ</code></td><td>Plan / actual indicator (0: Actual, 1: Plan)</td><td>CHAR (1)</td></tr>
+<tr><td><code>REC_WAERS</code></td><td>Currency of the record</td><td>CUKY (5)</td></tr>
+<tr><td><code>ABSMG001</code></td><td>Sales quantity of period 1</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>ERLOS001</code></td><td>Revenue of period 1</td><td>CURR (15,2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PAOBJNR</code></td><td><a href="CE4XXXX.html"><code>CE4XXXX</code></a></td><td>PAOBJNR is equal</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/03-kontrol.md#ce3xxxx">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CE3XXXX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

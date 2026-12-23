@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EDIDC table: IDoc control records | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EDIDC: IDoc control records. Descriptions and types of its 21 fields: MANDT, DOCNUM, STATUS, DIRECT, MESTYP, IDOCTP.">
+<meta name="description" content="SAP S/4HANA table EDIDC: IDoc control records. Descriptions and types of its 45 fields: MANDT, DOCNUM, STATUS, DIRECT, MESTYP, IDOCTP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EDIDC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDIDC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EDIDC.html">
@@ -41,12 +41,36 @@
 <tr><td><code>UPDTIM</code></td><td>Time of the last change</td><td>TIMS (6)</td></tr>
 <tr><td><code>TEST</code></td><td>Test IDoc (X)</td><td>CHAR (1)</td></tr>
 <tr><td><code>ARCKEY</code></td><td>ID in the partner system</td><td>CHAR (70)</td></tr>
+<tr><td><code>DOCREL</code></td><td>SAP release of the IDoc ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>DOCTYP</code></td><td>IDoc type (old field) ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>RCVSAD</code></td><td>Recipient address ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RCVSMN</code></td><td>Client of the recipient address ‡</td><td>CLNT (3)</td></tr>
+<tr><td><code>RCVSCA</code></td><td>Communication type of the recipient ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RCVSLF</code></td><td>Sequence number of the recipient address ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>RCVLAD</code></td><td>Logical address of the recipient ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>STD</code></td><td>EDI standard (E: EDIFACT, X: ANSI X12) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STDVRS</code></td><td>Version of the EDI standard ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STDMES</code></td><td>EDI message type ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>OUTMOD</code></td><td>Output mode (batch or immediate) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SNDSAD</code></td><td>Sender address ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SNDSMN</code></td><td>Client of the sender address ‡</td><td>CLNT (3)</td></tr>
+<tr><td><code>SNDSCA</code></td><td>Communication type of the sender ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SNDSLF</code></td><td>Sequence number of the sender address ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SNDLAD</code></td><td>Logical address of the sender ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>REFINT</code></td><td>EDI interchange file reference ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>REFGRP</code></td><td>EDI message group reference ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>REFMES</code></td><td>EDI message reference ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>RCVPFC</code></td><td>Partner function of the recipient ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SNDPFC</code></td><td>Partner function of the sender ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SERIAL</code></td><td>Serial number profile (warehouse side) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>EXPRSS</code></td><td>Priority in inbound processing (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MAXSEGNUM</code></td><td>Number of data records ‡</td><td>NUMC (6)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="EDID4.html"><code>EDID4</code></a>, <a href="EDIDS.html"><code>EDIDS</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#edidc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EDIDC.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

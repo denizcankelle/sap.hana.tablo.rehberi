@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATRAS tablosu: Hazine kur ve oran tablosu | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA ATRAS tablosu: Hazine kur ve oran tablosu. 14 alanın Türkçe açıklaması ve tipi: MANDT, RANTYP, RANL, RHANDPL, SKURSART, DKURS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ATRAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ATRAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/ATRAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ATRAS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/ATRAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m19">Hazine ve Finansal İşlemler</a></nav>
+<h1><code>ATRAS</code> tablosu</h1>
+<p>Hazine kur ve oran tablosu ‡. SAP S/4HANA veritabanında, Hazine ve Finansal İşlemler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, RANTYP, RANL, RHANDPL, SKURSART, DKURS</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>RANTYP</code></td><td>Sözleşme türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>RANL</code></td><td>Menkul kıymet numarası (sınıf)</td><td>CHAR (13)</td></tr>
+<tr><td><code>RHANDPL</code></td><td>Borsa</td><td>CHAR (10)</td></tr>
+<tr><td><code>SKURSART</code></td><td>Kur veya fiyat türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>DKURS</code></td><td>Kur tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>PKUR</code></td><td>Yüzde olarak fiyat</td><td>DEC (10,7)</td></tr>
+<tr><td><code>PKTKUR</code></td><td>Adet veya puan cinsinden fiyat</td><td>DEC (15,6)</td></tr>
+<tr><td><code>SKHERK</code></td><td>Kurun kaynağı</td><td>CHAR (10)</td></tr>
+<tr><td><code>RFGEB</code></td><td>Kaydı serbest bırakan kişi</td><td>CHAR (10)</td></tr>
+<tr><td><code>DFREI</code></td><td>Serbest bırakma tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>TFREI</code></td><td>Serbest bırakma saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>SKZUSA</code></td><td>Fiyata ek not</td><td>CHAR (6)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/20-hazine.md#atras">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ATRAS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

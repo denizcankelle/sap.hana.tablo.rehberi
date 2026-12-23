@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KALO tablosu: Karma maliyetlendirme nesneleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA KALO tablosu: Karma maliyetlendirme nesneleri. 43 alanın Türkçe açıklaması ve tipi: MANDT, KALAID, KALADAT, TVERS, DISST, KALVZAE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KALO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KALO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KALO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KALO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KALO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m17">Ürün Maliyeti ve Malzeme Defteri</a></nav>
+<h1><code>KALO</code> tablosu</h1>
+<p>Karma maliyetlendirme nesneleri ‡. SAP S/4HANA veritabanında, Ürün Maliyeti ve Malzeme Defteri modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, KALAID, KALADAT, TVERS, DISST, KALVZAE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>KALAID</code></td><td>Maliyetleme çalıştırması</td><td>CHAR (8)</td></tr>
+<tr><td><code>KALADAT</code></td><td>Maliyetleme çalıştırmasının tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>TVERS</code></td><td>Maliyet hesaplama sürümü</td><td>NUMC (2)</td></tr>
+<tr><td><code>DISST</code></td><td>Ürün ağacındaki en alt düzey kodu</td><td>CHAR (3)</td></tr>
+<tr><td><code>KALVZAE</code></td><td>Malzeme sayacı</td><td>INT4 (10)</td></tr>
+<tr><td><code>SELKZ</code></td><td>Seçildi (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>VBELN</code></td><td>Satış ve dağıtım belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>POSNR</code></td><td>Kalem numarası</td><td>NUMC (6)</td></tr>
+<tr><td><code>MATNR</code></td><td>Malzeme numarası</td><td>CHAR (40)</td></tr>
+<tr><td><code>VERID</code></td><td>Üretim versiyonu</td><td>CHAR (4)</td></tr>
+<tr><td><code>STLAN</code></td><td>Ürün ağacı kullanımı (1: Üretim, 5: Satış)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNTY</code></td><td>İş planı türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>PLNNR</code></td><td>İş planı grubu</td><td>CHAR (8)</td></tr>
+<tr><td><code>PLNAL</code></td><td>Grup sayacı</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOSGR</code></td><td>Maliyet hesabının lot büyüklüğü</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>KADAT</code></td><td>Maliyet hesaplama başlangıç tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BIDAT</code></td><td>Maliyet tahmini geçerlilik bitişi</td><td>DATS (8)</td></tr>
+<tr><td><code>ALDAT</code></td><td>Miktar yapısı tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BEDAT</code></td><td>Belge tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>BWDAT</code></td><td>Değerleme tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>KALNR</code></td><td>Maliyet tahmini numarası</td><td>NUMC (12)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü</td><td>CHAR (10)</td></tr>
+<tr><td><code>ERFNM</code></td><td>Kaydeden kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>DISPO</code></td><td>MRP sorumlusu</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Satınalma grubu</td><td>CHAR (3)</td></tr>
+<tr><td><code>LABOR</code></td><td>Laboratuvar / tasarım ofisi</td><td>CHAR (3)</td></tr>
+<tr><td><code>SOBSL</code></td><td>Özel tedarik türü</td><td>CHAR (2)</td></tr>
+<tr><td><code>SOWRK</code></td><td>Siparişin yapıldığı üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>KOSGR</code></td><td>Genel gider grubu</td><td>CHAR (10)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Sınıflandırma nesnesinin iç numarası</td><td>NUMC (18)</td></tr>
+<tr><td><code>TYPE</code></td><td>Konfigüre edilmiş malzeme (varyant)</td><td>CHAR (18)</td></tr>
+<tr><td><code>KZKUP</code></td><td>Eş ürün olabilir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>SBDKZ</code></td><td>Bağımlı ihtiyaç bireysel (1) veya toplu (2)</td><td>CHAR (1)</td></tr>
+<tr><td><code>ALTSL</code></td><td>Ürün ağacı seçim yöntemi (sipariş miktarı, tarih, üretim sürümü)</td><td>CHAR (1)</td></tr>
+<tr><td><code>MLMAA</code></td><td>Malzeme defteri etkin (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BESKZ</code></td><td>Tedarik türü (E: Üretim, F: Dış tedarik, X: İkisi de)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AUSSS</code></td><td>Montaj firesi (yüzde)</td><td>DEC (5,2)</td></tr>
+<tr><td><code>PRCTR</code></td><td>Kâr merkezi</td><td>CHAR (10)</td></tr>
+<tr><td><code>SPART</code></td><td>Bölüm (sektör)</td><td>CHAR (2)</td></tr>
+<tr><td><code>MTART</code></td><td>Malzeme türü (ROH: Hammadde, HALB: Yarı mamul, FERT: Mamul, HIBE: İşletme malzemesi)</td><td>CHAR (4)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>VBELN</code></td><td><a href="VBAK.html"><code>VBAK</code></a></td><td>VBELN eşit</td></tr>
+<tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/18-maliyet-malzeme-defteri.md#kalo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KALO.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

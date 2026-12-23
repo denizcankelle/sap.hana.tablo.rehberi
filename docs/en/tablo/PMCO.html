@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PMCO table: Cost of the maintenance order by value category | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table PMCO: Cost of the maintenance order by value category. Descriptions and types of its 14 fields: MANDT, OBJNR, COCUR, BELTP, WRTTP, GJAHR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PMCO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/PMCO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PMCO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PMCO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/PMCO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m10">Maintenance</a></nav>
+<h1><code>PMCO</code> table</h1>
+<p>Cost of the maintenance order by value category ‡. Part of the Maintenance module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, OBJNR, COCUR, BELTP, WRTTP, GJAHR, ACPOS, VERSN, PERBL, VORGA, BEMOT, ABKAT</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>OBJNR</code></td><td>Object number (links to status and cost records)</td><td>CHAR (22)</td></tr>
+<tr><td><code>COCUR</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>BELTP</code></td><td>Debt type</td><td>NUMC (1)</td></tr>
+<tr><td><code>WRTTP</code></td><td>Value type (04: Actual, 11: Statistical actual)</td><td>CHAR (2)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>ACPOS</code></td><td>Value category</td><td>CHAR (14)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version</td><td>CHAR (3)</td></tr>
+<tr><td><code>PERBL</code></td><td>Period block</td><td>NUMC (3)</td></tr>
+<tr><td><code>VORGA</code></td><td>Budget type</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEMOT</code></td><td>Accounting indicator (such as warranty, goodwill)</td><td>CHAR (2)</td></tr>
+<tr><td><code>ABKAT</code></td><td>Variance category</td><td>NUMC (2)</td></tr>
+<tr><td><code>WRT00</code></td><td>Period-independent value</td><td>CURR (15,2)</td></tr>
+<tr><td><code>WRT01</code></td><td>Value of period 1</td><td>CURR (15,2)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/11-bakim.md#pmco">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PMCO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

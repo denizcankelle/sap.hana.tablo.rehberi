@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CKKS table: Unit costing header | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table CKKS: Unit costing header. Descriptions and types of its 18 fields: MANDT, KOKRS, KALNR, WTTYP, VERSN, GJAHR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKKS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKKS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKKS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CKKS", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKKS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m17">Product Costing and Material Ledger</a></nav>
+<h1><code>CKKS</code> table</h1>
+<p>Unit costing header ‡. Part of the Product Costing and Material Ledger module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, KOKRS, KALNR, WTTYP, VERSN</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>KOKRS</code></td><td>Controlling area</td><td>CHAR (4)</td></tr>
+<tr><td><code>KALNR</code></td><td>Cost estimate number</td><td>CHAR (8)</td></tr>
+<tr><td><code>WTTYP</code></td><td>Value category</td><td>NUMC (2)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version</td><td>NUMC (2)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>ERFDT</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>ERFNM</code></td><td>Entered by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>MENGE</code></td><td>Lot size</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MEEHT</code></td><td>Unit of measure of the quantity</td><td>UNIT (3)</td></tr>
+<tr><td><code>HWGES</code></td><td>Total (company code currency)</td><td>CURR (15,2)</td></tr>
+<tr><td><code>HWAER</code></td><td>Company code currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>UKURS</code></td><td>Exchange rate; a negative value means indirect quotation</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average)</td><td>CHAR (4)</td></tr>
+<tr><td><code>FFACT</code></td><td>Ratio of the currency being converted</td><td>DEC (9)</td></tr>
+<tr><td><code>TFACT</code></td><td>Ratio of the target currency</td><td>DEC (9)</td></tr>
+<tr><td><code>STFLG</code></td><td>Cost estimate was marked (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BZOBJ</code></td><td>Reference object (0: Material)</td><td>CHAR (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/18-maliyet-malzeme-defteri.md#ckks">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CKKS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

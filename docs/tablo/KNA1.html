@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KNA1 tablosu: Müşteri ana verileri (genel) | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA KNA1 tablosu: Müşteri ana verileri (genel). 27 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, NAME1, NAME2, SORTL, KTOKD.">
+<meta name="description" content="SAP S/4HANA KNA1 tablosu: Müşteri ana verileri (genel). 133 alanın Türkçe açıklaması ve tipi: MANDT, KUNNR, NAME1, NAME2, SORTL, KTOKD.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNA1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/KNA1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/KNA1.html">
@@ -47,18 +47,124 @@
 <tr><td><code>LOEVM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABRVW</code></td><td>Kullanım göstergesi ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>ANRED</code></td><td>Hitap (Bay, Bayan, Firma) ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>BAHNE</code></td><td>Ekspres tren istasyonu ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BAHNS</code></td><td>Tren istasyonu ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>BBBNR</code></td><td>Uluslararası konum numarası (GLN), 1. bölüm ‡</td><td>NUMC (7)</td></tr>
+<tr><td><code>BBSNR</code></td><td>Uluslararası konum numarası (GLN), 2. bölüm ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN1</code></td><td>Sektör kodu 1 ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BRAN2</code></td><td>Sektör kodu 2 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN3</code></td><td>Sektör kodu 3 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN4</code></td><td>Sektör kodu 4 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BRAN5</code></td><td>Sektör kodu 5 ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BUBKZ</code></td><td>Uluslararası konum numarasının kontrol basamağı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CASSD</code></td><td>Bütün satış alanları için sipariş blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CIVVE</code></td><td>Ağırlıklı olarak sivil amaçla kullanım (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>COMSIZE</code></td><td>Şirket büyüklüğü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CONFS</code></td><td>Banka veya ana veri değişikliğinin onay durumu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DATLT</code></td><td>Veri iletişim hattı numarası ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>DEAR1</code></td><td>Rakip (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR2</code></td><td>Satış ortağı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR3</code></td><td>Potansiyel müşteri (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR4</code></td><td>Müşteri türü 4 (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR5</code></td><td>Varsayılan siparişi veren (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DEAR6</code></td><td>Tüketici (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAMS</code></td><td>Elektronik ödeme bildirim anahtarı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DTAWS</code></td><td>Elektronik ödeme talimat anahtarı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DUNS</code></td><td>D-U-N-S numarası ‡</td><td>CHAR (9)</td></tr>
+<tr><td><code>DUNS4</code></td><td>D-U-N-S numarasının 4 haneli eki ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EKONT</code></td><td>İlk temas ‡</td><td>-</td></tr>
+<tr><td><code>ETIKG</code></td><td>Müşterinin etiketleme grubu ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EXABL</code></td><td>Müşterinin boşaltma noktaları var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FAKSD</code></td><td>Fatura blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>FISKN</code></td><td>Vergi adresi başka bir ana kayıtta tutulan muhatap ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>FITYP</code></td><td>Vergi mükellefiyet türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GFORM</code></td><td>Hukuki statü (şirket türü) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HZUOR</code></td><td>Müşteri hiyerarşisi ataması ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>INSPATDEBI</code></td><td>Kalite kontrolü teslimattan sonra yapılır ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INSPBYDEBI</code></td><td>Kalite kontrolünü müşteri yapar ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>JMJAH</code></td><td>Çalışan sayısının ait olduğu yıl ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>JMZAH</code></td><td>Yıllık çalışan sayısı ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>KATR1</code></td><td>Müşteri özelliği 1 (şirketin tanımladığı) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR10</code></td><td>Müşteri özelliği 10 (şirketin tanımladığı) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR2</code></td><td>Müşteri özelliği 2 (şirketin tanımladığı) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR3</code></td><td>Müşteri özelliği 3 (şirketin tanımladığı) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR4</code></td><td>Müşteri özelliği 4 (şirketin tanımladığı) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR5</code></td><td>Müşteri özelliği 5 (şirketin tanımladığı) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KATR6</code></td><td>Müşteri özelliği 6 (şirketin tanımladığı) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR7</code></td><td>Müşteri özelliği 7 (şirketin tanımladığı) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR8</code></td><td>Müşteri özelliği 8 (şirketin tanımladığı) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KATR9</code></td><td>Müşteri özelliği 9 (şirketin tanımladığı) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>KDKG1</code></td><td>Müşteri koşul grubu 1 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG2</code></td><td>Müşteri koşul grubu 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG3</code></td><td>Müşteri koşul grubu 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG4</code></td><td>Müşteri koşul grubu 4 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KDKG5</code></td><td>Müşteri koşul grubu 5 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNAZK</code></td><td>Müşterinin çalışma takvimi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>KNRZA</code></td><td>Bütün şirket kodları için başka ödeyen ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KNURL</code></td><td>İnternet adresi ‡</td><td>CHAR (132)</td></tr>
+<tr><td><code>KONZS</code></td><td>Grup (holding) anahtarı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTOCD</code></td><td>Tek seferlik hesap için referans hesap grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFSD</code></td><td>Teslimat blokajı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>LOCCO</code></td><td>Şehir merkezi konum kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LZONE</code></td><td>Bölge ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MCOD1</code></td><td>Arama terimi: ad 1 ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MCOD2</code></td><td>Arama terimi: ad 2 ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MCOD3</code></td><td>Arama terimi: şehir ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>MILVE</code></td><td>Ağırlıklı olarak askeri amaçla kullanım (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NAME3</code></td><td>Ad 3 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NAME4</code></td><td>Ad 4 ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>NIELS</code></td><td>Nielsen bölgesi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>NODEL</code></td><td>Ana kayıt silinemez (merkezi, X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ORT02</code></td><td>Semt veya ilçe ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PERIV</code></td><td>Mali yıl varyantı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PFACH</code></td><td>Posta kutusu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>PFORT</code></td><td>Posta kutusunun şehri ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>PSTL2</code></td><td>Posta kutusunun posta kodu ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPMKR</code></td><td>Bölgesel pazar ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SPERZ</code></td><td>Ödeme blokajı ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Dil anahtarı (Türkçe: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STCD4</code></td><td>Vergi numarası 4 ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>STCD5</code></td><td>Vergi numarası 5 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCD6</code></td><td>Vergi numarası 6 ‡</td><td>CHAR (60)</td></tr>
+<tr><td><code>STCDT</code></td><td>Vergi numarası türü ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>STKZA</code></td><td>Denkleştirme vergisine tabi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZN</code></td><td>Gerçek kişi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STKZU</code></td><td>KDV mükellefi (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TELBX</code></td><td>Telebox numarası ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TELF2</code></td><td>İkinci telefon numarası ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>TELFX</code></td><td>Faks numarası ‡</td><td>CHAR (31)</td></tr>
+<tr><td><code>TELTX</code></td><td>Teleteks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TELX1</code></td><td>Teleks numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Vergi yetki alanı kodu ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TXLW1</code></td><td>ICMS vergi yasası kodu (Brezilya) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>TXLW2</code></td><td>IPI vergi yasası kodu (Brezilya) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>UMJAH</code></td><td>Yıllık cironun ait olduğu yıl ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>UMSA1</code></td><td>Yıllık ciro ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>UMSAT</code></td><td>Yıllık ciro (eski alan) ‡</td><td>CURR (8)</td></tr>
+<tr><td><code>UPDAT</code></td><td>Değişikliğin onaylandığı tarih ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>UPTIM</code></td><td>Değişikliğin onaylandığı saat ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>UWAER</code></td><td>Ciro tutarının para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WERKS</code></td><td>Üretim yeri ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XICMS</code></td><td>ICMS vergisinden muaf (X, Brezilya) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XKNZA</code></td><td>Belgede izin verilen başka ödeyenler listesi var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSUBT</code></td><td>Vergi ikamesi müşteri grubu (Brezilya) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XXIPI</code></td><td>IPI vergisinden muaf (X, Brezilya) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XZEMP</code></td><td>Belgede başka ödeyen girilebilir (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="VBSEGD.html"><code>VBSEGD</code></a>, <a href="CVI_CUST_LINK.html"><code>CVI_CUST_LINK</code></a>, <a href="KNB1.html"><code>KNB1</code></a>, <a href="KNVV.html"><code>KNVV</code></a>, <a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVK.html"><code>KNVK</code></a>, <a href="LFA1.html"><code>LFA1</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSAD.html"><code>BSAD</code></a>, <a href="KNB5.html"><code>KNB5</code></a>, <a href="KNBK.html"><code>KNBK</code></a>, <a href="KNBW.html"><code>KNBW</code></a>, <a href="KNC1.html"><code>KNC1</code></a>, <a href="KNC3.html"><code>KNC3</code></a>, <a href="KNKK.html"><code>KNKK</code></a>, <a href="KNVH.html"><code>KNVH</code></a>, <a href="KNVI.html"><code>KNVI</code></a>, <a href="KNZA.html"><code>KNZA</code></a>, <a href="T077D.html"><code>T077D</code></a>, <a href="REGUH.html"><code>REGUH</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="PAYR.html"><code>PAYR</code></a>, <a href="VBAK.html"><code>VBAK</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="VBRK.html"><code>VBRK</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="QDQL.html"><code>QDQL</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="VBSEGD.html"><code>VBSEGD</code></a>, <a href="BSEGC.html"><code>BSEGC</code></a>, <a href="BSIW.html"><code>BSIW</code></a>, <a href="BSBW.html"><code>BSBW</code></a>, <a href="BFOD_A.html"><code>BFOD_A</code></a>, <a href="BWPOS.html"><code>BWPOS</code></a>, <a href="BSIX.html"><code>BSIX</code></a>, <a href="CVI_CUST_LINK.html"><code>CVI_CUST_LINK</code></a>, <a href="KNB1.html"><code>KNB1</code></a>, <a href="KNVV.html"><code>KNVV</code></a>, <a href="KNVP.html"><code>KNVP</code></a>, <a href="KNVK.html"><code>KNVK</code></a>, <a href="LFA1.html"><code>LFA1</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSAD.html"><code>BSAD</code></a>, <a href="KNB5.html"><code>KNB5</code></a>, <a href="KNBK.html"><code>KNBK</code></a>, <a href="KNBW.html"><code>KNBW</code></a>, <a href="KNC1.html"><code>KNC1</code></a>, <a href="KNC3.html"><code>KNC3</code></a>, <a href="KNKK.html"><code>KNKK</code></a>, <a href="KNVH.html"><code>KNVH</code></a>, <a href="KNVI.html"><code>KNVI</code></a>, <a href="KNZA.html"><code>KNZA</code></a>, <a href="T077D.html"><code>T077D</code></a>, <a href="KNAS.html"><code>KNAS</code></a>, <a href="KNB4.html"><code>KNB4</code></a>, <a href="KNVA.html"><code>KNVA</code></a>, <a href="KNVD.html"><code>KNVD</code></a>, <a href="KNVL.html"><code>KNVL</code></a>, <a href="KNVS.html"><code>KNVS</code></a>, <a href="KNEX.html"><code>KNEX</code></a>, <a href="KNEA.html"><code>KNEA</code></a>, <a href="REGUH.html"><code>REGUH</code></a>, <a href="REGUP.html"><code>REGUP</code></a>, <a href="PAYR.html"><code>PAYR</code></a>, <a href="MHND.html"><code>MHND</code></a>, <a href="MHNK.html"><code>MHNK</code></a>, <a href="REGUHH.html"><code>REGUHH</code></a>, <a href="VBAK.html"><code>VBAK</code></a>, <a href="VBPA.html"><code>VBPA</code></a>, <a href="LIKP.html"><code>LIKP</code></a>, <a href="VBRK.html"><code>VBRK</code></a>, <a href="KNMT.html"><code>KNMT</code></a>, <a href="A005.html"><code>A005</code></a>, <a href="A305.html"><code>A305</code></a>, <a href="KNMTK.html"><code>KNMTK</code></a>, <a href="VEPVG.html"><code>VEPVG</code></a>, <a href="VKDFS.html"><code>VKDFS</code></a>, <a href="VBPK.html"><code>VBPK</code></a>, <a href="VKAOF.html"><code>VKAOF</code></a>, <a href="KOND.html"><code>KOND</code></a>, <a href="TVKN.html"><code>TVKN</code></a>, <a href="WALE.html"><code>WALE</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MSKU.html"><code>MSKU</code></a>, <a href="CHVW.html"><code>CHVW</code></a>, <a href="QDQL.html"><code>QDQL</code></a>, <a href="COFP.html"><code>COFP</code></a>, <a href="PPDIT.html"><code>PPDIT</code></a>, <a href="VWBEPI.html"><code>VWBEPI</code></a>, <a href="VWBEPP.html"><code>VWBEPP</code></a>, <a href="VDBEPI.html"><code>VDBEPI</code></a>, <a href="VDBEPP.html"><code>VDBEPP</code></a>, <a href="FMIOI.html"><code>FMIOI</code></a>, <a href="FMEP.html"><code>FMEP</code></a></p>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_CUSTOMER</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#kna1">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KNA1.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

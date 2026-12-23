@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CKMLCR tablosu: Malzeme defteri dönem fiyatları | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA CKMLCR tablosu: Malzeme defteri dönem fiyatları. 11 alanın Türkçe açıklaması ve tipi: MANDT, KALNR, BDATJ, POPER, UNTPER, CURTP.">
+<meta name="description" content="SAP S/4HANA CKMLCR tablosu: Malzeme defteri dönem fiyatları. 31 alanın Türkçe açıklaması ve tipi: MANDT, KALNR, BDATJ, POPER, UNTPER, CURTP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKMLCR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKMLCR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKMLCR.html">
@@ -31,6 +31,26 @@
 <tr><td><code>PVPRS</code></td><td>Dönemlik birim fiyat</td><td>CURR</td></tr>
 <tr><td><code>PEINH</code></td><td>Fiyat birimi (fiyat kaç birim için)</td><td>DEC (5)</td></tr>
 <tr><td><code>WAERS</code></td><td>Para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>ABKDM_MO</code></td><td>Alımlardan gelen kur farkı (çok düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABKDM_O</code></td><td>Alımlardan gelen kur farkı (tek düzeyli, tedarik) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABPRD_MO</code></td><td>Alımlardan gelen fiyat farkı (çok düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABPRD_O</code></td><td>Alımlardan gelen fiyat farkı (tek düzeyli, tedarik) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABSALK3</code></td><td>Dönem başı değerlenmiş stok değeri ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBKDM_EA</code></td><td>Dönem sonu stokuna kalan kur farkı (tek düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBKDM_MA</code></td><td>Dönem sonu stokuna kalan kur farkı (çok düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBPRD_EA</code></td><td>Dönem sonu stokuna kalan fiyat farkı (tek düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBPRD_MA</code></td><td>Dönem sonu stokuna kalan fiyat farkı (çok düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SALK3</code></td><td>Değerlenmiş stokun tutarı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SALKV</code></td><td>Dönemsel birim fiyata göre tutar ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VNKDM_O</code></td><td>Tüketime giden kur farkı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VNPRD_O</code></td><td>Tüketime giden fiyat farkı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VPKDM_O</code></td><td>Ön tüketimdeki kur farkı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VPPRD_O</code></td><td>Ön tüketimdeki fiyat farkı ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUKDM_MO</code></td><td>Girişlerdeki kur farkı (çok düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUKDM_O</code></td><td>Girişlerdeki kur farkı (tek düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUPRD_MO</code></td><td>Girişlerdeki fiyat farkı (çok düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUPRD_O</code></td><td>Girişlerdeki fiyat farkı (tek düzeyli) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUUMB_O</code></td><td>Dönem içi yeniden değerleme tutarı ‡</td><td>CURR (15,2)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -38,7 +58,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#ckmlcr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CKMLCR.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

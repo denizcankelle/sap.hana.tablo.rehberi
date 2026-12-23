@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MARM table: Alternative units of measure of the material | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MARM: Alternative units of measure of the material. Descriptions and types of its 7 fields: MANDT, MATNR, MEINH, UMREZ, UMREN, EAN11.">
+<meta name="description" content="SAP S/4HANA table MARM: Alternative units of measure of the material. Descriptions and types of its 28 fields: MANDT, MATNR, MEINH, UMREZ, UMREN, EAN11.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MARM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MARM.html">
@@ -27,6 +27,27 @@
 <tr><td><code>UMREN</code></td><td>Denominator for conversion to the base unit</td><td>DEC (5)</td></tr>
 <tr><td><code>EAN11</code></td><td>Bar code (EAN/UPC)</td><td>CHAR (18)</td></tr>
 <tr><td><code>BRGEW</code></td><td>Gross weight</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ATINN</code></td><td>Internal number of the characteristic ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>BREIT</code></td><td>Width ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CAPAUSE</code></td><td>Capacity utilization ‡</td><td>DEC (15,3)</td></tr>
+<tr><td><code>EANNR</code></td><td>Old bar code number (replaced by EAN11) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GTIN_VARIANT</code></td><td>Global Trade Item Number (GTIN) variant ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>HOEHE</code></td><td>Height ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KZWSO</code></td><td>Active ingredient unit usage indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LAENG</code></td><td>Length ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MAX_STACK</code></td><td>Maximum stacking factor ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>MEABM</code></td><td>Unit of length, width and height ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MESRT</code></td><td>Sequence number of the unit ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>MESUB</code></td><td>Next lower unit of measure in the packaging hierarchy ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>MSEHI</code></td><td>Unit of measure (internal display) ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>NEST_FTR</code></td><td>Remaining volume after nesting (percent) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>NUMTP</code></td><td>Bar code (EAN) number category ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TY2TQ</code></td><td>Unit of measure category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>XBEWW</code></td><td>Unit of measure valuated by batch characteristic (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XFHDW</code></td><td>Leading unit of measure in batch management (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -38,7 +59,7 @@
 <p><code>I_PRODUCTUNITSOFMEASURE</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#marm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MARM.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

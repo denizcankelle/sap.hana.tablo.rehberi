@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EBAN table: Purchase requisition items | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EBAN: Purchase requisition items. Descriptions and types of its 30 fields: MANDT, BANFN, BNFPO, BSART, LOEKZ, MATNR.">
+<meta name="description" content="SAP S/4HANA table EBAN: Purchase requisition items. Descriptions and types of its 66 fields: MANDT, BANFN, BNFPO, BSART, LOEKZ, MATNR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EBAN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EBAN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EBAN.html">
@@ -50,6 +50,42 @@
 <tr><td><code>BSMNG</code></td><td>Quantity converted into orders *</td><td>QUAN (13,3)</td></tr>
 <tr><td><code>KNTTP</code></td><td>Account assignment category *</td><td>CHAR (1)</td></tr>
 <tr><td><code>PSTYP</code></td><td>Item category *</td><td>CHAR (1)</td></tr>
+<tr><td><code>ADRN2</code></td><td>Number of the delivery address entered manually ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BANPR</code></td><td>Processing (release) status of the requisition ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEDNR</code></td><td>Requirement tracking number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BERID</code></td><td>MRP area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BLCKD</code></td><td>Requisition is blocked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSAKZ</code></td><td>Document control indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Document category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHARG</code></td><td>Batch number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DISPO</code></td><td>MRP controller ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EBAKZ</code></td><td>Requisition closed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ESTKZ</code></td><td>Creation indicator (B: MRP, F: Production order, R: Manual) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FIXKZ</code></td><td>Value was fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRGDT</code></td><td>Release date of the requisition ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FRGRL</code></td><td>Release is not completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IDNLF</code></td><td>Vendor&#x27;s material number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>INFNR</code></td><td>Info record number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KONNR</code></td><td>Linked contract ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTPNR</code></td><td>Linked contract item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Consumption indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LPEIN</code></td><td>Delivery date type (day, week, month) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MHDRZ</code></td><td>Minimum remaining shelf life required at goods receipt ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planned delivery time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>REPOS</code></td><td>Invoice is expected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>RESWK</code></td><td>Supplying plant in the stock transport order ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REVLV</code></td><td>Material revision level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>RSNUM</code></td><td>Reservation number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>SPRAS</code></td><td>Language key (Turkish: T) ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>STATU</code></td><td>Classification status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRTKZ</code></td><td>Distribution method for multiple account assignment ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRTYP</code></td><td>Agreement type of the source of supply (K: Contract, L: Scheduling agreement) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WAERS</code></td><td>Currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Goods receipt processing time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WEPOS</code></td><td>Goods receipt is expected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEUNB</code></td><td>Goods receipt is not valuated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUGBA</code></td><td>The source assigned to the requisition is being processed (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -58,12 +94,12 @@
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="EBKN.html"><code>EBKN</code></a></p>
+<p><a href="EBKN.html"><code>EBKN</code></a>, <a href="EKETH.html"><code>EKETH</code></a>, <a href="EBUB.html"><code>EBUB</code></a>, <a href="RSDB.html"><code>RSDB</code></a>, <a href="SER09.html"><code>SER09</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_PURCHASEREQUISITIONITEMAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#eban">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EBAN.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

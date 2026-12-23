@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>USR02 table: User logon data | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table USR02: User logon data. Descriptions and types of its 10 fields: MANDT, BNAME, USTYP, CLASS, GLTGV, GLTGB.">
+<meta name="description" content="SAP S/4HANA table USR02: User logon data. Descriptions and types of its 43 fields: MANDT, BNAME, USTYP, CLASS, GLTGV, GLTGB.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR02.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/USR02.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/USR02.html">
@@ -31,10 +31,45 @@
 <tr><td><code>TRDAT</code></td><td>Date of the last logon</td><td>DATS (8)</td></tr>
 <tr><td><code>LTIME</code></td><td>Time of the last logon</td><td>TIMS (6)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>BCODE</code></td><td>Forbidden password pattern ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>LOCNT</code></td><td>Number of failed logon attempts ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>ACCNT</code></td><td>Account number (system usage measurement) ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANAME</code></td><td>Created by user ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>OCOD1</code></td><td>Hash value of old password 1 ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA1</code></td><td>Change date of old password 1 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV1</code></td><td>Hash method version of old password 1 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD2</code></td><td>Hash value of old password 2 ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA2</code></td><td>Change date of old password 2 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV2</code></td><td>Hash method version of old password 2 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD3</code></td><td>Hash value of old password 3 ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA3</code></td><td>Change date of old password 3 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV3</code></td><td>Hash method version of old password 3 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD4</code></td><td>Hash value of old password 4 ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA4</code></td><td>Change date of old password 4 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV4</code></td><td>Hash method version of old password 4 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>OCOD5</code></td><td>Hash value of old password 5 ‡</td><td>RAW (8)</td></tr>
+<tr><td><code>BCDA5</code></td><td>Change date of old password 5 ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CODV5</code></td><td>Hash method version of old password 5 ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VERSN</code></td><td>Version ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>CODVN</code></td><td>Password hash method version ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TZONE</code></td><td>Time zone of the user ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>ZBVMASTER</code></td><td>Central user administration template indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PASSCODE</code></td><td>Password hash value (SHA1) ‡</td><td>RAW (20)</td></tr>
+<tr><td><code>PWDCHGDATE</code></td><td>Date of the last password change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDSTATE</code></td><td>Password change status ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>PWDHISTORY</code></td><td>Hashes of old passwords ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>PWDLGNDATE</code></td><td>Date of the last logon with a password ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDSETDATE</code></td><td>Date on which the password was reset by an administrator ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDINITIAL</code></td><td>Password is an initial (temporary) password (1: Yes, 2: No) ‡</td><td>INT1 (3)</td></tr>
+<tr><td><code>PWDLOCKDATE</code></td><td>Date on which the password was locked ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PWDSALTEDHASH</code></td><td>Salted hash value of the password ‡</td><td>CHAR (255)</td></tr>
+<tr><td><code>SECURITY_POLICY</code></td><td>Security policy ‡</td><td>CHAR (40)</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="USR01.html"><code>USR01</code></a>, <a href="USR05.html"><code>USR05</code></a>, <a href="UST04.html"><code>UST04</code></a>, <a href="USH02.html"><code>USH02</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/15-genel.md#usr02">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/USR02.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

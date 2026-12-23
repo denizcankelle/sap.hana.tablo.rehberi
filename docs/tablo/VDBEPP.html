@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VDBEPP tablosu: Kredinin planlı ödeme akışları | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA VDBEPP tablosu: Kredinin planlı ödeme akışları. 60 alanın Türkçe açıklaması ve tipi: MANDT, BUKRS, RANL, DTRANS, TTRANS, NTRANS.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VDBEPP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VDBEPP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VDBEPP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VDBEPP", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VDBEPP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m19">Hazine ve Finansal İşlemler</a></nav>
+<h1><code>VDBEPP</code> tablosu</h1>
+<p>Kredinin planlı ödeme akışları ‡. SAP S/4HANA veritabanında, Hazine ve Finansal İşlemler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, BUKRS, RANL, DTRANS, TTRANS, NTRANS</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Şirket kodu</td><td>CHAR (4)</td></tr>
+<tr><td><code>RANL</code></td><td>Sözleşme numarası</td><td>CHAR (13)</td></tr>
+<tr><td><code>DTRANS</code></td><td>Akış anahtarı: sistem tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>TTRANS</code></td><td>Akış anahtarı: sistem saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>NTRANS</code></td><td>Akış anahtarı: sıra numarası</td><td>NUMC (4)</td></tr>
+<tr><td><code>TERF</code></td><td>İlk giriş saati</td><td>TIMS (6)</td></tr>
+<tr><td><code>DVORGANG</code></td><td>İşlem tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>SVORGANG</code></td><td>Menkul kıymet işlemi (alım, satım, kupon)</td><td>CHAR (4)</td></tr>
+<tr><td><code>NVORGANG</code></td><td>İşlem numarası</td><td>CHAR (3)</td></tr>
+<tr><td><code>SBEWART</code></td><td>Akış türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>SREFBEW</code></td><td>Referans akış türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>SBEWZITI</code></td><td>Akış kategorisi (faiz, anapara, masraf)</td><td>CHAR (4)</td></tr>
+<tr><td><code>SSOLHAB</code></td><td>Borç veya alacak göstergesi</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Tayin (eşleştirme) alanı</td><td>CHAR (18)</td></tr>
+<tr><td><code>SGTXT</code></td><td>Kalem metni</td><td>CHAR (50)</td></tr>
+<tr><td><code>SANLF</code></td><td>Ürün kategorisi (döviz, para piyasası, menkul kıymet)</td><td>NUMC (3)</td></tr>
+<tr><td><code>DGUEL_KK</code></td><td>Koşulun geçerlilik başlangıcı</td><td>DATS (8)</td></tr>
+<tr><td><code>NLFD_ANG</code></td><td>Teklif sıra numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>SSTATI</code></td><td>Kaydın durumu</td><td>NUMC (2)</td></tr>
+<tr><td><code>GSART</code></td><td>Ürün türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>GSBER</code></td><td>İş alanı</td><td>CHAR (4)</td></tr>
+<tr><td><code>DORDER</code></td><td>Emir tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>NORDER</code></td><td>Emir numarası</td><td>NUMC (8)</td></tr>
+<tr><td><code>BCWHR</code></td><td>Hesaplaşma tutarı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SCWHR</code></td><td>Hesaplaşma para birimi</td><td>CUKY (5)</td></tr>
+<tr><td><code>BHWHR</code></td><td>Yerel para biriminde tutar</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KURS2</code></td><td>İkinci yerel para biriminin kuru</td><td>DEC (9,5)</td></tr>
+<tr><td><code>DDISPO</code></td><td>Valör veya planlama günü</td><td>DATS (8)</td></tr>
+<tr><td><code>ATAGE</code></td><td>Faiz günü sayısı</td><td>NUMC (6)</td></tr>
+<tr><td><code>ABASTAGE</code></td><td>Faiz hesabında baz gün sayısı</td><td>NUMC (6)</td></tr>
+<tr><td><code>UMSKZ</code></td><td>Özel defter-i kebir göstergesi; boşsa normal kayıt</td><td>CHAR (1)</td></tr>
+<tr><td><code>KOSTL</code></td><td>Masraf yeri</td><td>CHAR (10)</td></tr>
+<tr><td><code>RBANKK</code></td><td>Banka hesabı</td><td>CHAR (10)</td></tr>
+<tr><td><code>JZINSBAS</code></td><td>Akış faiz matrahına girer (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>BBASIS</code></td><td>Hesaplama matrahı</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Müşteri numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>BVTYP</code></td><td>Muhatap banka türü</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Ödeme yöntemi</td><td>CHAR (1)</td></tr>
+<tr><td><code>MABER</code></td><td>İhtar alanı</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZAHLS</code></td><td>Ödeme blokajı</td><td>CHAR (1)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu)</td><td>CHAR (2)</td></tr>
+<tr><td><code>HBKID</code></td><td>Kendi bankamızın kısa anahtarı</td><td>CHAR (5)</td></tr>
+<tr><td><code>SKOART</code></td><td>Finansal koşul türü</td><td>NUMC (4)</td></tr>
+<tr><td><code>ZINKZ</code></td><td>Faiz hesaplamasından hariç (X)</td><td>CHAR (2)</td></tr>
+<tr><td><code>SBERFIMA</code></td><td>Nakit akışı hesaplama kategorisi</td><td>CHAR (4)</td></tr>
+<tr><td><code>SVORGKZ</code></td><td>İşlem göstergesi (borç veya alacak)</td><td>NUMC (2)</td></tr>
+<tr><td><code>MANSP</code></td><td>İhtar blokajı</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZFBDT</code></td><td>Ödeme tarihi</td><td>DATS (8)</td></tr>
+<tr><td><code>REBZJ</code></td><td>Bağlı faturanın yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>REBZG</code></td><td>Bağlı olduğu faturanın belge numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>REBZZ</code></td><td>İlgili faturanın kalem numarası</td><td>NUMC (3)</td></tr>
+<tr><td><code>XPORE</code></td><td>Kalemler ayrı ayrı ödenir (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRKEY</code></td><td>Birincil etiket (X)</td><td>CHAR (10)</td></tr>
+<tr><td><code>HKTID</code></td><td>Kendi banka hesabımızın kısa anahtarı</td><td>CHAR (5)</td></tr>
+<tr><td><code>SSIGN</code></td><td>Akışın yönü (+ giriş, - çıkış)</td><td>CHAR (1)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Ödeme yöntemi eki</td><td>CHAR (2)</td></tr>
+<tr><td><code>ZWELS</code></td><td>Ödeme yöntemleri</td><td>CHAR (10)</td></tr>
+<tr><td><code>SROUND</code></td><td>Yuvarlama türü</td><td>CHAR (1)</td></tr>
+<tr><td><code>MNDID</code></td><td>SEPA talimat numarası</td><td>CHAR (35)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL eşit</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
+<tr><td><code>BUKRS, RANL</code></td><td><a href="VDARL.html"><code>VDARL</code></a></td><td>Alanların hepsi eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/20-hazine.md#vdbepp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VDBEPP.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKBE tablosu: Satınalma belgesi geçmişi | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EKBE tablosu: Satınalma belgesi geçmişi. 21 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, EBELP, ZEKKN, VGABE, GJAHR.">
+<meta name="description" content="SAP S/4HANA EKBE tablosu: Satınalma belgesi geçmişi. 67 alanın Türkçe açıklaması ve tipi: MANDT, EBELN, EBELP, ZEKKN, VGABE, GJAHR.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKBE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKBE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKBE.html">
@@ -41,6 +41,52 @@
 <tr><td><code>WERKS</code></td><td>Üretim yeri</td><td>CHAR (4)</td></tr>
 <tr><td><code>CHARG</code></td><td>Parti numarası</td><td>CHAR (10)</td></tr>
 <tr><td><code>LFBNR</code></td><td>Referans mal girişi belgesi</td><td>CHAR (10)</td></tr>
+<tr><td><code>AREWB</code></td><td>Mal girişi ve fatura ara hesabı mahsubu, sipariş para birimi ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>AREWR</code></td><td>Mal girişi ve fatura ara hesabı mahsubu, yerel para birimi ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>AREWW</code></td><td>Mal girişi ve fatura ara hesabı mahsubu, işlem para birimi ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BAMNG</code></td><td>Termin satırına ait miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BEKKN</code></td><td>Sipariş hesap tayininin sıra numarası ‡</td><td>NUMC (2)</td></tr>
+<tr><td><code>BLDAT</code></td><td>Belge tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BPMNG</code></td><td>Sipariş fiyat biriminde miktar ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPWEB</code></td><td>Değerlenmiş bloke stok miktarı (fiyat birimi) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BPWES</code></td><td>Bloke stoktaki mal girişi miktarı (fiyat birimi) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Değerleme türü ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CPUDT</code></td><td>Sisteme giriş tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CPUTM</code></td><td>Sisteme giriş saati ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>ELIKZ</code></td><td>Teslimat tamamlandı (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EMATN</code></td><td>Üretici parça malzemesi (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ETENS</code></td><td>Teyit sıra numarası ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ET_UPD</code></td><td>Termin satırı miktarı güncellenir göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EVERE</code></td><td>Sevkiyat talimatına uyum kodu ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>GRUND</code></td><td>Hareket nedeni ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>HSWAE</code></td><td>Yerel para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>INTROW</code></td><td>Satırın iç numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Fiyat koşullarının numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KUDIF</code></td><td>Kur farkı tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LEMIN</code></td><td>Hizmet girişi iadesi göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LFGJA</code></td><td>Güncel dönemin mali yılı ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LFPOS</code></td><td>Referans belge kalemi ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>LOGSY</code></td><td>Mantıksal sistem ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LSMEH</code></td><td>İrsaliye miktarının birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>LSMNG</code></td><td>İrsaliyedeki miktar ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Vergi göstergesi (KDV kodu) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Hizmet paketi numarası ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>REEWR</code></td><td>Yerel para biriminde fatura değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>REFWR</code></td><td>Belge para biriminde fatura değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>REWRB</code></td><td>Sipariş para biriminde fatura tutarı ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>SAPRL</code></td><td>Kaydı oluşturan SAP sürümü ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SRVPOS</code></td><td>Hizmet numarası ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>VBELN_ST</code></td><td>Stok naklinin teslimatı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VBELP_ST</code></td><td>Stok naklinin teslimat kalemi ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>WEORA</code></td><td>Menşe sınırlaması kabul koşulu ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WESBB</code></td><td>Değerlenmiş bloke stoktaki mal girişi (sipariş birimi) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WESBS</code></td><td>Bloke stoktaki mal girişi (sipariş birimi) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>WKURS</code></td><td>Kur ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>XMACC</code></td><td>Birden çok hesap tayini var (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUNPL</code></td><td>Fatura kontrolünde plansız hesap tayini (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWOFF</code></td><td>Değer hesabı açık (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWSBR</code></td><td>Fatura girilmiş olsa da mal girişi ters kaydedildi (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -54,7 +100,7 @@
 <p><code>I_PURCHASEORDERHISTORYAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#ekbe">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EKBE.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

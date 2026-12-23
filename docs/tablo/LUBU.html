@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUBU tablosu: Kayıt değişikliği bildirimleri | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA LUBU tablosu: Kayıt değişikliği bildirimleri. 13 alanın Türkçe açıklaması ve tipi: MANDT, LGNUM, UBNUM, STATU, MBLNR, MJAHR.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LUBU.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LUBU.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/LUBU.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Tablo Rehberi", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LUBU", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/LUBU.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m12">Depo Yönetimi (WM ve EWM)</a></nav>
+<h1><code>LUBU</code> tablosu</h1>
+<p>Kayıt değişikliği bildirimleri ‡. SAP S/4HANA veritabanında, Depo Yönetimi (WM ve EWM) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>MANDT, LGNUM, UBNUM</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Üst birim (client)</td><td>CLNT (3)</td></tr>
+<tr><td><code>LGNUM</code></td><td>Depo (ambar) numarası</td><td>CHAR (3)</td></tr>
+<tr><td><code>UBNUM</code></td><td>Kayıt değişikliği bildirimi numarası</td><td>NUMC (10)</td></tr>
+<tr><td><code>STATU</code></td><td>Bildirimin durumu</td><td>CHAR (1)</td></tr>
+<tr><td><code>MBLNR</code></td><td>Malzeme belgesi numarası</td><td>CHAR (10)</td></tr>
+<tr><td><code>MJAHR</code></td><td>Malzeme belgesi yılı</td><td>NUMC (4)</td></tr>
+<tr><td><code>BWART</code></td><td>Hareket türü</td><td>CHAR (3)</td></tr>
+<tr><td><code>BWLVS</code></td><td>WM hareket türü</td><td>NUMC (3)</td></tr>
+<tr><td><code>MATN1</code></td><td>Kaynak malzeme</td><td>CHAR (40)</td></tr>
+<tr><td><code>WERK1</code></td><td>Kaynak üretim yeri</td><td>CHAR (4)</td></tr>
+<tr><td><code>MENGE</code></td><td>Miktar</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MEINS</code></td><td>Temel ölçü birimi</td><td>UNIT (3)</td></tr>
+<tr><td><code>TANUM</code></td><td>Nakil siparişi numarası</td><td>NUMC (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>LGNUM</code></td><td><a href="T300.html"><code>T300</code></a></td><td>LGNUM eşit</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/13-depo.md#lubu">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/LUBU.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

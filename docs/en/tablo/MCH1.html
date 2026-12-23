@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MCH1 table: Batch master record | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table MCH1: Batch master record. Descriptions and types of its 10 fields: MANDT, MATNR, CHARG, VFDAT, HSDAT, LICHA.">
+<meta name="description" content="SAP S/4HANA table MCH1: Batch master record. Descriptions and types of its 35 fields: MANDT, MATNR, CHARG, VFDAT, HSDAT, LICHA.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCH1.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/MCH1.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/MCH1.html">
@@ -30,6 +30,31 @@
 <tr><td><code>LIFNR</code></td><td>Vendor number</td><td>CHAR (10)</td></tr>
 <tr><td><code>ERSDA</code></td><td>Creation date</td><td>DATS (8)</td></tr>
 <tr><td><code>LVORM</code></td><td>Deletion flag (X: To be deleted)</td><td>CHAR (1)</td></tr>
+<tr><td><code>AENAM</code></td><td>User who made the last change ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>BATCH_TYPE</code></td><td>Batch type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHAME</code></td><td>Unit of issue of the batch ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>CUOBJ_BM</code></td><td>Classification object number of the batch ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>DEACT_BM</code></td><td>Batch is no longer active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ERNAM</code></td><td>User who created the record ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>FVDT1</code></td><td>Date 1 of the batch for free use ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT2</code></td><td>Date 2 of the batch for free use ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT3</code></td><td>Date 3 of the batch for free use ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT4</code></td><td>Date 4 of the batch for free use ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT5</code></td><td>Date 5 of the batch for free use ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>FVDT6</code></td><td>Date 6 of the batch for free use ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HERKL</code></td><td>Country of origin ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>HERKR</code></td><td>Region of origin ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>LAEDA</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>MTVER</code></td><td>Export and import material group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>QNDAT</code></td><td>Date of the next quality inspection ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VERAB</code></td><td>Date from which it is available ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VLCHA</code></td><td>Original batch from which the batch comes ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>VLMAT</code></td><td>Original material from which the batch comes ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>VLWRK</code></td><td>Original plant from which the batch comes ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZAEDT</code></td><td>Date of the last change to the batch status ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZFDAT</code></td><td>Batch release date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ZUSCH</code></td><td>Included in the primary cost split (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUSTD</code></td><td>Batch is in restricted status (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -37,12 +62,12 @@
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="MCHB.html"><code>MCHB</code></a></p>
+<p><a href="MCHB.html"><code>MCHB</code></a>, <a href="MCHA.html"><code>MCHA</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_BATCH</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#mch1">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MCH1.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

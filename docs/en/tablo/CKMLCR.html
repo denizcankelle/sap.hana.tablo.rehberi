@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CKMLCR table: Material ledger period prices | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table CKMLCR: Material ledger period prices. Descriptions and types of its 11 fields: MANDT, KALNR, BDATJ, POPER, UNTPER, CURTP.">
+<meta name="description" content="SAP S/4HANA table CKMLCR: Material ledger period prices. Descriptions and types of its 31 fields: MANDT, KALNR, BDATJ, POPER, UNTPER, CURTP.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKMLCR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/CKMLCR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/CKMLCR.html">
@@ -31,6 +31,26 @@
 <tr><td><code>PVPRS</code></td><td>Periodic unit price</td><td>CURR</td></tr>
 <tr><td><code>PEINH</code></td><td>Price unit (number of units the price is for)</td><td>DEC (5)</td></tr>
 <tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ABKDM_MO</code></td><td>Exchange rate difference from purchases (multilevel) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABKDM_O</code></td><td>Exchange rate difference from purchases (single-level, procurement) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABPRD_MO</code></td><td>Price difference from purchases (multilevel) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABPRD_O</code></td><td>Price difference from purchases (single-level, procurement) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ABSALK3</code></td><td>Value of valuated stock at the beginning of the period ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBKDM_EA</code></td><td>Exchange rate difference remaining in ending inventory (single-level) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBKDM_MA</code></td><td>Exchange rate difference remaining in ending inventory (multilevel) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBPRD_EA</code></td><td>Price difference remaining in ending inventory (single-level) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>EBPRD_MA</code></td><td>Price difference remaining in ending inventory (multilevel) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SALK3</code></td><td>Value of valuated stock ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>SALKV</code></td><td>Value based on the periodic unit price ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VNKDM_O</code></td><td>Exchange rate difference going to consumption ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VNPRD_O</code></td><td>Price difference going to consumption ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VPKDM_O</code></td><td>Exchange rate difference in preliminary consumption ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>VPPRD_O</code></td><td>Price difference in preliminary consumption ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUKDM_MO</code></td><td>Exchange rate difference in receipts (multilevel) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUKDM_O</code></td><td>Exchange rate difference in receipts (single-level) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUPRD_MO</code></td><td>Price difference in receipts (multilevel) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUPRD_O</code></td><td>Price difference in receipts (single-level) ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>ZUUMB_O</code></td><td>Revaluation amount within the period ‡</td><td>CURR (15,2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -38,7 +58,7 @@
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#ckmlcr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CKMLCR.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

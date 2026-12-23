@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDP13 table: IDoc partner profile: outbound messages | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table EDP13: IDoc partner profile: outbound messages. Descriptions and types of its 22 fields: MANDT, RCVPRN, RCVPRT, RCVPFC, MESTYP, MESCOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EDP13.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EDP13.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EDP13.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EDP13", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EDP13.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m16">Authorizations, Integration and Background Jobs</a></nav>
+<h1><code>EDP13</code> table</h1>
+<p>IDoc partner profile: outbound messages ‡. Part of the Authorizations, Integration and Background Jobs module in the SAP S/4HANA database.</p>
+<p>Primary key: <code>MANDT, RCVPRN, RCVPRT, RCVPFC, MESTYP, MESCOD, MESFCT, TEST</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>RCVPRN</code></td><td>Number of the recipient</td><td>CHAR (10)</td></tr>
+<tr><td><code>RCVPRT</code></td><td>Type of the recipient</td><td>CHAR (2)</td></tr>
+<tr><td><code>RCVPFC</code></td><td>Partner function of the recipient</td><td>CHAR (2)</td></tr>
+<tr><td><code>MESTYP</code></td><td>Message type (for example ORDERS, INVOIC)</td><td>CHAR (30)</td></tr>
+<tr><td><code>MESCOD</code></td><td>Message variant</td><td>CHAR (3)</td></tr>
+<tr><td><code>MESFCT</code></td><td>Message function</td><td>CHAR (3)</td></tr>
+<tr><td><code>TEST</code></td><td>Test IDoc (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>OUTMOD</code></td><td>Output mode (batch or immediate)</td><td>CHAR (1)</td></tr>
+<tr><td><code>RCVPOR</code></td><td>Recipient port</td><td>CHAR (10)</td></tr>
+<tr><td><code>IDOCTYP</code></td><td>Basic IDoc type</td><td>CHAR (30)</td></tr>
+<tr><td><code>CIMTYP</code></td><td>Extension type</td><td>CHAR (30)</td></tr>
+<tr><td><code>PCKSIZ</code></td><td>Package size</td><td>NUMC (4)</td></tr>
+<tr><td><code>USRTYP</code></td><td>Object type of the person responsible</td><td>CHAR (10)</td></tr>
+<tr><td><code>USRKEY</code></td><td>Person or unit responsible</td><td>CHAR (70)</td></tr>
+<tr><td><code>METHOD</code></td><td>Operation performed</td><td>CHAR (1)</td></tr>
+<tr><td><code>DOCTYP</code></td><td>IDoc type (old field)</td><td>CHAR (8)</td></tr>
+<tr><td><code>SYNCHK</code></td><td>Carry out a syntax check (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>USRLNG</code></td><td>Language of the person responsible</td><td>LANG (1)</td></tr>
+<tr><td><code>STD</code></td><td>EDI standard (E: EDIFACT, X: ANSI X12)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STDVRS</code></td><td>Version of the EDI standard</td><td>CHAR (6)</td></tr>
+<tr><td><code>STDMES</code></td><td>EDI message type</td><td>CHAR (6)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#edp13">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EDP13.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

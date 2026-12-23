@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VTBFHAPO table: Flows of the treasury transaction (amount, date, payment) | SAP S/4HANA</title>
+<meta name="description" content="SAP S/4HANA table VTBFHAPO: Flows of the treasury transaction (amount, date, payment). Descriptions and types of its 56 fields: MANDT, BUKRS, RFHA, RFHAZU, RFHAZB, ABASTAGE.">
+<link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBFHAPO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/VTBFHAPO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBFHAPO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SAP S/4HANA Table Guide", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VTBFHAPO", "item": "https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/VTBFHAPO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m19">Treasury and Financial Transactions</a></nav>
+<h1><code>VTBFHAPO</code> table</h1>
+<p>Flows of the treasury transaction (amount, date, payment) ‡. Part of the Treasury and Financial Transactions module in the SAP S/4HANA database.</p>
+<p class="not">Holds the cash flows of the transaction: principal, interest, charges. Cash planning and accounting postings are generated from these rows.</p>
+<p>Primary key: <code>MANDT, BUKRS, RFHA, RFHAZU, RFHAZB</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MANDT</code></td><td>Client</td><td>CLNT (3)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
+<tr><td><code>RFHA</code></td><td>Financial transaction number</td><td>CHAR (13)</td></tr>
+<tr><td><code>RFHAZU</code></td><td>Activity number of the transaction</td><td>NUMC (5)</td></tr>
+<tr><td><code>RFHAZB</code></td><td>Flow number of the transaction</td><td>NUMC (4)</td></tr>
+<tr><td><code>ABASTAGE</code></td><td>Base number of days for the interest calculation</td><td>NUMC (6)</td></tr>
+<tr><td><code>ASTUECK</code></td><td>Number of pieces</td><td>DEC (15,5)</td></tr>
+<tr><td><code>ATAGE</code></td><td>Number of interest days</td><td>NUMC (6)</td></tr>
+<tr><td><code>AWKEY</code></td><td>Source document key</td><td>CHAR (20)</td></tr>
+<tr><td><code>BBASIS</code></td><td>Calculation base</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BBBETR</code></td><td>Posting amount</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BELNR</code></td><td>Document number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BHWBETR</code></td><td>Amount in local currency</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BZBETR</code></td><td>Amount in payment currency</td><td>CURR (13,2)</td></tr>
+<tr><td><code>CRUSER</code></td><td>Created by user</td><td>CHAR (12)</td></tr>
+<tr><td><code>DCRDAT</code></td><td>Creation date</td><td>DATS (8)</td></tr>
+<tr><td><code>DUPDAT</code></td><td>Date of the last change</td><td>DATS (8)</td></tr>
+<tr><td><code>DZTERM</code></td><td>Payment or delivery date</td><td>DATS (8)</td></tr>
+<tr><td><code>GJAHR</code></td><td>Fiscal year</td><td>NUMC (4)</td></tr>
+<tr><td><code>LANDL</code></td><td>Country that supplies the goods or service</td><td>CHAR (3)</td></tr>
+<tr><td><code>LZBKZ</code></td><td>Central bank reporting indicator</td><td>CHAR (3)</td></tr>
+<tr><td><code>MNDID</code></td><td>SEPA mandate number</td><td>CHAR (35)</td></tr>
+<tr><td><code>PRKEY</code></td><td>Primary label (X)</td><td>CHAR (1)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Packed quantity (base unit)</td><td>-</td></tr>
+<tr><td><code>RANL</code></td><td>Security number (class)</td><td>CHAR (13)</td></tr>
+<tr><td><code>RANTYP</code></td><td>Contract type</td><td>CHAR (1)</td></tr>
+<tr><td><code>RGATT</code></td><td>Security class</td><td>CHAR (13)</td></tr>
+<tr><td><code>RHANDPL</code></td><td>Exchange</td><td>CHAR (10)</td></tr>
+<tr><td><code>RLDEPO</code></td><td>Securities account</td><td>CHAR (10)</td></tr>
+<tr><td><code>SBERFIMA</code></td><td>Cash flow calculation category</td><td>CHAR (4)</td></tr>
+<tr><td><code>SKOART</code></td><td>Financial condition type</td><td>NUMC (4)</td></tr>
+<tr><td><code>SKURSART</code></td><td>Rate or price type</td><td>CHAR (2)</td></tr>
+<tr><td><code>SSIGN</code></td><td>Direction of the flow (+ inflow, - outflow)</td><td>CHAR (1)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status of the flow item</td><td>CHAR (1)</td></tr>
+<tr><td><code>TCRTIM</code></td><td>Creation time</td><td>TIMS (6)</td></tr>
+<tr><td><code>TUPTIM</code></td><td>Time of the last change</td><td>TIMS (6)</td></tr>
+<tr><td><code>UPUSER</code></td><td>User who made the last change</td><td>CHAR (12)</td></tr>
+<tr><td><code>UZAWE</code></td><td>Payment method supplement</td><td>CHAR (2)</td></tr>
+<tr><td><code>WBASIS</code></td><td>Base currency (usually local)</td><td>CUKY (5)</td></tr>
+<tr><td><code>WZBETR</code></td><td>Payment currency</td><td>CUKY (5)</td></tr>
+<tr><td><code>ZLSCH</code></td><td>Payment method</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZUONR</code></td><td>Assignment field</td><td>CHAR (18)</td></tr>
+<tr><td><code>ZWELS</code></td><td>Payment methods</td><td>CHAR (10)</td></tr>
+<tr><td><code>SFHAZBA</code></td><td>Flow type</td><td>CHAR (4)</td></tr>
+<tr><td><code>DBUCHUNG</code></td><td>Posting date</td><td>DATS (8)</td></tr>
+<tr><td><code>DFAELL</code></td><td>Due date</td><td>DATS (8)</td></tr>
+<tr><td><code>DVALUT</code></td><td>Calculation (value) date</td><td>DATS (8)</td></tr>
+<tr><td><code>DBERVON</code></td><td>Start of the calculation period</td><td>DATS (8)</td></tr>
+<tr><td><code>DBERBIS</code></td><td>End of the calculation period</td><td>DATS (8)</td></tr>
+<tr><td><code>PKOND</code></td><td>Condition percentage (interest rate)</td><td>DEC (10,7)</td></tr>
+<tr><td><code>SSTORNOBWG</code></td><td>Flow was reversed indicator</td><td>CHAR (1)</td></tr>
+<tr><td><code>RAHABKI</code></td><td>Our own house bank</td><td>CHAR (5)</td></tr>
+<tr><td><code>RAHKTID</code></td><td>Our own bank account</td><td>CHAR (5)</td></tr>
+<tr><td><code>RPZAHL</code></td><td>Business partner paid</td><td>CHAR (10)</td></tr>
+<tr><td><code>RPBANK</code></td><td>Bank details of the party paid</td><td>CHAR (4)</td></tr>
+<tr><td><code>KHWKURS</code></td><td>Local currency exchange rate</td><td>-</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>BUKRS, RFHA</code></td><td><a href="VTBFHA.html"><code>VTBFHA</code></a></td><td>All fields are equal</td></tr>
+<tr><td><code>SFHAZBA</code></td><td><a href="TZB0A.html"><code>TZB0A</code></a></td><td>SFHAZBA = TZB0A.SBEWART</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/20-hazine.md#vtbfhapo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VTBFHAPO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

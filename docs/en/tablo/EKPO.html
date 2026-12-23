@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKPO table: Purchasing document item | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table EKPO: Purchasing document item. Descriptions and types of its 33 fields: MANDT, EBELN, EBELP, LOEKZ, MATNR, TXZ01.">
+<meta name="description" content="SAP S/4HANA table EKPO: Purchasing document item. Descriptions and types of its 233 fields: MANDT, EBELN, EBELP, LOEKZ, MATNR, TXZ01.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKPO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EKPO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EKPO.html">
@@ -53,6 +53,206 @@
 <tr><td><code>KTPNR</code></td><td>Linked contract item</td><td>NUMC (5)</td></tr>
 <tr><td><code>UEBTO</code></td><td>Overdelivery tolerance (%)</td><td>DEC (3,1)</td></tr>
 <tr><td><code>AFNAM</code></td><td>Requester</td><td>CHAR (12)</td></tr>
+<tr><td><code>ABDAT</code></td><td>Cumulative quantity reconciliation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ABELN</code></td><td>Allocation table number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ABELP</code></td><td>Allocation table item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>ABFTZ</code></td><td>Agreed cumulative quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ABMNG</code></td><td>Standard release order quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ABSKZ</code></td><td>Quotation was rejected (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ABUEB</code></td><td>Release creation profile for scheduling agreements ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ADRN2</code></td><td>Number of the delivery address entered manually ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ADRNR</code></td><td>Address number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AGDAT</code></td><td>Quotation submission deadline ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AGMEM</code></td><td>Quotation comment ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>AKTNR</code></td><td>Promotion number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFNR</code></td><td>Request for quotation number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>ANFPS</code></td><td>Request for quotation item ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>ANZPU</code></td><td>Number of bonus points ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>ANZSN</code></td><td>Number of serial numbers ‡</td><td>INT4 (10)</td></tr>
+<tr><td><code>APOMS</code></td><td>Planned in an external system ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ARSNR</code></td><td>Rebate settlement reservation ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>ARSPS</code></td><td>Rebate settlement reservation item ‡</td><td>NUMC (4)</td></tr>
+<tr><td><code>ATTYP</code></td><td>Distribution type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>AUREL</code></td><td>Relevant to the allocation table (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BEDNR</code></td><td>Requirement tracking number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BERID</code></td><td>MRP area ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BONBA</code></td><td>Rebate base ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>BONUS</code></td><td>Volume rebate group ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BPUMN</code></td><td>Denominator for conversion from order price unit to order unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>BPUMZ</code></td><td>Numerator for conversion from order price unit to order unit ‡</td><td>DEC (5)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Gross weight ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BSGRU</code></td><td>Order reason ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>BSTAE</code></td><td>Confirmation control key ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Document category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BUDGET_PD</code></td><td>Budget period ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BUKRS</code></td><td>Company code ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BWTAR</code></td><td>Valuation type ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BWTTY</code></td><td>Valuation category (split valuation) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CCOMP</code></td><td>Cross-company stock transfer category ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>CNFM_QTY</code></td><td>Quantity committed ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>CREATIONDATE</code></td><td>Creation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>CREATIONTIME</code></td><td>Creation time ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Internal number of the classification object ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DISUB_KUNNR</code></td><td>Related customer in direct procurement ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DISUB_OWNER</code></td><td>Owner of the stock ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DISUB_POSNR</code></td><td>Related sales document item in direct procurement ‡</td><td>NUMC (6)</td></tr>
+<tr><td><code>DISUB_PSPNR</code></td><td>Related WBS element in direct procurement ‡</td><td>NUMC (8)</td></tr>
+<tr><td><code>DISUB_SOBKZ</code></td><td>Special stock type in direct procurement ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DISUB_VBELN</code></td><td>Related sales document in direct procurement ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DPAMT</code></td><td>Down payment amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>DPDAT</code></td><td>Due date of the down payment ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DPPCT</code></td><td>Down payment percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>DPTYP</code></td><td>Down payment category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>DRDAT</code></td><td>Date of the last transmission of the scheduling agreement ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>DRUHR</code></td><td>Time of the last transmission of the scheduling agreement ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>DRUNR</code></td><td>Next transmission number ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>EAN11</code></td><td>Bar code (EAN/UPC) ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>EBON2</code></td><td>Volume rebate settlement group 2 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EBON3</code></td><td>Volume rebate settlement group 3 ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EBONF</code></td><td>Relevant to volume rebate (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EFFWR</code></td><td>Effective value of the item after conditions ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>EGLKZ</code></td><td>Goods issue completed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EHTYP</code></td><td>External service hierarchy category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>EILDT</code></td><td>Start date of goods-receipt-based settlement ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>EKKOL</code></td><td>Condition group with the vendor ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>EMATN</code></td><td>Manufacturer part material (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EMLIF</code></td><td>Vendor to which the goods are to be sent ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EMNFR</code></td><td>Manufacturer code or name in external system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EMPST</code></td><td>Receiving point ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>ETDRK</code></td><td>There is a schedule line to print (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ETFZ1</code></td><td>Firm zone (days, scheduling agreement) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>ETFZ2</code></td><td>Trade-off zone (days, scheduling agreement) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>EVERS</code></td><td>Shipping instruction code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>EXLIN</code></td><td>External sequence number for the subitem ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EXSNR</code></td><td>External sort number ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>EXTERNALREFERENCEID</code></td><td>Reference ID in the external system ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>FABKZ</code></td><td>JIT delivery schedules are used ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FFZHI</code></td><td>Highest production release quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>FIPOS</code></td><td>Commitment item ‡</td><td>CHAR (14)</td></tr>
+<tr><td><code>FISTL</code></td><td>Funds center ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FIXMG</code></td><td>Date and quantity are fixed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FKBER</code></td><td>Functional area ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>FPLNR</code></td><td>Billing plan number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GEBER</code></td><td>Fund ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Weight unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GNETWR</code></td><td>Net order value of the item ‡</td><td>CURR (15,2)</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td>Grant ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>HANDOVERLOC</code></td><td>Physical place of handover ‡</td><td>-</td></tr>
+<tr><td><code>IDNLF</code></td><td>Vendor&#x27;s material number ‡</td><td>CHAR (35)</td></tr>
+<tr><td><code>INCO1</code></td><td>Delivery terms (Incoterms) ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>INCO2</code></td><td>Place of the delivery terms ‡</td><td>CHAR (28)</td></tr>
+<tr><td><code>INCO2_L</code></td><td>Incoterms location 1 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INCO3_L</code></td><td>Incoterms location 2 ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>INFNR</code></td><td>Info record number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>INSMK</code></td><td>Stock type (blank or F: Unrestricted-use, X or 2: Quality inspection, S or 3: Blocked) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>INSNC</code></td><td>Cannot be changed after the order (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>IPRKZ</code></td><td>Period indicator of the shelf life (day, week, month, year) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ITCONS</code></td><td>Real-time consumption posting ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KANBA</code></td><td>Kanban indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KBLNR</code></td><td>Earmarked funds (commitment) document number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KBLPOS</code></td><td>Item of the earmarked funds document ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>KOLIF</code></td><td>Previous vendor ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KO_GSBER</code></td><td>Business area reported to the partner ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KO_PARGB</code></td><td>Default business area of the partner ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KO_PPRCTR</code></td><td>Partner profit center ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KO_PRCTR</code></td><td>Profit center reported to the partner ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KTMNG</code></td><td>Target quantity (in contracts) ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KZABS</code></td><td>Order confirmation is required (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZBWS</code></td><td>Special stock valuation indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZFME</code></td><td>Leading unit of measure in the product group ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZKFG</code></td><td>Material is configurable (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZSTU</code></td><td>Degree to which it is binding for MRP ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZTLF</code></td><td>Partial delivery at item level (blank: Allowed, C: Only complete) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZVBR</code></td><td>Consumption indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KZWI1</code></td><td>Subtotal 1 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI2</code></td><td>Subtotal 2 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI3</code></td><td>Subtotal 3 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI4</code></td><td>Subtotal 4 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI5</code></td><td>Subtotal 5 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>KZWI6</code></td><td>Subtotal 6 from the pricing procedure ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>LABNR</code></td><td>Vendor&#x27;s order confirmation number ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>LBLKZ</code></td><td>Vendor that provides the subcontracting material (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEBRE</code></td><td>Service-based invoice verification (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>LEWED</code></td><td>Latest goods receipt date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>LFRET</code></td><td>Delivery type for returns to the vendor ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LMEIN</code></td><td>Base unit of measure ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>LTSNR</code></td><td>Vendor subrange ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>MAHN1</code></td><td>Days until reminder 1 ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MAHN2</code></td><td>Days until reminder 2 ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MAHN3</code></td><td>Days until reminder 3 ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MAHNZ</code></td><td>Number of reminders sent ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MEPRF</code></td><td>Pricing date category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MFRGR</code></td><td>Material freight group ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>MFRNR</code></td><td>Manufacturer number (LFA1) ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MFRPN</code></td><td>Manufacturer part number ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>MFZHI</code></td><td>Highest material release quantity ‡</td><td>QUAN (13,3)</td></tr>
+<tr><td><code>MHDRZ</code></td><td>Minimum remaining shelf life required at goods receipt ‡</td><td>DEC (4)</td></tr>
+<tr><td><code>MLMAA</code></td><td>Material ledger is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>MPROF</code></td><td>Manufacturer part number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>MTART</code></td><td>Material type (ROH: Raw material, HALB: Semifinished product, FERT: Finished product, HIBE: Operating supplies) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>NAVNW</code></td><td>Nondeductible tax amount ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>NFABD</code></td><td>Transmission date of the next JIT release ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NLABD</code></td><td>Transmission date of the next forecast release ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>NOTKZ</code></td><td>Blocked source (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NOVET</code></td><td>Item cannot be delivered, blocked (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NRFHG</code></td><td>Eligible for inclusive free goods (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>NTGEW</code></td><td>Net weight ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>PACKNO</code></td><td>Service package number ‡</td><td>NUMC (10)</td></tr>
+<tr><td><code>PLIFZ</code></td><td>Planned delivery time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>PRDAT</code></td><td>Validity end of the price ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PRIO_REQ</code></td><td>Priority of the requirement ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRIO_URG</code></td><td>Urgency of the requirement ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PRSDR</code></td><td>Price is printed in the order output (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>PUNEI</code></td><td>Score unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>RDPRF</code></td><td>Rounding profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>REASON_CODE</code></td><td>Reason code ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>REF_ITEM</code></td><td>Reference item ‡</td><td>-</td></tr>
+<tr><td><code>RESLO</code></td><td>Issuing storage location in the stock transfer ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>RETPC</code></td><td>Retention percentage ‡</td><td>DEC (5,2)</td></tr>
+<tr><td><code>REVLV</code></td><td>Material revision level ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SAISJ</code></td><td>Season year ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SAISO</code></td><td>Season ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SATNR</code></td><td>Cross-plant configurable material or generic article to which it belongs ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>SCHPR</code></td><td>Price is an estimate (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SERNP</code></td><td>Serial number profile ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>SERRU</code></td><td>Subcontracting type ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SIKGR</code></td><td>Subitem processing key ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>SKTOF</code></td><td>Cash discount can be applied (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SOBKZ</code></td><td>Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SPINF</code></td><td>Info record is updated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>SRM_CONTRACT_ID</code></td><td>Central (SRM) contract number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>SRM_CONTRACT_ITM</code></td><td>Central (SRM) contract item ‡</td><td>-</td></tr>
+<tr><td><code>SSQSS</code></td><td>Quality control key in procurement ‡</td><td>CHAR (8)</td></tr>
+<tr><td><code>STAFO</code></td><td>Statistics update group ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>STAPO</code></td><td>Item is statistical (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STATU</code></td><td>Classification status ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status of the item ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TECHS</code></td><td>Standard variant ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>TWRKZ</code></td><td>Distribution of the partial invoice to account assignments ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>TXJCD</code></td><td>Tax jurisdiction code ‡</td><td>CHAR (15)</td></tr>
+<tr><td><code>TZONRC</code></td><td>Time zone of the place of receipt ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>UEBPO</code></td><td>Higher-level item number ‡</td><td>NUMC (5)</td></tr>
+<tr><td><code>UEBTK</code></td><td>Unlimited overdelivery (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMSOK</code></td><td>Receiving special stock indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UNTTO</code></td><td>Underdelivery tolerance (percent) ‡</td><td>DEC (3,1)</td></tr>
+<tr><td><code>UPTYP</code></td><td>Subitem category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UPVOR</code></td><td>Has subitems (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>USEQU</code></td><td>Quota arrangement usage indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VOLEH</code></td><td>Volume unit ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>VOLUM</code></td><td>Volume ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>VORAB</code></td><td>Advance procurement (project stock) indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VRTKZ</code></td><td>Distribution method for multiple account assignment ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>VSART</code></td><td>Insurance type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WABWE</code></td><td>Goods receipt based on goods issue (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEBAZ</code></td><td>Goods receipt processing time (days) ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>WEORA</code></td><td>Origin restriction acceptance condition ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>WEUNB</code></td><td>Goods receipt is not valuated (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XERSY</code></td><td>Evaluated receipt settlement (ERS) is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XOBLR</code></td><td>Item affects commitments (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>ZGTYP</code></td><td>Certificate type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>ZWERT</code></td><td>Target value of the contract ‡</td><td>CURR (15,2)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -61,12 +261,12 @@
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="EKET.html"><code>EKET</code></a>, <a href="EKKN.html"><code>EKKN</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="EKES.html"><code>EKES</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="ESSR.html"><code>ESSR</code></a></p>
+<p><a href="EKET.html"><code>EKET</code></a>, <a href="EKKN.html"><code>EKKN</code></a>, <a href="EKBE.html"><code>EKBE</code></a>, <a href="EKES.html"><code>EKES</code></a>, <a href="RSEG.html"><code>RSEG</code></a>, <a href="EIPA.html"><code>EIPA</code></a>, <a href="EKBZ.html"><code>EKBZ</code></a>, <a href="EKPV.html"><code>EKPV</code></a>, <a href="ESSR.html"><code>ESSR</code></a>, <a href="A016.html"><code>A016</code></a>, <a href="RBSELBEST.html"><code>RBSELBEST</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_PURCHASEORDERITEMAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#ekpo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EKPO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

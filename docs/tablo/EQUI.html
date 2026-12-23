@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EQUI tablosu: Ekipman ana kaydı | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA EQUI tablosu: Ekipman ana kaydı. 15 alanın Türkçe açıklaması ve tipi: MANDT, EQUNR, EQTYP, EQART, INBDT, HERST.">
+<meta name="description" content="SAP S/4HANA EQUI tablosu: Ekipman ana kaydı. 50 alanın Türkçe açıklaması ve tipi: MANDT, EQUNR, EQTYP, EQART, INBDT, HERST.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EQUI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/EQUI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/EQUI.html">
@@ -35,6 +35,41 @@
 <tr><td><code>LVORM</code></td><td>Silme işareti (X: Silinecek)</td><td>CHAR (1)</td></tr>
 <tr><td><code>ERDAT</code></td><td>Oluşturulma tarihi</td><td>DATS (8)</td></tr>
 <tr><td><code>ERNAM</code></td><td>Kaydı oluşturan kullanıcı</td><td>CHAR (12)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Son değişiklik tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>AENAM</code></td><td>Son değiştiren kullanıcı ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>ANSDT</code></td><td>Alım tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ANSWT</code></td><td>Edinim değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>AULDT</code></td><td>Sahaya teslim tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>BAUJJ</code></td><td>Üretim yılı ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BAUMM</code></td><td>Üretim ayı ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>BEGRU</code></td><td>Yetki grubu ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BEGRUI</code></td><td>Yetki grubunun kaynağı (miras göstergesi) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BRGEW</code></td><td>Brüt ağırlık ‡</td><td>QUAN (15,3)</td></tr>
+<tr><td><code>BSTVP</code></td><td>Son stok hareketindeki stok türü ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>CHARGE</code></td><td>Parti numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>CUOBJ</code></td><td>Sınıflandırma nesnesinin iç numarası ‡</td><td>NUMC (18)</td></tr>
+<tr><td><code>DATLWB</code></td><td>Son mal hareketinin tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ELIEF</code></td><td>Satıcı ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>EMATN</code></td><td>Üretici parça malzemesi (MPN) ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>EQASP</code></td><td>Kısa metnin dili ‡</td><td>LANG (1)</td></tr>
+<tr><td><code>EQLFN</code></td><td>Aynı gün içindeki sıra ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>EQSNR</code></td><td>Ekipmanın seri numarası sürümü ‡</td><td>CHAR (18)</td></tr>
+<tr><td><code>GEWEI</code></td><td>Ağırlık birimi ‡</td><td>UNIT (3)</td></tr>
+<tr><td><code>GROES</code></td><td>Boyut veya ölçüler (serbest metin) ‡</td><td>CHAR (32)</td></tr>
+<tr><td><code>GWLDT</code></td><td>Müşteri garantisinin başlangıç tarihi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GWLDV</code></td><td>Satıcı garantisinin başlangıcı ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>GWLEN</code></td><td>Garanti bitişi ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>HANDLE</code></td><td>Taşıma biriminin iç kimliği ‡</td><td>CHAR (22)</td></tr>
+<tr><td><code>INVNR</code></td><td>Envanter numarası ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>KMATN</code></td><td>Konfigürasyon malzemesi ‡</td><td>CHAR (40)</td></tr>
+<tr><td><code>KRFKZ</code></td><td>Konfigürasyon göstergesi ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>KUNDE</code></td><td>Müşteri (muhatap) numarası ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MGANR</code></td><td>Ana garanti numarası ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>REVLV</code></td><td>Malzeme revizyon düzeyi ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SERGE</code></td><td>Üretici seri numarası ‡</td><td>CHAR (30)</td></tr>
+<tr><td><code>WAERS</code></td><td>Para birimi ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>WDBWT</code></td><td>Yenileme değeri ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>WERK</code></td><td>Üretim yeri ‡</td><td>CHAR (4)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -42,10 +77,10 @@
 <tr><td><code>OBJNR</code></td><td><a href="JEST.html"><code>JEST</code></a></td><td>OBJNR eşit</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="EQKT.html"><code>EQKT</code></a>, <a href="EQUZ.html"><code>EQUZ</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="QMIH.html"><code>QMIH</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="T352R.html"><code>T352R</code></a></p>
+<p><a href="QAPP.html"><code>QAPP</code></a>, <a href="QAES.html"><code>QAES</code></a>, <a href="EQKT.html"><code>EQKT</code></a>, <a href="EQUZ.html"><code>EQUZ</code></a>, <a href="AFIH.html"><code>AFIH</code></a>, <a href="QMIH.html"><code>QMIH</code></a>, <a href="OBJK.html"><code>OBJK</code></a>, <a href="T352R.html"><code>T352R</code></a>, <a href="EAPL.html"><code>EAPL</code></a>, <a href="EQBS.html"><code>EQBS</code></a>, <a href="EQST.html"><code>EQST</code></a>, <a href="HIKO.html"><code>HIKO</code></a>, <a href="SERI.html"><code>SERI</code></a>, <a href="IHSG.html"><code>IHSG</code></a>, <a href="IMAKA.html"><code>IMAKA</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/11-bakim.md#equi">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
+<p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EQUI.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TVKO table: Sales organizations | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table TVKO: Sales organizations. Descriptions and types of its 5 fields: MANDT, VKORG, WAERS, BUKRS, ADRNR.">
+<meta name="description" content="SAP S/4HANA table TVKO: Sales organizations. Descriptions and types of its 25 fields: MANDT, VKORG, WAERS, BUKRS, ADRNR, BOAVO.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TVKO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/TVKO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/TVKO.html">
@@ -25,18 +25,38 @@
 <tr><td><code>WAERS</code></td><td>Currency</td><td>CUKY (5)</td></tr>
 <tr><td><code>BUKRS</code></td><td>Company code</td><td>CHAR (4)</td></tr>
 <tr><td><code>ADRNR</code></td><td>Address number</td><td>CHAR (10)</td></tr>
+<tr><td><code>BOAVO</code></td><td>Rebate processing is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BSART</code></td><td>Document type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BSTYP</code></td><td>Document category ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BWART</code></td><td>Movement or transaction type ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKGRP</code></td><td>Purchasing group ‡</td><td>CHAR (3)</td></tr>
+<tr><td><code>EKORG</code></td><td>Purchasing organization ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUNNR</code></td><td>Customer number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>LGORT</code></td><td>Storage location ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>LIFNR</code></td><td>Vendor number ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>MAXBI</code></td><td>Maximum number of items in the invoice ‡</td><td>DEC (3)</td></tr>
+<tr><td><code>MWSKZ</code></td><td>Tax code (VAT code) ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>TXNAM_ADR</code></td><td>Name of the address text ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_FUS</code></td><td>Name of the footer text ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_GRU</code></td><td>Name of the closing (salutation) text ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_KOP</code></td><td>Name of the letter header text ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>TXNAM_SDB</code></td><td>Sender text in the safety data sheet ‡</td><td>CHAR (70)</td></tr>
+<tr><td><code>VKOAU</code></td><td>Reference sales organization for sales document types ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>VKOKL</code></td><td>Calendar of the sales organization ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>WERKS</code></td><td>Plant ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>XSTCEG</code></td><td>VAT registration number determination rule ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="TVTA.html"><code>TVTA</code></a></p>
+<p><a href="KNVD.html"><code>KNVD</code></a>, <a href="CE1XXXX.html"><code>CE1XXXX</code></a>, <a href="CE4XXXX.html"><code>CE4XXXX</code></a>, <a href="TVTA.html"><code>TVTA</code></a>, <a href="KNMTK.html"><code>KNMTK</code></a>, <a href="TVAKZ.html"><code>TVAKZ</code></a>, <a href="TVKBZ.html"><code>TVKBZ</code></a>, <a href="TVKOS.html"><code>TVKOS</code></a>, <a href="TVKOV.html"><code>TVKOV</code></a>, <a href="TVKWZ.html"><code>TVKWZ</code></a>, <a href="VEPVG.html"><code>VEPVG</code></a>, <a href="VKDFS.html"><code>VKDFS</code></a>, <a href="VBPK.html"><code>VBPK</code></a>, <a href="VBKPA.html"><code>VBKPA</code></a>, <a href="VKAOF.html"><code>VKAOF</code></a>, <a href="WBRK.html"><code>WBRK</code></a>, <a href="AUFI.html"><code>AUFI</code></a>, <a href="WAKH.html"><code>WAKH</code></a>, <a href="WAKP.html"><code>WAKP</code></a>, <a href="WALE.html"><code>WALE</code></a>, <a href="MOFF.html"><code>MOFF</code></a>, <a href="SER02.html"><code>SER02</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_SALESORGANIZATION</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/06-satis.md#tvko">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TVKO.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>

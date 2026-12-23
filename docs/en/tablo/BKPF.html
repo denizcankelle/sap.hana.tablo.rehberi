@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BKPF table: Accounting document header | SAP S/4HANA</title>
-<meta name="description" content="SAP S/4HANA table BKPF: Accounting document header. Descriptions and types of its 25 fields: MANDT, BUKRS, BELNR, GJAHR, BLART, BLDAT.">
+<meta name="description" content="SAP S/4HANA table BKPF: Accounting document header. Descriptions and types of its 90 fields: MANDT, BUKRS, BELNR, GJAHR, BLART, BLDAT.">
 <link rel="canonical" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BKPF.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/tablo/BKPF.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablo/BKPF.html">
@@ -45,18 +45,83 @@
 <tr><td><code>LDGRP</code></td><td>Ledger group</td><td>CHAR (4)</td></tr>
 <tr><td><code>AWTYP</code></td><td>Source document type (for example VBRK, RMRP, MKPF, BKPF)</td><td>CHAR (5)</td></tr>
 <tr><td><code>AWKEY</code></td><td>Source document key</td><td>CHAR (20)</td></tr>
+<tr><td><code>ADISC</code></td><td>Terms discount document indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>AEDAT</code></td><td>Date of the last change ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>ARCID</code></td><td>Archive or extract ID ‡</td><td>-</td></tr>
+<tr><td><code>AUSBK</code></td><td>Company code in which the record was entered ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>AWSYS</code></td><td>Source logical system ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>BASW2</code></td><td>Source of the second currency translation ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BASW3</code></td><td>Source of the third currency translation ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BATCH</code></td><td>Batch processing lot number ‡</td><td>-</td></tr>
+<tr><td><code>BLIND</code></td><td>Document index is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>BRNCH</code></td><td>Branch ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>BVORG</code></td><td>Cross-company transaction number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>CCINS</code></td><td>Payment card type ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>CCNUM</code></td><td>Payment card number ‡</td><td>CHAR (25)</td></tr>
+<tr><td><code>CTXKRS</code></td><td>Tax exchange rate (local currency) ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>CURT2</code></td><td>Type of the second local currency ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>CURT3</code></td><td>Type of the third local currency ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>DBBLG</code></td><td>Recurring entry document from which the posting originated ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>DOCCAT</code></td><td>Document category ‡</td><td>CHAR (6)</td></tr>
+<tr><td><code>FIKRS</code></td><td>Financial management area ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>FOLLOW_ON</code></td><td>Follow-on document indicator ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>FRATH</code></td><td>Delivery costs ‡</td><td>CURR (13,2)</td></tr>
+<tr><td><code>GLVOR</code></td><td>Business transaction (general ledger) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>GRPID</code></td><td>Name of the batch input session ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>HWAE2</code></td><td>Second local currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>HWAE3</code></td><td>Third local currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>IBLAR</code></td><td>Internal document type ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>INTDATE</code></td><td>Interest calculation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>INTFORM</code></td><td>Interest formula ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KNUMV</code></td><td>Number of the pricing conditions ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>KURS2</code></td><td>Exchange rate of the second local currency ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KURS3</code></td><td>Exchange rate of the third local currency ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KURST</code></td><td>Exchange rate type (M: Average) ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUTY2</code></td><td>Exchange rate type for the second currency ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KUTY3</code></td><td>Exchange rate type for the third currency ‡</td><td>CHAR (4)</td></tr>
+<tr><td><code>KZKRS</code></td><td>Group currency exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>KZWRS</code></td><td>Group currency ‡</td><td>CUKY (5)</td></tr>
+<tr><td><code>LOTKZ</code></td><td>Lot number that groups the documents ‡</td><td>CHAR (10)</td></tr>
+<tr><td><code>NUMPG</code></td><td>Number of pages ‡</td><td>NUMC (3)</td></tr>
+<tr><td><code>PENRC</code></td><td>Reason for late payment ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>PPDAT</code></td><td>Date of the parking ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>PPNAM</code></td><td>User who parked the document ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>PPTCOD</code></td><td>Transaction code of the parking ‡</td><td>-</td></tr>
+<tr><td><code>PPTME</code></td><td>Time of the parking ‡</td><td>TIMS (6)</td></tr>
+<tr><td><code>REINDAT</code></td><td>Date on which the invoice was received ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RESUBMISSION</code></td><td>Resubmission date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>RLDNR</code></td><td>Ledger ‡</td><td>CHAR (2)</td></tr>
+<tr><td><code>SNAME</code></td><td>User name ‡</td><td>CHAR (12)</td></tr>
+<tr><td><code>STODT</code></td><td>Planned reversal date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>TXKRS</code></td><td>Tax exchange rate ‡</td><td>DEC (9,5)</td></tr>
+<tr><td><code>UMRD2</code></td><td>Translation date type of the second currency ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UMRD3</code></td><td>Translation date type of the third currency ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>UPDDT</code></td><td>Date of the last update ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>VATDATE</code></td><td>VAT reporting date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>WWERT</code></td><td>Exchange rate translation date ‡</td><td>DATS (8)</td></tr>
+<tr><td><code>XBLNR_ALT</code></td><td>Alternative reference number ‡</td><td>CHAR (16)</td></tr>
+<tr><td><code>XMWST</code></td><td>Tax is calculated automatically (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XNETB</code></td><td>Document was posted net (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XREF1_HD</code></td><td>Reference key 1 (header) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XREF2_HD</code></td><td>Reference key 2 (header) ‡</td><td>CHAR (20)</td></tr>
+<tr><td><code>XRUEB</code></td><td>Posted to the previous period (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSNET</code></td><td>Amounts in G/L account items were entered net of tax (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSPLIT</code></td><td>Document splitting is active (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XSTOV</code></td><td>Flagged for reversal (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XUSVR</code></td><td>US tax details were changed (X) ‡</td><td>CHAR (1)</td></tr>
+<tr><td><code>XWVOF</code></td><td>Customer bill of exchange was paid before the due date (X) ‡</td><td>CHAR (1)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="BSET.html"><code>BSET</code></a>, <a href="BKDF.html"><code>BKDF</code></a>, <a href="VBKPF.html"><code>VBKPF</code></a>, <a href="BSAS.html"><code>BSAS</code></a>, <a href="BSEC.html"><code>BSEC</code></a>, <a href="BSIS.html"><code>BSIS</code></a>, <a href="WITH_ITEM.html"><code>WITH_ITEM</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSIK.html"><code>BSIK</code></a></p>
+<p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="BSET.html"><code>BSET</code></a>, <a href="BKDF.html"><code>BKDF</code></a>, <a href="VBKPF.html"><code>VBKPF</code></a>, <a href="BSAS.html"><code>BSAS</code></a>, <a href="BSEC.html"><code>BSEC</code></a>, <a href="BSIS.html"><code>BSIS</code></a>, <a href="WITH_ITEM.html"><code>WITH_ITEM</code></a>, <a href="TTYPT.html"><code>TTYPT</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSIK.html"><code>BSIK</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a></p>
 <h2>Released CDS view</h2>
 <p><code>I_JOURNALENTRY</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#bkpf">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
-<p>* not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
+<p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>
 <p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BKPF.html" hreflang="tr" lang="tr">Türkçe</a></p>
 </footer>
 </main>
