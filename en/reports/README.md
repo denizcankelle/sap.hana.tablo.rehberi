@@ -16,6 +16,10 @@
 | [Leave balance](10-izin-bakiyesi.sql) | Leave earned, used and remaining for each employee |
 | [IDoc errors](11-idoc-hatalari.sql) | Failed or waiting integration messages |
 | [Critical authorizations](12-kritik-yetkiler.sql) | Users who can run a given transaction code |
+| [Item profitability](13-urun-karliligi.sql) | Net sales, cost, profit and margin by item |
+| [Inventory turnover](14-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](15-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](16-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 ## Before you run them
 

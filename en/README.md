@@ -47,7 +47,7 @@ Each table has its keys and main fields, not all of its fields. Tables such as `
 - [List of all tables](https://denizcankelle.github.io/sap.hana.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables and code lists](guide/tables.md)
 - [What changed from ECC to S/4HANA?](guide/ecc-differences.md)
-- [Ready-made reports](reports/README.md): aging, open items, trial balance, stock, open orders, monthly sales, goods receipt/invoice differences, leave balance, IDoc errors
+- [Ready-made reports](reports/README.md): aging, open items, trial balance, stock, open orders, monthly sales, goods receipt/invoice differences, leave balance, IDoc errors, profitability, inventory turnover, purchasing performance, VAT check
 - [Information specific to Türkiye](guide/turkey.md): e-Fatura (e-invoice) tables, VAT, withholding tax, tax number, checks and cash
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md): client, language, leading zeros, empty dates, decimals

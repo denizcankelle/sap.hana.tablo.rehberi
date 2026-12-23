@@ -2,6 +2,10 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.5.0 (2026-12-23)
+
+- 4 new reports: profitability, inventory turnover, purchasing performance, VAT check
+
 ## 1.4.0 (2026-12-23)
 
 - 1,081 new tables and 6 new modules: product costing and material ledger, system and workflow, treasury, budget and funds, real estate, configuration and change management

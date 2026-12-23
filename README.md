@@ -48,7 +48,7 @@ Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı deği
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
 - [Hızlı başlangıç: en çok kullanılan tablolar ve kod listeleri](sap/tablolar.md)
 - [ECC'den S/4HANA'ya neler değişti?](sap/ecc-farklari.md)
-- [Hazır raporlar](sap/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, mal girişi/fatura farkı, izin bakiyesi, IDoc hataları
+- [Hazır raporlar](sap/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, mal girişi/fatura farkı, izin bakiyesi, IDoc hataları, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
 - [Türkiye'ye özel bilgiler](sap/turkiye.md): e-Fatura tabloları, KDV, stopaj, vergi numarası, çek ve kasa
 - [Tablo ilişki şeması](sap/iliski-semasi.md)
 - [Sık yapılan hatalar](sap/sik-yapilan-hatalar.md): üst birim, dil, baştaki sıfırlar, boş tarih, küsurat

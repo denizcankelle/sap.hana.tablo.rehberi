@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.5.0 (2026-12-23)
+
+- 4 yeni rapor: kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
+
 ## 1.4.0 (2026-12-23)
 
 - 1.081 yeni tablo ve 6 yeni modül: ürün maliyeti ve malzeme defteri, sistem ve iş akışı, hazine, bütçe ve fon, gayrimenkul, konfigürasyon ve değişiklik yönetimi
