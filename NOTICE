@@ -1,0 +1,16 @@
+SAP S/4HANA Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma SAP'nin resmî dokümanı değildir. SAP SE ile bir bağlantısı yoktur ve
+SAP SE tarafından onaylanmamıştır.
+
+Tablo ve alan adları aşağıdaki açık lisanslı kaynaklarla karşılaştırıldı. Türkçe
+açıklamalar bu rehber için yazıldı, bu kaynaklardan metin alınmadı:
+
+- GoogleCloudPlatform/cortex-framework (Apache License 2.0)
+- GoogleCloudPlatform/cortex-data-foundation (Apache License 2.0)
+- fivetran/dbt_sap (Apache License 2.0)
+- SAP/abap-atc-cr-cv-s4hc (Apache License 2.0): yayımlanmış CDS görünümü adları
+
+SAP, SAP HANA, SAP S/4HANA ve ABAP, SAP SE'nin Almanya'daki ve diğer ülkelerdeki
+markaları veya tescilli markalarıdır.
