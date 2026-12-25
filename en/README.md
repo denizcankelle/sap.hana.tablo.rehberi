@@ -57,7 +57,9 @@ Each table has its keys and main fields, not all of its fields. Tables such as `
 
 If you use another SAP program: [SAP R/3 (ECC) Table Guide](https://denizcankelle.github.io/sap.r3.tablo.rehberi/en/), [SAP Business One Table Guide](https://denizcankelle.github.io/sap.b1.tablo.rehberi/en/). If you use Logo: [Tiger](https://github.com/denizcankelle/tiger.tablo.rehberi), [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi).
 
-Search and table equivalents across several ERP programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+Search and table equivalents across all programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
 
 ## Reading notes
 
