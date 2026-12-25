@@ -50,7 +50,7 @@ Each table has its keys and main fields, not all of its fields. Tables such as `
 - [Ready-made reports](reports/README.md): aging, open items, trial balance, stock, open orders, monthly sales, goods receipt/invoice differences, leave balance, IDoc errors, profitability, inventory turnover, purchasing performance, VAT check
 - How to: [SAP S/4HANA: which table holds material stock?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-malzeme-stoku.html)
 - [Information specific to Türkiye](guide/turkey.md): e-Fatura (e-invoice) tables, VAT, withholding tax, tax number, checks and cash
-- [Table relationships](guide/relations.md)
+- [Table relationships](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/sap-s4hana.html))
 - [Common mistakes](guide/common-mistakes.md): client, language, leading zeros, empty dates, decimals
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
 - [Versions and changes](CHANGELOG.md)

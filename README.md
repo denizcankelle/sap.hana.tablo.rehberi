@@ -51,7 +51,7 @@ Her tabloda anahtarlar ve öne çıkan alanlar bulunur, alanların tamamı deği
 - [Hazır raporlar](sap/raporlar/README.md): yaşlandırma, açık kalemler, mizan, stok, açık siparişler, aylık satış, mal girişi/fatura farkı, izin bakiyesi, IDoc hataları, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
 - Nasıl yapılır? [SAP S/4HANA'da malzeme stoku hangi tabloda?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-s4hana-malzeme-stoku.html)
 - [Türkiye'ye özel bilgiler](sap/turkiye.md): e-Fatura tabloları, KDV, stopaj, vergi numarası, çek ve kasa
-- [Tablo ilişki şeması](sap/iliski-semasi.md)
+- [Tablo ilişki şeması](sap/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/sap-s4hana.html))
 - [Sık yapılan hatalar](sap/sik-yapilan-hatalar.md): üst birim, dil, baştaki sıfırlar, boş tarih, küsurat
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 
