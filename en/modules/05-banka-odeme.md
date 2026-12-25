@@ -207,6 +207,7 @@ Payment records of the payment program
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
 
 ## REGUP
 
@@ -247,6 +248,7 @@ Items processed by the payment program
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
 
 ## FEBKO
 
@@ -284,6 +286,7 @@ Electronic bank statement header
 |---|---|---|
 | `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## FEBEP
 
@@ -318,6 +321,7 @@ Electronic bank statement items
 | Field | Table | Condition |
 |---|---|---|
 | `KUKEY` | [`FEBKO`](#febko) | KUKEY is equal |
+| `VGINT` | [`T028D`](#t028d) | VGINT is equal |
 
 ## BKORM
 
@@ -394,6 +398,7 @@ Check register
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
 
 ## PAYRQ
 
@@ -423,6 +428,9 @@ Payment requests
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
 
 ## REGUT
 
@@ -450,6 +458,12 @@ Payment files
 | `DWDAT` | DATS | 8 | Date on which the file was downloaded |
 | `DWUSR` | CHAR | 12 | User who downloaded the file |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
+
 ## REGUV
 
 Payment program runs
@@ -466,6 +480,12 @@ Payment program runs
 | `XVORE` | CHAR | 1 | Payment proposal was created |
 | `XECHT` | CHAR | 1 | Payment run was carried out |
 | `KURST` | CHAR | 4 | Exchange rate type (M: Average) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## T028B
 
@@ -506,6 +526,12 @@ Posting rule of the bank transaction code
 | `VOZPM` | CHAR | 1 | Sign of the amount (+ or -) |
 | `VGINT` | CHAR | 4 | Posting rule |
 | `INTAG` | NUMC | 3 | Interpretation algorithm |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VGINT` | [`T028D`](#t028d) | VGINT is equal |
 
 ## T040
 
@@ -564,6 +590,12 @@ Payment methods of the company code
 | `ZFORN` | CHAR | 16 | Payment form |
 | `XEIPO` | CHAR | 1 | Separate payment for each item |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
+
 ## T042I
 
 Bank account of the payment method
@@ -581,6 +613,12 @@ Bank account of the payment method
 | `WAERS` | CUKY | 5 | Currency |
 | `HKTID` | CHAR | 5 | Short key of our own bank account |
 | `UKONT` | CHAR | 10 | Bank subaccount |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
 
 ## T042Z
 
@@ -601,6 +639,13 @@ Payment methods of the country
 | `XSCHK` | CHAR | 1 | Payment by check (X) |
 | `XSEPA` | CHAR | 1 | SEPA payment (X) |
 | `XIBAN` | CHAR | 1 | IBAN is mandatory (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
 
 ## T047
 
@@ -639,6 +684,12 @@ Dunning levels
 | `VERTG` | NUMC | 3 | Days in arrears |
 | `XZINS` | CHAR | 1 | Interest indicator * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA is equal |
+
 ## T047C
 
 Dunning fees
@@ -656,6 +707,12 @@ Dunning fees
 | `MAHNB` | CURR |  | Amount limit |
 | `MAHNG` | CURR |  | Dunning fee |
 | `MAHNP` | DEC | 5,2 | Dunning fee percentage |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA is equal |
 
 ## T053R
 
@@ -752,6 +809,12 @@ Cash journal document items
 | `KOSTL` | CHAR | 10 | Cost center |
 | `POSITION_TEXT` | CHAR | 50 | Item text |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+
 ## TIBAN
 
 IBANs of bank accounts
@@ -809,6 +872,12 @@ Payment block reasons
 | `ZAHLS` | CHAR | 1 | Payment block |
 | `TEXTL` | CHAR | 30 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZAHLS` | [`T008`](#t008) | ZAHLS is equal |
+
 ## T012T
 
 Bank account names
@@ -832,6 +901,7 @@ Bank account names
 |---|---|---|
 | `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T040A
 
@@ -848,6 +918,12 @@ Dunning key names
 | `MSCHL` | CHAR | 1 | Dunning key |
 | `TEXT1` | CHAR | 50 | Name of the dunning key |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MSCHL` | [`T040`](#t040) | MSCHL is equal |
+
 ## T047T
 
 Dunning procedure names
@@ -863,6 +939,12 @@ Dunning procedure names
 | `MAHNA` | CHAR | 4 | Dunning procedure |
 | `TEXTM` | CHAR | 60 | Name of the dunning procedure |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA is equal |
+
 ## T048T
 
 Correspondence type names
@@ -876,6 +958,12 @@ Correspondence type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `EVENT` | CHAR | 5 | Correspondence type |
 | `LTEXT` | CHAR | 40 | Long name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EVENT` | [`T048`](#t048) | EVENT is equal |
 
 ## T053S
 
@@ -1080,6 +1168,14 @@ Dunned items ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL is equal |
+| `MSCHL` | [`T040`](#t040) | MSCHL is equal |
+| `MANSP` | [`T040S`](#t040s) | MANSP is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## MHNK
 
@@ -1132,6 +1228,9 @@ Dunned accounts ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `MAHNA` | [`T047A`](#t047a) | MAHNA is equal |
+| `MANSP` | [`T040S`](#t040s) | MANSP is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## PCEC
 
@@ -1152,6 +1251,12 @@ Check lots ‡
 | `CHECT` | CHAR | 13 | Check number |
 | `CHECL` | CHAR | 13 | Last check number used |
 | `ZWELS` | CHAR | 10 | Payment methods |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
 
 ## REGUS
 
@@ -1227,6 +1332,12 @@ Payment program: bank selection ‡
 | `RANGF` | NUMC | 5 | Order of the bank |
 | `HBKID` | CHAR | 5 | Short key of our own bank |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
+
 ## T042D
 
 Payment program: available amount in the bank account ‡
@@ -1253,6 +1364,8 @@ Payment program: available amount in the bank account ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T047D
 
@@ -1347,6 +1460,12 @@ Check void reason names ‡
 | `VOIDR` | NUMC | 2 | Check void reason |
 | `VOIDT` | CHAR | 50 | Name of the void reason |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VOIDR` | [`TVOID`](#tvoid) | VOIDR is equal |
+
 ## FEBVW
 
 Administration records of the electronic bank statement ‡
@@ -1409,6 +1528,8 @@ Earlier versions of the payment record before changes ‡
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
+| `UZAWE` | [`T042F`](#t042f) | UZAWE is equal |
 
 ## REGUPO
 
@@ -1457,6 +1578,12 @@ Cash planning groups ‡
 | `DATYP` | CHAR | 2 | Date type |
 | `EBENE` | CHAR | 2 | Cash planning level |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EBENE` | [`T036`](#t036) | EBENE is equal |
+
 ## T036
 
 Cash planning levels ‡
@@ -1490,6 +1617,12 @@ Cash planning types ‡
 | `ARCHK` | CHAR | 1 | Archiving category |
 | `NUMKR` | CHAR | 2 | Number range |
 | `AUSWA` | CHAR | 64 | Field selection control |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EBENE` | [`T036`](#t036) | EBENE is equal |
 
 ## T042B
 
@@ -1578,6 +1711,12 @@ Payment method supplement names ‡
 | `UZAWE` | CHAR | 2 | Payment method supplement |
 | `TXT30` | CHAR | 30 | Name of the payment method supplement |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `UZAWE` | [`T042F`](#t042f) | UZAWE is equal |
+
 ## T042V
 
 Value date in the payment program ‡
@@ -1605,6 +1744,8 @@ Value date in the payment program ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T042W
 
@@ -1620,6 +1761,12 @@ Allowed payment currencies ‡
 | `LAND1` | CHAR | 3 | Country key |
 | `ZLSCH` | CHAR | 1 | Payment method |
 | `WAERS` | CUKY | 5 | Currency |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T042L
 
@@ -1639,6 +1786,12 @@ Bank transaction code names ‡
 | `BANKL` | CHAR | 15 | Bank key |
 | `BKTCD` | CHAR | 2 | Bank transaction code |
 | `TXT25` | CHAR | 25 | Name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## T042S
 
@@ -1660,6 +1813,12 @@ Bank charges in the payment program ‡
 | `SPES1` | CURR | 11,2 | Charge amount 1 |
 | `SPES2` | CURR | 11,2 | Charge amount 2 |
 | `BETRG_R` | CURR | 13,2 | Upper limit of the payment amount |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR is equal |
 
 ## T012A
 
@@ -1686,6 +1845,8 @@ Assignment of bank accounts to payment methods ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T012C
 
@@ -1714,6 +1875,8 @@ Bank charge conditions ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T012D
 
@@ -1741,6 +1904,7 @@ Electronic payment (DME) data of the house bank ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T045E
 
@@ -1768,6 +1932,8 @@ Settings for electronic transmission of bills of exchange ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T045T
 
@@ -1792,6 +1958,8 @@ Instruction texts for electronic payments ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T047A
 
@@ -1860,6 +2028,12 @@ Dunning charges ‡
 | `MINPR` | NUMC | 5 | Minimum percentage |
 | `MINZS` | NUMC | 9 | Minimum amount for interest |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA is equal |
+
 ## T028A
 
 Bank statement upload data ‡
@@ -1922,6 +2096,12 @@ Bank statement internal transaction names ‡
 | `VGINT` | CHAR | 4 | Posting rule |
 | `TXT20` | CHAR | 40 | Name of the transaction |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VGINT` | [`T028D`](#t028d) | VGINT is equal |
+
 ## T028H
 
 Transaction codes for manual statements ‡
@@ -1942,6 +2122,12 @@ Transaction codes for manual statements ‡
 | `VORGA` | CHAR | 8 | Budget type |
 | `INTAG` | NUMC | 3 | Interpretation algorithm |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VGINT` | [`T028D`](#t028d) | VGINT is equal |
+
 ## T028I
 
 Manual statement transaction names ‡
@@ -1958,6 +2144,12 @@ Manual statement transaction names ‡
 | `VGMAN` | CHAR | 4 | Manual statement transaction |
 | `VOZPM` | CHAR | 1 | Sign of the amount (+ or -) |
 | `TXT20` | CHAR | 40 | Account short name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VTYPM, VGMAN, VOZPM` | [`T028H`](#t028h) | All three fields are equal |
 
 ## T028P
 
@@ -1988,6 +2180,8 @@ Search strings in the statement note to payee ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](#t012) | Both fields are equal |
 
 ## T028V
 
@@ -2016,6 +2210,12 @@ Bank statement transaction type names ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `VGTYP` | CHAR | 8 | Bank statement transaction type |
 | `VGTXT` | CHAR | 40 | Name of the transaction type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VGTYP` | [`T028V`](#t028v) | VGTYP is equal |
 
 ## T028X
 
@@ -2138,6 +2338,12 @@ Payment card master record ‡
 | `DATAB` | DATS | 8 | Validity start |
 | `DATBI` | DATS | 8 | Validity end |
 | `AUSGDAT` | DATS | 8 | Issue date of the card |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CCINS` | [`TVCIN`](06-satis.md#tvcin) | CCINS is equal |
 
 ## TCCLT
 

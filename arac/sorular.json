@@ -1,0 +1,12 @@
+[
+["sap-izin-bakiyesi", "SAP HR izin bakiyesi SQL sorgusu (PA2006)", "SAP HR: leave balance SQL query (PA2006)", ["PA2006", "PA0001"]],
+["sap-s4hana-acik-satinalma-siparisleri", "SAP S/4HANA açık satınalma siparişleri SQL sorgusu", "SAP S/4HANA: open purchase orders SQL query", ["EKKO", "EKPO", "LFA1", "EKET"]],
+["sap-s4hana-acik-satis-siparisleri", "SAP S/4HANA açık satış siparişleri SQL sorgusu", "SAP S/4HANA: open sales orders SQL query", ["KNA1", "LIPS", "VBEP", "VBAK", "VBAP"]],
+["sap-s4hana-aylik-satis", "SAP S/4HANA aylık satış SQL sorgusu (VBRK, VBRP)", "SAP S/4HANA: monthly sales SQL query (VBRK, VBRP)", ["VBRK", "VBRP", "T001"]],
+["sap-s4hana-hareketsiz-stok", "SAP S/4HANA hareketsiz stok SQL sorgusu (MATDOC)", "SAP S/4HANA: slow-moving stock SQL query (MATDOC)", ["MARA", "MAKT", "MATDOC"]],
+["sap-s4hana-mal-girisi-fatura-farki", "SAP S/4HANA mal girişi ve fatura farkı sorgusu (EKBE)", "SAP S/4HANA: goods receipt and invoice difference query (EKBE)", ["EKKO", "EKPO", "LFA1", "EKBE"]],
+["sap-s4hana-malzeme-stoku", "SAP S/4HANA'da malzeme stoku hangi tabloda?", "SAP S/4HANA: which table holds material stock?", ["MATDOC", "MAKT"]],
+["sap-s4hana-mizan", "SAP S/4HANA mizan SQL sorgusu (ACDOCA)", "SAP S/4HANA: trial balance SQL query (ACDOCA)", ["ACDOCA", "T001", "SKAT"]],
+["sap-s4hana-satici-acik-kalemler", "SAP S/4HANA satıcı açık kalemleri SQL sorgusu (BSIK)", "SAP S/4HANA: vendor open items SQL query (BSIK)", ["LFA1", "BSIK"]],
+["sap-s4hana-vadesi-gecen-alacaklar", "SAP S/4HANA vadesi geçen alacaklar SQL sorgusu (BSID)", "SAP S/4HANA: overdue receivables SQL query (BSID)", ["KNA1", "BSID"]]
+]

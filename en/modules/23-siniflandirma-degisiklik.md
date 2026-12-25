@@ -72,6 +72,14 @@ Engineering change master record ‡
 | `FLUSE` | CHAR | 1 | A change number was used (X) |
 | `ERLED` | CHAR | 1 | Document completed (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AENST` | [`T419S`](09-uretim.md#t419s) | AENST is equal |
+| `CCART` | [`TCC11`](#tcc11) | CCART is equal |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
+
 ## AENV
 
 Object types allowed in the change number ‡
@@ -259,6 +267,12 @@ Change types ‡
 | `OBJID` | NUMC | 8 | Object number |
 | `STSMA` | CHAR | 8 | Status profile |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
+
 ## TCC12
 
 Change type names ‡
@@ -273,6 +287,12 @@ Change type names ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `CCART` | NUMC | 3 | Change type |
 | `CC12T` | CHAR | 40 | Name of the change type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CCART` | [`TCC11`](#tcc11) | CCART is equal |
 
 ## CUCO
 
@@ -320,6 +340,8 @@ Configuration profile ‡
 | Field | Table | Condition |
 |---|---|---|
 | `AENNR` | [`AENR`](#aenr) | AENNR is equal |
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART is equal |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
 
 ## CUOB
 
@@ -402,6 +424,7 @@ Object dependency names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KNNUM` | [`CUKB`](#cukb) | KNNUM is equal |
+| `AENNR` | [`AENR`](#aenr) | AENNR is equal |
 
 ## CUKN
 
@@ -529,6 +552,12 @@ Long texts of the class ‡
 | `TXTID` | CHAR | 4 | Text ID |
 | `TXTBZ` | CHAR | 40 | Long text type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
+
 ## IBIB
 
 Installed base (IBase) header ‡
@@ -617,6 +646,7 @@ Installed base components ‡
 |---|---|---|
 | `AENNR` | [`AENR`](#aenr) | AENNR is equal |
 | `IBASE` | [`IBIB`](#ibib) | IBASE is equal |
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART is equal |
 
 ## IBINT
 
@@ -690,6 +720,12 @@ Partner assignment of the installed base ‡
 | `CRTIM` | DEC | 15 | Creation time stamp (UTC) |
 | `UPNAM` | CHAR | 12 | User who made the last change |
 | `UPTIM` | DEC | 15 | Time at which the change was approved |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT is equal |
 
 ## IBSP
 

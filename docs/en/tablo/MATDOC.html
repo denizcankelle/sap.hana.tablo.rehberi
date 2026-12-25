@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m7">Materials and Inventory</a></nav>
 <h1><code>MATDOC</code> table</h1>
 <p>Material documents and stock movements. Part of the Materials and Inventory module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 5</a></p>
 <p class="not">Exists only in S/4HANA; it replaced MKPF and MSEG. The stock balance is also calculated from here.</p>
 <p class="not">The table also has auxiliary records that are not document items. Filter by <code>RECORD_TYPE = &#x27;MDOC&#x27;</code> for a list of movements; add up all record types for the stock balance.</p>
 <p>Primary key: <code>MANDT, KEY1, KEY2, KEY3, KEY4, KEY5, KEY6</code></p>
@@ -83,7 +84,14 @@
 <tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>EBELN, EBELP</code></td><td><a href="EKPO.html"><code>EKPO</code></a></td><td>Both fields are equal</td></tr>
+<tr><td><code>SOBKZ</code></td><td><a href="T148.html"><code>T148</code></a></td><td>SOBKZ is equal</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN is equal</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Material%20stock">Material stock</a></li><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Inventory%20turnover">Inventory turnover</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-hareketsiz-stok.html">SAP S/4HANA: slow-moving stock SQL query (MATDOC)</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-malzeme-stoku.html">SAP S/4HANA: which table holds material stock?</a></li></ul>
 <h2>Released CDS view</h2>
 <p><code>I_MATERIALDOCUMENTHEADER_2</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#matdoc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

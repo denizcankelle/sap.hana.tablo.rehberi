@@ -57,6 +57,12 @@ Mali yönetim alanları ‡
 | `DATBIS` | DATS | 8 | Geçerlilik bitişi |
 | `FSTVARE` | CHAR | 4 | Alan durumu varyantı (gayrimenkul) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
+
 ## FM01T
 
 Mali yönetim alanı adları ‡
@@ -160,6 +166,9 @@ Mali merkezler (sorumluluk merkezleri) ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `FIKRS` | [`FM01`](#fm01) | FIKRS eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## FMCI
 
@@ -223,6 +232,7 @@ Bütçe kalemi adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `FIKRS`, `FIPEX` | [`FMCI`](#fmci) | Alanların hepsi eşit |
+| `FIKRS` | [`FM01`](#fm01) | FIKRS eşit |
 
 ## FMFINT
 
@@ -391,6 +401,8 @@ Fon yönetimi: muhasebeden gelen fiili kalemler ‡
 | `FIKRS`, `FISTL` | [`FMFCTR`](#fmfctr) | FIKRS eşit, FISTL = FMFCTR.FICTR |
 | `FIKRS`, `FIPEX` | [`FMCI`](#fmci) | Alanların hepsi eşit |
 | `KNBELNR`, `KNGJAHR`, `BUKRS` | [`BKPF`](01-finans.md#bkpf) | KNBELNR = BKPF.BELNR, KNGJAHR = BKPF.GJAHR, BUKRS eşit |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG eşit |
 
 ## FMIOI
 
@@ -479,6 +491,8 @@ Fon yönetimi: taahhüt kalemleri (talep, sipariş, fon ayırma) ‡
 | `FIKRS`, `FIPEX` | [`FMCI`](#fmci) | Alanların hepsi eşit |
 | `REFBN` | [`EKKO`](07-satinalma.md#ekko) | REFBN = EKKO.EBELN (satınalma siparişi taahhütlerinde) |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG eşit |
 
 ## FMIT
 
@@ -521,6 +535,8 @@ Fon yönetimi dönem toplamları ‡
 |---|---|---|
 | `GRANT_NBR` | [`GMGR`](#gmgr) | GRANT_NBR eşit |
 | `FIKRS` | [`FM01`](#fm01) | FIKRS eşit |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## FMIA
 
@@ -580,6 +596,9 @@ Fon yönetimi fiili kalemleri (özel defter) ‡
 |---|---|---|
 | `GRANT_NBR` | [`GMGR`](#gmgr) | GRANT_NBR eşit |
 | `FIKRS` | [`FM01`](#fm01) | FIKRS eşit |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## FMSU
 
@@ -613,6 +632,7 @@ Fon yönetimi özet kayıtları (eski) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## FMEP
 
@@ -672,6 +692,10 @@ Fon yönetimi belge kalemleri (eski) ‡
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG eşit |
 
 ## FMAVCT
 
@@ -711,6 +735,8 @@ Bütçe kullanılabilirlik kontrolü özeti ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `RFIKRS`, `RFUNDSCTR` | [`FMFCTR`](#fmfctr) | RFIKRS = FMFCTR.FIKRS, RFUNDSCTR = FMFCTR.FICTR |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## FMBDT
 
@@ -744,6 +770,13 @@ Bütçe toplamları (bütçe kontrol sistemi) ‡
 | `HSL01` | CURR | 17,2 | 1. dönem toplamı (şirket kodu para birimi) |
 | `KSLVT` | CURR | 17,2 | Devreden bakiye (global para birimi) |
 | `KSL01` | CURR | 17,2 | 1. dönem toplamı (global para birimi) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## FMBDP
 
@@ -794,6 +827,13 @@ Bütçe değişiklik kalemleri ‡
 | `AWTYP` | CHAR | 5 | Referans işlem (belgeyi oluşturan işlem türü) |
 | `AWORG` | CHAR | 10 | Referans organizasyon birimleri |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+
 ## FMBH
 
 Bütçe belgesi başlığı ‡
@@ -820,6 +860,12 @@ Bütçe belgesi başlığı ‡
 | `AWSYS` | CHAR | 10 | Kaynak mantıksal sistem |
 | `AWTYP` | CHAR | 5 | Referans işlem (belgeyi oluşturan işlem türü) |
 | `XBLNR` | CHAR | 16 | Referans belge numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## FMBL
 
@@ -891,6 +937,7 @@ Kontrol nesnesinin fon yönetimi hesaplarına atanması ‡
 |---|---|---|
 | `FIKRS` | [`FM01`](#fm01) | FIKRS eşit |
 | `GRANT_NBR` | [`GMGR`](#gmgr) | GRANT_NBR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## FMZUKA
 
@@ -916,6 +963,7 @@ Masraf çeşidinin fon yönetimi hesaplarına atanması ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `FIKRS` | [`FM01`](#fm01) | FIKRS eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## BPGV
 
@@ -1082,6 +1130,13 @@ Hibe yönetimi fiili kalemleri ‡
 | `ERLKZ` | CHAR | 1 | Kalem tamamlandı (X) |
 | `LOEKZ` | CHAR | 1 | Silme göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+
 ## GMIT
 
 Hibe yönetimi toplamları ‡
@@ -1115,6 +1170,13 @@ Hibe yönetimi toplamları ‡
 | `HSL01` | CURR | 17,2 | 1. dönem toplamı (şirket kodu para birimi) |
 | `MSLVT` | QUAN | 15,3 | Devreden miktar |
 | `MSL01` | QUAN | 15,3 | Dönem 1 toplam miktar |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## FMFINCODE
 

@@ -85,6 +85,12 @@ Proje tanımı
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `VERNR` | [`TCJ04`](#tcj04) | VERNR eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
 
 ## PRPS
 
@@ -183,6 +189,16 @@ PYP öğeleri (iş dağılım ağacı)
 | `PSPHI` | [`PROJ`](#proj) | PSPNR = PSPHI |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+| `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR eşit |
+| `FPLNR` | [`FPLA`](06-satis.md#fpla) | FPLNR eşit |
+| `IZWEK` | [`T087I`](04-duran-varlik.md#t087i) | IZWEK eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `PRART` | [`TCJ1`](#tcj1) | PRART eşit |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR eşit |
+| `VERNR` | [`TCJ04`](#tcj04) | VERNR eşit |
 
 ## BPGE
 
@@ -303,6 +319,12 @@ Kilometre taşları
 | `AUFPL` | NUMC | 10 | Siparişteki operasyon planı numarası |
 | `LOEKZ` | CHAR | 1 | Silme göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MLSTN` | [`T433`](09-uretim.md#t433) | MLSTN eşit |
+
 ## PRHI
 
 PYP öğesi hiyerarşisi
@@ -398,6 +420,10 @@ Proje profilleri
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `PRART` | [`TCJ1`](#tcj1) | PRART eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
 
 ## TCJ1T
 
@@ -413,6 +439,12 @@ Proje türü adları
 | `LANGU` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `PRART` | CHAR | 4 | Proje türü |
 | `PRATX` | CHAR | 40 | Proje türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PRART` | [`TCJ1`](#tcj1) | PRART eşit |
 
 ## BPBK
 
@@ -534,6 +566,7 @@ PYP öğesinin ürün ağacı bağlantısı ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN eşit |
 
 ## PRTE
 
@@ -623,6 +656,10 @@ Yatırım talepleri ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `PROFIDPROJ` | [`TCJ41`](#tcj41) | PROFIDPROJ eşit |
+| `PRART` | [`TCJ1`](#tcj1) | PRART eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## IMAV
 
@@ -700,6 +737,11 @@ Yatırım programı kalemleri ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `IZWEK` | [`T087I`](04-duran-varlik.md#t087i) | IZWEK eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## IMTP
 
@@ -720,6 +762,12 @@ Yatırım programları ‡
 | `WAERS` | CUKY | 5 | Para birimi |
 | `PRART` | CHAR | 4 | Program türü |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
 
 ## IMZO
 
@@ -790,6 +838,12 @@ Bütçe giriş belgesi: toplam tutarlar ‡
 | `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
 | `BELTP` | NUMC | 1 | Borç türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+
 ## BPDJ
 
 Bütçe giriş belgesi: yıllık tutarlar ‡
@@ -816,6 +870,12 @@ Bütçe giriş belgesi: yıllık tutarlar ‡
 | `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
 | `BELTP` | NUMC | 1 | Borç türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+
 ## BPHI
 
 Bütçe hiyerarşisinin kontrol verileri ‡
@@ -835,6 +895,12 @@ Bütçe hiyerarşisinin kontrol verileri ‡
 | `FAREA` | CHAR | 16 | Fonksiyonel alan |
 | `AVA_ALL` | CHAR | 1 | Bütçe denetimi bütün işlemlerde etkin |
 | `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## BPVK
 
@@ -917,6 +983,11 @@ Proje nakit yönetimi kalemleri ‡
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 
 ## IMAKT
 

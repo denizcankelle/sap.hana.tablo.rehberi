@@ -222,6 +222,31 @@ Inspection lots
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+| `DYNREGEL` | [`QDDR`](#qddr) | DYNREGEL is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
+| `STRAT` | [`T351`](11-bakim.md#t351) | STRAT is equal |
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
+| `WAPOS` | [`MPOS`](11-bakim.md#mpos) | WAPOS is equal |
+| `WARPL` | [`MPLA`](11-bakim.md#mpla) | WARPL is equal |
 
 ## QAVE
 
@@ -290,6 +315,9 @@ Notifications (quality, maintenance, service)
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR is equal |
+| `QMART` | [`TQ80`](#tq80) | QMART is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS is equal |
 
 ## QMFE
 
@@ -344,6 +372,7 @@ Inspection plan characteristics
 | Field | Table | Condition |
 |---|---|---|
 | `PLNTY, PLNNR` | [`PLKO`](09-uretim.md#plko) | Both fields are equal |
+| `STICHPRVER` | [`QDSV`](#qdsv) | STICHPRVER is equal |
 
 ## QALT
 
@@ -570,6 +599,9 @@ Quality levels
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `STICHPRVER` | [`QDSV`](#qdsv) | STICHPRVER is equal |
+| `DYNREGEL` | [`QDDR`](#qddr) | DYNREGEL is equal |
 
 ## QDSV
 
@@ -778,6 +810,12 @@ Quality catalog codes
 | `ERSTELLER` | CHAR | 12 | Created by user |
 | `E_DATUM` | DATS | 8 | Creation date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART is equal |
+
 ## QPGR
 
 Quality catalog code groups
@@ -796,6 +834,12 @@ Quality catalog code groups
 | `VERWENDUNG` | CHAR | 1 | Usage indicator |
 | `ERSTELLER` | CHAR | 12 | Created by user |
 | `E_DATUM` | DATS | 8 | Creation date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART is equal |
 
 ## QPMK
 
@@ -870,6 +914,7 @@ Master inspection characteristics
 | Field | Table | Condition |
 |---|---|---|
 | `ATINN` | [`CABN`](08-malzeme-stok.md#cabn) | ATINN is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## TQ08
 
@@ -904,6 +949,13 @@ Inspection types
 | `STSMA` | CHAR | 8 | Status profile |
 | `QMART` | CHAR | 2 | Notification type (for example Q1: Customer complaint, M1: Maintenance request, M2: Malfunction report) * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
+| `QMART` | [`TQ80`](#tq80) | QMART is equal |
+
 ## TQ80
 
 Notification types
@@ -926,6 +978,7 @@ Notification types
 | Field | Table | Condition |
 |---|---|---|
 | `QMART` | [`TQ80_T`](#tq80_t) | QMART is equal |
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
 
 ## QMTT
 
@@ -1014,6 +1067,12 @@ Master inspection characteristic names
 | `SPRACHE` | LANG | 1 | Language key |
 | `KURZTEXT` | CHAR | 15 | Short text |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ZAEHLER, MKMNR, VERSION` | [`QPMK`](#qpmk) | All three fields are equal |
+
 ## TQ30T
 
 Inspection type names
@@ -1028,6 +1087,12 @@ Inspection type names
 | `SPRACHE` | LANG | 1 | Language key |
 | `ART` | CHAR | 8 | Inspection type |
 | `KURZTEXT` | CHAR | 15 | Short text |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ART` | [`TQ30`](#tq30) | ART is equal |
 
 ## TQ80_T
 
@@ -1083,6 +1148,7 @@ Material-specific inspection characteristic values ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
 
 ## QAKL
 
@@ -1107,6 +1173,12 @@ Inspection results by value class ‡
 | `PRUEFER` | CHAR | 12 | Inspector |
 | `PRUEFDATUV` | DATS | 8 | Inspection start date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS is equal |
+
 ## QASV
 
 Sampling procedures of the inspection characteristic ‡
@@ -1128,6 +1200,12 @@ Sampling procedures of the inspection characteristic ‡
 | `MENGENEINH` | UNIT | 3 | Quantity unit |
 | `PRSTUFE` | NUMC | 4 | Inspection stage |
 | `PRSCHAERFE` | NUMC | 3 | Inspection severity level |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS is equal |
 
 ## QCVK
 
@@ -1207,6 +1285,12 @@ Stages of the dynamic modification rule ‡
 | `ANZRWVER` | INT2 | 5 | Number of rejections required for tightening |
 | `VERSTUFE` | NUMC | 4 | Stage to move to on tightening |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DYNREGEL` | [`QDDR`](#qddr) | DYNREGEL is equal |
+
 ## QPAC
 
 Codes in the selected set ‡
@@ -1236,6 +1320,7 @@ Codes in the selected set ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART is equal |
 
 ## QPAM
 
@@ -1262,6 +1347,7 @@ Selected sets ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART is equal |
 
 ## QPMZ
 
@@ -1312,6 +1398,8 @@ Physical samples ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR is equal |
 
 ## TQ05
 
@@ -1331,6 +1419,12 @@ Quality certificate types ‡
 | `MSGART` | CHAR | 1 | Type of the message issued if there is no certificate |
 | `STSMA` | CHAR | 8 | Status profile |
 | `QREMIND` | NUMC | 4 | Reminder period (days) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
 
 ## TQ05T
 
@@ -1462,6 +1556,12 @@ Quality control charts ‡
 | `DUMMY20` | CHAR | 20 | Information field 2 |
 | `DUMMY40` | CHAR | 40 | Information field 3 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+
 ## QAST
 
 Limits of the quality control chart ‡
@@ -1486,6 +1586,12 @@ Limits of the quality control chart ‡
 | `ANAME` | CHAR | 12 | Created by user |
 | `ADATUM` | DATS | 8 | Change date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `QRKNR` | [`QASH`](#qash) | QRKNR is equal |
+
 ## QAES
 
 Sample units of the inspection lot (serial number) ‡
@@ -1507,6 +1613,7 @@ Sample units of the inspection lot (serial number) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR is equal |
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS is equal |
 
 ## QCPR
 
@@ -1553,3 +1660,5 @@ Quality certificates required in purchasing ‡
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `ZGTYP` | [`TQ05`](#tq05) | ZGTYP is equal |

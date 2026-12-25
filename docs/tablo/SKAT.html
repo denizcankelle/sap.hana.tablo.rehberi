@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m0">Finans ve Genel Muhasebe</a></nav>
 <h1><code>SKAT</code> tablosu</h1>
 <p>Ana hesap adları. SAP S/4HANA veritabanında, Finans ve Genel Muhasebe modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>MANDT, SPRAS, KTOPL, SAKNR</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,7 +31,10 @@
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>KTOPL, SAKNR</code></td><td><a href="SKA1.html"><code>SKA1</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>KTOPL</code></td><td><a href="T004.html"><code>T004</code></a></td><td>KTOPL eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Mizan">Mizan</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-s4hana-mizan.html">SAP S/4HANA mizan SQL sorgusu (ACDOCA)</a></li></ul>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_GLACCOUNTTEXT</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/01-finans.md#skat">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

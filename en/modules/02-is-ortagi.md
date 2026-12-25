@@ -206,6 +206,14 @@ Business partner general data
 | `XSEXU` | CHAR | 1 | Gender is unknown (X) ‡ |
 | `XUBNAME` | CHAR | 12 | SAP user name ‡ |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BU_GROUP` | [`TB001`](#tb001) | BU_GROUP is equal |
+| `BPKIND` | [`TB004`](#tb004) | BPKIND is equal |
+| `TITLE` | [`TSAD3`](#tsad3) | TITLE is equal |
+
 ## BUT020
 
 Addresses of the business partner
@@ -528,6 +536,14 @@ Customer master (general)
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
+| `KTOKD` | [`T077D`](#t077d) | KTOKD is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `BRSCH` | [`T016`](#t016) | BRSCH is equal |
+| `ABRVW` | [`TVLV`](06-satis.md#tvlv) | ABRVW is equal |
+| `GFORM` | [`TVGF`](#tvgf) | GFORM is equal |
+| `KATR1` | [`TVK1`](#tvk1) | KATR1 is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## KNB1
 
@@ -621,6 +637,9 @@ Customer master (company code)
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## KNVV
 
@@ -715,6 +734,27 @@ Customer master (sales area)
 | Field | Table | Condition |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR is equal |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP is equal |
+| `KDGRP` | [`T151`](06-satis.md#t151) | KDGRP is equal |
+| `BZIRK` | [`T171`](06-satis.md#t171) | BZIRK is equal |
+| `KONDA` | [`T188`](06-satis.md#t188) | KONDA is equal |
+| `PLTYP` | [`T189`](06-satis.md#t189) | PLTYP is equal |
+| `KALKS` | [`TVKD`](#tvkd) | KALKS is equal |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 is equal |
+| `VSBED` | [`TVSB`](06-satis.md#tvsb) | VSBED is equal |
+| `KTGRD` | [`TVKT`](06-satis.md#tvkt) | KTGRD is equal |
+| `KVGR1` | [`TVV1`](06-satis.md#tvv1) | KVGR1 is equal |
+| `KKBER` | [`T014`](#t014) | KKBER is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+| `KVGR2` | [`TVV2`](06-satis.md#tvv2) | KVGR2 is equal |
+| `KVGR3` | [`TVV3`](06-satis.md#tvv3) | KVGR3 is equal |
+| `KVGR4` | [`TVV4`](06-satis.md#tvv4) | KVGR4 is equal |
+| `KVGR5` | [`TVV5`](06-satis.md#tvv5) | KVGR5 is equal |
+| `LPRIO` | [`TPRIO`](06-satis.md#tprio) | LPRIO is equal |
 
 ## KNVP
 
@@ -747,6 +787,10 @@ Partner functions of the customer
 | `KUNNR, VKORG, VTWEG, SPART` | [`KNVV`](#knvv) | All four fields are equal |
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW is equal |
 
 ## KNVK
 
@@ -958,6 +1002,10 @@ Vendor master (general)
 | Field | Table | Condition |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
+| `KTOKK` | [`T077K`](#t077k) | KTOKK is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `BRSCH` | [`T016`](#t016) | BRSCH is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## LFB1
 
@@ -1041,6 +1089,9 @@ Vendor master (company code)
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## LFM1
 
@@ -1097,6 +1148,10 @@ Vendor master (purchasing organization)
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 is equal |
+| `VSBED` | [`TVSB`](06-satis.md#tvsb) | VSBED is equal |
 
 ## LFBK
 
@@ -1228,6 +1283,12 @@ Central addresses
 | `TOWNSHIP` | CHAR | 40 | Township ‡ |
 | `TOWNSHIP_CODE` | CHAR | 8 | Township code ‡ |
 | `TRANSPZONE` | CHAR | 10 | Transportation zone (in route determination) ‡ |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TITLE` | [`TSAD3`](#tsad3) | TITLE is equal |
 
 ## ADR6
 
@@ -1460,6 +1521,22 @@ Customer open items
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
 | `BUKRS, BELNR, GJAHR` | [`BKPF`](01-finans.md#bkpf) | All three fields are equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KKBER` | [`T014`](#t014) | KKBER is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## BSAD
 
@@ -1641,6 +1718,22 @@ Customer cleared items
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KKBER` | [`T014`](#t014) | KKBER is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## BSIK
 
@@ -1831,6 +1924,23 @@ Vendor open items
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
 | `BUKRS, BELNR, GJAHR` | [`BKPF`](01-finans.md#bkpf) | All three fields are equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## BSAK
 
@@ -2020,6 +2130,23 @@ Vendor cleared items
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## ADR12
 
@@ -2256,6 +2383,8 @@ Dunning data of the customer
 | `KUNNR, BUKRS` | [`KNB1`](#knb1) | Both fields are equal |
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `MAHNA` | [`T047A`](05-banka-odeme.md#t047a) | MAHNA is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
 
 ## KNBK
 
@@ -2428,6 +2557,9 @@ Credit limit of the customer (old credit management)
 | Field | Table | Condition |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
+| `KKBER` | [`T014`](#t014) | KKBER is equal |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP is equal |
+| `KDGRP` | [`T151`](06-satis.md#t151) | KDGRP is equal |
 
 ## KNVH
 
@@ -2458,6 +2590,9 @@ Customer hierarchy
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
 | `KUNNR, VKORG, VTWEG, SPART` | [`KNVV`](#knvv) | All four fields are equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## KNVI
 
@@ -2529,6 +2664,8 @@ Dunning data of the vendor
 | `LIFNR, BUKRS` | [`LFB1`](#lfb1) | Both fields are equal |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `MAHNA` | [`T047A`](05-banka-odeme.md#t047a) | MAHNA is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
 
 ## LFBW
 
@@ -2641,6 +2778,9 @@ Purchasing data of the vendor by plant/subrange
 | `LIFNR, EKORG` | [`LFM1`](#lfm1) | Both fields are equal |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
 
 ## LFZA
 
@@ -2742,6 +2882,12 @@ Credit risk categories
 | `CTLPC` | CHAR | 3 | Risk category |
 | `KKBER` | CHAR | 4 | Credit control area |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KKBER` | [`T014`](#t014) | KKBER is equal |
+
 ## TB001
 
 Business partner groupings
@@ -2757,6 +2903,12 @@ Business partner groupings
 | `NRRNG` | CHAR | 2 | Number range |
 | `XEXST` | CHAR | 1 | The same number as the customer/vendor is used * |
 | `KTOKD` | CHAR | 4 | Customer account group |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOKD` | [`T077D`](#t077d) | KTOKD is equal |
 
 ## TB003
 
@@ -2891,6 +3043,8 @@ Partner functions of the vendor
 | `LIFNR, EKORG` | [`LFM1`](#lfm1) | Both fields are equal |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW is equal |
 
 ## T014T
 
@@ -2927,6 +3081,12 @@ Industry names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `BRSCH` | CHAR | 4 | Industry key |
 | `BRTXT` | CHAR | 20 | Name of the industry |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BRSCH` | [`T016`](#t016) | BRSCH is equal |
 
 ## T077X
 
@@ -2985,6 +3145,12 @@ Business partner role names
 | `ROLE` | CHAR | 4 | Business partner role (for example FLCU01: Customer, FLVN01: Vendor) |
 | `RLTITL` | CHAR | 25 | Short name of the role |
 | `RLTXT` | CHAR | 50 | Name of the role |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ROLE` | [`TB003`](#tb003) | ROLE is equal |
 
 ## TSAD3T
 
@@ -3212,6 +3378,8 @@ Sales document output settings of the customer ‡
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## KNVL
 
@@ -3261,6 +3429,7 @@ Shipping data of the customer ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR is equal |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL is equal |
 
 ## LFAS
 
@@ -3282,6 +3451,7 @@ VAT registration numbers of the vendor in other countries
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## LFAT
 
@@ -3335,6 +3505,12 @@ Business partner grouping names ‡
 | `BU_GROUP` | CHAR | 4 | Business partner group |
 | `TXT15` | CHAR | 15 | Short name |
 | `TXT40` | CHAR | 40 | Long text |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BU_GROUP` | [`TB001`](#tb001) | BU_GROUP is equal |
 
 ## TB004
 
@@ -3447,6 +3623,7 @@ Supply regions of the vendor ‡
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## LFEI
 
@@ -3535,6 +3712,7 @@ Update log of open credit values ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
+| `KKBER` | [`T014`](#t014) | KKBER is equal |
 
 ## BUT001
 
@@ -3562,6 +3740,7 @@ Business partner general data II ‡
 |---|---|---|
 | `PARTNER` | [`BUT000`](#but000) | PARTNER is equal |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
 
 ## BUT052
 

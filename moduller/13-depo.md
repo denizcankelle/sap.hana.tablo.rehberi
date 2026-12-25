@@ -79,6 +79,13 @@ Nakil siparişi başlığı (WM)
 | `MJAHR` | NUMC | 4 | Malzeme belgesi yılı ‡ |
 | `TBNUM` | NUMC | 10 | Nakil talebi numarası ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+
 ## LTAP
 
 Nakil siparişi kalemi (WM)
@@ -114,6 +121,8 @@ Nakil siparişi kalemi (WM)
 | `LGNUM`, `TANUM` | [`LTAK`](#ltak) | İki alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## LQUA
 
@@ -150,6 +159,10 @@ Depo adresindeki stok (quant, WM)
 | `LGNUM`, `LGTYP`, `LGPLA` | [`LAGP`](#lagp) | Üç alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 ## LAGP
 
@@ -172,6 +185,13 @@ Depo adresleri (WM)
 | `SKZUE` | CHAR | 1 | Yerleştirmeye kapalı |
 | `KZLER` | CHAR | 1 | Adres boş (X) * |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+
 ## /SCWM/LAGP
 
 Depo adresleri (EWM)
@@ -188,6 +208,13 @@ Depo adresleri (EWM)
 | `LGTYP` | CHAR | 4 | Depo tipi |
 | `LGBER` | CHAR | 4 | Depo bölümü |
 | `LPTYP` | CHAR | 4 | Depo adresi tipi * |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## /SCWM/ORDIM_O
 
@@ -211,6 +238,12 @@ Açık depo görevleri (EWM)
 | `VSOLM` | QUAN |  | Hedeflenen miktar (temel birim) * |
 | `WHO` | NUMC | 10 | Depo siparişi * |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+
 ## /SCWM/ORDIM_C
 
 Teyit edilmiş depo görevleri (EWM)
@@ -233,6 +266,12 @@ Teyit edilmiş depo görevleri (EWM)
 | `CONFIRMED_BY` | CHAR | 12 | Teyit eden kullanıcı * |
 | `CONFIRMED_AT` | DEC | 15 | Teyit zamanı (zaman damgası) * |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+
 ## /SCWM/WHO
 
 Depo siparişleri (EWM)
@@ -250,6 +289,12 @@ Depo siparişleri (EWM)
 | `TYPE` | CHAR | 4 | Oluşturma kuralı kategorisi |
 | `HDR_PROCTY` | CHAR | 4 | Depo süreç türü (başlık) |
 | `WAVE` | NUMC | 10 | Dalga numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## LTBK
 
@@ -278,6 +323,7 @@ Depo nakil talebi başlığı (WM)
 | `LGNUM`, `TBNUM` | [`LTBP`](#ltbp) | İki alan da eşit |
 | `LGNUM`, `BWLVS` | [`T333`](#t333) | İki alan da eşit |
 | `MBLNR`, `MJAHR` | [`MKPF`](08-malzeme-stok.md#mkpf) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## PACKKP
 
@@ -356,6 +402,8 @@ Depolama birimleri (palet)
 |---|---|---|
 | `LGNUM`, `LGTYP`, `LGPLA` | [`LAGP`](#lagp) | Üç alan da eşit |
 | `LENUM` | [`LQUA`](#lqua) | LENUM eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## LTBP
 
@@ -385,6 +433,7 @@ Depo nakil talebi kalemleri (WM)
 | `LGNUM`, `TBNUM` | [`LTBK`](#ltbk) | İki alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## MLGN
 
@@ -413,6 +462,7 @@ Malzemenin depo (WM) verileri
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `MATNR`, `LGNUM` | [`MLGT`](#mlgt) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## MLGT
 
@@ -439,6 +489,8 @@ Malzemenin depo tipi verileri
 |---|---|---|
 | `MATNR`, `LGNUM` | [`MLGN`](#mlgn) | İki alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## PACKPO
 
@@ -493,6 +545,7 @@ Depo yerinin WM depo numarası
 |---|---|---|
 | `WERKS`, `LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## T331
 
@@ -518,6 +571,13 @@ Depo tipi ayarları
 | `SPEIN` | CHAR | 1 | Yerleştirmeye kapalı |
 | `SPAUS` | CHAR | 1 | Toplamaya kapalı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+
 ## T333
 
 WM hareket türleri
@@ -539,6 +599,12 @@ WM hareket türleri
 | `BETYP` | CHAR | 1 | Kaynak belge türü |
 | `SQUIT` | CHAR | 1 | Nakil siparişi hemen onaylanabilir |
 | `AUTTA` | CHAR | 1 | Nakil siparişi otomatik oluşturulur |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## VEPO
 
@@ -571,6 +637,7 @@ Taşıma birimi içeriği
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `VBELN`, `POSNR` | [`LIPS`](06-satis.md#lips) | İki alan da eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
 
 ## LINK
 
@@ -595,6 +662,7 @@ WM sayım belgesi başlığı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
 
 ## LINP
 
@@ -655,6 +723,7 @@ WM sayım belgesi: sayılan quantlar ‡
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
 
 ## LUBU
 
@@ -685,6 +754,7 @@ Kayıt değişikliği bildirimleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 ## T300
 
@@ -763,6 +833,7 @@ Depo tipi adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM`, `LGTYP` | [`T301`](#t301) | Alanların hepsi eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## T302
 
@@ -784,6 +855,7 @@ Depo bölümleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
 
 ## T302T
 
@@ -807,6 +879,8 @@ Depo bölümü adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM`, `LGTYP`, `LGBER` | [`T302`](#t302) | Alanların hepsi eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## T303
 
@@ -849,6 +923,7 @@ Depo adresi tipi adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM`, `LPTYP` | [`T303`](#t303) | Alanların hepsi eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## T307
 
@@ -892,6 +967,7 @@ Depolama birimi türü adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM`, `LETYP` | [`T307`](#t307) | Alanların hepsi eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## T30A
 
@@ -914,6 +990,7 @@ Toplama bölgeleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
 
 ## T30AT
 
@@ -937,6 +1014,8 @@ Toplama bölgesi adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM`, `LGTYP`, `KOBER` | [`T30A`](#t30a) | Alanların hepsi eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## T333T
 
@@ -959,6 +1038,7 @@ WM hareket türü adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM`, `BWLVS` | [`T333`](#t333) | Alanların hepsi eşit |
+| `LGNUM` | [`T300`](#t300) | LGNUM eşit |
 
 ## LTHU
 
@@ -987,6 +1067,7 @@ Nakil siparişine bağlı taşıma birimleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
 
 ## T334T
 
@@ -1020,6 +1101,7 @@ Depo tipi arama sırası ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 ## T334B
 
@@ -1049,6 +1131,7 @@ Depo bölümü arama sırası ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `LGNUM, LGTYP` | [`T301`](#t301) | İki alan da eşit |
 
 ## T334P
 
@@ -1104,6 +1187,11 @@ WM: depo numarasının varsayılan değerleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](#t300) | LGNUM eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## HUMSEG
 
@@ -1127,6 +1215,12 @@ Malzeme belgesi kaleminin taşıma birimi kalemi ‡
 | `MEINS` | UNIT | 3 | Temel ölçü birimi |
 | `OBJECT` | CHAR | 2 | Nesne türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VENUM` | [`VEKP`](#vekp) | VENUM eşit |
+
 ## HURES
 
 Taşıma birimi kaleminin ön rezervasyonu ‡
@@ -1145,3 +1239,9 @@ Taşıma birimi kaleminin ön rezervasyonu ‡
 | `OBJKEY` | CHAR | 22 | Nesnenin anahtarı |
 | `OBJITM` | NUMC | 6 | Nesnenin kalemi |
 | `TSTMP` | DEC | 15 | Zaman damgası (UTC) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VENUM` | [`VEKP`](#vekp) | VENUM eşit |

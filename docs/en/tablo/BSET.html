@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
 <h1><code>BSET</code> table</h1>
 <p>Tax rows of the document (base and tax). Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p>Primary key: <code>MANDT, BUKRS, BELNR, GJAHR, BUZEI</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -43,6 +44,8 @@
 <tr><td><code>MWSKZ</code></td><td><a href="T007A.html"><code>T007A</code></a></td><td>MWSKZ is equal, KALSM is the tax procedure of the country</td></tr>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=VAT%20check">VAT check</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#bset">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>

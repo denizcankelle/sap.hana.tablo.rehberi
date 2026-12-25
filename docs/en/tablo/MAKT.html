@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m7">Materials and Inventory</a></nav>
 <h1><code>MAKT</code> table</h1>
 <p>Material descriptions. Part of the Materials and Inventory module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 6</a></p>
 <p>Primary key: <code>MANDT, MATNR, SPRAS</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +31,8 @@
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Material%20stock">Material stock</a></li><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Item%20profitability">Item profitability</a></li><li><a href="../?g=sorgular&amp;q=Inventory%20turnover">Inventory turnover</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-hareketsiz-stok.html">SAP S/4HANA: slow-moving stock SQL query (MATDOC)</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-malzeme-stoku.html">SAP S/4HANA: which table holds material stock?</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#makt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>

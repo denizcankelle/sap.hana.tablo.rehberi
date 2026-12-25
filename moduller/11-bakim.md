@@ -142,6 +142,11 @@ Ekipman ana kaydı
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR eşit |
+| `EQTYP` | [`T370T`](#t370t) | EQTYP eşit |
+| `EQART` | [`T370K`](#t370k) | EQART eşit |
+| `WARPL` | [`MPLA`](#mpla) | WARPL eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `MGANR` | [`BGMK`](#bgmk) | MGANR eşit |
 
 ## EQKT
 
@@ -218,6 +223,7 @@ Ekipmanın zaman dilimleri
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
 | `ILOAN` | [`ILOA`](#iloa) | ILOAN eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
 
 ## ILOA
 
@@ -282,6 +288,15 @@ Teknik nesnenin yeri ve hesap tayini
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR eşit |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
 
 ## IFLOT
 
@@ -348,6 +363,11 @@ Teknik birimler
 |---|---|---|
 | `ILOAN` | [`ILOA`](#iloa) | ILOAN eşit |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR eşit |
+| `FLTYP` | [`T370F`](#t370f) | FLTYP eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
+| `EQART` | [`T370K`](#t370k) | EQART eşit |
+| `TPLKZ` | [`T370S`](#t370s) | TPLKZ eşit |
+| `TRPNR` | [`IRLOT`](#irlot) | TRPNR eşit |
 
 ## IFLOTX
 
@@ -400,6 +420,11 @@ Bakım siparişi başlığı
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
+| `ILART` | [`T353I`](#t353i) | ILART eşit |
+| `WARPL` | [`MPLA`](#mpla) | WARPL eşit |
+| `ARTPR` | [`T356A`](#t356a) | ARTPR eşit |
 
 ## QMIH
 
@@ -428,6 +453,8 @@ Bildirimin bakım verileri
 |---|---|---|
 | `QMNUM` | [`QMEL`](10-kalite.md#qmel) | QMNUM eşit |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
 
 ## MPLA
 
@@ -482,6 +509,10 @@ Bakım planı kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WARPL` | [`MPLA`](#mpla) | WARPL eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
 
 ## BGMK
 
@@ -551,6 +582,7 @@ Mal hareketinin seri numarası listesi
 | `OBKNR` | [`OBJK`](#objk) | OBKNR eşit |
 | `MBLNR`, `MJAHR` | [`MKPF`](08-malzeme-stok.md#mkpf) | İki alan da eşit |
 | `MBLNR`, `MJAHR`, `ZEILE` | [`MSEG`](08-malzeme-stok.md#mseg) | Üç alan da eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 ## BGMP
 
@@ -572,6 +604,12 @@ Ana garantinin kapsadığı hizmetler
 | `MSEHI` | UNIT | 3 | Ölçü birimi (iç gösterim) |
 | `DATUV` | DATS | 8 | Geçerlilik başlangıcı |
 | `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MGANR` | [`BGMK`](#bgmk) | MGANR eşit |
 
 ## IHPA
 
@@ -732,6 +770,7 @@ Bakım planı döngüleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WARPL` | [`MPLA`](#mpla) | WARPL eşit |
+| `POINT` | [`IMPTT`](#imptt) | POINT eşit |
 
 ## OBJK
 
@@ -775,6 +814,12 @@ Bakım planlayıcı grupları
 | `INGRP` | CHAR | 3 | Planlayıcı grubu |
 | `INNAM` | CHAR | 18 | Planlayıcı grubunun adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
+
 ## T350
 
 Bakım siparişi türleri
@@ -792,6 +837,14 @@ Bakım siparişi türleri
 | `QMART` | CHAR | 2 | Bildirim türü (örneğin Q1: Müşteri şikâyeti, M1: Bakım talebi, M2: Arıza bildirimi) * |
 | `SDAUART` | CHAR | 4 | Satış belgesi türü |
 | `SERVICE` | CHAR | 1 | Servis siparişi (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ILART` | [`T353I`](#t353i) | ILART eşit |
+| `ARTPR` | [`T356A`](#t356a) | ARTPR eşit |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART eşit |
 
 ## T351
 
@@ -842,6 +895,7 @@ Bakım revizyonları (duruşlar)
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
 
 ## T357
 
@@ -881,6 +935,12 @@ Teknik birim kategorileri
 | `PARGR` | CHAR | 4 | Muhatap belirleme şeması |
 | `MPTYP` | CHAR | 2 | Ölçüm noktası kategorisi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
+
 ## T353I_T
 
 Bakım faaliyet türü adları
@@ -895,6 +955,12 @@ Bakım faaliyet türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `ILART` | CHAR | 3 | Bakım faaliyet türü |
 | `ILATX` | CHAR | 30 | Faaliyet türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ILART` | [`T353I`](#t353i) | ILART eşit |
 
 ## T356_T
 
@@ -912,6 +978,12 @@ Bakım önceliği adları
 | `PRIOK` | CHAR | 1 | Öncelik |
 | `PRIOKX` | CHAR | 20 | Önceliğin adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ARTPR, PRIOK` | [`T356`](#t356) | İki alan da eşit |
+
 ## T370F_T
 
 Teknik birim kategorisi adları
@@ -926,6 +998,12 @@ Teknik birim kategorisi adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `FLTYP` | CHAR | 1 | Teknik birim kategorisi |
 | `TYPTX` | CHAR | 30 | Kategorinin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FLTYP` | [`T370F`](#t370f) | FLTYP eşit |
 
 ## T370K_T
 
@@ -942,6 +1020,12 @@ Teknik nesne türü adları
 | `EQART` | CHAR | 10 | Nesne türü |
 | `EARTX` | CHAR | 20 | Nesne türünün adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EQART` | [`T370K`](#t370k) | EQART eşit |
+
 ## T370U
 
 Ekipman kategorisi adları
@@ -956,6 +1040,12 @@ Ekipman kategorisi adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `EQTYP` | CHAR | 1 | Ekipman kategorisi (M: Makine, S: Seri numaralı) * |
 | `TYPTX` | CHAR | 30 | Kategorinin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EQTYP` | [`T370T`](#t370t) | EQTYP eşit |
 
 ## EAPL
 
@@ -989,6 +1079,9 @@ Ekipmanın iş planlarına bağlantısı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
 
 ## EQBS
 
@@ -1013,6 +1106,7 @@ Seri numarasının stok bilgisi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 ## EQST
 
@@ -1041,6 +1135,7 @@ Ekipmanın ürün ağacı bağlantısı ‡
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN eşit |
 
 ## IFLOS
 
@@ -1068,6 +1163,7 @@ Teknik birimin alternatif etiketleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
+| `TPLKZ` | [`T370S`](#t370s) | TPLKZ eşit |
 
 ## IRLOT
 
@@ -1090,6 +1186,13 @@ Referans teknik birimler ‡
 | `ERNAM` | CHAR | 12 | Kaydı oluşturan kullanıcı |
 | `LVORM` | CHAR | 1 | Silme işareti (X: Silinecek) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TPLKZ` | [`T370S`](#t370s) | TPLKZ eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
+
 ## IRLOTX
 
 Referans teknik birim adları ‡
@@ -1105,6 +1208,12 @@ Referans teknik birim adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `PLTXT` | CHAR | 40 | Teknik birim tanımı |
 | `KZLTX` | CHAR | 1 | Uzun metin var (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TRPNR` | [`IRLOT`](#irlot) | TRPNR eşit |
 
 ## PLWP
 
@@ -1130,6 +1239,14 @@ Bakım iş planı: operasyonun bakım paketleri ‡
 | `AENNR` | CHAR | 12 | Değişiklik numarası |
 | `ANDAT` | DATS | 8 | Oluşturulma tarihi |
 | `ANNAM` | CHAR | 12 | Oluşturan kullanıcı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `STRAT` | [`T351`](#t351) | STRAT eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
 
 ## PMCO
 
@@ -1184,6 +1301,8 @@ Satış belgesindeki seri numaraları (başlık) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## T351P
 
@@ -1207,6 +1326,12 @@ Bakım stratejisinin paketleri ‡
 | `PUFFP` | NUMC | 3 | Önceki tolerans |
 | `PUFFN` | NUMC | 3 | Sonraki tolerans |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STRAT` | [`T351`](#t351) | STRAT eşit |
+
 ## T351X
 
 Bakım paketi adları ‡
@@ -1223,6 +1348,12 @@ Bakım paketi adları ‡
 | `PAKET` | NUMC | 2 | Bakım paketi |
 | `KTEX1` | CHAR | 30 | Paketin adı |
 | `KZYK1` | CHAR | 2 | Çevrimin kısa adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STRAT` | [`T351`](#t351) | STRAT eşit |
 
 ## T353I
 
@@ -1257,6 +1388,12 @@ Bakım öncelikleri ‡
 | `TAGEN` | NUMC | 2 | Bitişe kadar geçecek süre |
 | `EHTEN` | UNIT | 3 | Bitiş süresinin birimi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ARTPR` | [`T356A`](#t356a) | ARTPR eşit |
+
 ## T356A
 
 Öncelik türleri ‡
@@ -1284,6 +1421,12 @@ Bakım öncelikleri ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `ARTPR` | CHAR | 2 | Öncelik türü |
 | `ARTPRX` | CHAR | 20 | Öncelik türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ARTPR` | [`T356A`](#t356a) | ARTPR eşit |
 
 ## T370K
 
@@ -1329,6 +1472,12 @@ Ekipman kategorileri ‡
 | `NUMKE` | CHAR | 2 | Dış numara aralığı |
 | `STSMA` | CHAR | 8 | Durum profili |
 | `PARGR` | CHAR | 4 | Muhatap belirleme şeması |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
 
 ## T399I
 
@@ -1398,6 +1547,9 @@ Teknik birimin iş planlarına bağlantısı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
 
 ## TPST
 
@@ -1426,6 +1578,7 @@ Teknik birimin ürün ağacı bağlantısı ‡
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN eşit |
 
 ## HIKO
 
@@ -1498,6 +1651,15 @@ Geçmiş bakım siparişi başlığı ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `ARTPR` | [`T356A`](#t356a) | ARTPR eşit |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN eşit |
+| `IWERK` | [`T399I`](#t399i) | IWERK eşit |
+| `WARPL` | [`MPLA`](#mpla) | WARPL eşit |
+| `ILART` | [`T353I`](#t353i) | ILART eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `WAPOS` | [`MPOS`](#mpos) | WAPOS eşit |
 
 ## HIVG
 
@@ -1571,6 +1733,15 @@ Geçmiş bakım siparişi operasyonu ‡
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `PLNTY` | [`TCA01`](09-uretim.md#tca01) | PLNTY eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
+| `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
 
 ## SER04
 
@@ -1589,6 +1760,12 @@ Kalite kontrol partisi seri numarası başlığı ‡
 | `UZEIT` | TIMS | 6 | Saat |
 | `ANZSN` | INT4 | 10 | Seri numarası sayısı |
 | `VORGANG` | CHAR | 4 | Seri numarası işlemi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS eşit |
 
 ## SER05
 
@@ -1632,6 +1809,12 @@ Taşıma birimi seri numarası başlığı ‡
 | `UZEIT` | TIMS | 6 | Saat |
 | `ANZSN` | INT4 | 10 | Seri numarası sayısı |
 | `VORGANG` | CHAR | 4 | Seri numarası işlemi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VENUM` | [`VEKP`](13-depo.md#vekp) | VENUM eşit |
 
 ## SER07
 
@@ -1685,6 +1868,8 @@ Satınalma siparişi seri numarası başlığı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP eşit |
 
 ## SER09
 
@@ -1714,6 +1899,7 @@ Satınalma talebi seri numarası başlığı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BANFN` | [`EBAN`](07-satinalma.md#eban) | BANFN eşit |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP eşit |
 
 ## SERI
 
@@ -1746,6 +1932,7 @@ Seri numaraları ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
 
 ## BGMS
 
@@ -1764,6 +1951,12 @@ Garanti ana kaydı kalem metinleri ‡
 | `POSTX` | CHAR | 40 | Garanti kaleminin metni |
 | `KZLTX` | CHAR | 1 | Uzun metin var (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MGANR, POSNM` | [`BGMP`](#bgmp) | İki alan da eşit |
+
 ## BGMT
 
 Garanti ana kaydı metinleri ‡
@@ -1779,6 +1972,12 @@ Garanti ana kaydı metinleri ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `GAKTX` | CHAR | 40 | Garanti metni |
 | `KZLTX` | CHAR | 1 | Uzun metin var (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MGANR` | [`BGMK`](#bgmk) | MGANR eşit |
 
 ## BGMZ
 
@@ -1800,6 +1999,12 @@ Garanti sayaçları ‡
 | `GAZWT` | FLTP | 16,16 | Sayacın sınır değeri |
 | `RECDU` | UNIT | 3 | Girilen değerin birimi |
 | `EXPON` | INT2 | 5 | Gösterimde 10 tabanlı üs |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MGANR` | [`BGMK`](#bgmk) | MGANR eşit |
 
 ## IHSG
 
@@ -1839,6 +2044,7 @@ Bakım nesnesinin çalışma izinleri ‡
 | `EQUNR` | [`EQUI`](#equi) | EQUNR eşit |
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
 
 ## HIMA
 
@@ -1884,6 +2090,10 @@ Bakım siparişi geçmişi: malzemeler ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `SAKNR` | [`SKB1`](01-finans.md#skb1) | SAKNR eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `POSTP` | [`T418`](09-uretim.md#t418) | POSTP eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
 
 ## INET
 
@@ -1932,3 +2142,9 @@ Bakım nesnesi bağlantı adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `KANXT` | CHAR | 40 | Bağlantının adı |
 | `KZLTX` | CHAR | 1 | Uzun metin var (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KANTE` | [`INET`](#inet) | KANTE eşit |

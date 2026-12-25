@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m7">Materials and Inventory</a></nav>
 <h1><code>T001L</code> table</h1>
 <p>Storage locations. Part of the Materials and Inventory module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p>Primary key: <code>MANDT, WERKS, LGORT</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -43,9 +44,17 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR is equal</td></tr>
+<tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR is equal</td></tr>
+<tr><td><code>SPART</code></td><td><a href="TSPA.html"><code>TSPA</code></a></td><td>SPART is equal</td></tr>
+<tr><td><code>VKORG</code></td><td><a href="TVKO.html"><code>TVKO</code></a></td><td>VKORG is equal</td></tr>
+<tr><td><code>VSTEL</code></td><td><a href="TVST.html"><code>TVST</code></a></td><td>VSTEL is equal</td></tr>
+<tr><td><code>VTWEG</code></td><td><a href="TVTW.html"><code>TVTW</code></a></td><td>VTWEG is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Material%20stock">Material stock</a></li></ul>
 <h2>Tables that refer to this table</h2>
-<p><a href="MARD.html"><code>MARD</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="IKPF.html"><code>IKPF</code></a>, <a href="PVBE.html"><code>PVBE</code></a>, <a href="T320.html"><code>T320</code></a></p>
+<p><a href="VBAP.html"><code>VBAP</code></a>, <a href="LIPS.html"><code>LIPS</code></a>, <a href="VBRP.html"><code>VBRP</code></a>, <a href="TVKO.html"><code>TVKO</code></a>, <a href="TVSTZ.html"><code>TVSTZ</code></a>, <a href="TVKN.html"><code>TVKN</code></a>, <a href="TVKOL.html"><code>TVKOL</code></a>, <a href="EBAN.html"><code>EBAN</code></a>, <a href="EKPO.html"><code>EKPO</code></a>, <a href="EKPB.html"><code>EKPB</code></a>, <a href="MARD.html"><code>MARD</code></a>, <a href="MATDOC.html"><code>MATDOC</code></a>, <a href="MSEG.html"><code>MSEG</code></a>, <a href="MCHB.html"><code>MCHB</code></a>, <a href="MSKA.html"><code>MSKA</code></a>, <a href="RESB.html"><code>RESB</code></a>, <a href="IKPF.html"><code>IKPF</code></a>, <a href="ISEG.html"><code>ISEG</code></a>, <a href="MKOL.html"><code>MKOL</code></a>, <a href="MSPR.html"><code>MSPR</code></a>, <a href="MOFF.html"><code>MOFF</code></a>, <a href="MARI.html"><code>MARI</code></a>, <a href="TWLAD.html"><code>TWLAD</code></a>, <a href="T434P.html"><code>T434P</code></a>, <a href="T064S.html"><code>T064S</code></a>, <a href="AFFW.html"><code>AFFW</code></a>, <a href="MDLG.html"><code>MDLG</code></a>, <a href="PVBE.html"><code>PVBE</code></a>, <a href="AUFM.html"><code>AUFM</code></a>, <a href="QPRS.html"><code>QPRS</code></a>, <a href="HIMA.html"><code>HIMA</code></a>, <a href="LTAP.html"><code>LTAP</code></a>, <a href="LQUA.html"><code>LQUA</code></a>, <a href="T320.html"><code>T320</code></a>, <a href="VEPO.html"><code>VEPO</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/08-malzeme-stok.md#t001l">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>

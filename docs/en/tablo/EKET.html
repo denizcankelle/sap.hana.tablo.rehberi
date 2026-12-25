@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m6">Purchasing and Invoice Verification</a></nav>
 <h1><code>EKET</code> table</h1>
 <p>Purchasing schedule lines. Part of the Purchasing and Invoice Verification module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 3</a></p>
 <p>Primary key: <code>MANDT, EBELN, EBELP, ETENR</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -70,7 +71,11 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>EBELN, EBELP</code></td><td><a href="EKPO.html"><code>EKPO</code></a></td><td>Both fields are equal</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN is equal</td></tr>
+<tr><td><code>RSNUM</code></td><td><a href="RKPF.html"><code>RKPF</code></a></td><td>RSNUM is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20purchase%20orders">Open purchase orders</a></li><li><a href="../?g=sorgular&amp;q=Purchasing%20performance">Purchasing performance</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-acik-satinalma-siparisleri.html">SAP S/4HANA: open purchase orders SQL query</a></li></ul>
 <h2>Released CDS view</h2>
 <p><code>I_PURORDSCHEDULELINEAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/07-satinalma.md#eket">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

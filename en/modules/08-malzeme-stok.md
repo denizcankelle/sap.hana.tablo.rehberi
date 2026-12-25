@@ -301,6 +301,16 @@ Material master data (general)
 |---|---|---|
 | `MTART` | [`T134T`](#t134t) | MTART is equal, filtered by language |
 | `MATKL` | [`T023T`](#t023t) | MATKL is equal, filtered by language |
+| `MBRSH` | [`T137`](#t137) | MBRSH is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `BEHVO` | [`T144`](#t144) | BEHVO is equal |
+| `EKWSL` | [`T405`](07-satinalma.md#t405) | EKWSL is equal |
+| `EXTWG` | [`TWEW`](#twew) | EXTWG is equal |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `LABOR` | [`T024L`](#t024l) | LABOR is equal |
+| `MAGRV` | [`TVEGR`](06-satis.md#tvegr) | MAGRV is equal |
+| `RAUBE` | [`T142`](#t142) | RAUBE is equal |
+| `TEMPB` | [`T143`](#t143) | TEMPB is equal |
 
 ## MAKT
 
@@ -552,6 +562,16 @@ Plant data of the material
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `MMSTA` | [`T141`](#t141) | MMSTA is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `DISMM` | [`T438A`](09-uretim.md#t438a) | DISMM is equal |
+| `DISLS` | [`T439A`](09-uretim.md#t439a) | DISLS is equal |
+| `CUOBJ` | [`INOB`](#inob) | CUOBJ is equal |
+| `MAABC` | [`TMABC`](#tmabc) | MAABC is equal |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
+| `PLNTY` | [`TCA01`](09-uretim.md#tca01) | PLNTY is equal |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN is equal |
 
 ## MARD
 
@@ -749,6 +769,8 @@ Material valuation
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `BWKEY` | [`T001K`](#t001k) | BWKEY is equal |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR is equal |
+| `BKLAS` | [`T025`](#t025) | BKLAS is equal |
 
 ## MARM
 
@@ -870,6 +892,20 @@ Sales data of the material
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `MTPOS` | [`TPTM`](06-satis.md#tptm) | MTPOS is equal |
+| `KTGRM` | [`TVKM`](06-satis.md#tvkm) | KTGRM is equal |
+| `VMSTA` | [`TVMS`](06-satis.md#tvms) | VMSTA is equal |
+| `PRODH` | [`T179`](#t179) | PRODH is equal |
+| `BONUS` | [`TVBO`](06-satis.md#tvbo) | BONUS is equal |
+| `KONDM` | [`T178`](06-satis.md#t178) | KONDM is equal |
+| `MVGR1` | [`TVM1`](06-satis.md#tvm1) | MVGR1 is equal |
+| `MVGR2` | [`TVM2`](06-satis.md#tvm2) | MVGR2 is equal |
+| `MVGR3` | [`TVM3`](06-satis.md#tvm3) | MVGR3 is equal |
+| `MVGR4` | [`TVM4`](06-satis.md#tvm4) | MVGR4 is equal |
+| `MVGR5` | [`TVM5`](06-satis.md#tvm5) | MVGR5 is equal |
+| `PROVG` | [`TVPR`](06-satis.md#tvpr) | PROVG is equal |
 
 ## MATDOC
 
@@ -948,6 +984,11 @@ Material documents and stock movements
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 
 ## MKPF
 
@@ -987,6 +1028,12 @@ Material document header (ECC)
 | `BFWMS` | CHAR | 1 | Document came from an external warehouse management system ‡ |
 | `BLA2D` | CHAR | 2 | Document type of the additional document ‡ |
 | `BLAUM` | CHAR | 2 | Document type of the revaluation document ‡ |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
 
 ## MSEG
 
@@ -1184,6 +1231,28 @@ Material document item (ECC)
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | All three fields are equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
+| `BWART` | [`T156`](#t156) | BWART is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `RSNUM` | [`RKPF`](#rkpf) | RSNUM is equal |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR is equal |
+| `AKTNR` | [`WAKH`](06-satis.md#wakh) | AKTNR is equal |
+| `EVERS` | [`T027A`](07-satinalma.md#t027a) | EVERS is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## MCH1
 
@@ -1294,6 +1363,7 @@ Batch stock
 | `MATNR, CHARG` | [`MCH1`](#mch1) | Both fields are equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
 
 ## MSKA
 
@@ -1346,6 +1416,8 @@ Sales order stock
 | `VBELN, POSNR` | [`VBAP`](06-satis.md#vbap) | Both fields are equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## MSLB
 
@@ -1392,6 +1464,7 @@ Special stock at the vendor (subcontracting)
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## MSKU
 
@@ -1438,6 +1511,7 @@ Special stock at the customer (consignment)
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## CKMLHD
 
@@ -1462,6 +1536,7 @@ Material ledger header
 |---|---|---|
 | `MATNR, BWKEY, BWTAR` | [`MBEW`](#mbew) | All three fields are equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## CKMLCR
 
@@ -1710,6 +1785,27 @@ Reservation and dependent requirement items
 | `AUFNR` | [`AFKO`](09-uretim.md#afko) | AUFNR is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
+| `RSNUM` | [`RKPF`](#rkpf) | RSNUM is equal |
+| `BWART` | [`T156`](#t156) | BWART is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+| `CUOBJ` | [`INOB`](#inob) | CUOBJ is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT is equal |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR is equal |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP is equal |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `MATKL` | [`T023`](#t023) | MATKL is equal |
+| `POSTP` | [`T418`](09-uretim.md#t418) | POSTP is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## T001K
 
@@ -1784,6 +1880,12 @@ Storage locations
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
 
 ## T023T
 
@@ -1801,6 +1903,12 @@ Material group names
 | `WGBEZ` | CHAR | 20 | Material group name |
 | `WGBEZ60` | CHAR | 60 | Material group long name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MATKL` | [`T023`](#t023) | MATKL is equal |
+
 ## T134T
 
 Material type names
@@ -1815,6 +1923,12 @@ Material type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `MTART` | CHAR | 4 | Material type |
 | `MTBEZ` | CHAR | 25 | Material type name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MTART` | [`T134`](#t134) | MTART is equal |
 
 ## T156
 
@@ -1880,6 +1994,7 @@ Movement type names
 | Field | Table | Condition |
 |---|---|---|
 | `BWART` | [`T156`](#t156) | BWART is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## T179T
 
@@ -1895,6 +2010,12 @@ Product hierarchy names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `PRODH` | CHAR | 18 | Product hierarchy |
 | `VTEXT` | CHAR | 40 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRODH` | [`T179`](#t179) | PRODH is equal |
 
 ## KLAH
 
@@ -1956,6 +2077,13 @@ Class header
 | `VWSTL` | CHAR | 1 | Can be used in the BOM (X) ‡ |
 | `WWSKZ` | - |  | Retail class type ‡ |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DOKAR` | [`TDWA`](15-genel.md#tdwa) | DOKAR is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+
 ## KSSK
 
 Classes of objects
@@ -1979,6 +2107,7 @@ Classes of objects
 | Field | Table | Condition |
 |---|---|---|
 | `CLINT` | [`KLAH`](#klah) | CLINT is equal |
+| `KLART` | [`TCLA`](#tcla) | KLART is equal |
 
 ## AUSP
 
@@ -2022,6 +2151,8 @@ Characteristic values of objects
 | Field | Table | Condition |
 |---|---|---|
 | `ATINN` | [`CABN`](#cabn) | ATINN is equal |
+| `KLART` | [`TCLA`](#tcla) | KLART is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
 
 ## CABN
 
@@ -2065,6 +2196,7 @@ Physical inventory document header
 | `IBLNR, GJAHR` | [`ISEG`](#iseg) | Both fields are equal |
 | `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## RKPF
 
@@ -2168,6 +2300,8 @@ Batch where-used records
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `BWART` | [`T156`](#t156) | BWART is equal |
 
 ## EBEW
 
@@ -2200,6 +2334,7 @@ Value of sales order stock
 | `VBELN, POSNR` | [`VBAP`](06-satis.md#vbap) | Both fields are equal |
 | `MATNR, VBELN, POSNR` | [`MSKA`](#mska) | All three fields are equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## INOB
 
@@ -2256,6 +2391,7 @@ Physical inventory document items
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `MBLNR, MJAHR` | [`MKPF`](#mkpf) | Both fields are equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
 
 ## KSML
 
@@ -2282,6 +2418,8 @@ Characteristics of the class
 | Field | Table | Condition |
 |---|---|---|
 | `CLINT` | [`KLAH`](#klah) | CLINT is equal |
+| `KLART` | [`TCLA`](#tcla) | KLART is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
 
 ## MEAN
 
@@ -2364,6 +2502,8 @@ Vendor consignment stock
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## MLAN
 
@@ -2422,6 +2562,8 @@ Project stock
 | `MATNR, PSPNR` | [`QBEW`](#qbew) | Both fields are equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## MVER
 
@@ -2486,6 +2628,7 @@ Value of special stock at the vendor
 | `MATNR, BWKEY, BWTAR` | [`MBEW`](#mbew) | All three fields are equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## QBEW
 
@@ -2516,6 +2659,7 @@ Value of project stock
 | `MATNR, BWKEY, BWTAR` | [`MBEW`](#mbew) | All three fields are equal |
 | `PSPNR` | [`PRPS`](12-proje.md#prps) | PSPNR is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## T134
 
@@ -2724,6 +2868,12 @@ Valuation class names
 | `BKLAS` | CHAR | 4 | Valuation class |
 | `BKBEZ` | CHAR | 25 | Name of the valuation class |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BKLAS` | [`T025`](#t025) | BKLAS is equal |
+
 ## T141T
 
 Material status names
@@ -2760,6 +2910,12 @@ Special stock indicator names
 | `SOBKZ` | CHAR | 1 | Special stock indicator (E: Sales order, K: Vendor consignment, O: At subcontractor, Q: Project, W: Customer consignment) * |
 | `SOTXT` | CHAR | 20 | Name of the special stock |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
+
 ## T157E
 
 Movement reason texts
@@ -2775,6 +2931,13 @@ Movement reason texts
 | `BWART` | CHAR | 3 | Movement or transaction type |
 | `GRUND` | NUMC | 4 | Movement reason |
 | `GRTXT` | CHAR | 20 | Text of the movement reason |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BWART, GRUND` | [`T157D`](#t157d) | Both fields are equal |
+| `BWART` | [`T156`](#t156) | BWART is equal |
 
 ## TCLAT
 
@@ -2901,6 +3064,10 @@ Batches (plant level)
 | `MATNR, CHARG` | [`MCH1`](#mch1) | All fields are equal |
 | `MATNR, WERKS` | [`MARC`](#marc) | All fields are equal |
 | `MATNR, WERKS, CHARG` | [`MCHB`](#mchb) | All fields are equal |
+| `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 
 ## PROP
 
@@ -2976,6 +3143,9 @@ Material groups ‡
 |---|---|---|
 | `MATKL` | [`T023T`](#t023t) | MATKL is equal |
 | `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `ANLKL` | [`ANKA`](04-duran-varlik.md#anka) | ANLKL is equal |
+| `BKLAS` | [`T025`](#t025) | BKLAS is equal |
+| `EKWSL` | [`T405`](07-satinalma.md#t405) | EKWSL is equal |
 
 ## T024L
 
@@ -3004,6 +3174,12 @@ Laboratory and design office names ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `LABOR` | CHAR | 3 | Laboratory / design office |
 | `LBTXT` | CHAR | 30 | Name of the laboratory |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LABOR` | [`T024L`](#t024l) | LABOR is equal |
 
 ## T025
 
@@ -3219,6 +3395,12 @@ Movement reasons ‡
 | `BWART` | CHAR | 3 | Movement or transaction type |
 | `GRUND` | NUMC | 4 | Movement reason |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BWART` | [`T156`](#t156) | BWART is equal |
+
 ## T179
 
 Product hierarchy ‡
@@ -3314,6 +3496,12 @@ Material master records with incomplete maintenance ‡
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `BWKEY` | [`T001K`](#t001k) | BWKEY is equal |
+| `MTART` | [`T134`](#t134) | MTART is equal |
+| `MBRSH` | [`T137`](#t137) | MBRSH is equal |
 
 ## MLEA
 
@@ -3379,6 +3567,9 @@ Short document of the material movement (index) ‡
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `BWART` | [`T156`](#t156) | BWART is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |
 
 ## SKPF
 
@@ -3423,6 +3614,7 @@ Address of plant and storage location ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
 
 ## MAEX
 
@@ -3558,6 +3750,13 @@ Basic material group hierarchy ‡
 | `WWGPA` | CHAR | 18 | Material group material |
 | `CLINT` | NUMC | 10 | Internal number of the class |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MATKL` | [`T023`](#t023) | MATKL is equal |
+| `CLINT` | [`KLAH`](#klah) | CLINT is equal |
+
 ## T025L
 
 Account category reference names ‡
@@ -3641,6 +3840,8 @@ Stock determination strategy items ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR is equal |
 
 ## T064S
 
@@ -3670,6 +3871,9 @@ Stock levels for sample-based inventory ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `WERKS, LGORT` | [`T001L`](#t001l) | Both fields are equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
+| `MTART` | [`T134`](#t134) | MTART is equal |
 
 ## MYMS
 
@@ -3691,6 +3895,7 @@ LIFO material classification ‡
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `MYKEY` | [`T001Y`](#t001y) | MYKEY is equal |
 
 ## MYPL
 
@@ -3717,6 +3922,12 @@ LIFO pools ‡
 | `MEINS` | UNIT | 3 | Base unit of measure |
 | `MYBAS` | CURR | 13,2 | Base value of the layer |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MYKEY` | [`T001Y`](#t001y) | MYKEY is equal |
+
 ## MYMP
 
 LIFO period stocks ‡
@@ -3742,6 +3953,7 @@ LIFO period stocks ‡
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `MYKEY` | [`T001Y`](#t001y) | MYKEY is equal |
 
 ## MYMFT
 
@@ -3771,6 +3983,7 @@ FIFO results ‡
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR is equal |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR is equal |
 
 ## MSCA
 
@@ -3805,3 +4018,4 @@ Sales order stock at the vendor ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ is equal |

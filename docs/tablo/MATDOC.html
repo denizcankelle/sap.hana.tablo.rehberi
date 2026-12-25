@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m7">Malzeme ve Stok</a></nav>
 <h1><code>MATDOC</code> tablosu</h1>
 <p>Malzeme belgeleri ve stok hareketleri. SAP S/4HANA veritabanında, Malzeme ve Stok modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 5 hazır sorgu var</a></p>
 <p class="not">Yalnızca S/4HANA&#x27;da bulunur; MKPF ve MSEG&#x27;in yerini aldı. Stok bakiyesi de buradan hesaplanır.</p>
 <p class="not">Tabloda belge kalemi olmayan yardımcı kayıtlar da vardır. Hareket listesi için <code>RECORD_TYPE = &#x27;MDOC&#x27;</code> filtresi koyun; stok bakiyesi için bütün kayıt türlerini toplayın.</p>
 <p>Birincil anahtar: <code>MANDT, KEY1, KEY2, KEY3, KEY4, KEY5, KEY6</code></p>
@@ -83,7 +84,14 @@
 <tr><td><code>KUNNR</code></td><td><a href="KNA1.html"><code>KNA1</code></a></td><td>KUNNR eşit</td></tr>
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>EBELN, EBELP</code></td><td><a href="EKPO.html"><code>EKPO</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>SOBKZ</code></td><td><a href="T148.html"><code>T148</code></a></td><td>SOBKZ eşit</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN eşit</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR eşit</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Malzeme%20stoku">Malzeme stoku</a></li><li><a href="../?g=sorgular&amp;q=Hareketsiz%20stok">Hareketsiz stok</a></li><li><a href="../?g=sorgular&amp;q=Stok%20devir%20h%C4%B1z%C4%B1">Stok devir hızı</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-s4hana-hareketsiz-stok.html">SAP S/4HANA hareketsiz stok SQL sorgusu (MATDOC)</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-s4hana-malzeme-stoku.html">SAP S/4HANA&#x27;da malzeme stoku hangi tabloda?</a></li></ul>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_MATERIALDOCUMENTHEADER_2</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/08-malzeme-stok.md#matdoc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

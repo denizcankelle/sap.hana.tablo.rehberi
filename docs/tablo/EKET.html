@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m6">Satınalma ve Fatura Kontrolü</a></nav>
 <h1><code>EKET</code> tablosu</h1>
 <p>Satınalma termin satırları. SAP S/4HANA veritabanında, Satınalma ve Fatura Kontrolü modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 3 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>MANDT, EBELN, EBELP, ETENR</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -70,7 +71,11 @@
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>EBELN, EBELP</code></td><td><a href="EKPO.html"><code>EKPO</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN eşit</td></tr>
+<tr><td><code>RSNUM</code></td><td><a href="RKPF.html"><code>RKPF</code></a></td><td>RSNUM eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=A%C3%A7%C4%B1k%20sat%C4%B1nalma%20sipari%C5%9Fleri">Açık satınalma siparişleri</a></li><li><a href="../?g=sorgular&amp;q=Sat%C4%B1nalma%20performans%C4%B1">Satınalma performansı</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-s4hana-acik-satinalma-siparisleri.html">SAP S/4HANA açık satınalma siparişleri SQL sorgusu</a></li></ul>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_PURORDSCHEDULELINEAPI01</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/07-satinalma.md#eket">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

@@ -419,6 +419,7 @@ Contract term: organizational assignment ‡
 |---|---|---|
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 | `INTRENO` | [`VICNCN`](#vicncn) | INTRENO is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VITMPY
 

@@ -365,6 +365,25 @@ Sales document header
 |---|---|---|
 | `KNUMV` | [`PRCD_ELEMENTS`](#prcd_elements) | KNUMV is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP is equal |
+| `AUGRU` | [`TVAU`](#tvau) | AUGRU is equal |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER is equal |
+| `VSBED` | [`TVSB`](#tvsb) | VSBED is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+| `KVGR1` | [`TVV1`](#tvv1) | KVGR1 is equal |
+| `KVGR2` | [`TVV2`](#tvv2) | KVGR2 is equal |
+| `KVGR3` | [`TVV3`](#tvv3) | KVGR3 is equal |
+| `KVGR4` | [`TVV4`](#tvv4) | KVGR4 is equal |
+| `KVGR5` | [`TVV5`](#tvv5) | KVGR5 is equal |
 
 ## VBAP
 
@@ -600,6 +619,40 @@ Sales document item
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `PSTYV` | [`TVPT`](#tvpt) | PSTYV is equal |
+| `ABGRU` | [`TVAG`](#tvag) | ABGRU is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH is equal |
+| `BEDAE` | [`T459A`](09-uretim.md#t459a) | BEDAE is equal |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID is equal |
+| `BONUS` | [`TVBO`](#tvbo) | BONUS is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP is equal |
+| `KONDM` | [`T178`](#t178) | KONDM is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `KTGRM` | [`TVKM`](#tvkm) | KTGRM is equal |
+| `LPRIO` | [`TPRIO`](#tprio) | LPRIO is equal |
+| `MAGRV` | [`TVEGR`](#tvegr) | MAGRV is equal |
+| `MVGR1` | [`TVM1`](#tvm1) | MVGR1 is equal |
+| `MVGR2` | [`TVM2`](#tvm2) | MVGR2 is equal |
+| `MVGR3` | [`TVM3`](#tvm3) | MVGR3 is equal |
+| `MVGR4` | [`TVM4`](#tvm4) | MVGR4 is equal |
+| `MVGR5` | [`TVM5`](#tvm5) | MVGR5 is equal |
+| `PROVG` | [`TVPR`](#tvpr) | PROVG is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `SUGRD` | [`TVSU`](#tvsu) | SUGRD is equal |
 
 ## VBEP
 
@@ -674,6 +727,10 @@ Sales document schedule lines
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN, POSNR` | [`VBAP`](#vbap) | Both fields are equal |
+| `ETTYP` | [`TVEP`](#tvep) | ETTYP is equal |
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## VBKD
 
@@ -772,6 +829,18 @@ Sales document business data
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
+| `INCO1` | [`TINC`](#tinc) | INCO1 is equal |
+| `KDGRP` | [`T151`](#t151) | KDGRP is equal |
+| `BZIRK` | [`T171`](#t171) | BZIRK is equal |
+| `BSARK` | [`T176`](#t176) | BSARK is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `FPLNR` | [`FPLA`](#fpla) | FPLNR is equal |
+| `KONDA` | [`T188`](#t188) | KONDA is equal |
+| `KTGRD` | [`TVKT`](#tvkt) | KTGRD is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `PLTYP` | [`T189`](#t189) | PLTYP is equal |
+| `SDABW` | [`TVSAK`](#tvsak) | SDABW is equal |
 
 ## VBPA
 
@@ -815,6 +884,8 @@ Sales document partners
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `ADRNR` | [`ADRC`](02-is-ortagi.md#adrc) | ADDRNUMBER = ADRNR |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `PARVW` | [`TPAR`](#tpar) | PARVW is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## VBFA
 
@@ -852,6 +923,7 @@ Sales document flow
 |---|---|---|
 | `VBELV, POSNV` | [`VBAP`](#vbap) | VBELN = VBELV and POSNR = POSNV |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## LIKP
 
@@ -1012,6 +1084,22 @@ Delivery header
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `LFART` | [`TVLK`](#tvlk) | LFART is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `BZIRK` | [`T171`](#t171) | BZIRK is equal |
+| `GRULG` | [`TVLG`](#tvlg) | GRULG is equal |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP is equal |
+| `INCO1` | [`TINC`](#tinc) | INCO1 is equal |
+| `KDGRP` | [`T151`](#t151) | KDGRP is equal |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER is equal |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `LPRIO` | [`TPRIO`](#tprio) | LPRIO is equal |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
+| `SDABW` | [`TVSAK`](#tvsak) | SDABW is equal |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
+| `VSBED` | [`TVSB`](#tvsb) | VSBED is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## LIPS
 
@@ -1273,6 +1361,46 @@ Delivery item
 | `VGBEL, VGPOS` | [`VBAP`](#vbap) | VBELN = VGBEL and POSNR = VGPOS |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | Both fields are equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+| `PSTYV` | [`TVPT`](#tvpt) | PSTYV is equal |
+| `ABELN` | [`AUKO`](#auko) | ABELN is equal |
+| `AKTNR` | [`WAKH`](#wakh) | AKTNR is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `KVGR1` | [`TVV1`](#tvv1) | KVGR1 is equal |
+| `KVGR2` | [`TVV2`](#tvv2) | KVGR2 is equal |
+| `KVGR3` | [`TVV3`](#tvv3) | KVGR3 is equal |
+| `KVGR4` | [`TVV4`](#tvv4) | KVGR4 is equal |
+| `KVGR5` | [`TVV5`](#tvv5) | KVGR5 is equal |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `MAGRV` | [`TVEGR`](#tvegr) | MAGRV is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
+| `MVGR1` | [`TVM1`](#tvm1) | MVGR1 is equal |
+| `MVGR2` | [`TVM2`](#tvm2) | MVGR2 is equal |
+| `MVGR3` | [`TVM3`](#tvm3) | MVGR3 is equal |
+| `MVGR4` | [`TVM4`](#tvm4) | MVGR4 is equal |
+| `MVGR5` | [`TVM5`](#tvm5) | MVGR5 is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH is equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## VBRK
 
@@ -1393,6 +1521,23 @@ Billing document header
 | `KUNAG` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR = KUNAG |
 | `KNUMV` | [`PRCD_ELEMENTS`](#prcd_elements) | KNUMV is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `FKART` | [`TVFK`](#tvfk) | FKART is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `BZIRK` | [`T171`](#t171) | BZIRK is equal |
+| `INCO1` | [`TINC`](#tinc) | INCO1 is equal |
+| `KDGRP` | [`T151`](#t151) | KDGRP is equal |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER is equal |
+| `KONDA` | [`T188`](#t188) | KONDA is equal |
+| `KTGRD` | [`TVKT`](#tvkt) | KTGRD is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL is equal |
+| `PLTYP` | [`T189`](#t189) | PLTYP is equal |
+| `VSBED` | [`TVSB`](#tvsb) | VSBED is equal |
 
 ## VBRP
 
@@ -1592,6 +1737,41 @@ Billing document item
 | `AUBEL, AUPOS` | [`VBAP`](#vbap) | VBELN = AUBEL and POSNR = AUPOS |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP is equal |
+| `AKTNR` | [`WAKH`](#wakh) | AKTNR is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `BONUS` | [`TVBO`](#tvbo) | BONUS is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `FPLNR` | [`FPLA`](#fpla) | FPLNR is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KONDM` | [`T178`](#t178) | KONDM is equal |
+| `KTGRM` | [`TVKM`](#tvkm) | KTGRM is equal |
+| `KVGR1` | [`TVV1`](#tvv1) | KVGR1 is equal |
+| `KVGR2` | [`TVV2`](#tvv2) | KVGR2 is equal |
+| `KVGR3` | [`TVV3`](#tvv3) | KVGR3 is equal |
+| `KVGR4` | [`TVV4`](#tvv4) | KVGR4 is equal |
+| `KVGR5` | [`TVV5`](#tvv5) | KVGR5 is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
+| `MVGR1` | [`TVM1`](#tvm1) | MVGR1 is equal |
+| `MVGR2` | [`TVM2`](#tvm2) | MVGR2 is equal |
+| `MVGR3` | [`TVM3`](#tvm3) | MVGR3 is equal |
+| `MVGR4` | [`TVM4`](#tvm4) | MVGR4 is equal |
+| `MVGR5` | [`TVM5`](#tvm5) | MVGR5 is equal |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH is equal |
+| `PROVG` | [`TVPR`](#tvpr) | PROVG is equal |
+| `PSTYV` | [`TVPT`](#tvpt) | PSTYV is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 
 ## PRCD_ELEMENTS
 
@@ -1725,6 +1905,8 @@ Customer-material info record
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## NAST
 
@@ -1834,6 +2016,13 @@ Sales organizations
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## TVKOT
 
@@ -1850,6 +2039,12 @@ Sales organization names
 | `VKORG` | CHAR | 4 | Sales organization |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+
 ## TVTWT
 
 Distribution channel names
@@ -1865,6 +2060,12 @@ Distribution channel names
 | `VTWEG` | CHAR | 2 | Distribution channel |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+
 ## TSPAT
 
 Division names
@@ -1879,6 +2080,12 @@ Division names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `SPART` | CHAR | 2 | Division |
 | `VTEXT` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
 
 ## TVAK
 
@@ -1923,6 +2130,12 @@ Sales document type names
 | `AUART` | CHAR | 4 | Sales document type |
 | `BEZEI` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AUART` | [`TVAK`](#tvak) | AUART is equal |
+
 ## TVFKT
 
 Billing type names
@@ -1937,6 +2150,12 @@ Billing type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) * |
 | `FKART` | CHAR | 4 | Billing type |
 | `VTEXT` | CHAR | 40 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FKART` | [`TVFK`](#tvfk) | FKART is equal |
 
 ## TVLKT
 
@@ -1953,6 +2172,12 @@ Delivery type names
 | `LFART` | CHAR | 4 | Delivery type |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LFART` | [`TVLK`](#tvlk) | LFART is equal |
+
 ## TVAGT
 
 Rejection reason names
@@ -1968,6 +2193,12 @@ Rejection reason names
 | `ABGRU` | CHAR | 2 | Rejection reason |
 | `BEZEI` | CHAR | 40 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ABGRU` | [`TVAG`](#tvag) | ABGRU is equal |
+
 ## TVSTT
 
 Shipping point names
@@ -1982,6 +2213,12 @@ Shipping point names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `VSTEL` | CHAR | 4 | Shipping point |
 | `VTEXT` | CHAR | 30 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 
 ## FPLA
 
@@ -2064,6 +2301,8 @@ Condition table: price by customer and material
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `KNUMH` | [`KONH`](#konh) | KNUMH is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## A305
 
@@ -2095,6 +2334,8 @@ Condition table: price by customer and material (with release status)
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `KNUMH` | [`KONH`](#konh) | KNUMH is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## FPLT
 
@@ -2120,6 +2361,7 @@ Billing plan dates and amounts
 | Field | Table | Condition |
 |---|---|---|
 | `FPLNR` | [`FPLA`](#fpla) | FPLNR is equal |
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP is equal |
 
 ## KONM
 
@@ -2218,6 +2460,15 @@ Pricing procedure determination
 | `KALVG` | CHAR | 1 | Pricing procedure indicator |
 | `KALKS` | CHAR | 1 | Customer pricing procedure |
 | `KALSM` | CHAR | 6 | Pricing procedure |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `KALKS` | [`TVKD`](02-is-ortagi.md#tvkd) | KALKS is equal |
 
 ## T685A
 
@@ -2418,6 +2669,8 @@ Sales areas
 | Field | Table | Condition |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
 
 ## VBBE
 
@@ -2515,6 +2768,12 @@ Customer group names
 | `KDGRP` | CHAR | 2 | Customer group |
 | `KTEXT` | CHAR | 20 | Short name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KDGRP` | [`T151`](#t151) | KDGRP is equal |
+
 ## T171T
 
 Sales district names
@@ -2529,6 +2788,12 @@ Sales district names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `BZIRK` | CHAR | 6 | Sales district |
 | `BZTXT` | CHAR | 20 | Name of the sales district |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BZIRK` | [`T171`](#t171) | BZIRK is equal |
 
 ## T176T
 
@@ -2545,6 +2810,12 @@ Purchase order type names of the customer
 | `BSARK` | CHAR | 4 | Customer purchase order type |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BSARK` | [`T176`](#t176) | BSARK is equal |
+
 ## T178T
 
 Material pricing group names
@@ -2559,6 +2830,12 @@ Material pricing group names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `KONDM` | CHAR | 2 | Material pricing group |
 | `VTEXT` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KONDM` | [`T178`](#t178) | KONDM is equal |
 
 ## T188T
 
@@ -2575,6 +2852,12 @@ Customer price group names
 | `KONDA` | CHAR | 2 | Price group |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KONDA` | [`T188`](#t188) | KONDA is equal |
+
 ## T189T
 
 Price list type names
@@ -2589,6 +2872,12 @@ Price list type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `PLTYP` | CHAR | 2 | Price list type |
 | `PTEXT` | CHAR | 20 | Name of the price list type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLTYP` | [`T189`](#t189) | PLTYP is equal |
 
 ## T683T
 
@@ -2655,6 +2944,12 @@ Condition type names
 | `KSCHL` | CHAR | 4 | Condition type |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KVEWE, KAPPL, KSCHL` | [`T685`](#t685) | All three fields are equal |
+
 ## TINCT
 
 Incoterms names
@@ -2669,6 +2964,12 @@ Incoterms names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `INCO1` | CHAR | 3 | Delivery terms (Incoterms) |
 | `BEZEI` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INCO1` | [`TINC`](#tinc) | INCO1 is equal |
 
 ## TPART
 
@@ -2727,6 +3028,12 @@ Order reason names
 | `AUGRU` | CHAR | 3 | Order reason |
 | `BEZEI` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AUGRU` | [`TVAU`](#tvau) | AUGRU is equal |
+
 ## TVFST
 
 Billing block reasons
@@ -2741,6 +3048,12 @@ Billing block reasons
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `FAKSP` | CHAR | 2 | Billing block |
 | `VTEXT` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP is equal |
 
 ## TVKBT
 
@@ -2778,6 +3091,12 @@ Material account assignment group names
 | `KTGRM` | CHAR | 2 | Account assignment group |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTGRM` | [`TVKM`](#tvkm) | KTGRM is equal |
+
 ## TVKTT
 
 Customer account assignment group names
@@ -2793,6 +3112,12 @@ Customer account assignment group names
 | `KTGRD` | CHAR | 2 | Account assignment group |
 | `VTEXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTGRD` | [`TVKT`](#tvkt) | KTGRD is equal |
+
 ## TVLST
 
 Delivery block reasons
@@ -2807,6 +3132,12 @@ Delivery block reasons
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `LIFSP` | CHAR | 2 | Delivery block |
 | `VTEXT` | CHAR | 20 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP is equal |
 
 ## TVZBT
 
@@ -2902,6 +3233,8 @@ Condition record: material ‡
 | `KNUMH` | [`KONP`](#konp) | KNUMH is equal |
 | `KAPPL, KSCHL` | [`T685`](#t685) | All fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## A304
 
@@ -2931,6 +3264,8 @@ Condition record: material (with release status) ‡
 | `KNUMH` | [`KONP`](#konp) | KNUMH is equal |
 | `KAPPL, KSCHL` | [`T685`](#t685) | All fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## KNMTK
 
@@ -2953,6 +3288,7 @@ Customer-material info record header ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## KONW
 
@@ -3296,6 +3632,8 @@ Document types allowed in the sales area ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
 
 ## TVAU
 
@@ -3324,6 +3662,13 @@ Sales groups of the sales office
 | `MANDT` | CLNT | 3 | Client |
 | `VKBUR` | CHAR | 4 | Sales office |
 | `VKGRP` | CHAR | 3 | Sales group |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP is equal |
 
 ## TVCIN
 
@@ -3386,6 +3731,7 @@ Schedule line categories ‡
 | Field | Table | Condition |
 |---|---|---|
 | `ETTYP` | [`TVEPT`](#tvept) | ETTYP is equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## TVEPT
 
@@ -3463,6 +3809,9 @@ Sales offices of the sales area
 | Field | Table | Condition |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
 
 ## TVKGG
 
@@ -3532,6 +3881,7 @@ Divisions of the sales organization ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
 
 ## TVKOV
 
@@ -3554,6 +3904,7 @@ Distribution channels of the sales organization
 | Field | Table | Condition |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## TVKT
 
@@ -3589,6 +3940,7 @@ Plants of the sales organization
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
 
 ## TVLP
 
@@ -3608,6 +3960,12 @@ Delivery item categories ‡
 | `PODKZ` | CHAR | 1 | Proof of delivery (POD) is required |
 | `BWART` | CHAR | 3 | Movement or transaction type |
 | `VBTYP` | CHAR | 4 | Document category |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## TVLS
 
@@ -3873,6 +4231,7 @@ Shipping point determination ‡
 | `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 | `VSBED` | [`TVSB`](#tvsb) | VSBED is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
 
 ## TVSWZ
 
@@ -3893,6 +4252,7 @@ Shipping points of the plant ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 
 ## TVTW
 
@@ -4098,6 +4458,12 @@ Collective processing error log
 | `MSGNO` | CHAR | 3 | Message number |
 | `MSGV1` | CHAR | 50 | Message variable 1 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SAMMG` | [`VBSK`](#vbsk) | SAMMG is equal |
+
 ## VBLB
 
 Release data of the customer scheduling agreement ‡
@@ -4199,6 +4565,8 @@ Revenue recognition: control lines ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 
 ## VBUV
 
@@ -4226,6 +4594,7 @@ Incomplete data in the sales document ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
+| `PARVW` | [`TPAR`](#tpar) | PARVW is equal |
 
 ## VEPVG
 
@@ -4264,6 +4633,13 @@ Index: orders due for delivery ‡
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
+| `LPRIO` | [`TPRIO`](#tprio) | LPRIO is equal |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
 
 ## VKDFS
 
@@ -4297,6 +4673,10 @@ Index: documents to be billed ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `FKART` | [`TVFK`](#tvfk) | FKART is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 
 ## VBRL
 
@@ -4319,6 +4699,12 @@ Invoice list items ‡
 | `MWSBP_RL` | CURR | 13,2 | Tax on list conditions |
 | `UVPRS` | CHAR | 1 | Incomplete price in items |
 | `LOGSYS` | CHAR | 10 | Logical system |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## VBSK
 
@@ -4354,6 +4740,7 @@ Collective processing header (delivery, billing, picking wave) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 
 ## VBSS
 
@@ -4369,6 +4756,12 @@ Sales documents in collective processing ‡
 | `SAMMG` | CHAR | 10 | Collective processing group number |
 | `VBELN` | CHAR | 10 | Sales and distribution document number |
 | `SORTF` | CHAR | 4 | Sort number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SAMMG` | [`VBSK`](#vbsk) | SAMMG is equal |
 
 ## VBLK
 
@@ -4391,6 +4784,14 @@ Delivery note header (old) ‡
 | `TDDAT` | DATS | 8 | Transportation planning date |
 | `KBDAT` | DATS | 8 | Picking date |
 | `ROUTE` | CHAR | 6 | Route |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LFART` | [`TVLK`](#tvlk) | LFART is equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
 
 ## VBAG
 
@@ -4497,6 +4898,7 @@ Sales document partner (used several times) ‡
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
 | `PARTNER` | [`BUT000`](02-is-ortagi.md#but000) | PARTNER is equal |
+| `PARVW` | [`TPAR`](#tpar) | PARVW is equal |
 
 ## VBPA3
 
@@ -4524,6 +4926,7 @@ Tax numbers of one-time customers ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
+| `PARVW` | [`TPAR`](#tpar) | PARVW is equal |
 
 ## VBPK
 
@@ -4548,6 +4951,8 @@ Product proposal header ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
 
 ## VBSN
 
@@ -4600,6 +5005,7 @@ Sales activities, partner index ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
+| `PARVW` | [`TPAR`](#tpar) | PARVW is equal |
 
 ## VBKFZ
 
@@ -4658,6 +5064,10 @@ Index of open sales activities ‡
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR is equal |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
 
 ## KOND
 
@@ -4734,6 +5144,7 @@ Material substitution data ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KNUMH` | [`KONH`](#konh) | KNUMH is equal |
+| `SUGRD` | [`TVSU`](#tvsu) | SUGRD is equal |
 
 ## KONDN
 
@@ -4792,6 +5203,7 @@ Batch search strategy condition data ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KNUMH` | [`KONH`](#konh) | KNUMH is equal |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
 
 ## KONDP
 
@@ -4965,6 +5377,12 @@ Additional settings of the condition type (document processing) ‡
 | `SORT2` | CHAR | 61 | Sort field 2 |
 | `SORT3` | CHAR | 61 | Sort field 3 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PARVW` | [`TPAR`](#tpar) | PARVW is equal |
+
 ## T685Z
 
 Lower and upper limits of the condition amount ‡
@@ -5013,6 +5431,12 @@ Condition processing status names ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `KBSTAT` | CHAR | 2 | Condition processing status |
 | `TEXT` | CHAR | 20 | Name of the status |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KBSTAT` | [`T686E`](#t686e) | KBSTAT is equal |
 
 ## T687
 
@@ -5101,6 +5525,13 @@ Billing block reasons ‡
 | `FAKSP` | CHAR | 2 | Billing block |
 | `FKART` | CHAR | 4 | Billing type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP is equal |
+| `FKART` | [`TVFK`](#tvfk) | FKART is equal |
+
 ## TVLSP
 
 Delivery block reasons ‡
@@ -5116,6 +5547,13 @@ Delivery block reasons ‡
 | `MANDT` | CLNT | 3 | Client |
 | `LIFSP` | CHAR | 2 | Delivery block |
 | `LFART` | CHAR | 4 | Delivery type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP is equal |
+| `LFART` | [`TVLK`](#tvlk) | LFART is equal |
 
 ## TVKG
 
@@ -5203,6 +5641,12 @@ Loading points of the shipping point ‡
 | `LSTEL` | CHAR | 2 | Loading point |
 | `VERAN` | CHAR | 15 | Person responsible |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
+
 ## TVLAT
 
 Loading point names ‡
@@ -5224,6 +5668,7 @@ Loading point names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VSTEL, LSTEL` | [`TVLA`](#tvla) | All fields are equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 
 ## TVLG
 
@@ -5560,6 +6005,12 @@ Packaging material types ‡
 | `EXT_NKR` | CHAR | 2 | External number range |
 | `STSMA` | CHAR | 8 | Status profile |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
+
 ## TVTYT
 
 Packaging material type names ‡
@@ -5614,6 +6065,8 @@ Transfer points (route) ‡
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
 
 ## TVKNT
 
@@ -5658,6 +6111,9 @@ Determination of the picking storage location ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL is equal |
+| `RAUBE` | [`T142`](08-malzeme-stok.md#t142) | RAUBE is equal |
 
 ## TVRAB
 
@@ -5683,6 +6139,13 @@ Route stages ‡
 | `TSTYP` | CHAR | 1 | Stage type |
 | `VSART` | CHAR | 2 | Insurance type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
+| `SDABW` | [`TVSAK`](#tvsak) | SDABW is equal |
+
 ## TVRSZ
 
 Legs of the route ‡
@@ -5698,6 +6161,12 @@ Legs of the route ‡
 | `ANFRF` | NUMC | 3 | Stop sequence in the tour |
 | `STREK` | CHAR | 5 | Route leg |
 | `VSART` | CHAR | 2 | Insurance type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE is equal |
 
 ## TVTRT
 
@@ -5815,6 +6284,12 @@ Agency business document header ‡
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## WBRP
 
@@ -5906,6 +6381,13 @@ Agency business document item ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
 | `WBELN` | [`WBRK`](#wbrk) | WBELN is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
+| `AKTNR` | [`WAKH`](#wakh) | AKTNR is equal |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## WBRF
 
@@ -5975,6 +6457,7 @@ Agency business document list item ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WBELN` | [`WBRK`](#wbrk) | WBELN is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## WBRC
 
@@ -6035,6 +6518,8 @@ Allocation table header ‡
 | Field | Table | Condition |
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `RFCDEST` | [`RFCDES`](19-sistem.md#rfcdes) | RFCDEST is equal |
 
 ## AUPO
 
@@ -6085,6 +6570,10 @@ Allocation table item ‡
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `VBELN` | [`VBAK`](#vbak) | VBELN is equal |
 | `ABELN` | [`AUKO`](#auko) | ABELN is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `LFART` | [`TVLK`](#tvlk) | LFART is equal |
 
 ## AUFI
 
@@ -6135,6 +6624,10 @@ Allocation table, store line ‡
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `ABELN` | [`AUKO`](#auko) | ABELN is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## WAKH
 
@@ -6180,6 +6673,10 @@ Promotion header ‡
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `PLTYP` | [`T189`](#t189) | PLTYP is equal |
+| `RFCDEST` | [`RFCDES`](19-sistem.md#rfcdes) | RFCDEST is equal |
 
 ## WAKP
 
@@ -6241,6 +6738,10 @@ Promotion item ‡
 | `VKORG` | [`TVKO`](#tvko) | VKORG is equal |
 | `AKTNR` | [`WAKH`](#wakh) | AKTNR is equal |
 | `ARTNR` | [`MARA`](08-malzeme-stok.md#mara) | ARTNR = MARA.MATNR |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `ABELN` | [`AUKO`](#auko) | ABELN is equal |
 
 ## WAKT
 
@@ -6293,6 +6794,7 @@ Rebate agreements of the promotion ‡
 | Field | Table | Condition |
 |---|---|---|
 | `AKTNR` | [`WAKH`](#wakh) | AKTNR is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
 
 ## WALE
 
@@ -6342,3 +6844,7 @@ Assortment assignments of the promotion ‡
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `AKTNR` | [`WAKH`](#wakh) | AKTNR is equal |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](#tspa) | SPART is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |

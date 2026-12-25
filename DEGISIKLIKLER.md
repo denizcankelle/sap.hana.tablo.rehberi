@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.6.0 (2026-12-25)
+
+- Eksik ilişkiler tamamlandı: 1.803 yeni bağlantı (toplam 3.453). Anahtar alanın denetim tablosuna ve metin tablolarının ana tablosuna göre çıkarıldı
+- Tablo sayfalarında o tabloyu kullanan hazır sorgular ve "Nasıl yapılır?" soruları listeleniyor
+- Ana sayfaya en çok kullanılan kodların bağlantısı eklendi
+
 ## 1.5.0 (2026-12-23)
 
 - 4 yeni rapor: kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü

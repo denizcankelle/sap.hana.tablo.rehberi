@@ -222,6 +222,31 @@ Kontrol partileri
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+| `DYNREGEL` | [`QDDR`](#qddr) | DYNREGEL eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
+| `STRAT` | [`T351`](11-bakim.md#t351) | STRAT eşit |
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
+| `WAPOS` | [`MPOS`](11-bakim.md#mpos) | WAPOS eşit |
+| `WARPL` | [`MPLA`](11-bakim.md#mpla) | WARPL eşit |
 
 **Yayımlanmış CDS görünümü:** `I_INSPECTIONLOT`
 
@@ -292,6 +317,9 @@ Bildirimler (kalite, bakım, servis)
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR eşit |
+| `QMART` | [`TQ80`](#tq80) | QMART eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS eşit |
 
 ## QMFE
 
@@ -346,6 +374,7 @@ Kontrol planı özellikleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PLNTY`, `PLNNR` | [`PLKO`](09-uretim.md#plko) | İki alan da eşit |
+| `STICHPRVER` | [`QDSV`](#qdsv) | STICHPRVER eşit |
 
 ## QALT
 
@@ -572,6 +601,9 @@ Kalite seviyeleri
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+| `STICHPRVER` | [`QDSV`](#qdsv) | STICHPRVER eşit |
+| `DYNREGEL` | [`QDDR`](#qddr) | DYNREGEL eşit |
 
 ## QDSV
 
@@ -780,6 +812,12 @@ Kalite kataloğu kodları
 | `ERSTELLER` | CHAR | 12 | Oluşturan kullanıcı |
 | `E_DATUM` | DATS | 8 | Oluşturulma tarihi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART eşit |
+
 ## QPGR
 
 Kalite kataloğu kod grupları
@@ -798,6 +836,12 @@ Kalite kataloğu kod grupları
 | `VERWENDUNG` | CHAR | 1 | Kullanım göstergesi |
 | `ERSTELLER` | CHAR | 12 | Oluşturan kullanıcı |
 | `E_DATUM` | DATS | 8 | Oluşturulma tarihi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART eşit |
 
 ## QPMK
 
@@ -872,6 +916,7 @@ Ana kontrol özellikleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `ATINN` | [`CABN`](08-malzeme-stok.md#cabn) | ATINN eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_INSPSPECIFICATIONVERSION`
 
@@ -908,6 +953,13 @@ Kontrol türleri
 | `STSMA` | CHAR | 8 | Durum profili |
 | `QMART` | CHAR | 2 | Bildirim türü (örneğin Q1: Müşteri şikâyeti, M1: Bakım talebi, M2: Arıza bildirimi) * |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
+| `QMART` | [`TQ80`](#tq80) | QMART eşit |
+
 ## TQ80
 
 Bildirim türleri
@@ -930,6 +982,7 @@ Bildirim türleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `QMART` | [`TQ80_T`](#tq80_t) | QMART eşit |
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
 
 ## QMTT
 
@@ -1018,6 +1071,12 @@ Ana kontrol özelliği adları
 | `SPRACHE` | LANG | 1 | Dil anahtarı |
 | `KURZTEXT` | CHAR | 15 | Kısa metin |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZAEHLER, MKMNR, VERSION` | [`QPMK`](#qpmk) | Üç alan da eşit |
+
 ## TQ30T
 
 Kontrol türü adları
@@ -1032,6 +1091,12 @@ Kontrol türü adları
 | `SPRACHE` | LANG | 1 | Dil anahtarı |
 | `ART` | CHAR | 8 | Kontrol türü |
 | `KURZTEXT` | CHAR | 15 | Kısa metin |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ART` | [`TQ30`](#tq30) | ART eşit |
 
 ## TQ80_T
 
@@ -1087,6 +1152,7 @@ Malzemeye özel kontrol özelliği değerleri ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
 
 ## QAKL
 
@@ -1111,6 +1177,12 @@ Değer sınıfına göre kontrol sonuçları ‡
 | `PRUEFER` | CHAR | 12 | Kontrol eden |
 | `PRUEFDATUV` | DATS | 8 | Kontrol başlangıç tarihi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS eşit |
+
 ## QASV
 
 Kontrol özelliğinin örnek kuralları ‡
@@ -1132,6 +1204,12 @@ Kontrol özelliğinin örnek kuralları ‡
 | `MENGENEINH` | UNIT | 3 | Miktar birimi |
 | `PRSTUFE` | NUMC | 4 | Kontrol aşaması |
 | `PRSCHAERFE` | NUMC | 3 | Kontrol sıklığı düzeyi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS eşit |
 
 ## QCVK
 
@@ -1211,6 +1289,12 @@ Dinamik kontrol kuralının aşamaları ‡
 | `ANZRWVER` | INT2 | 5 | Sıkılaştırma için gereken ret sayısı |
 | `VERSTUFE` | NUMC | 4 | Sıkılaştırmada geçilecek aşama |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DYNREGEL` | [`QDDR`](#qddr) | DYNREGEL eşit |
+
 ## QPAC
 
 Seçili kod kümesindeki kodlar ‡
@@ -1240,6 +1324,7 @@ Seçili kod kümesindeki kodlar ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART eşit |
 
 ## QPAM
 
@@ -1266,6 +1351,7 @@ Seçili kod kümeleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KATALOGART` | [`TQ15`](#tq15) | KATALOGART eşit |
 
 ## QPMZ
 
@@ -1316,6 +1402,8 @@ Fiziksel numuneler ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR eşit |
 
 ## TQ05
 
@@ -1335,6 +1423,12 @@ Kalite sertifikası türleri ‡
 | `MSGART` | CHAR | 1 | Sertifika yoksa verilecek mesajın türü |
 | `STSMA` | CHAR | 8 | Durum profili |
 | `QREMIND` | NUMC | 4 | Hatırlatma süresi (gün) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
 
 ## TQ05T
 
@@ -1466,6 +1560,12 @@ Kalite kontrol kartları ‡
 | `DUMMY20` | CHAR | 20 | Bilgi alanı 2 |
 | `DUMMY40` | CHAR | 40 | Bilgi alanı 3 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | Üç alan da eşit |
+
 ## QAST
 
 Kalite kontrol kartının sınırları ‡
@@ -1490,6 +1590,12 @@ Kalite kontrol kartının sınırları ‡
 | `ANAME` | CHAR | 12 | Oluşturan kullanıcı |
 | `ADATUM` | DATS | 8 | Değişiklik tarihi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `QRKNR` | [`QASH`](#qash) | QRKNR eşit |
+
 ## QAES
 
 Kontrol partisinin numune birimleri (seri numarası) ‡
@@ -1511,6 +1617,7 @@ Kontrol partisinin numune birimleri (seri numarası) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR eşit |
+| `PRUEFLOS` | [`QALS`](#qals) | PRUEFLOS eşit |
 
 ## QCPR
 
@@ -1557,3 +1664,5 @@ Satınalmada istenen kalite sertifikaları ‡
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `ZGTYP` | [`TQ05`](#tq05) | ZGTYP eşit |

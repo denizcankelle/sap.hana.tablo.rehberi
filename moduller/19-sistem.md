@@ -380,6 +380,7 @@ Sistem mesajları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `TCODE` | [`TSTC`](15-genel.md#tstc) | TCODE eşit |
+| `OBJCT` | [`TOBJ`](17-yetki-ve-entegrasyon.md#tobj) | OBJCT eşit |
 
 ## DOKHL
 

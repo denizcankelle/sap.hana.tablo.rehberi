@@ -365,6 +365,25 @@ Satış belgesi başlığı
 |---|---|---|
 | `KNUMV` | [`PRCD_ELEMENTS`](#prcd_elements) | KNUMV eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP eşit |
+| `AUGRU` | [`TVAU`](#tvau) | AUGRU eşit |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER eşit |
+| `VSBED` | [`TVSB`](#tvsb) | VSBED eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+| `KVGR1` | [`TVV1`](#tvv1) | KVGR1 eşit |
+| `KVGR2` | [`TVV2`](#tvv2) | KVGR2 eşit |
+| `KVGR3` | [`TVV3`](#tvv3) | KVGR3 eşit |
+| `KVGR4` | [`TVV4`](#tvv4) | KVGR4 eşit |
+| `KVGR5` | [`TVV5`](#tvv5) | KVGR5 eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SALESDOCUMENT`
 
@@ -602,6 +621,40 @@ Satış belgesi kalemi
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `PSTYV` | [`TVPT`](#tvpt) | PSTYV eşit |
+| `ABGRU` | [`TVAG`](#tvag) | ABGRU eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH eşit |
+| `BEDAE` | [`T459A`](09-uretim.md#t459a) | BEDAE eşit |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID eşit |
+| `BONUS` | [`TVBO`](#tvbo) | BONUS eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP eşit |
+| `KONDM` | [`T178`](#t178) | KONDM eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `KTGRM` | [`TVKM`](#tvkm) | KTGRM eşit |
+| `LPRIO` | [`TPRIO`](#tprio) | LPRIO eşit |
+| `MAGRV` | [`TVEGR`](#tvegr) | MAGRV eşit |
+| `MVGR1` | [`TVM1`](#tvm1) | MVGR1 eşit |
+| `MVGR2` | [`TVM2`](#tvm2) | MVGR2 eşit |
+| `MVGR3` | [`TVM3`](#tvm3) | MVGR3 eşit |
+| `MVGR4` | [`TVM4`](#tvm4) | MVGR4 eşit |
+| `MVGR5` | [`TVM5`](#tvm5) | MVGR5 eşit |
+| `PROVG` | [`TVPR`](#tvpr) | PROVG eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `SUGRD` | [`TVSU`](#tvsu) | SUGRD eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SALESDOCUMENTITEM`
 
@@ -678,6 +731,10 @@ Satış belgesi termin satırları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN`, `POSNR` | [`VBAP`](#vbap) | İki alan da eşit |
+| `ETTYP` | [`TVEP`](#tvep) | ETTYP eşit |
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SALESDOCUMENTSCHEDULELINE`
 
@@ -778,6 +835,18 @@ Satış belgesi ticari verileri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+| `INCO1` | [`TINC`](#tinc) | INCO1 eşit |
+| `KDGRP` | [`T151`](#t151) | KDGRP eşit |
+| `BZIRK` | [`T171`](#t171) | BZIRK eşit |
+| `BSARK` | [`T176`](#t176) | BSARK eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `FPLNR` | [`FPLA`](#fpla) | FPLNR eşit |
+| `KONDA` | [`T188`](#t188) | KONDA eşit |
+| `KTGRD` | [`TVKT`](#tvkt) | KTGRD eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `PLTYP` | [`T189`](#t189) | PLTYP eşit |
+| `SDABW` | [`TVSAK`](#tvsak) | SDABW eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SALESDOCUMENT`
 
@@ -823,6 +892,8 @@ Satış belgesi muhatapları
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `ADRNR` | [`ADRC`](02-is-ortagi.md#adrc) | ADDRNUMBER = ADRNR |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `PARVW` | [`TPAR`](#tpar) | PARVW eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## VBFA
 
@@ -860,6 +931,7 @@ Satış belge akışı
 |---|---|---|
 | `VBELV`, `POSNV` | [`VBAP`](#vbap) | VBELN = VBELV ve POSNR = POSNV |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SDDOCUMENTMULTILEVELPROCFLOW`
 
@@ -1022,6 +1094,22 @@ Teslimat başlığı
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `LFART` | [`TVLK`](#tvlk) | LFART eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `BZIRK` | [`T171`](#t171) | BZIRK eşit |
+| `GRULG` | [`TVLG`](#tvlg) | GRULG eşit |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP eşit |
+| `INCO1` | [`TINC`](#tinc) | INCO1 eşit |
+| `KDGRP` | [`T151`](#t151) | KDGRP eşit |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER eşit |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `LPRIO` | [`TPRIO`](#tprio) | LPRIO eşit |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
+| `SDABW` | [`TVSAK`](#tvsak) | SDABW eşit |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
+| `VSBED` | [`TVSB`](#tvsb) | VSBED eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_DELIVERYDOCUMENT`
 
@@ -1285,6 +1373,46 @@ Teslimat kalemi
 | `VGBEL`, `VGPOS` | [`VBAP`](#vbap) | VBELN = VGBEL ve POSNR = VGPOS |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+| `PSTYV` | [`TVPT`](#tvpt) | PSTYV eşit |
+| `ABELN` | [`AUKO`](#auko) | ABELN eşit |
+| `AKTNR` | [`WAKH`](#wakh) | AKTNR eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `KVGR1` | [`TVV1`](#tvv1) | KVGR1 eşit |
+| `KVGR2` | [`TVV2`](#tvv2) | KVGR2 eşit |
+| `KVGR3` | [`TVV3`](#tvv3) | KVGR3 eşit |
+| `KVGR4` | [`TVV4`](#tvv4) | KVGR4 eşit |
+| `KVGR5` | [`TVV5`](#tvv5) | KVGR5 eşit |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `MAGRV` | [`TVEGR`](#tvegr) | MAGRV eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
+| `MVGR1` | [`TVM1`](#tvm1) | MVGR1 eşit |
+| `MVGR2` | [`TVM2`](#tvm2) | MVGR2 eşit |
+| `MVGR3` | [`TVM3`](#tvm3) | MVGR3 eşit |
+| `MVGR4` | [`TVM4`](#tvm4) | MVGR4 eşit |
+| `MVGR5` | [`TVM5`](#tvm5) | MVGR5 eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 **Yayımlanmış CDS görünümü:** `I_DELIVERYDOCUMENTITEM`
 
@@ -1407,6 +1535,23 @@ Satış faturası başlığı
 | `KUNAG` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR = KUNAG |
 | `KNUMV` | [`PRCD_ELEMENTS`](#prcd_elements) | KNUMV eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `FKART` | [`TVFK`](#tvfk) | FKART eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `BZIRK` | [`T171`](#t171) | BZIRK eşit |
+| `INCO1` | [`TINC`](#tinc) | INCO1 eşit |
+| `KDGRP` | [`T151`](#t151) | KDGRP eşit |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER eşit |
+| `KONDA` | [`T188`](#t188) | KONDA eşit |
+| `KTGRD` | [`TVKT`](#tvkt) | KTGRD eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `PLTYP` | [`T189`](#t189) | PLTYP eşit |
+| `VSBED` | [`TVSB`](#tvsb) | VSBED eşit |
 
 **Yayımlanmış CDS görünümü:** `I_BILLINGDOCUMENTBASIC`
 
@@ -1608,6 +1753,41 @@ Satış faturası kalemi
 | `AUBEL`, `AUPOS` | [`VBAP`](#vbap) | VBELN = AUBEL ve POSNR = AUPOS |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP eşit |
+| `AKTNR` | [`WAKH`](#wakh) | AKTNR eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BONUS` | [`TVBO`](#tvbo) | BONUS eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `FPLNR` | [`FPLA`](#fpla) | FPLNR eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KONDM` | [`T178`](#t178) | KONDM eşit |
+| `KTGRM` | [`TVKM`](#tvkm) | KTGRM eşit |
+| `KVGR1` | [`TVV1`](#tvv1) | KVGR1 eşit |
+| `KVGR2` | [`TVV2`](#tvv2) | KVGR2 eşit |
+| `KVGR3` | [`TVV3`](#tvv3) | KVGR3 eşit |
+| `KVGR4` | [`TVV4`](#tvv4) | KVGR4 eşit |
+| `KVGR5` | [`TVV5`](#tvv5) | KVGR5 eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+| `MVGR1` | [`TVM1`](#tvm1) | MVGR1 eşit |
+| `MVGR2` | [`TVM2`](#tvm2) | MVGR2 eşit |
+| `MVGR3` | [`TVM3`](#tvm3) | MVGR3 eşit |
+| `MVGR4` | [`TVM4`](#tvm4) | MVGR4 eşit |
+| `MVGR5` | [`TVM5`](#tvm5) | MVGR5 eşit |
+| `PRODH` | [`T179`](08-malzeme-stok.md#t179) | PRODH eşit |
+| `PROVG` | [`TVPR`](#tvpr) | PROVG eşit |
+| `PSTYV` | [`TVPT`](#tvpt) | PSTYV eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 
 **Yayımlanmış CDS görünümü:** `I_BILLINGDOCUMENTITEMBASIC`
 
@@ -1749,6 +1929,8 @@ Müşteri malzeme bilgi kaydı
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## NAST
 
@@ -1858,6 +2040,13 @@ Satış organizasyonları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SALESORGANIZATION`
 
@@ -1876,6 +2065,12 @@ Satış organizasyonu adları
 | `VKORG` | CHAR | 4 | Satış organizasyonu |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+
 **Yayımlanmış CDS görünümü:** `I_SALESORGANIZATION`
 
 ## TVTWT
@@ -1893,6 +2088,12 @@ Dağıtım kanalı adları
 | `VTWEG` | CHAR | 2 | Dağıtım kanalı |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+
 **Yayımlanmış CDS görünümü:** `I_DISTRIBUTIONCHANNEL`
 
 ## TSPAT
@@ -1909,6 +2110,12 @@ Bölüm (sektör) adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `SPART` | CHAR | 2 | Bölüm (sektör) |
 | `VTEXT` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
 
 **Yayımlanmış CDS görünümü:** `I_DIVISION`
 
@@ -1957,6 +2164,12 @@ Satış belgesi türü adları
 | `AUART` | CHAR | 4 | Satış belgesi türü |
 | `BEZEI` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AUART` | [`TVAK`](#tvak) | AUART eşit |
+
 **Yayımlanmış CDS görünümü:** `I_SALESDOCUMENTTYPE`
 
 ## TVFKT
@@ -1973,6 +2186,12 @@ Fatura türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) * |
 | `FKART` | CHAR | 4 | Fatura türü |
 | `VTEXT` | CHAR | 40 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FKART` | [`TVFK`](#tvfk) | FKART eşit |
 
 **Yayımlanmış CDS görünümü:** `I_BILLINGDOCUMENTTYPE`
 
@@ -1991,6 +2210,12 @@ Teslimat türü adları
 | `LFART` | CHAR | 4 | Teslimat türü |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LFART` | [`TVLK`](#tvlk) | LFART eşit |
+
 **Yayımlanmış CDS görünümü:** `I_DELIVERYDOCUMENTTYPETEXT`
 
 ## TVAGT
@@ -2008,6 +2233,12 @@ Ret nedeni adları
 | `ABGRU` | CHAR | 2 | Ret nedeni |
 | `BEZEI` | CHAR | 40 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ABGRU` | [`TVAG`](#tvag) | ABGRU eşit |
+
 **Yayımlanmış CDS görünümü:** `I_SALESDOCUMENTRJCNREASON`
 
 ## TVSTT
@@ -2024,6 +2255,12 @@ Sevkiyat yeri adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `VSTEL` | CHAR | 4 | Sevkiyat yeri |
 | `VTEXT` | CHAR | 30 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SHIPPINGPOINT`
 
@@ -2108,6 +2345,8 @@ Koşul tablosu: müşteri ve malzeme bazında fiyat
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `KNUMH` | [`KONH`](#konh) | KNUMH eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## A305
 
@@ -2139,6 +2378,8 @@ Koşul tablosu: müşteri ve malzeme bazında fiyat (onay durumlu)
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `KNUMH` | [`KONH`](#konh) | KNUMH eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## FPLT
 
@@ -2164,6 +2405,7 @@ Fatura planı tarihleri ve tutarları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `FPLNR` | [`FPLA`](#fpla) | FPLNR eşit |
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP eşit |
 
 ## KONM
 
@@ -2266,6 +2508,15 @@ Fiyatlandırma şeması belirleme
 | `KALVG` | CHAR | 1 | Fiyatlandırma şeması göstergesi |
 | `KALKS` | CHAR | 1 | Müşteri fiyatlandırma şeması |
 | `KALSM` | CHAR | 6 | Fiyatlandırma şeması |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `KALKS` | [`TVKD`](02-is-ortagi.md#tvkd) | KALKS eşit |
 
 ## T685A
 
@@ -2480,6 +2731,8 @@ Satış alanları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SALESAREA`
 
@@ -2581,6 +2834,12 @@ Müşteri grubu adları
 | `KDGRP` | CHAR | 2 | Müşteri grubu |
 | `KTEXT` | CHAR | 20 | Kısa ad |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KDGRP` | [`T151`](#t151) | KDGRP eşit |
+
 **Yayımlanmış CDS görünümü:** `I_CUSTOMERGROUP`
 
 ## T171T
@@ -2597,6 +2856,12 @@ Satış bölgesi adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `BZIRK` | CHAR | 6 | Satış bölgesi |
 | `BZTXT` | CHAR | 20 | Satış bölgesinin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BZIRK` | [`T171`](#t171) | BZIRK eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SALESDISTRICT`
 
@@ -2615,6 +2880,12 @@ Müşteri siparişi türü adları
 | `BSARK` | CHAR | 4 | Müşteri siparişi türü |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BSARK` | [`T176`](#t176) | BSARK eşit |
+
 ## T178T
 
 Malzeme fiyatlandırma grubu adları
@@ -2629,6 +2900,12 @@ Malzeme fiyatlandırma grubu adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `KONDM` | CHAR | 2 | Malzeme fiyatlandırma grubu |
 | `VTEXT` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KONDM` | [`T178`](#t178) | KONDM eşit |
 
 ## T188T
 
@@ -2645,6 +2922,12 @@ Müşteri fiyat grubu adları
 | `KONDA` | CHAR | 2 | Fiyat grubu |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KONDA` | [`T188`](#t188) | KONDA eşit |
+
 ## T189T
 
 Fiyat listesi türü adları
@@ -2659,6 +2942,12 @@ Fiyat listesi türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `PLTYP` | CHAR | 2 | Fiyat listesi türü |
 | `PTEXT` | CHAR | 20 | Fiyat listesi türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLTYP` | [`T189`](#t189) | PLTYP eşit |
 
 ## T683T
 
@@ -2727,6 +3016,12 @@ Koşul türü adları
 | `KSCHL` | CHAR | 4 | Koşul türü |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KVEWE, KAPPL, KSCHL` | [`T685`](#t685) | Üç alan da eşit |
+
 **Yayımlanmış CDS görünümü:** `I_CONDITIONTYPE`
 
 ## TINCT
@@ -2743,6 +3038,12 @@ Incoterms adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `INCO1` | CHAR | 3 | Teslim koşulu (Incoterms) |
 | `BEZEI` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `INCO1` | [`TINC`](#tinc) | INCO1 eşit |
 
 **Yayımlanmış CDS görünümü:** `I_INCOTERMSCLASSIFICATION`
 
@@ -2807,6 +3108,12 @@ Sipariş nedeni adları
 | `AUGRU` | CHAR | 3 | Sipariş nedeni |
 | `BEZEI` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AUGRU` | [`TVAU`](#tvau) | AUGRU eşit |
+
 **Yayımlanmış CDS görünümü:** `I_SDDOCUMENTREASONTEXT`
 
 ## TVFST
@@ -2823,6 +3130,12 @@ Fatura blokajı nedenleri
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `FAKSP` | CHAR | 2 | Fatura blokajı |
 | `VTEXT` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP eşit |
 
 **Yayımlanmış CDS görünümü:** `I_BILLINGBLOCKREASON`
 
@@ -2864,6 +3177,12 @@ Malzeme hesap tayin grubu adları
 | `KTGRM` | CHAR | 2 | Hesap tayin grubu |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTGRM` | [`TVKM`](#tvkm) | KTGRM eşit |
+
 ## TVKTT
 
 Müşteri hesap tayin grubu adları
@@ -2879,6 +3198,12 @@ Müşteri hesap tayin grubu adları
 | `KTGRD` | CHAR | 2 | Hesap tayin grubu |
 | `VTEXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTGRD` | [`TVKT`](#tvkt) | KTGRD eşit |
+
 ## TVLST
 
 Teslimat blokajı nedenleri
@@ -2893,6 +3218,12 @@ Teslimat blokajı nedenleri
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `LIFSP` | CHAR | 2 | Teslimat blokajı |
 | `VTEXT` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP eşit |
 
 **Yayımlanmış CDS görünümü:** `I_DELIVERYBLOCKREASONTEXT`
 
@@ -2992,6 +3323,8 @@ Koşul kaydı: malzeme ‡
 | `KNUMH` | [`KONP`](#konp) | KNUMH eşit |
 | `KAPPL`, `KSCHL` | [`T685`](#t685) | Alanların hepsi eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## A304
 
@@ -3021,6 +3354,8 @@ Koşul kaydı: malzeme (onay durumuyla) ‡
 | `KNUMH` | [`KONP`](#konp) | KNUMH eşit |
 | `KAPPL`, `KSCHL` | [`T685`](#t685) | Alanların hepsi eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## KNMTK
 
@@ -3043,6 +3378,7 @@ Müşteri malzeme bilgi kaydı başlığı ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## KONW
 
@@ -3386,6 +3722,8 @@ Satış alanında izin verilen belge türleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
 
 ## TVAU
 
@@ -3414,6 +3752,13 @@ Satış ofisinin satış grupları
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `VKBUR` | CHAR | 4 | Satış bürosu |
 | `VKGRP` | CHAR | 3 | Satış grubu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP eşit |
 
 ## TVCIN
 
@@ -3476,6 +3821,7 @@ Termin satırı kategorileri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `ETTYP` | [`TVEPT`](#tvept) | ETTYP eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 ## TVEPT
 
@@ -3553,6 +3899,9 @@ Satış alanının satış ofisleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
 
 ## TVKGG
 
@@ -3622,6 +3971,7 @@ Satış organizasyonunun bölümleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
 
 ## TVKOV
 
@@ -3644,6 +3994,7 @@ Satış organizasyonunun dağıtım kanalları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## TVKT
 
@@ -3679,6 +4030,7 @@ Satış organizasyonunun üretim yerleri
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
 
 ## TVLP
 
@@ -3698,6 +4050,12 @@ Teslimat kalem kategorileri ‡
 | `PODKZ` | CHAR | 1 | Teslim teyidi (POD) aranır |
 | `BWART` | CHAR | 3 | Hareket türü |
 | `VBTYP` | CHAR | 4 | Belge kategorisi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 ## TVLS
 
@@ -3963,6 +4321,7 @@ Sevkiyat yeri belirleme ‡
 | `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 | `VSBED` | [`TVSB`](#tvsb) | VSBED eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
 
 ## TVSWZ
 
@@ -3983,6 +4342,7 @@ Sevkiyat yeri belirleme ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 
 ## TVTW
 
@@ -4188,6 +4548,12 @@ Toplu işlem hata günlüğü
 | `MSGNO` | CHAR | 3 | Mesaj numarası |
 | `MSGV1` | CHAR | 50 | Mesaj değişkeni 1 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SAMMG` | [`VBSK`](#vbsk) | SAMMG eşit |
+
 ## VBLB
 
 Müşteri teslimat planının çağrı bilgileri ‡
@@ -4289,6 +4655,8 @@ Gelir tahakkuku: kontrol satırları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 
 ## VBUV
 
@@ -4316,6 +4684,7 @@ Satış belgesindeki eksik bilgiler ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+| `PARVW` | [`TPAR`](#tpar) | PARVW eşit |
 
 ## VEPVG
 
@@ -4354,6 +4723,13 @@ Dizin: teslimatı gelen siparişler ‡
 |---|---|---|
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
+| `LPRIO` | [`TPRIO`](#tprio) | LPRIO eşit |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
 
 ## VKDFS
 
@@ -4387,6 +4763,10 @@ Dizin: faturalanacak belgeler ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `FKART` | [`TVFK`](#tvfk) | FKART eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 
 ## VBRL
 
@@ -4409,6 +4789,12 @@ Fatura listesi kalemleri ‡
 | `MWSBP_RL` | CURR | 13,2 | Liste koşullarının vergisi |
 | `UVPRS` | CHAR | 1 | Kalemlerde fiyat eksikliği |
 | `LOGSYS` | CHAR | 10 | Mantıksal sistem |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## VBSK
 
@@ -4444,6 +4830,7 @@ Toplu işlem başlığı (teslimat, fatura, toplama dalgası) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 
 ## VBSS
 
@@ -4459,6 +4846,12 @@ Toplu işlemdeki satış belgeleri ‡
 | `SAMMG` | CHAR | 10 | Toplu işlem grubu numarası |
 | `VBELN` | CHAR | 10 | Satış ve dağıtım belge numarası |
 | `SORTF` | CHAR | 4 | Sıralama numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SAMMG` | [`VBSK`](#vbsk) | SAMMG eşit |
 
 ## VBLK
 
@@ -4481,6 +4874,14 @@ Toplu işlemdeki satış belgeleri ‡
 | `TDDAT` | DATS | 8 | Nakliye planlama tarihi |
 | `KBDAT` | DATS | 8 | Toplama tarihi |
 | `ROUTE` | CHAR | 6 | Rota |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LFART` | [`TVLK`](#tvlk) | LFART eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
 
 ## VBAG
 
@@ -4587,6 +4988,7 @@ Satış belgesi muhatabı (birden çok kullanılan) ‡
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
 | `PARTNER` | [`BUT000`](02-is-ortagi.md#but000) | PARTNER eşit |
+| `PARVW` | [`TPAR`](#tpar) | PARVW eşit |
 
 ## VBPA3
 
@@ -4614,6 +5016,7 @@ Tek seferlik müşterinin vergi numaraları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+| `PARVW` | [`TPAR`](#tpar) | PARVW eşit |
 
 ## VBPK
 
@@ -4638,6 +5041,8 @@ Tek seferlik müşterinin vergi numaraları ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
 
 ## VBSN
 
@@ -4690,6 +5095,7 @@ Satış faaliyetleri, muhatap dizini ‡
 |---|---|---|
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+| `PARVW` | [`TPAR`](#tpar) | PARVW eşit |
 
 ## VBKFZ
 
@@ -4748,6 +5154,10 @@ Açık satış faaliyetleri dizini ‡
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
+| `VKBUR` | [`TVBUR`](#tvbur) | VKBUR eşit |
+| `VKGRP` | [`TVKGR`](#tvkgr) | VKGRP eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
 
 ## KOND
 
@@ -4824,6 +5234,7 @@ Malzeme yerine geçme verisi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KNUMH` | [`KONH`](#konh) | KNUMH eşit |
+| `SUGRD` | [`TVSU`](#tvsu) | SUGRD eşit |
 
 ## KONDN
 
@@ -4882,6 +5293,7 @@ Parti arama stratejisi koşul verisi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KNUMH` | [`KONH`](#konh) | KNUMH eşit |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
 
 ## KONDP
 
@@ -5055,6 +5467,12 @@ Koşul türünün ek ayarları (belge işlemi) ‡
 | `SORT2` | CHAR | 61 | Sıralama alanı 2 |
 | `SORT3` | CHAR | 61 | Sıralama alanı 3 |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PARVW` | [`TPAR`](#tpar) | PARVW eşit |
+
 ## T685Z
 
 Koşul tutarı alt ve üst sınırları ‡
@@ -5103,6 +5521,12 @@ Koşul işleme durumu adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `KBSTAT` | CHAR | 2 | Koşul işleme durumu |
 | `TEXT` | CHAR | 20 | Durumun adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KBSTAT` | [`T686E`](#t686e) | KBSTAT eşit |
 
 ## T687
 
@@ -5191,6 +5615,13 @@ Fatura blokaj nedenleri ‡
 | `FAKSP` | CHAR | 2 | Fatura blokajı |
 | `FKART` | CHAR | 4 | Fatura türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FAKSP` | [`TVFS`](#tvfs) | FAKSP eşit |
+| `FKART` | [`TVFK`](#tvfk) | FKART eşit |
+
 ## TVLSP
 
 Teslimat blokaj nedenleri ‡
@@ -5206,6 +5637,13 @@ Teslimat blokaj nedenleri ‡
 | `MANDT` | CLNT | 3 | Üst birim (client) |
 | `LIFSP` | CHAR | 2 | Teslimat blokajı |
 | `LFART` | CHAR | 4 | Teslimat türü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LIFSP` | [`TVLS`](#tvls) | LIFSP eşit |
+| `LFART` | [`TVLK`](#tvlk) | LFART eşit |
 
 ## TVKG
 
@@ -5293,6 +5731,12 @@ Sevkiyat yerinin yükleme noktaları ‡
 | `LSTEL` | CHAR | 2 | Yükleme noktası |
 | `VERAN` | CHAR | 15 | Sorumlu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
+
 ## TVLAT
 
 Yükleme noktası adları ‡
@@ -5314,6 +5758,7 @@ Yükleme noktası adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VSTEL`, `LSTEL` | [`TVLA`](#tvla) | Alanların hepsi eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 
 ## TVLG
 
@@ -5650,6 +6095,12 @@ Ambalaj malzemesi türleri ‡
 | `EXT_NKR` | CHAR | 2 | Dış numara aralığı |
 | `STSMA` | CHAR | 8 | Durum profili |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
+
 ## TVTYT
 
 Ambalaj malzemesi türü adları ‡
@@ -5704,6 +6155,8 @@ Aktarma noktaları (rota) ‡
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
 
 ## TVKNT
 
@@ -5748,6 +6201,9 @@ Toplama depo yerini belirleme ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `VSTEL` | [`TVST`](#tvst) | VSTEL eşit |
+| `RAUBE` | [`T142`](08-malzeme-stok.md#t142) | RAUBE eşit |
 
 ## TVRAB
 
@@ -5773,6 +6229,13 @@ Rota aşamaları ‡
 | `TSTYP` | CHAR | 1 | Aşama türü |
 | `VSART` | CHAR | 2 | Sigorta türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
+| `SDABW` | [`TVSAK`](#tvsak) | SDABW eşit |
+
 ## TVRSZ
 
 Rotanın ayakları ‡
@@ -5788,6 +6251,12 @@ Rotanın ayakları ‡
 | `ANFRF` | NUMC | 3 | Turdaki uğrama sırası |
 | `STREK` | CHAR | 5 | Rota ayağı |
 | `VSART` | CHAR | 2 | Sigorta türü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
 
 ## TVTRT
 
@@ -5905,6 +6374,12 @@ Komisyonculuk (acente) belgesi başlığı ‡
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+| `KKBER` | [`T014`](02-is-ortagi.md#t014) | KKBER eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## WBRP
 
@@ -5996,6 +6471,13 @@ Komisyonculuk (acente) belgesi kalemi ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 | `WBELN` | [`WBRK`](#wbrk) | WBELN eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
+| `AKTNR` | [`WAKH`](#wakh) | AKTNR eşit |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## WBRF
 
@@ -6065,6 +6547,7 @@ Komisyonculuk belge listesi kalemi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WBELN` | [`WBRK`](#wbrk) | WBELN eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## WBRC
 
@@ -6125,6 +6608,8 @@ Tahsis tablosu başlığı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `RFCDEST` | [`RFCDES`](19-sistem.md#rfcdes) | RFCDEST eşit |
 
 ## AUPO
 
@@ -6175,6 +6660,10 @@ Tahsis tablosu kalemi ‡
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `VBELN` | [`VBAK`](#vbak) | VBELN eşit |
 | `ABELN` | [`AUKO`](#auko) | ABELN eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `LFART` | [`TVLK`](#tvlk) | LFART eşit |
 
 ## AUFI
 
@@ -6225,6 +6714,10 @@ Tahsis tablosu, mağaza satırı ‡
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `ABELN` | [`AUKO`](#auko) | ABELN eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## WAKH
 
@@ -6270,6 +6763,10 @@ Promosyon başlığı ‡
 |---|---|---|
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `PLTYP` | [`T189`](#t189) | PLTYP eşit |
+| `RFCDEST` | [`RFCDES`](19-sistem.md#rfcdes) | RFCDEST eşit |
 
 ## WAKP
 
@@ -6331,6 +6828,10 @@ Promosyon kalemi ‡
 | `VKORG` | [`TVKO`](#tvko) | VKORG eşit |
 | `AKTNR` | [`WAKH`](#wakh) | AKTNR eşit |
 | `ARTNR` | [`MARA`](08-malzeme-stok.md#mara) | ARTNR = MARA.MATNR |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `ABELN` | [`AUKO`](#auko) | ABELN eşit |
 
 ## WAKT
 
@@ -6383,6 +6884,7 @@ Promosyonun bonus anlaşmaları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `AKTNR` | [`WAKH`](#wakh) | AKTNR eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
 
 ## WALE
 
@@ -6432,3 +6934,7 @@ Promosyonun ürün gamı atamaları ‡
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `AKTNR` | [`WAKH`](#wakh) | AKTNR eşit |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
+| `VTWEG` | [`TVTW`](#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](#tspa) | SPART eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |

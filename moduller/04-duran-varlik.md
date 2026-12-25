@@ -172,6 +172,11 @@ Duran varlık ana kaydı
 | `ANLKL` | [`ANKT`](#ankt) | ANLKL eşit, dil filtreli |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `ANLAR` | [`ANAR`](#anar) | ANLAR eşit |
+| `IZWEK` | [`T087I`](#t087i) | IZWEK eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `LEART` | [`T083L`](#t083l) | LEART eşit |
+| `UMWKZ` | [`T087K`](#t087k) | UMWKZ eşit |
 
 ## ANLZ
 
@@ -222,6 +227,13 @@ Varlığın zamana bağlı tayinleri
 | `BUKRS`, `ANLN1`, `ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR eşit |
 
 ## ANLB
 
@@ -351,6 +363,7 @@ Varlık hareketlerinin istatistiksel kalemleri
 |---|---|---|
 | `BUKRS`, `ANLN1`, `ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BWASL` | [`TABW`](#tabw) | BWASL eşit |
 
 ## FAAT_PLAN_VALUES
 
@@ -396,6 +409,12 @@ Varlık sınıfı adları
 | `TXK20` | CHAR | 20 | Kısa ad |
 | `TXK50` | CHAR | 50 | Uzun ad |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ANLKL` | [`ANKA`](#anka) | ANLKL eşit |
+
 ## T093T
 
 Amortisman alanı adları
@@ -412,6 +431,12 @@ Amortisman alanı adları
 | `AFABER` | NUMC | 2 | Amortisman alanı |
 | `AFBTXT` | CHAR | 50 | Amortisman alanı adı |
 | `AFBKTX` | CHAR | 15 | Kısa ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL, AFABER` | [`T093`](#t093) | İki alan da eşit |
 
 ## ANEK
 
@@ -479,6 +504,8 @@ Duran varlık hareketi kalemleri (eski)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
+| `BWASL` | [`TABW`](#tabw) | BWASL eşit |
 
 ## ANKA
 
@@ -555,6 +582,9 @@ Dönemsel amortisman kayıtları (eski)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 
 ## ANLV
 
@@ -581,6 +611,7 @@ Duran varlık sigorta verileri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
 
 ## T090NA
 
@@ -596,6 +627,12 @@ Amortisman anahtarları
 | `AFAPL` | CHAR | 4 | Değerleme planı |
 | `AFASL` | CHAR | 4 | Amortisman anahtarı |
 | `XAKTIV` | CHAR | 1 | Etkin (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL eşit |
 
 ## T093
 
@@ -613,6 +650,12 @@ Amortisman alanları
 | `XSTORE` | CHAR | 1 | Değerler tabloda saklanır (X) |
 | `BUHBKT` | CHAR | 1 | Defter-i kebire kayıt biçimi |
 | `LDGRP_GL` | CHAR | 4 | Defter grubu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL eşit |
 
 ## T095
 
@@ -674,6 +717,8 @@ Varlık hareket türleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BWASL` | [`TABWT`](#tabwt) | BWASL eşit |
+| `BWAGRP` | [`TABWG`](#tabwg) | BWAGRP eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
 
 ## T096T
 
@@ -689,6 +734,12 @@ Değerleme planı adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `AFAPL` | CHAR | 4 | Değerleme planı |
 | `KTEXT` | CHAR | 50 | Kısa ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL eşit |
 
 ## TABWT
 
@@ -731,6 +782,13 @@ Varlık sınıfının amortisman alanı varsayılanları ‡
 | `NDPER` | NUMC | 3 | Faydalı ömür (ek dönem) |
 | `KTOGR` | CHAR | 8 | Hesap belirleme |
 | `ADATU` | DATS | 8 | Geçerlilik başlangıcı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ANLKL` | [`ANKA`](#anka) | ANLKL eşit |
+| `AFAPL` | [`T096`](#t096) | AFAPL eşit |
 
 ## T087
 
@@ -856,6 +914,7 @@ Amortisman hesaplarının belirlenmesi ‡
 |---|---|---|
 | `KTOPL`, `KTOGR`, `AFABE` | [`T095`](#t095) | Alanların hepsi eşit |
 | `KTOPL`, `KTNAFG` | [`SKA1`](01-finans.md#ska1) | KTOPL eşit, KTNAFG = SKA1.SAKNR |
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL eşit |
 
 ## T096
 
@@ -922,6 +981,7 @@ Duran varlık metinleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
 
 ## ANLI
 
@@ -948,6 +1008,7 @@ Yatırım tedbiri ile yatırım varlığının bağlantısı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](#anla) | Üç alan da eşit |
 
 ## T093A
 
@@ -966,6 +1027,12 @@ Amortisman alanlarının ayarları ‡
 | `PARAFB` | NUMC | 2 | Parametreleri devralınan amortisman alanı |
 | `CURTP` | CHAR | 2 | Para birimi türü (10: Şirket kodu) |
 | `VERSN` | CHAR | 3 | Sürüm |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL eşit |
 
 ## ANAR
 
@@ -988,6 +1055,12 @@ Varlık türleri ‡
 | `MEINS` | UNIT | 3 | Temel ölçü birimi |
 | `MATKL` | CHAR | 9 | Mal grubu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+
 ## ANAT
 
 Varlık türü adları ‡
@@ -1003,6 +1076,12 @@ Varlık türü adları ‡
 | `ANLAR` | CHAR | 5 | Varlık türü |
 | `TXK50` | CHAR | 50 | Uzun ad |
 | `XLTXID` | CHAR | 1 | Uzun metin var (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ANLAR` | [`ANAR`](#anar) | ANLAR eşit |
 
 ## ANGA
 
@@ -1038,6 +1117,7 @@ Varlık katalogu genel verileri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `ANLAR` | [`ANAR`](#anar) | ANLAR eşit |
 
 ## ANKV
 
@@ -1059,6 +1139,12 @@ Varlık sınıfı sigorta türleri ‡
 | `VSTAR` | CHAR | 5 | Sigorta tarifesi |
 | `VSSTX` | CHAR | 15 | Sigorta poliçe numarası |
 | `VSZTX` | CHAR | 50 | Sigorta ek metni |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ANLKL` | [`ANKA`](#anka) | ANLKL eşit |
 
 ## ANLE
 
@@ -1093,6 +1179,7 @@ Varlık menşei, kalem bazında ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `ANLN1` | [`ANLA`](#anla) | ANLN1 eşit |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT eşit |
 
 ## ANLK
 
@@ -1122,6 +1209,7 @@ Varlık menşei, masraf çeşidi bazında ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `ANLN1` | [`ANLA`](#anla) | ANLN1 eşit |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT eşit |
 
 ## ANLQ
 
@@ -1162,6 +1250,8 @@ Amortisman çalıştırmasının hesap tayini bazında dönem değerleri ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## ANLW
 
@@ -1261,6 +1351,9 @@ Yatırım projesi amortisman simülasyonu ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `ANLKL` | [`ANKA`](#anka) | ANLKL eşit |
+| `ANLAR` | [`ANAR`](#anar) | ANLAR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## T085
 
@@ -1286,6 +1379,12 @@ Yatırım teşvik önlemleri ‡
 | `IAFABE` | NUMC | 2 | Teşvikin hesaplandığı amortisman alanı |
 | `EAFABE` | NUMC | 2 | Teşvikin ayrı amortisman alanı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL` | [`T096`](#t096) | AFAPL eşit |
+
 ## T085S
 
 Yatırım teşvik önlemi adları ‡
@@ -1301,6 +1400,12 @@ Yatırım teşvik önlemi adları ‡
 | `AFAPL` | CHAR | 4 | Değerleme planı |
 | `INVSL` | CHAR | 2 | Yatırım teşvik anahtarı |
 | `INVETX` | CHAR | 50 | Teşvik önleminin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL, INVSL` | [`T085`](#t085) | İki alan da eşit |
 
 ## T087I
 
@@ -1334,6 +1439,12 @@ Varlık yatırım nedeni adları ‡
 | `IZWEK` | CHAR | 2 | Yatırım nedeni |
 | `TXT50` | CHAR | 50 | Hesap uzun adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `IZWEK` | [`T087I`](#t087i) | IZWEK eşit |
+
 ## T087K
 
 Çevre yatırımı nedenleri ‡
@@ -1361,6 +1472,12 @@ Varlık yatırım nedeni adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `UMWKZ` | CHAR | 5 | Çevre yatırımı göstergesi |
 | `TXT50` | CHAR | 50 | Hesap uzun adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `UMWKZ` | [`T087K`](#t087k) | UMWKZ eşit |
 
 ## T083L
 
@@ -1399,3 +1516,9 @@ Kiralama (leasing) türü adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `LEART` | CHAR | 2 | Kiralama türü |
 | `TXT50` | CHAR | 50 | Kiralama türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LEART` | [`T083L`](#t083l) | LEART eşit |

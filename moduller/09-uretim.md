@@ -329,6 +329,14 @@
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `PLNBEZ` | [`MARA`](08-malzeme-stok.md#mara) | MATNR = PLNBEZ |
 | `AUFPL` | [`AFVC`](#afvc) | AUFPL eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | Üç alan da eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+| `BEDID` | [`KBKO`](#kbko) | BEDID eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS eşit |
+| `STLAN` | [`T416`](#t416) | STLAN eşit |
+| `STLST` | [`T415S`](#t415s) | STLST eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MANUFACTURINGORDER`
 
@@ -435,6 +443,12 @@
 |---|---|---|
 | `AUFNR` | [`AFKO`](#afko) | AUFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BERID` | [`MDLV`](#mdlv) | BERID eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MANUFACTURINGORDERITEM`
 
@@ -605,6 +619,23 @@ Sipariş operasyonları
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | Üç alan da eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+| `BEDID` | [`KBKO`](#kbko) | BEDID eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR eşit |
+| `FPLNR` | [`FPLA`](06-satis.md#fpla) | FPLNR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `MLSTN` | [`T433`](#t433) | MLSTN eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR eşit |
+| `VGWTS` | [`TC21`](#tc21) | VGWTS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MANUFACTURINGORDEROPERATION`
 
@@ -770,6 +801,7 @@ Sipariş operasyonlarının miktar ve süreleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `AUFPL`, `APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
+| `KNOTE` | [`TVKN`](06-satis.md#tvkn) | KNOTE eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MANUFACTURINGORDEROPERATION`
 
@@ -897,6 +929,9 @@ Sipariş operasyonlarının miktar ve süreleri
 |---|---|---|
 | `AUFNR` | [`AFKO`](#afko) | AUFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
+| `KAPID` | [`KAKO`](#kako) | KAPID eşit |
+| `PDSNR` | [`TEVEN`](14-insan-kaynaklari.md#teven) | PDSNR eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MFGORDERCONFIRMATION`
 
@@ -931,6 +966,7 @@ Malzeme ile ürün ağacı bağlantısı
 | `STLNR`, `STLAL` | [`STKO`](#stko) | STLTY = 'M', iki alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `STLAN` | [`T416`](#t416) | STLAN eşit |
 
 ## STKO
 
@@ -971,6 +1007,14 @@ Malzeme ile ürün ağacı bağlantısı
 | `VGKZL` | NUMC | 8 | Önceki başlık sayacı ‡ |
 | `WRKAN` | CHAR | 4 | Ürün ağacının oluşturulduğu üretim yeri ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STLST` | [`T415S`](#t415s) | STLST eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR eşit |
+
 ## STAS
 
 Alternatif ile ürün ağacı kalemi bağlantısı
@@ -1006,6 +1050,7 @@ Alternatif ile ürün ağacı kalemi bağlantısı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `STLTY`, `STLNR`, `STLKN` | [`STPO`](#stpo) | Üç alan da eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
 
 ## STPO
 
@@ -1138,6 +1183,14 @@ Alternatif ile ürün ağacı kalemi bağlantısı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `IDNRK` | [`MARA`](08-malzeme-stok.md#mara) | MATNR = IDNRK |
+| `POSTP` | [`T418`](#t418) | POSTP eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+| `DOKAR` | [`TDWA`](15-genel.md#tdwa) | DOKAR eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
 
 ## PLKO
 
@@ -1204,6 +1257,7 @@ Alternatif ile ürün ağacı kalemi bağlantısı
 |---|---|---|
 | `ARBID` | [`CRHD`](#crhd) | OBJID = ARBID ve OBJTY = 'A' |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MFGBILLOFOPERATIONSOPERATION`
 
@@ -1358,6 +1412,9 @@ Malzeme ile iş planı bağlantısı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KAPID` | [`KAKO`](#kako) | KAPID eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `VGWTS` | [`TC21`](#tc21) | VGWTS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_WORKCENTER`
 
@@ -1497,6 +1554,8 @@ Kapasite başlığı
 |---|---|---|
 | `KAPID` | [`KAKT`](#kakt) | KAPID eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KAPAR` | [`TC26`](#tc26) | KAPAR eşit |
+| `PLANR` | [`TC27`](#tc27) | PLANR eşit |
 
 ## KBKO
 
@@ -1523,6 +1582,7 @@ Kapasite ihtiyacı başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `OBJNR` | [`JSTO`](03-kontrol.md#jsto) | OBJNR eşit |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY eşit |
 
 ## MDKP
 
@@ -1557,6 +1617,10 @@ MRP listesi başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
+| `DISMM` | [`T438A`](#t438a) | DISMM eşit |
+| `DISLS` | [`T439A`](#t439a) | DISLS eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
 
 ## SAFK
 
@@ -1613,6 +1677,12 @@ Siparişteki üretim yardımcı araçları (kalıp, aparat)
 | `TXTZ1` | CHAR | 40 | Metin satırı 1 |
 | `LOEKZ` | CHAR | 1 | Silme göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
+
 ## AFFW
 
 Teyitte hata veren mal hareketleri (COGI)
@@ -1644,6 +1714,8 @@ Teyitte hata veren mal hareketleri (COGI)
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 ## CRCA
 
@@ -1694,6 +1766,13 @@ Teyitte hata veren mal hareketleri (COGI)
 | `LSTAR` | CHAR | 6 | Faaliyet türü |
 | `LEINH` | UNIT | 3 | Faaliyet ölçü birimi |
 | `FORML` | CHAR | 60 | Maliyet formülü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 
 ## KAPA
 
@@ -1779,6 +1858,8 @@ Kapasite ihtiyacı ayrıntısı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KAPID` | [`KAKO`](#kako) | KAPID eşit |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
+| `BEDID` | [`KBKO`](#kbko) | BEDID eşit |
 
 **Yayımlanmış CDS görünümü:** `I_CAPACITYREQUIREMENTITEM`
 
@@ -1802,6 +1883,8 @@ MRP alanına atanan depo yerleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `BERID` | [`MDLV`](#mdlv) | BERID eşit |
 
 ## MDLV
 
@@ -1847,6 +1930,8 @@ Malzemenin MRP alanı verileri
 | `WERKS`, `DISPO` | [`T024D`](#t024d) | İki alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `DISMM` | [`T438A`](#t438a) | DISMM eşit |
+| `DISLS` | [`T439A`](#t439a) | DISLS eşit |
 
 ## MDTB
 
@@ -1905,6 +1990,7 @@ MRP listesi satırları
 | `MATNR`, `WERKS`, `STLAN`, `STLAL` | [`MAST`](#mast) | Dört alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PRODUCTIONVERSION`
 
@@ -2015,6 +2101,8 @@ Kanban kontrol döngüleri
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 
 **Yayımlanmış CDS görünümü:** `I_KANBANCONTROLCYCLE`
 
@@ -2072,6 +2160,12 @@ Kanbanlar
 | `LGORT` | CHAR | 4 | Depo yeri |
 | `DATUV` | DATS | 8 | Geçerlilik başlangıcı |
 | `LOEKZ` | CHAR | 1 | Silme göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | Üç alan da eşit |
 
 ## PVBE
 
@@ -2132,6 +2226,12 @@ Kanbanlar
 | `STLAN` | CHAR | 1 | Ürün ağacı kullanımı (1: Üretim, 5: Satış) * |
 | `EXSTL` | CHAR | 18 | Ürün ağacı grubu |
 | `ZTEXT` | CHAR | 40 | Ürün ağacı metni |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STLAN` | [`T416`](#t416) | STLAN eşit |
 
 ## T024D
 
@@ -2261,6 +2361,12 @@ Lot büyüklüğü yöntemleri
 | `BEDAE` | CHAR | 4 | İhtiyaç türü |
 | `BEDAR` | CHAR | 3 | İhtiyaç sınıfı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BEDAR` | [`T459K`](#t459k) | BEDAR eşit |
+
 **Yayımlanmış CDS görünümü:** `I_PLNDINDEPRQMTTYPE`
 
 ## T459K
@@ -2282,6 +2388,12 @@ Lot büyüklüğü yöntemleri
 | `KALVAR` | CHAR | 4 | Maliyet hesaplama varyantı |
 | `APROF` | CHAR | 6 | Dağıtım (kapatma) profili |
 | `AUART` | CHAR | 4 | Sipariş / belge türü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP eşit |
 
 ## T460A
 
@@ -2369,6 +2481,7 @@ Kapasite adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, PRVBE` | [`PVBE`](#pvbe) | İki alan da eşit |
 
 ## T430T
 
@@ -2386,6 +2499,12 @@ Operasyon kontrol anahtarı adları
 | `STEUS` | CHAR | 4 | Kontrol anahtarı |
 | `TXT` | CHAR | 40 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLNAW, STEUS` | [`T430`](#t430) | İki alan da eşit |
+
 ## T438T
 
 MRP türü adları
@@ -2401,6 +2520,12 @@ MRP türü adları
 | `DISMM` | CHAR | 2 | MRP türü |
 | `DIBEZ` | CHAR | 30 | MRP türünün adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DISMM` | [`T438A`](#t438a) | DISMM eşit |
+
 ## T439T
 
 Lot büyüklüğü yöntemi adları
@@ -2415,6 +2540,12 @@ Lot büyüklüğü yöntemi adları
 | `DISLS` | CHAR | 2 | Lot büyüklüğü yöntemi |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `LOSLT` | CHAR | 40 | Lot büyüklüğü yönteminin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DISLS` | [`T439A`](#t439a) | DISLS eşit |
 
 ## T460T
 
@@ -2437,6 +2568,7 @@ Lot büyüklüğü yöntemi adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, SOBSL` | [`T460A`](#t460a) | İki alan da eşit |
 
 ## TC26T
 
@@ -2453,6 +2585,12 @@ Kapasite kategorisi adları
 | `KAPAR` | CHAR | 3 | Kapasite kategorisi |
 | `TXT` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KAPAR` | [`TC26`](#tc26) | KAPAR eşit |
+
 ## TC30T
 
 İş yeri kategorisi adları
@@ -2467,6 +2605,12 @@ Kapasite kategorisi adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `VERWE` | CHAR | 4 | İş yeri kategorisi |
 | `KTEXT` | CHAR | 20 | Kısa ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VERWE` | [`TC30`](#tc30) | VERWE eşit |
 
 ## AFFL
 
@@ -2490,6 +2634,13 @@ Siparişin operasyon dizileri ‡
 | `LTXA1` | CHAR | 40 | Operasyon tanımı |
 | `LOSVN` | QUAN | 13,3 | Lot aralığı başlangıcı |
 | `LOSBS` | QUAN | 13,3 | Lot aralığı bitişi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | Üç alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
 
 ## AFVU
 
@@ -2606,6 +2757,12 @@ Belge kaydının ürün ağacı bağlantısı ‡
 | `AEDAT` | DATS | 8 | Son değişiklik tarihi |
 | `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DOKAR` | [`TDWA`](15-genel.md#tdwa) | DOKAR eşit |
+
 ## KBEZ
 
 Kapasite ihtiyacının tek kapasitelere bölünmesi ‡
@@ -2627,6 +2784,12 @@ Kapasite ihtiyacının tek kapasitelere bölünmesi ‡
 | `XMNGA` | QUAN | 13,3 | Teyit edilen fire miktarı |
 | `ARBEI` | QUAN | 7,1 | İş yükü |
 | `ARBEH` | UNIT | 3 | İş yükünün birimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BEDID` | [`KBKO`](#kbko) | BEDID eşit |
 
 ## KDST
 
@@ -2657,6 +2820,7 @@ Satış siparişinin ürün ağacı bağlantısı ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `STLAN` | [`T416`](#t416) | STLAN eşit |
 
 ## PBHI
 
@@ -2731,6 +2895,13 @@ Bağımsız ihtiyaçların değişiklik geçmişi ‡
 | `LOEKZ` | CHAR | 1 | Silme göstergesi |
 | `AENNR` | CHAR | 12 | Değişiklik numarası |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | Üç alan da eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+
 ## PLFL
 
 İş planındaki operasyon dizileri ‡
@@ -2776,6 +2947,12 @@ Bağımsız ihtiyaçların değişiklik geçmişi ‡
 | `PLNAL` | CHAR | 2 | Grup sayacı |
 | `AEDAT` | DATS | 8 | Son değişiklik tarihi |
 | `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | Üç alan da eşit |
 
 ## T399D
 
@@ -2933,6 +3110,12 @@ Sipariş türünün üretim yeri parametreleri ‡
 | `STLST` | NUMC | 2 | Ürün ağacı durumu |
 | `STTXT` | CHAR | 30 | Durumun adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STLST` | [`T415S`](#t415s) | STLST eşit |
+
 ## T416
 
 Ürün ağacı kullanımları ‡
@@ -3044,6 +3227,7 @@ MRP grupları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
 
 ## TC21
 
@@ -3095,6 +3279,12 @@ Kapasite kategorileri ‡
 | `AEBLG` | CHAR | 1 | Değişiklik belgesi tutulsun (X) |
 | `STSMA` | CHAR | 8 | Durum profili |
 | `COLOR` | CHAR | 11 | Renk |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
 
 ## TC37A
 
@@ -3184,6 +3374,14 @@ Süreç siparişinin işlem talimatları ‡
 | `CSKTX` | CHAR | 40 | Süreç talimatının kısa adı |
 | `FTTYP` | CHAR | 1 | Süreç talimatı türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+
 ## AFRV
 
 Teyit havuzu ‡
@@ -3264,6 +3462,12 @@ Teyit havuzu ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `PDSNR` | [`TEVEN`](14-insan-kaynaklari.md#teven) | PDSNR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KAPAR` | [`TC26`](#tc26) | KAPAR eşit |
 
 ## RSDB
 
@@ -3298,6 +3502,9 @@ Doğrudan temin edilen rezervasyonun belge dizini ‡
 | `BANFN` | [`EBAN`](07-satinalma.md#eban) | BANFN eşit |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
+| `PLNUM` | [`PLAF`](#plaf) | PLNUM eşit |
 
 ## MDFD
 
@@ -3364,6 +3571,7 @@ Kontrol reçetesi başlığı (süreç üretimi) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS eşit |
 
 ## COFV
 
@@ -3474,6 +3682,8 @@ Süreç talimatı değerleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY eşit |
 
 ## AFWD
 
@@ -3587,6 +3797,7 @@ Toplu teyit varsayılan değerleri ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `PERNR` | [`PA0001`](14-insan-kaynaklari.md#pa0001) | PERNR eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `KAPAR` | [`TC26`](#tc26) | KAPAR eşit |
 
 ## AUFM
 
@@ -3649,6 +3860,14 @@ Siparişin mal hareketleri ‡
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | İki alan da eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 ## BLPK
 
@@ -3692,6 +3911,8 @@ Seri üretim belge günlüğü başlığı ‡
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PKNUM` | [`PKHD`](#pkhd) | PKNUM eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
 
 ## BLPP
 
@@ -3719,6 +3940,7 @@ Seri üretim belge günlüğü kalemi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
+| `PRTNR` | [`BLPK`](#blpk) | PRTNR eşit |
 
 ## BLPR
 
@@ -3735,6 +3957,12 @@ Seri üretim belge günlüğü dizini ‡
 | `PLNUM` | CHAR | 10 | Kaynak planlı sipariş |
 | `PALTR` | DATS | 8 | Ürün ağacı açılım tarihi |
 | `WEMNG` | QUAN | 13,3 | Teslim alınan miktar |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PRTNR` | [`BLPK`](#blpk) | PRTNR eşit |
 
 ## CEZP
 
@@ -3779,6 +4007,7 @@ Raporlama noktası kalemleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG eşit |
 
 ## CPZP
 
@@ -3838,6 +4067,7 @@ Süreç talimat formu: kontrol reçetesi başlığı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS eşit |
 
 ## COMH
 
@@ -3890,6 +4120,12 @@ Süreç mesajı karakteristikleri ‡
 | `ATCOD` | CHAR | 1 | Değer tanımının kodu (aralık türü) |
 | `ATFOR` | CHAR | 4 | Veri biçimi (CHAR, NUM, DATE) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MSID` | [`COMH`](#comh) | MSID eşit |
+
 ## COFT
 
 Süreç talimatları ‡
@@ -3928,6 +4164,13 @@ Sınıfın ürün ağacına bağlanması ‡
 | `AEDAT` | DATS | 8 | Son değişiklik tarihi |
 | `AENAM` | CHAR | 12 | Son değiştiren kullanıcı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
+| `STLAN` | [`T416`](#t416) | STLAN eşit |
+
 ## PBIC
 
 Müşteri ihtiyaçları için mahsup dizini ‡
@@ -3958,6 +4201,8 @@ Müşteri ihtiyaçları için mahsup dizini ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BEDAE` | [`T459A`](#t459a) | BEDAE eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 ## PBID
 
@@ -4000,6 +4245,10 @@ Planlı bağımsız ihtiyaç dizini ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `BERID` | [`MDLV`](#mdlv) | BERID eşit |
+| `BEDAE` | [`T459A`](#t459a) | BEDAE eşit |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 ## PBIV
 
@@ -4124,6 +4373,12 @@ Değişiklik ana kaydı durum adları ‡
 | `AENST` | NUMC | 2 | Değişiklik numarasının durumu |
 | `AESTX` | CHAR | 30 | Durumun adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AENST` | [`T419S`](#t419s) | AENST eşit |
+
 ## T433
 
 Dönüm noktası göstergeleri ‡
@@ -4206,6 +4461,7 @@ MRP dağıtım anahtarı adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, VERTL` | [`T437V`](#t437v) | İki alan da eşit |
 
 ## T438R
 
@@ -4255,6 +4511,7 @@ Stok süresi profili adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, RWPRO` | [`T438R`](#t438r) | İki alan da eşit |
 
 ## T438X
 
@@ -4414,6 +4671,7 @@ Süre kısaltma stratejisi adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, RSTRA` | [`T499Q`](#t499q) | İki alan da eşit |
 
 ## T499R
 
@@ -4481,6 +4739,7 @@ Hazırlık türü adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS`, `RASCH` | [`T428`](#t428) | Alanların hepsi eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 ## T421
 
@@ -4938,6 +5197,7 @@ Süreç mesajı kategorisi adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS`, `CSTYP`, `COSTR` | [`TC50`](#tc50) | Alanların hepsi eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 ## TC52
 
@@ -4991,3 +5251,9 @@ Kontrol reçetesi hedefleri ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `STATUS` | CHAR | 2 | Üretim yardımcı aracının durumu |
 | `KTEXT` | CHAR | 40 | Kısa ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STATUS` | [`TCF04`](#tcf04) | STATUS eşit |

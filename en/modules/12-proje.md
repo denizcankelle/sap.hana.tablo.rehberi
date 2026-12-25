@@ -85,6 +85,12 @@ Project definition
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `VERNR` | [`TCJ04`](#tcj04) | VERNR is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
 
 ## PRPS
 
@@ -183,6 +189,16 @@ WBS elements (work breakdown structure)
 | `PSPHI` | [`PROJ`](#proj) | PSPNR = PSPHI |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+| `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR is equal |
+| `FPLNR` | [`FPLA`](06-satis.md#fpla) | FPLNR is equal |
+| `IZWEK` | [`T087I`](04-duran-varlik.md#t087i) | IZWEK is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `PRART` | [`TCJ1`](#tcj1) | PRART is equal |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR is equal |
+| `VERNR` | [`TCJ04`](#tcj04) | VERNR is equal |
 
 ## BPGE
 
@@ -303,6 +319,12 @@ Milestones
 | `AUFPL` | NUMC | 10 | Routing number in the order |
 | `LOEKZ` | CHAR | 1 | Deletion indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MLSTN` | [`T433`](09-uretim.md#t433) | MLSTN is equal |
+
 ## PRHI
 
 WBS element hierarchy
@@ -398,6 +420,10 @@ Project profiles
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `PRART` | [`TCJ1`](#tcj1) | PRART is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
 
 ## TCJ1T
 
@@ -413,6 +439,12 @@ Project type names
 | `LANGU` | LANG | 1 | Language key (Turkish: T) |
 | `PRART` | CHAR | 4 | Project type |
 | `PRATX` | CHAR | 40 | Name of the project type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRART` | [`TCJ1`](#tcj1) | PRART is equal |
 
 ## BPBK
 
@@ -534,6 +566,7 @@ BOM link of the WBS element ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN is equal |
 
 ## PRTE
 
@@ -623,6 +656,10 @@ Appropriation requests ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `PROFIDPROJ` | [`TCJ41`](#tcj41) | PROFIDPROJ is equal |
+| `PRART` | [`TCJ1`](#tcj1) | PRART is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## IMAV
 
@@ -700,6 +737,11 @@ Investment program items ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `IZWEK` | [`T087I`](04-duran-varlik.md#t087i) | IZWEK is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## IMTP
 
@@ -720,6 +762,12 @@ Investment programs ‡
 | `WAERS` | CUKY | 5 | Currency |
 | `PRART` | CHAR | 4 | Program type |
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
 
 ## IMZO
 
@@ -790,6 +838,12 @@ Budget entry document: overall amounts ‡
 | `KURST` | CHAR | 4 | Exchange rate type (M: Average) |
 | `BELTP` | NUMC | 1 | Debt type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+
 ## BPDJ
 
 Budget entry document: annual amounts ‡
@@ -816,6 +870,12 @@ Budget entry document: annual amounts ‡
 | `KURST` | CHAR | 4 | Exchange rate type (M: Average) |
 | `BELTP` | NUMC | 1 | Debt type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+
 ## BPHI
 
 Control data of the budget hierarchy ‡
@@ -835,6 +895,12 @@ Control data of the budget hierarchy ‡
 | `FAREA` | CHAR | 16 | Functional area |
 | `AVA_ALL` | CHAR | 1 | Budget availability control is active for all transactions |
 | `KURST` | CHAR | 4 | Exchange rate type (M: Average) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## BPVK
 
@@ -917,6 +983,11 @@ Project cash management line items ‡
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 
 ## IMAKT
 

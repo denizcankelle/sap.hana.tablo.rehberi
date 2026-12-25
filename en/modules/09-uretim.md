@@ -329,6 +329,14 @@ Production order header
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `PLNBEZ` | [`MARA`](08-malzeme-stok.md#mara) | MATNR = PLNBEZ |
 | `AUFPL` | [`AFVC`](#afvc) | AUFPL is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | All three fields are equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+| `BEDID` | [`KBKO`](#kbko) | BEDID is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS is equal |
+| `STLAN` | [`T416`](#t416) | STLAN is equal |
+| `STLST` | [`T415S`](#t415s) | STLST is equal |
 
 ## AFPO
 
@@ -433,6 +441,12 @@ Production order item
 |---|---|---|
 | `AUFNR` | [`AFKO`](#afko) | AUFNR is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BERID` | [`MDLV`](#mdlv) | BERID is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## AFVC
 
@@ -601,6 +615,23 @@ Order operations
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | All three fields are equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+| `BEDID` | [`KBKO`](#kbko) | BEDID is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR is equal |
+| `FPLNR` | [`FPLA`](06-satis.md#fpla) | FPLNR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `MLSTN` | [`T433`](#t433) | MLSTN is equal |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR is equal |
+| `TPLNR` | [`IFLOT`](11-bakim.md#iflot) | TPLNR is equal |
+| `VGWTS` | [`TC21`](#tc21) | VGWTS is equal |
 
 ## AFVV
 
@@ -764,6 +795,7 @@ Quantities and times of order operations
 | Field | Table | Condition |
 |---|---|---|
 | `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
+| `KNOTE` | [`TVKN`](06-satis.md#tvkn) | KNOTE is equal |
 
 ## AFRU
 
@@ -889,6 +921,9 @@ Production confirmations
 |---|---|---|
 | `AUFNR` | [`AFKO`](#afko) | AUFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
+| `KAPID` | [`KAKO`](#kako) | KAPID is equal |
+| `PDSNR` | [`TEVEN`](14-insan-kaynaklari.md#teven) | PDSNR is equal |
 
 ## MAST
 
@@ -921,6 +956,7 @@ Assignment of material to BOM
 | `STLNR, STLAL` | [`STKO`](#stko) | STLTY = 'M', both fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `STLAN` | [`T416`](#t416) | STLAN is equal |
 
 ## STKO
 
@@ -961,6 +997,14 @@ BOM header
 | `VGKZL` | NUMC | 8 | Previous header counter ‡ |
 | `WRKAN` | CHAR | 4 | Plant in which the BOM was created ‡ |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STLST` | [`T415S`](#t415s) | STLST is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR is equal |
+
 ## STAS
 
 Link between BOM alternative and BOM item
@@ -996,6 +1040,7 @@ Link between BOM alternative and BOM item
 | Field | Table | Condition |
 |---|---|---|
 | `STLTY, STLNR, STLKN` | [`STPO`](#stpo) | All three fields are equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
 
 ## STPO
 
@@ -1128,6 +1173,14 @@ BOM item
 | Field | Table | Condition |
 |---|---|---|
 | `IDNRK` | [`MARA`](08-malzeme-stok.md#mara) | MATNR = IDNRK |
+| `POSTP` | [`T418`](#t418) | POSTP is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+| `DOKAR` | [`TDWA`](15-genel.md#tdwa) | DOKAR is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
 
 ## PLKO
 
@@ -1192,6 +1245,7 @@ Routing operations
 |---|---|---|
 | `ARBID` | [`CRHD`](#crhd) | OBJID = ARBID and OBJTY = 'A' |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY is equal |
 
 ## MAPL
 
@@ -1344,6 +1398,9 @@ Work centers
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KAPID` | [`KAKO`](#kako) | KAPID is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `VGWTS` | [`TC21`](#tc21) | VGWTS is equal |
 
 ## CRTX
 
@@ -1479,6 +1536,8 @@ Capacity header
 |---|---|---|
 | `KAPID` | [`KAKT`](#kakt) | KAPID is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KAPAR` | [`TC26`](#tc26) | KAPAR is equal |
+| `PLANR` | [`TC27`](#tc27) | PLANR is equal |
 
 ## KBKO
 
@@ -1505,6 +1564,7 @@ Capacity requirement header
 | Field | Table | Condition |
 |---|---|---|
 | `OBJNR` | [`JSTO`](03-kontrol.md#jsto) | OBJNR is equal |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY is equal |
 
 ## MDKP
 
@@ -1539,6 +1599,10 @@ MRP list header
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
+| `DISMM` | [`T438A`](#t438a) | DISMM is equal |
+| `DISLS` | [`T439A`](#t439a) | DISLS is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
 
 ## SAFK
 
@@ -1595,6 +1659,12 @@ Production resources/tools in the order (die, fixture)
 | `TXTZ1` | CHAR | 40 | Text line 1 |
 | `LOEKZ` | CHAR | 1 | Deletion indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
+
 ## AFFW
 
 Goods movements that failed in the confirmation (COGI)
@@ -1626,6 +1696,8 @@ Goods movements that failed in the confirmation (COGI)
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## CRCA
 
@@ -1676,6 +1748,13 @@ Cost center assignment of the work center
 | `LSTAR` | CHAR | 6 | Activity type |
 | `LEINH` | UNIT | 3 | Activity unit of measure |
 | `FORML` | CHAR | 60 | Cost formula |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 
 ## KAPA
 
@@ -1761,6 +1840,8 @@ Capacity requirement details
 | Field | Table | Condition |
 |---|---|---|
 | `KAPID` | [`KAKO`](#kako) | KAPID is equal |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
+| `BEDID` | [`KBKO`](#kbko) | BEDID is equal |
 
 ## MDLG
 
@@ -1782,6 +1863,8 @@ Storage locations assigned to the MRP area
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `BERID` | [`MDLV`](#mdlv) | BERID is equal |
 
 ## MDLV
 
@@ -1827,6 +1910,8 @@ MRP area data of the material
 | `WERKS, DISPO` | [`T024D`](#t024d) | Both fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `DISMM` | [`T438A`](#t438a) | DISMM is equal |
+| `DISLS` | [`T439A`](#t439a) | DISLS is equal |
 
 ## MDTB
 
@@ -1885,6 +1970,7 @@ Production versions
 | `MATNR, WERKS, STLAN, STLAL` | [`MAST`](#mast) | All four fields are equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY is equal |
 
 ## PBED
 
@@ -1993,6 +2079,8 @@ Kanban control cycles
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 
 ## PKPS
 
@@ -2048,6 +2136,12 @@ Components assigned to the routing operation
 | `LGORT` | CHAR | 4 | Storage location |
 | `DATUV` | DATS | 8 | Validity start |
 | `LOEKZ` | CHAR | 1 | Deletion indicator |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | All three fields are equal |
 
 ## PVBE
 
@@ -2108,6 +2202,12 @@ Permanent data of the BOM
 | `STLAN` | CHAR | 1 | BOM usage (1: Production, 5: Sales) * |
 | `EXSTL` | CHAR | 18 | BOM group |
 | `ZTEXT` | CHAR | 40 | BOM text |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STLAN` | [`T416`](#t416) | STLAN is equal |
 
 ## T024D
 
@@ -2235,6 +2335,12 @@ Requirements types
 | `BEDAE` | CHAR | 4 | Requirements type |
 | `BEDAR` | CHAR | 3 | Requirements class |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BEDAR` | [`T459K`](#t459k) | BEDAR is equal |
+
 ## T459K
 
 Requirements classes
@@ -2254,6 +2360,12 @@ Requirements classes
 | `KALVAR` | CHAR | 4 | Costing variant |
 | `APROF` | CHAR | 6 | Settlement profile |
 | `AUART` | CHAR | 4 | Order / document type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP is equal |
 
 ## T460A
 
@@ -2341,6 +2453,7 @@ Production supply area names
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, PRVBE` | [`PVBE`](#pvbe) | Both fields are equal |
 
 ## T430T
 
@@ -2358,6 +2471,12 @@ Operation control key names
 | `STEUS` | CHAR | 4 | Control key |
 | `TXT` | CHAR | 40 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLNAW, STEUS` | [`T430`](#t430) | Both fields are equal |
+
 ## T438T
 
 MRP type names
@@ -2373,6 +2492,12 @@ MRP type names
 | `DISMM` | CHAR | 2 | MRP type |
 | `DIBEZ` | CHAR | 30 | Name of the MRP type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DISMM` | [`T438A`](#t438a) | DISMM is equal |
+
 ## T439T
 
 Lot-sizing procedure names
@@ -2387,6 +2512,12 @@ Lot-sizing procedure names
 | `DISLS` | CHAR | 2 | Lot-sizing procedure |
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `LOSLT` | CHAR | 40 | Name of the lot-sizing procedure |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DISLS` | [`T439A`](#t439a) | DISLS is equal |
 
 ## T460T
 
@@ -2409,6 +2540,7 @@ Special procurement key names
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, SOBSL` | [`T460A`](#t460a) | Both fields are equal |
 
 ## TC26T
 
@@ -2425,6 +2557,12 @@ Capacity category names
 | `KAPAR` | CHAR | 3 | Capacity category |
 | `TXT` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KAPAR` | [`TC26`](#tc26) | KAPAR is equal |
+
 ## TC30T
 
 Work center category names
@@ -2439,6 +2577,12 @@ Work center category names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `VERWE` | CHAR | 4 | Work center category |
 | `KTEXT` | CHAR | 20 | Short name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VERWE` | [`TC30`](#tc30) | VERWE is equal |
 
 ## AFFL
 
@@ -2462,6 +2606,13 @@ Operation sequences of the order ‡
 | `LTXA1` | CHAR | 40 | Operation description |
 | `LOSVN` | QUAN | 13,3 | Start of the lot size interval |
 | `LOSBS` | QUAN | 13,3 | End of the lot size interval |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | All three fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
 
 ## AFVU
 
@@ -2578,6 +2729,12 @@ BOM link of the document info record ‡
 | `AEDAT` | DATS | 8 | Date of the last change |
 | `AENAM` | CHAR | 12 | User who made the last change |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DOKAR` | [`TDWA`](15-genel.md#tdwa) | DOKAR is equal |
+
 ## KBEZ
 
 Split of the capacity requirement into individual capacities ‡
@@ -2599,6 +2756,12 @@ Split of the capacity requirement into individual capacities ‡
 | `XMNGA` | QUAN | 13,3 | Confirmed scrap quantity |
 | `ARBEI` | QUAN | 7,1 | Workload |
 | `ARBEH` | UNIT | 3 | Unit of the workload |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BEDID` | [`KBKO`](#kbko) | BEDID is equal |
 
 ## KDST
 
@@ -2629,6 +2792,7 @@ BOM link of the sales order ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `STLAN` | [`T416`](#t416) | STLAN is equal |
 
 ## PBHI
 
@@ -2703,6 +2867,13 @@ Production resources/tools in the routing
 | `LOEKZ` | CHAR | 1 | Deletion indicator |
 | `AENNR` | CHAR | 12 | Change number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | All three fields are equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+
 ## PLFL
 
 Operation sequences in the routing ‡
@@ -2748,6 +2919,12 @@ General record of the task list group ‡
 | `PLNAL` | CHAR | 2 | Group counter |
 | `AEDAT` | DATS | 8 | Date of the last change |
 | `AENAM` | CHAR | 12 | User who made the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](#plko) | All three fields are equal |
 
 ## T399D
 
@@ -2905,6 +3082,12 @@ BOM status names ‡
 | `STLST` | NUMC | 2 | BOM status |
 | `STTXT` | CHAR | 30 | Name of the status |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STLST` | [`T415S`](#t415s) | STLST is equal |
+
 ## T416
 
 BOM usages ‡
@@ -3016,6 +3199,7 @@ MRP groups ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART is equal |
 
 ## TC21
 
@@ -3067,6 +3251,12 @@ Work center categories ‡
 | `AEBLG` | CHAR | 1 | Change documents are to be kept (X) |
 | `STSMA` | CHAR | 8 | Status profile |
 | `COLOR` | CHAR | 11 | Color |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
 
 ## TC37A
 
@@ -3156,6 +3346,14 @@ Process instructions of the process order ‡
 | `CSKTX` | CHAR | 40 | Short name of the process instruction |
 | `FTTYP` | CHAR | 1 | Process instruction type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+
 ## AFRV
 
 Confirmation pool ‡
@@ -3236,6 +3434,12 @@ Confirmation pool ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `PDSNR` | [`TEVEN`](14-insan-kaynaklari.md#teven) | PDSNR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KAPAR` | [`TC26`](#tc26) | KAPAR is equal |
 
 ## RSDB
 
@@ -3270,6 +3474,9 @@ Document index of directly procured reservations ‡
 | `BANFN` | [`EBAN`](07-satinalma.md#eban) | BANFN is equal |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
+| `PLNUM` | [`PLAF`](#plaf) | PLNUM is equal |
 
 ## MDFD
 
@@ -3336,6 +3543,7 @@ Control recipe header (process manufacturing) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS is equal |
 
 ## COFV
 
@@ -3446,6 +3654,8 @@ Process instruction values ‡
 | Field | Table | Condition |
 |---|---|---|
 | `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
+| `PLNTY` | [`TCA01`](#tca01) | PLNTY is equal |
 
 ## AFWD
 
@@ -3559,6 +3769,7 @@ Default values for collective confirmation ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `PERNR` | [`PA0001`](14-insan-kaynaklari.md#pa0001) | PERNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `KAPAR` | [`TC26`](#tc26) | KAPAR is equal |
 
 ## AUFM
 
@@ -3621,6 +3832,14 @@ Goods movements of the order ‡
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `AUFPL, APLZL` | [`AFVC`](#afvc) | Both fields are equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR is equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## BLPK
 
@@ -3664,6 +3883,8 @@ Repetitive manufacturing document log header ‡
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PKNUM` | [`PKHD`](#pkhd) | PKNUM is equal |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM is equal |
 
 ## BLPP
 
@@ -3691,6 +3912,7 @@ Repetitive manufacturing document log item ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN is equal |
+| `PRTNR` | [`BLPK`](#blpk) | PRTNR is equal |
 
 ## BLPR
 
@@ -3707,6 +3929,12 @@ Repetitive manufacturing document log index ‡
 | `PLNUM` | CHAR | 10 | Source planned order |
 | `PALTR` | DATS | 8 | BOM explosion date |
 | `WEMNG` | QUAN | 13,3 | Quantity received |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRTNR` | [`BLPK`](#blpk) | PRTNR is equal |
 
 ## CEZP
 
@@ -3751,6 +3979,7 @@ Reporting point items ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG is equal |
 
 ## CPZP
 
@@ -3810,6 +4039,7 @@ PI sheet: control recipe header ‡
 | Field | Table | Condition |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS is equal |
 
 ## COMH
 
@@ -3862,6 +4092,12 @@ Process message characteristics ‡
 | `ATCOD` | CHAR | 1 | Code of the value definition (interval type) |
 | `ATFOR` | CHAR | 4 | Data format (CHAR, NUM, DATE) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MSID` | [`COMH`](#comh) | MSID is equal |
+
 ## COFT
 
 Process instructions ‡
@@ -3900,6 +4136,13 @@ Link of the class to the BOM ‡
 | `AEDAT` | DATS | 8 | Date of the last change |
 | `AENAM` | CHAR | 12 | User who made the last change |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT is equal |
+| `STLAN` | [`T416`](#t416) | STLAN is equal |
+
 ## PBIC
 
 Assignment index for customer requirements ‡
@@ -3930,6 +4173,8 @@ Assignment index for customer requirements ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `BEDAE` | [`T459A`](#t459a) | BEDAE is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## PBID
 
@@ -3972,6 +4217,10 @@ Index of planned independent requirements ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `BERID` | [`MDLV`](#mdlv) | BERID is equal |
+| `BEDAE` | [`T459A`](#t459a) | BEDAE is equal |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## PBIV
 
@@ -4096,6 +4345,12 @@ Change master status names ‡
 | `AENST` | NUMC | 2 | Status of the change number |
 | `AESTX` | CHAR | 30 | Name of the status |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AENST` | [`T419S`](#t419s) | AENST is equal |
+
 ## T433
 
 Milestone indicators ‡
@@ -4178,6 +4433,7 @@ MRP distribution key names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, VERTL` | [`T437V`](#t437v) | Both fields are equal |
 
 ## T438R
 
@@ -4227,6 +4483,7 @@ Range of coverage profile names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, RWPRO` | [`T438R`](#t438r) | Both fields are equal |
 
 ## T438X
 
@@ -4386,6 +4643,7 @@ Lead time reduction strategy names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `WERKS, RSTRA` | [`T499Q`](#t499q) | Both fields are equal |
 
 ## T499R
 
@@ -4453,6 +4711,7 @@ Setup type names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS, RASCH` | [`T428`](#t428) | All fields are equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## T421
 
@@ -4910,6 +5169,7 @@ Process message category names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `WERKS, CSTYP, COSTR` | [`TC50`](#tc50) | All fields are equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## TC52
 
@@ -4963,3 +5223,9 @@ Production resource/tool status names ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `STATUS` | CHAR | 2 | Status of the production resource/tool |
 | `KTEXT` | CHAR | 40 | Short name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STATUS` | [`TCF04`](#tcf04) | STATUS is equal |

@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m6">Purchasing and Invoice Verification</a></nav>
 <h1><code>EKBE</code> table</h1>
 <p>Purchasing document history. Part of the Purchasing and Invoice Verification module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 3</a></p>
 <p>Primary key: <code>MANDT, EBELN, EBELP, ZEKKN, VGABE, GJAHR, BELNR, BUZEI</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -93,7 +94,13 @@
 <tr><td><code>EBELN, EBELP</code></td><td><a href="EKPO.html"><code>EKPO</code></a></td><td>Both fields are equal</td></tr>
 <tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR is equal</td></tr>
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS is equal</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN is equal</td></tr>
+<tr><td><code>BWART</code></td><td><a href="T156.html"><code>T156</code></a></td><td>BWART is equal</td></tr>
+<tr><td><code>BWTAR</code></td><td><a href="T149D.html"><code>T149D</code></a></td><td>BWTAR is equal</td></tr>
+<tr><td><code>SRVPOS</code></td><td><a href="ESLP.html"><code>ESLP</code></a></td><td>SRVPOS is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Goods%20receipt%20and%20invoice%20differences">Goods receipt and invoice differences</a></li><li><a href="../?g=sorgular&amp;q=Purchasing%20performance">Purchasing performance</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-mal-girisi-fatura-farki.html">SAP S/4HANA: goods receipt and invoice difference query (EKBE)</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="EKBZ.html"><code>EKBZ</code></a></p>
 <h2>Released CDS view</h2>

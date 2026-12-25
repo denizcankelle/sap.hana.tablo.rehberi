@@ -87,6 +87,8 @@ Nakliye belgesi başlığı
 | `TKNUM` | [`VTTS`](#vtts) | TKNUM eşit |
 | `TDLNR` | [`LFA1`](02-is-ortagi.md#lfa1) | TDLNR = LIFNR |
 | `ROUTE` | [`TVRO`](#tvro) | ROUTE eşit |
+| `SHTYP` | [`TVTK`](#tvtk) | SHTYP eşit |
+| `TPLST` | [`TTDS`](#ttds) | TPLST eşit |
 
 ## /SCMTMS/D_TORITE
 
@@ -152,6 +154,7 @@ Nakliye maliyeti kalemleri
 | `FKNUM` | [`VFKK`](#vfkk) | FKNUM eşit |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
 
 ## VTFA
 
@@ -270,6 +273,12 @@ Sevkiyat türü adları
 | `VSART` | CHAR | 2 | Sevkiyat türü |
 | `BEZEI` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VSART` | [`T173`](#t173) | VSART eşit |
+
 ## TVROT
 
 Rota adları
@@ -305,6 +314,12 @@ Nakliye belgesi türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `SHTYP` | CHAR | 4 | Nakliye türü |
 | `BEZEI` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SHTYP` | [`TVTK`](#tvtk) | SHTYP eşit |
 
 ## T173
 
@@ -378,3 +393,9 @@ Nakliye türleri ‡
 | `VSART` | CHAR | 2 | Sevkiyat türü |
 | `LAUFK` | CHAR | 1 | Güzergâh bölümü göstergesi (ön, ana, son taşıma) |
 | `ABFER` | CHAR | 1 | Nakliyenin işlenme biçimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VSART` | [`T173`](#t173) | VSART eşit |

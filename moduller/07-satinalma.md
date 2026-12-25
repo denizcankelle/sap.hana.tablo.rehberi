@@ -203,6 +203,18 @@ Satınalma talebi kalemleri
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `EKGRP` | [`T024`](#t024) | EKGRP eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `KNTTP` | [`T163K`](#t163k) | KNTTP eşit |
+| `PSTYP` | [`T163`](#t163) | PSTYP eşit |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID eşit |
+| `INFNR` | [`EINA`](#eina) | INFNR eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURCHASEREQUISITIONITEMAPI01`
 
@@ -261,6 +273,14 @@ Satınalma talebinin hesap tayini
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BANFN`, `BNFPO` | [`EBAN`](#eban) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURREQNACCTASSGMTAPI01`
 
@@ -377,6 +397,13 @@ Satınalma belgesi başlığı
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `BSTYP`, `BSART` | [`T161T`](#t161t) | İki alan da eşit, dil filtreli |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
+| `EKGRP` | [`T024`](#t024) | EKGRP eşit |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 eşit |
+| `FRGKE` | [`T16FB`](#t16fb) | FRGKE eşit |
+| `ABGRU` | [`TVAG`](06-satis.md#tvag) | ABGRU eşit |
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURCHASEORDERAPI01`
 
@@ -631,6 +658,25 @@ Satınalma belgesi kalemi
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `ABELN` | [`AUKO`](06-satis.md#auko) | ABELN eşit |
+| `AKTNR` | [`WAKH`](06-satis.md#wakh) | AKTNR eşit |
+| `BERID` | [`MDLV`](09-uretim.md#mdlv) | BERID eşit |
+| `BONUS` | [`TVBO`](06-satis.md#tvbo) | BONUS eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ eşit |
+| `EVERS` | [`T027A`](#t027a) | EVERS eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `FPLNR` | [`FPLA`](06-satis.md#fpla) | FPLNR eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 eşit |
+| `INFNR` | [`EINA`](#eina) | INFNR eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `MTART` | [`T134`](08-malzeme-stok.md#t134) | MTART eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
+| `ZGTYP` | [`TQ05`](10-kalite.md#tq05) | ZGTYP eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURCHASEORDERITEMAPI01`
 
@@ -696,6 +742,8 @@ Satınalma termin satırları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN`, `EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `RSNUM` | [`RKPF`](08-malzeme-stok.md#rkpf) | RSNUM eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURORDSCHEDULELINEAPI01`
 
@@ -766,6 +814,15 @@ Satınalma belgesinin hesap tayini
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN`, `EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURORDACCOUNTASSIGNMENTAPI01`
 
@@ -854,6 +911,10 @@ Satınalma belgesi geçmişi
 | `EBELN`, `EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `SRVPOS` | [`ESLP`](#eslp) | SRVPOS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURCHASEORDERHISTORYAPI01`
 
@@ -900,6 +961,7 @@ Satıcı teyitleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN`, `EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 
 **Yayımlanmış CDS görünümü:** `I_POSUPPLIERCONFIRMATIONAPI01`
 
@@ -1056,6 +1118,13 @@ Satıcı faturası başlığı (lojistik fatura kontrolü)
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SUPPLIERINVOICEAPI01`
 
@@ -1160,6 +1229,14 @@ Satıcı faturası kalemi
 | `EBELN`, `EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
+| `KNTTP` | [`T163K`](#t163k) | KNTTP eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `PSTYP` | [`T163`](#t163) | PSTYP eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SUPLRINVCITEMPURORDREFAPI01`
 
@@ -1214,6 +1291,7 @@ Satınalma bilgi kaydı (genel)
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURCHASINGINFORECORDAPI01`
 
@@ -1250,6 +1328,8 @@ Satınalma bilgi kaydı (satınalma organizasyonu)
 |---|---|---|
 | `INFNR` | [`EINA`](#eina) | INFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
+| `EKGRP` | [`T024`](#t024) | EKGRP eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURCHASINGINFORECORDAPI01`
 
@@ -1295,6 +1375,10 @@ Kaynak listesi
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MPPURCHASINGSOURCEITEM`
 
@@ -1430,6 +1514,8 @@ Hizmet ana kaydı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `ASNUM` | [`ASMDT`](#asmdt) | ASNUM eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS eşit |
 
 ## ASMDT
 
@@ -1477,6 +1563,7 @@ Teslimat planı çağrısı başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## ELBK
 
@@ -1502,6 +1589,7 @@ Satıcı değerlendirme başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
 
 ## EQUK
 
@@ -1554,6 +1642,7 @@ Hizmet paketi başlığı
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## A018
 
@@ -1584,6 +1673,7 @@ Koşul tablosu: satınalma bilgi kaydı fiyatı
 | `KNUMH` | [`KONP`](06-satis.md#konp) | KNUMH eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
 
 ## EIPA
 
@@ -1613,6 +1703,7 @@ Bilgi kaydının sipariş fiyatı geçmişi
 | `EBELN`, `EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
 
 ## EKAB
 
@@ -1647,6 +1738,8 @@ Sözleşmeden yapılan çağrı siparişleri
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
 
 ## EKBZ
 
@@ -1713,6 +1806,9 @@ Satınalma belgesi muhatapları
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `PERNR` | [`PA0001`](14-insan-kaynaklari.md#pa0001) | PERNR eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PURCHASEORDERPARTNERAPI01`
 
@@ -1744,6 +1840,10 @@ Stok nakli siparişinin sevkiyat verileri
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `ROUTE` | [`TVRO`](16-nakliye.md#tvro) | ROUTE eşit |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## EKRS
 
@@ -1777,6 +1877,7 @@ Otomatik fatura (ERS) bekleyen mal girişleri
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## ELBM
 
@@ -1806,6 +1907,7 @@ Satıcı değerlendirme: ana kriter verileri
 | `INFNR` | [`EINA`](#eina) | INFNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
 
 ## ELBP
 
@@ -1830,6 +1932,7 @@ Satıcı değerlendirme: alt kriter puanları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
 
 ## EQUP
 
@@ -1883,6 +1986,7 @@ Hizmet paketinin hesap tayini
 | `PACKNO` | [`ESLL`](#esll) | PACKNO eşit |
 | `PACKNO` | [`ESLH`](#eslh) | PACKNO eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 
 ## ESLL
 
@@ -1909,6 +2013,7 @@ Hizmet satırları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PACKNO` | [`ESLH`](#eslh) | PACKNO eşit |
+| `SRVPOS` | [`ESLP`](#eslp) | SRVPOS eşit |
 
 ## ESSR
 
@@ -2024,6 +2129,17 @@ Satıcı faturası hesap tayini
 | `BELNR`, `GJAHR`, `BUZEI` | [`RSEG`](#rseg) | Üç alan da eşit |
 | `BELNR`, `GJAHR` | [`RBKP`](#rbkp) | İki alan da eşit |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `FIKRS` | [`FM01`](21-butce-fon.md#fm01) | FIKRS eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SUPLRINVOICEITEMGLACCTAPI01`
 
@@ -2054,6 +2170,7 @@ Satıcı faturası hesap tayini
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `EKGRP` | [`T024`](#t024) | EKGRP eşit |
 
 ## RBMA
 
@@ -2083,6 +2200,8 @@ Satıcı faturasının malzeme kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](08-malzeme-stok.md#t149d) | BWTAR eşit |
 
 ## RBTX
 
@@ -2139,6 +2258,7 @@ Satıcı faturasının vergi satırları
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SUPCSGNMTPPLINEWTHDRWLAPI01`
 
@@ -2161,6 +2281,7 @@ Satıcı faturasının vergi satırları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
 
 ## T161S
 
@@ -2215,6 +2336,12 @@ Hesap tayin kategorileri
 | `REPOS` | CHAR | 1 | Fatura beklenir (X) |
 | `KOMOK` | CHAR | 3 | Hesap değiştirici (genel değiştirici) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ eşit |
+
 **Yayımlanmış CDS görünümü:** `I_ACCOUNTASSIGNMENTCATEGORY`
 
 ## T16FB
@@ -2246,6 +2373,12 @@ Satınalma onay kodları
 | `FRGGR` | CHAR | 2 | Onay grubu |
 | `FRGCO` | CHAR | 2 | Onay kodu |
 | `FRGWF` | CHAR | 1 | İş akışı göstergesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR eşit |
 
 ## T16FG
 
@@ -2457,6 +2590,8 @@ Koşul kaydı: bilgi kaydı (üretim yerine özel) ‡
 | `KNUMH` | [`KONP`](06-satis.md#konp) | KNUMH eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `EKORG` | [`T024E`](#t024e) | EKORG eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 ## EKAN
 
@@ -2484,6 +2619,7 @@ Satınalma belgesindeki satıcı adresi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## EKBEH
 
@@ -2521,6 +2657,8 @@ Sipariş geçmişinin toplulaştırılmış kayıtları ‡
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART eşit |
 
 ## EKBZH
 
@@ -2558,6 +2696,7 @@ Teslimat masrafı geçmişinin toplulaştırılmış kayıtları ‡
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## EKEH
 
@@ -2587,6 +2726,7 @@ Teslimat planı çağrılarının belgesi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## EKETH
 
@@ -2617,6 +2757,7 @@ Teslimat planı termin satırlarının geçmişi ‡
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `BANFN` | [`EBAN`](#eban) | BANFN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## EREV
 
@@ -2690,6 +2831,7 @@ Sözleşmeye bağlı hizmet limitleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## ESUH
 
@@ -2731,6 +2873,7 @@ Fatura kontrolünde seçilen satınalma siparişleri
 |---|---|---|
 | `BELNR`, `GJAHR` | [`RBKP`](#rbkp) | Alanların hepsi eşit |
 | `EBELN`, `EBELP` | [`EKPO`](#ekpo) | Alanların hepsi eşit |
+| `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 
 ## RBWT
 
@@ -2799,6 +2942,12 @@ Sevkiyat talimatı metinleri
 | `IBTYP` | CHAR | 1 | İç teyit kategorisi |
 | `EBTYP` | CHAR | 2 | Teyit kategorisi (AB: Sipariş teyidi, LA: Gelen teslimat) |
 | `LFART` | CHAR | 4 | Teslimat türü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LFART` | [`TVLK`](06-satis.md#tvlk) | LFART eşit |
 
 ## T166C
 
@@ -2870,6 +3019,7 @@ Satınalma çıktısındaki kalem metinleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BSTYP`, `BSART` | [`T161`](#t161) | Alanların hepsi eşit |
+| `PSTYP` | [`T163`](#t163) | PSTYP eşit |
 
 ## T166T
 
@@ -2914,6 +3064,12 @@ Satınalma değer anahtarları ‡
 | `UEBTK` | CHAR | 1 | Sınırsız fazla teslimat (X) |
 | `EVERS` | CHAR | 2 | Sevkiyat talimatı kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EVERS` | [`T027A`](#t027a) | EVERS eşit |
+
 ## EKUB
 
 Dizin: malzemenin stok nakli siparişleri ‡
@@ -2936,6 +3092,7 @@ Dizin: malzemenin stok nakli siparişleri ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## EKBO
 
@@ -2971,6 +3128,7 @@ Dizin: sonraki prim hesaplaşması belgeleri ‡
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## EBUB
 
@@ -3029,6 +3187,8 @@ Fason mal girişinde sağlanan malzeme kalemi ‡
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | İki alan da eşit |
 
 ## EKDF
 
@@ -3065,6 +3225,8 @@ Lojistik fark faturası belge akışı ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## EKEKH
 
@@ -3100,6 +3262,7 @@ Teslimat planı çağrı başlığı arşivi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## EKEHH
 
@@ -3132,6 +3295,7 @@ Teslimat planı çağrı satırı arşivi ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `EBELN` | [`EKKO`](#ekko) | EBELN eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## EKRSDC
 
@@ -3166,6 +3330,7 @@ Teslimat masrafları için otomatik fatura (ERS) ‡
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](#ekpo) | İki alan da eşit |
 
 ## ESLA
 
@@ -3194,6 +3359,13 @@ Hizmet türü sürümleri ‡
 | `ASTYP` | CHAR | 4 | Hizmet kategorisi |
 | `MATKL` | CHAR | 9 | Mal grubu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BKLAS` | [`T025`](08-malzeme-stok.md#t025) | BKLAS eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
+
 ## ESLB
 
 Standart hizmet türü başlığı ‡
@@ -3209,6 +3381,12 @@ Standart hizmet türü başlığı ‡
 | `LBNUM` | CHAR | 3 | Hizmet türü anahtarı |
 | `AUSGB` | NUMC | 4 | Hizmet türü sürümü |
 | `LBKTX` | CHAR | 40 | Kısa metin |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LBNUM, AUSGB` | [`ESLA`](#esla) | İki alan da eşit |
 
 ## ESLP
 
@@ -3282,6 +3460,12 @@ Hizmet siparişinde plansız limitler ‡
 | `ACTVALUE` | CURR | 13,2 | Girilen plansız hizmetlerin toplam değeri |
 | `KTEXT1` | CHAR | 40 | Kısa metin |
 | `SUB_PACKNO` | NUMC | 10 | Alt paketin numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SRVPOS` | [`ESLP`](#eslp) | SRVPOS eşit |
 
 ## ESUS
 
@@ -3439,6 +3623,12 @@ Satınalma talebi onay noktası atamaları ‡
 | `FRGA7` | CHAR | 1 | 7. onay kodu gerekli göstergesi |
 | `FRGA8` | CHAR | 1 | 8. onay kodu gerekli göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGAB` | [`T161E`](#t161e) | FRGAB eşit |
+
 ## T161G
 
 Satınalma talebi onay ön koşulları ‡
@@ -3463,6 +3653,12 @@ Satınalma talebi onay ön koşulları ‡
 | `FRGA8` | CHAR | 1 | 8. onay kodu gerekli göstergesi |
 | `FRGKZ` | CHAR | 1 | Onay göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ eşit |
+
 ## T161U
 
 Onay göstergesi adları ‡
@@ -3479,6 +3675,12 @@ Onay göstergesi adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `FRGKZ` | CHAR | 1 | Onay göstergesi |
 | `FKZTX` | CHAR | 30 | Onay göstergesinin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGKZ` | [`T161S`](#t161s) | FRGKZ eşit |
 
 ## T161W
 
@@ -3591,6 +3793,7 @@ Fatura kontrol parametreleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## T169V
 
@@ -3640,6 +3843,7 @@ Fatura kontrol tolerans adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, TOLSL` | [`T169G`](#t169g) | İki alan da eşit |
 
 ## T16FH
 
@@ -3655,6 +3859,12 @@ Satınalma onay grubu adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `FRGGR` | CHAR | 2 | Onay grubu |
 | `FRGGT` | CHAR | 20 | Onay grubunun adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR eşit |
 
 ## T16FK
 
@@ -3679,6 +3889,12 @@ Onay stratejisinin onay durumları ‡
 | `FRGA8` | CHAR | 1 | 8. onay kodu gerekli göstergesi |
 | `FRGKX` | CHAR | 1 | Onay göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR eşit |
+
 ## T16FV
 
 Onay ön koşulları ‡
@@ -3702,6 +3918,12 @@ Onay ön koşulları ‡
 | `FRGA7` | CHAR | 1 | 7. onay kodu gerekli göstergesi |
 | `FRGA8` | CHAR | 1 | 8. onay kodu gerekli göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR eşit |
+
 ## T16FM
 
 Onay göstergesi adları (sipariş) ‡
@@ -3716,6 +3938,12 @@ Onay göstergesi adları (sipariş) ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `FRGKE` | CHAR | 1 | Onay göstergesi |
 | `FRGET` | CHAR | 30 | Onay göstergesinin adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FRGKE` | [`T16FB`](#t16fb) | FRGKE eşit |
 
 ## T16FW
 
@@ -3739,6 +3967,7 @@ Onay kodunun iş akışı rolüne atanması ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `FRGGR` | [`T16FG`](#t16fg) | FRGGR eşit |
 
 ## T166A
 
@@ -3779,6 +4008,12 @@ Sevkiyat talimatına uyum kodları ‡
 | `EVXOK` | CHAR | 1 | Varsayılan değer (X) |
 | `EVTXT` | CHAR | 70 | Uyum metninin anahtarı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EVERS` | [`T027A`](#t027a) | EVERS eşit |
+
 ## T027D
 
 Sevkiyat talimatına uyum adları ‡
@@ -3796,6 +4031,12 @@ Sevkiyat talimatına uyum adları ‡
 | `EVERS` | CHAR | 2 | Sevkiyat talimatı kodu |
 | `EVERE` | CHAR | 2 | Sevkiyat talimatına uyum kodu |
 | `EVETX` | CHAR | 30 | Uyum kodunun açıklaması |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EVERS, EVERE` | [`T027C`](#t027c) | İki alan da eşit |
 
 ## T069
 

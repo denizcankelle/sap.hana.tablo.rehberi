@@ -106,6 +106,8 @@ Treasury transaction (forex, money market, derivative) header ‡
 | `SGSART` | [`TZPA`](#tzpa) | SGSART = TZPA.GSART |
 | `KONTRH` | [`BUT000`](02-is-ortagi.md#but000) | KONTRH = BUT000.PARTNER |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `RMAID` | [`VTBMA`](#vtbma) | RMAID is equal |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL is equal |
 
 ## VTBFHAZU
 
@@ -153,6 +155,7 @@ Activities of the treasury transaction (contract, settlement, reversal) ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `BUKRS, RFHA` | [`VTBFHA`](#vtbfha) | All fields are equal |
+| `SGSART` | [`ATPA`](#atpa) | SGSART is equal |
 
 ## VTBFHAPO
 
@@ -230,6 +233,8 @@ Flows of the treasury transaction (amount, date, payment) ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `BUKRS, RFHA` | [`VTBFHA`](#vtbfha) | All fields are equal |
 | `SFHAZBA` | [`TZB0A`](#tzb0a) | SFHAZBA = TZB0A.SBEWART |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## VTBMA
 
@@ -358,6 +363,9 @@ Payment details of the treasury transaction ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `BUKRS, RFHA` | [`VTBFHA`](#vtbfha) | All fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## VTBLV
 
@@ -475,6 +483,7 @@ Transaction underlying the derivative ‡
 |---|---|---|
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `SGSART` | [`ATPA`](#atpa) | SGSART is equal |
 
 ## VTIOF
 
@@ -510,6 +519,8 @@ Additional option data ‡
 | Field | Table | Condition |
 |---|---|---|
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA is equal |
+| `SGSART` | [`ATPA`](#atpa) | SGSART is equal |
+| `GATTUNG` | [`VTIUL`](#vtiul) | GATTUNG is equal |
 
 ## VTIUL
 
@@ -529,6 +540,12 @@ Underlying of the derivative transaction ‡
 | `RANL` | CHAR | 13 | Security number (class) |
 | `XUNDEL` | CHAR | 30 | Name of the underlying |
 | `SINDEART` | CHAR | 5 | Index type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL is equal |
 
 ## VTVBAR
 
@@ -588,6 +605,13 @@ Treasury transaction types ‡
 | `RANTYP` | CHAR | 1 | Contract type |
 | `STSMA` | CHAR | 8 | Status profile |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SGSART` | [`ATPA`](#atpa) | SGSART is equal |
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
+
 ## AT10T
 
 Treasury transaction type names ‡
@@ -627,6 +651,12 @@ Forex swap rates ‡
 | `TCURR` | CUKY | 5 | Target currency |
 | `DLFZ` | NUMC | 6 | Swap term (days) |
 | `KKURS` | DEC | 9,5 | Forex swap rate |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## AT81
 
@@ -717,6 +747,12 @@ Treasury rate and price table ‡
 | `TFREI` | TIMS | 6 | Release time |
 | `SKZUSA` | CHAR | 6 | Additional note on the price |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL is equal |
+
 ## TZPA
 
 Financial product types ‡
@@ -738,6 +774,12 @@ Financial product types ‡
 | `NUMKR` | CHAR | 2 | Number range |
 | `DSART` | CHAR | 2 | Planning type |
 | `SLPG` | CHAR | 3 | Limit product group |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DSART` | [`T037`](05-banka-odeme.md#t037) | DSART is equal |
 
 ## TZPAT
 
@@ -887,6 +929,12 @@ Security master record (class) ‡
 | `XALLB` | CHAR | 60 | Long name of the loan |
 | `DANDRE` | DATS | 8 | Issue start |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `GSART` | [`TZPA`](#tzpa) | GSART is equal |
+
 ## VWBEKI
 
 Security postings, document header ‡
@@ -923,6 +971,8 @@ Security postings, document header ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA is equal |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VWBEPI
 
@@ -1030,6 +1080,8 @@ Planned flows of securities ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA is equal |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VWORDE
 
@@ -1083,6 +1135,8 @@ Security orders ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA is equal |
+| `RANL` | [`VWPANLA`](#vwpanla) | RANL is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VDARL
 
@@ -1133,6 +1187,10 @@ Loans given and received (loan contract) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `GSART` | [`TZPA`](#tzpa) | GSART is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VDBEKI
 
@@ -1169,6 +1227,7 @@ Loan transactions, document header ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `BUKRS, RANL` | [`VDARL`](#vdarl) | All fields are equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## VDBEPI
 
@@ -1240,6 +1299,12 @@ Loan transactions, document item ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `BUKRS, RBELKPFD` | [`VDBEKI`](#vdbeki) | All fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## VDBEPP
 
@@ -1320,6 +1385,13 @@ Planned payment flows of the loan ‡
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `BUKRS, RANL` | [`VDARL`](#vdarl) | All fields are equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `GSART` | [`TZPA`](#tzpa) | GSART is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS is equal |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP is equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## VDHOKO
 
@@ -1383,6 +1455,9 @@ Payment details of the loan ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `RFHA` | [`VTBFHA`](#vtbfha) | RFHA is equal |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | All three fields are equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE is equal |
 
 ## T056
 
@@ -1424,6 +1499,13 @@ Interest indicator names ‡
 | `ZUSCHLZINS` | DEC | 9,6 | Spread added to or deducted from the reference interest rate |
 | `PGEBUEHR` | CURR | 13,2 | Charge amount |
 | `REFERENZ` | CHAR | 10 | Reference interest rate |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
+| `REFERENZ` | [`T056R`](#t056r) | REFERENZ is equal |
 
 ## T056P
 
@@ -1488,6 +1570,13 @@ Reference interest rate names ‡
 | `GRZBT` | CURR | 13,2 | Lower or upper amount limit for interest |
 | `FUNCTBAUST` | CHAR | 30 | Function module for a different interest calculation |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+
 ## T056U
 
 Interest settings for customer and vendor items ‡
@@ -1509,6 +1598,12 @@ Interest settings for customer and vendor items ‡
 | `TOLTG` | NUMC | 2 | Tolerance days for interest on arrears |
 | `TRATG` | NUMC | 2 | Transfer days for interest on arrears |
 | `POST` | CHAR | 1 | Interest is posted (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART is equal |
 
 ## T056Z
 

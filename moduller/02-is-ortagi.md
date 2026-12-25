@@ -208,6 +208,14 @@
 | `XSEXU` | CHAR | 1 | Cinsiyeti bilinmiyor (X) ‡ |
 | `XUBNAME` | CHAR | 12 | SAP kullanıcı adı ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BU_GROUP` | [`TB001`](#tb001) | BU_GROUP eşit |
+| `BPKIND` | [`TB004`](#tb004) | BPKIND eşit |
+| `TITLE` | [`TSAD3`](#tsad3) | TITLE eşit |
+
 ## BUT020
 
 İş ortağının adresleri
@@ -530,6 +538,14 @@ Müşteri ana verileri (genel)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
+| `KTOKD` | [`T077D`](#t077d) | KTOKD eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `BRSCH` | [`T016`](#t016) | BRSCH eşit |
+| `ABRVW` | [`TVLV`](06-satis.md#tvlv) | ABRVW eşit |
+| `GFORM` | [`TVGF`](#tvgf) | GFORM eşit |
+| `KATR1` | [`TVK1`](#tvk1) | KATR1 eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_CUSTOMER`
 
@@ -625,6 +641,9 @@ Müşteri ana verileri (şirket kodu)
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 **Yayımlanmış CDS görünümü:** `I_CUSTOMERCOMPANY`
 
@@ -721,6 +740,27 @@ Müşteri ana verileri (satış alanı)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR eşit |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP eşit |
+| `KDGRP` | [`T151`](06-satis.md#t151) | KDGRP eşit |
+| `BZIRK` | [`T171`](06-satis.md#t171) | BZIRK eşit |
+| `KONDA` | [`T188`](06-satis.md#t188) | KONDA eşit |
+| `PLTYP` | [`T189`](06-satis.md#t189) | PLTYP eşit |
+| `KALKS` | [`TVKD`](#tvkd) | KALKS eşit |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 eşit |
+| `VSBED` | [`TVSB`](06-satis.md#tvsb) | VSBED eşit |
+| `KTGRD` | [`TVKT`](06-satis.md#tvkt) | KTGRD eşit |
+| `KVGR1` | [`TVV1`](06-satis.md#tvv1) | KVGR1 eşit |
+| `KKBER` | [`T014`](#t014) | KKBER eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+| `KVGR2` | [`TVV2`](06-satis.md#tvv2) | KVGR2 eşit |
+| `KVGR3` | [`TVV3`](06-satis.md#tvv3) | KVGR3 eşit |
+| `KVGR4` | [`TVV4`](06-satis.md#tvv4) | KVGR4 eşit |
+| `KVGR5` | [`TVV5`](06-satis.md#tvv5) | KVGR5 eşit |
+| `LPRIO` | [`TPRIO`](06-satis.md#tprio) | LPRIO eşit |
 
 **Yayımlanmış CDS görünümü:** `I_CUSTOMERSALESAREA`
 
@@ -755,6 +795,10 @@ Müşterinin muhatap rolleri
 | `KUNNR`, `VKORG`, `VTWEG`, `SPART` | [`KNVV`](#knvv) | Dört alan da eşit |
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW eşit |
 
 **Yayımlanmış CDS görünümü:** `I_CUSTSALESPARTNERFUNC`
 
@@ -970,6 +1014,10 @@ Satıcı ana verileri (genel)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
+| `KTOKK` | [`T077K`](#t077k) | KTOKK eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `BRSCH` | [`T016`](#t016) | BRSCH eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SUPPLIER`
 
@@ -1055,6 +1103,9 @@ Satıcı ana verileri (şirket kodu)
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `ZAHLS` | [`T008`](05-banka-odeme.md#t008) | ZAHLS eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SUPPLIERCOMPANY`
 
@@ -1113,6 +1164,10 @@ Satıcı ana verileri (satınalma organizasyonu)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 eşit |
+| `VSBED` | [`TVSB`](06-satis.md#tvsb) | VSBED eşit |
 
 **Yayımlanmış CDS görünümü:** `I_SUPPLIERPURCHASINGORG`
 
@@ -1248,6 +1303,12 @@ Merkezi adresler
 | `TOWNSHIP` | CHAR | 40 | Bucak ‡ |
 | `TOWNSHIP_CODE` | CHAR | 8 | Bucak kodu ‡ |
 | `TRANSPZONE` | CHAR | 10 | Taşıma bölgesi (rota belirlemede) ‡ |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TITLE` | [`TSAD3`](#tsad3) | TITLE eşit |
 
 ## ADR6
 
@@ -1482,6 +1543,22 @@ Müşteri açık kalemleri
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
 | `BUKRS`, `BELNR`, `GJAHR` | [`BKPF`](01-finans.md#bkpf) | Üç alan da eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KKBER` | [`T014`](#t014) | KKBER eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## BSAD
 
@@ -1663,6 +1740,22 @@ Müşteri kapatılmış kalemleri
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KKBER` | [`T014`](#t014) | KKBER eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## BSIK
 
@@ -1853,6 +1946,23 @@ Satıcı açık kalemleri
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
 | `BUKRS`, `BELNR`, `GJAHR` | [`BKPF`](01-finans.md#bkpf) | Üç alan da eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## BSAK
 
@@ -2042,6 +2152,23 @@ Satıcı kapatılmış kalemleri
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](05-banka-odeme.md#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
+| `MSCHL` | [`T040`](05-banka-odeme.md#t040) | MSCHL eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `UZAWE` | [`T042F`](05-banka-odeme.md#t042f) | UZAWE eşit |
 
 ## ADR12
 
@@ -2278,6 +2405,8 @@ Müşterinin ihtar verileri
 | `KUNNR`, `BUKRS` | [`KNB1`](#knb1) | İki alan da eşit |
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `MAHNA` | [`T047A`](05-banka-odeme.md#t047a) | MAHNA eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
 
 **Yayımlanmış CDS görünümü:** `I_CUSTOMERDUNNING`
 
@@ -2454,6 +2583,9 @@ Müşterinin kredi limiti (eski kredi yönetimi)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
+| `KKBER` | [`T014`](#t014) | KKBER eşit |
+| `GRUPP` | [`T035`](05-banka-odeme.md#t035) | GRUPP eşit |
+| `KDGRP` | [`T151`](06-satis.md#t151) | KDGRP eşit |
 
 ## KNVH
 
@@ -2484,6 +2616,9 @@ Müşteri hiyerarşisi
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
 | `KUNNR`, `VKORG`, `VTWEG`, `SPART` | [`KNVV`](#knvv) | Dört alan da eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## KNVI
 
@@ -2557,6 +2692,8 @@ Satıcının ihtar verileri
 | `LIFNR`, `BUKRS` | [`LFB1`](#lfb1) | İki alan da eşit |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `MAHNA` | [`T047A`](05-banka-odeme.md#t047a) | MAHNA eşit |
+| `MANSP` | [`T040S`](05-banka-odeme.md#t040s) | MANSP eşit |
 
 ## LFBW
 
@@ -2669,6 +2806,9 @@ Satıcının üretim yeri/alt grup bazında satınalma verileri
 | `LIFNR`, `EKORG` | [`LFM1`](#lfm1) | İki alan da eşit |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `INCO1` | [`TINC`](06-satis.md#tinc) | INCO1 eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
 
 ## LFZA
 
@@ -2772,6 +2912,12 @@ Kredi risk kategorileri
 | `CTLPC` | CHAR | 3 | Risk kategorisi |
 | `KKBER` | CHAR | 4 | Kredi kontrol alanı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KKBER` | [`T014`](#t014) | KKBER eşit |
+
 ## TB001
 
 İş ortağı grupları
@@ -2787,6 +2933,12 @@ Kredi risk kategorileri
 | `NRRNG` | CHAR | 2 | Numara aralığı |
 | `XEXST` | CHAR | 1 | Müşteri/satıcı ile aynı numara kullanılır * |
 | `KTOKD` | CHAR | 4 | Müşteri hesap grubu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOKD` | [`T077D`](#t077d) | KTOKD eşit |
 
 ## TB003
 
@@ -2921,6 +3073,8 @@ Satıcının muhatap rolleri
 | `LIFNR`, `EKORG` | [`LFM1`](#lfm1) | İki alan da eşit |
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `PARVW` | [`TPAR`](06-satis.md#tpar) | PARVW eşit |
 
 ## T014T
 
@@ -2959,6 +3113,12 @@ Sektör adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `BRSCH` | CHAR | 4 | Sektör anahtarı |
 | `BRTXT` | CHAR | 20 | Sektörün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BRSCH` | [`T016`](#t016) | BRSCH eşit |
 
 ## T077X
 
@@ -3019,6 +3179,12 @@ Satıcı hesap grubu adları
 | `ROLE` | CHAR | 4 | İş ortağı rolü (örneğin FLCU01: Müşteri, FLVN01: Satıcı) |
 | `RLTITL` | CHAR | 25 | Rolün kısa adı |
 | `RLTXT` | CHAR | 50 | Rolün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ROLE` | [`TB003`](#tb003) | ROLE eşit |
 
 ## TSAD3T
 
@@ -3248,6 +3414,8 @@ Müşterinin satış belgesi çıktı ayarları ‡
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## KNVL
 
@@ -3297,6 +3465,7 @@ Müşterinin sevkiyat bilgileri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KUNNR` | [`KNA1`](#kna1) | KUNNR eşit |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL eşit |
 
 ## LFAS
 
@@ -3318,6 +3487,7 @@ Satıcının diğer ülkelerdeki KDV numaraları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## LFAT
 
@@ -3371,6 +3541,12 @@ Sektör anahtarları ‡
 | `BU_GROUP` | CHAR | 4 | İş ortağı grubu |
 | `TXT15` | CHAR | 15 | Kısa ad |
 | `TXT40` | CHAR | 40 | Uzun metin |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BU_GROUP` | [`TB001`](#tb001) | BU_GROUP eşit |
 
 ## TB004
 
@@ -3483,6 +3659,7 @@ Satıcının tedarik bölgeleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](#lfa1) | LIFNR eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## LFEI
 
@@ -3571,6 +3748,7 @@ Açık kredi değerlerinin güncelleme günlüğü ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
+| `KKBER` | [`T014`](#t014) | KKBER eşit |
 
 ## BUT001
 
@@ -3598,6 +3776,7 @@ Açık kredi değerlerinin güncelleme günlüğü ‡
 |---|---|---|
 | `PARTNER` | [`BUT000`](#but000) | PARTNER eşit |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
 
 ## BUT052
 

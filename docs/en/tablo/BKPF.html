@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m0">Finance and General Ledger</a></nav>
 <h1><code>BKPF</code> table</h1>
 <p>Accounting document header. Part of the Finance and General Ledger module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p>Primary key: <code>MANDT, BUKRS, BELNR, GJAHR</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -114,7 +115,14 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS is equal</td></tr>
+<tr><td><code>BLART</code></td><td><a href="T003.html"><code>T003</code></a></td><td>BLART is equal</td></tr>
+<tr><td><code>CCINS</code></td><td><a href="TVCIN.html"><code>TVCIN</code></a></td><td>CCINS is equal</td></tr>
+<tr><td><code>FIKRS</code></td><td><a href="FM01.html"><code>FM01</code></a></td><td>FIKRS is equal</td></tr>
+<tr><td><code>KURST</code></td><td><a href="TCURV.html"><code>TCURV</code></a></td><td>KURST is equal</td></tr>
+<tr><td><code>RLDNR</code></td><td><a href="FINSC_LEDGER.html"><code>FINSC_LEDGER</code></a></td><td>RLDNR is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=VAT%20check">VAT check</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="ACDOCA.html"><code>ACDOCA</code></a>, <a href="BSEG.html"><code>BSEG</code></a>, <a href="BSET.html"><code>BSET</code></a>, <a href="BKDF.html"><code>BKDF</code></a>, <a href="VBKPF.html"><code>VBKPF</code></a>, <a href="BSAS.html"><code>BSAS</code></a>, <a href="BSEC.html"><code>BSEC</code></a>, <a href="BSIS.html"><code>BSIS</code></a>, <a href="WITH_ITEM.html"><code>WITH_ITEM</code></a>, <a href="TTYPT.html"><code>TTYPT</code></a>, <a href="BSID.html"><code>BSID</code></a>, <a href="BSIK.html"><code>BSIK</code></a>, <a href="FMIFIIT.html"><code>FMIFIIT</code></a></p>
 <h2>Released CDS view</h2>

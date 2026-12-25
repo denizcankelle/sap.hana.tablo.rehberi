@@ -141,6 +141,14 @@ Kontrol alanları
 | `PCACURTP` | CHAR | 2 | Kâr merkezi muhasebesinin para birimi türü ‡ |
 | `PCATRCUR` | CHAR | 1 | Kâr merkezinde işlem para birimi saklanır (X) ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `FIKRS` | [`FM01`](21-butce-fon.md#fm01) | FIKRS eşit |
+
 ## TKA02
 
 Şirket kodunun bağlı olduğu kontrol alanı
@@ -162,6 +170,7 @@ Kontrol alanları
 |---|---|---|
 | `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 **Yayımlanmış CDS görünümü:** `I_COMPANYCODE`
 
@@ -253,6 +262,11 @@ Masraf yerleri
 | `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `OBJNR` | [`JEST`](#jest) | OBJNR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
+| `KOSAR` | [`TKA05`](#tka05) | KOSAR eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_COSTCENTER`
 
@@ -279,6 +293,7 @@ Masraf yeri adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `KOSTL`, `DATBI` | [`CSKS`](#csks) | Üç alan da eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_COSTCENTERTEXT`
 
@@ -340,6 +355,15 @@ Kâr merkezleri
 | `VERAK_USER` | CHAR | 12 | Sorumlunun kullanıcı adı ‡ |
 | `WAERS` | CUKY | 5 | Para birimi ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+
 ## CEPCT
 
 Kâr merkezi adları
@@ -363,6 +387,7 @@ Kâr merkezi adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PRCTR`, `DATBI`, `KOKRS` | [`CEPC`](#cepc) | Üç alan da eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PROFITCENTERTEXT`
 
@@ -395,6 +420,14 @@ Masraf çeşitleri (kontrol alanı düzeyi)
 | `MSEHI` | UNIT | 3 | Ölçü birimi (iç gösterim) ‡ |
 | `USNAM` | CHAR | 12 | Kullanıcı ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `AUFNR` | [`AUFK`](#aufk) | AUFNR eşit |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
+
 ## CSKU
 
 Masraf çeşidi adları
@@ -411,6 +444,13 @@ Masraf çeşidi adları
 | `KSTAR` | CHAR | 10 | Masraf çeşidi |
 | `KTEXT` | CHAR | 20 | Kısa ad |
 | `LTEXT` | CHAR | 40 | Uzun ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KTOPL, KSTAR` | [`CSKA`](#cska) | İki alan da eşit |
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL eşit |
 
 **Yayımlanmış CDS görünümü:** `I_GLACCOUNTTEXT`
 
@@ -529,6 +569,13 @@ Siparişler: iç, üretim, bakım ve diğer siparişlerin ana kaydı
 | `OBJNR` | [`JEST`](#jest) | OBJNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
+| `ABKRS` | [`T549A`](14-insan-kaynaklari.md#t549a) | ABKRS eşit |
+| `IZWEK` | [`T087I`](04-duran-varlik.md#t087i) | IZWEK eşit |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
+| `UMWKZ` | [`T087K`](04-duran-varlik.md#t087k) | UMWKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_ORDER`
 
@@ -581,6 +628,14 @@ Kontrol belgesi başlığı
 | `VALDT` | DATS | 8 | Sabit valör tarihi ‡ |
 | `VARNR` | CHAR | 10 | Giriş ekranı varyantı ‡ |
 | `WSDAT` | DATS | 8 | Değerleme (kur) tarihi ‡ |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## COEP
 
@@ -679,6 +734,17 @@ Kontrol belgesi kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `BELNR` | [`COBK`](#cobk) | İki alan da eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
 
 ## JEST
 
@@ -711,6 +777,12 @@ Sistem durumlarının adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `TXT04` | CHAR | 4 | Durumun kısaltması |
 | `TXT30` | CHAR | 30 | Durumun adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISTAT` | [`TJ02`](#tj02) | ISTAT eşit |
 
 ## SETHEADER
 
@@ -929,6 +1001,7 @@ Sipariş/proje kapatma kuralının dağıtım satırları
 |---|---|---|
 | `AUFNR` | [`AUFK`](#aufk) | AUFNR eşit |
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR eşit |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
 
 ## COSP
 
@@ -995,6 +1068,11 @@ Birincil maliyet toplamları
 |---|---|---|
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
 
 ## COSS
 
@@ -1062,6 +1140,11 @@ Birincil maliyet toplamları
 |---|---|---|
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
 
 ## CSKA
 
@@ -1127,6 +1210,7 @@ Faaliyet türleri
 |---|---|---|
 | `KOKRS`, `LSTAR`, `DATBI` | [`CSLT`](#cslt) | Üç alan da eşit |
 | `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
 
 **Yayımlanmış CDS görünümü:** `I_COSTCENTERACTIVITYTYPE`
 
@@ -1147,6 +1231,13 @@ Masraf yeri ve masraf çeşidi bağlantısı
 | `KOSTL` | CHAR | 10 | Masraf yeri |
 | `KSTAR` | CHAR | 10 | Masraf çeşidi |
 | `MGEFL` | CHAR | 1 | Miktar da tutulsun (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
 
 ## CSSL
 
@@ -1174,6 +1265,8 @@ Masraf yerinin faaliyet türleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
 
 ## JCDS
 
@@ -1219,6 +1312,12 @@ Nesnenin durum profili
 | `OBTYP` | CHAR | 3 | Nesne kategorisi |
 | `STSMA` | CHAR | 8 | Durum profili |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](#tj20) | STSMA eşit |
+
 ## T003O
 
 İç sipariş ve üretim siparişi türleri
@@ -1240,6 +1339,7 @@ Nesnenin durum profili
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `AUART` | [`T003P`](#t003p) | AUART eşit |
+| `STSMA` | [`TJ20`](#tj20) | STSMA eşit |
 
 ## TJ30
 
@@ -1260,6 +1360,12 @@ Kullanıcı durumları
 | `STATP` | NUMC | 2 | Durum önceliği |
 | `BERSL` | CHAR | 8 | Yetki anahtarı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](#tj20) | STSMA eşit |
+
 ## TKA07
 
 Kontrol sürümünün mali yıl ayarları
@@ -1277,6 +1383,13 @@ Kontrol sürümünün mali yıl ayarları
 | `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
 | `VSPKZ` | CHAR | 1 | Sürüm kilitli |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
+
 ## TKA09
 
 Kontrol alanının sürümleri
@@ -1292,6 +1405,12 @@ Kontrol alanının sürümleri
 | `VERSN` | CHAR | 3 | Sürüm |
 | `ACTUAL` | CHAR | 1 | Fiili değer tutulur (X) |
 | `PLANNING` | CHAR | 1 | Plan değeri tutulur (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## TKA3A
 
@@ -1317,6 +1436,9 @@ Masraf çeşidinin varsayılan hesap tayini
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `AUFNR` | [`AUFK`](#aufk) | AUFNR eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
+| `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
 
 ## CSLT
 
@@ -1342,6 +1464,7 @@ Faaliyet türü adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `LSTAR`, `DATBI` | [`CSLA`](#csla) | Üç alan da eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_COSTCENTERACTIVITYTYPETEXT`
 
@@ -1380,6 +1503,12 @@ Sipariş türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `TXT` | CHAR | 30 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## TJ20T
 
 Durum profili adları
@@ -1394,6 +1523,12 @@ Durum profili adları
 | `STSMA` | CHAR | 8 | Durum profili |
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `TXT` | CHAR | 30 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](#tj20) | STSMA eşit |
 
 ## TJ30T
 
@@ -1434,6 +1569,13 @@ Kullanıcı durumu adları
 | `STAGR` | CHAR | 6 | İstatistiksel gösterge |
 | `BEZEI` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS, STAGR` | [`TKA03`](#tka03) | İki alan da eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+
 ## TKT05
 
 Masraf yeri türü adları
@@ -1449,6 +1591,12 @@ Masraf yeri türü adları
 | `KOSAR` | CHAR | 1 | Masraf yeri türü |
 | `KTEXT` | CHAR | 20 | Kısa ad |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOSAR` | [`TKA05`](#tka05) | KOSAR eşit |
+
 ## TKVST
 
 Kontrol sürümü adları
@@ -1463,6 +1611,12 @@ Kontrol sürümü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `VERSI` | CHAR | 3 | Sürüm |
 | `VTEXT` | CHAR | 30 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VERSI` | [`TKVS`](#tkvs) | VERSI eşit |
 
 ## CE1XXXX
 
@@ -1527,6 +1681,11 @@ Kârlılık analizi: fiili kalemler ‡
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
 | `PAOBJNR` | [`CE4XXXX`](#ce4xxxx) | PAOBJNR eşit |
+| `FKART` | [`TVFK`](06-satis.md#tvfk) | FKART eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## CE2XXXX
 
@@ -1560,6 +1719,7 @@ Kârlılık analizi: plan kalemleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## CE3XXXX
 
@@ -1592,6 +1752,7 @@ Kârlılık analizi: dönem toplamları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PAOBJNR` | [`CE4XXXX`](#ce4xxxx) | PAOBJNR eşit |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
 
 ## CE4XXXX
 
@@ -1636,6 +1797,13 @@ Kârlılık analizi: kârlılık segmentleri ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
+| `FKART` | [`TVFK`](06-satis.md#tvfk) | FKART eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR eşit |
+| `KDGRP` | [`T151`](06-satis.md#t151) | KDGRP eşit |
 
 ## AUAA
 
@@ -1671,6 +1839,7 @@ Hesaplaştırma belgesi: alıcı kalemleri ‡
 | `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
 | `AUFNR` | [`AUFK`](#aufk) | AUFNR eşit |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## AUAB
 
@@ -1759,6 +1928,12 @@ Hesaplaştırma belgesi: gönderen kalemleri ‡
 | `MEGBTR` | QUAN | 15,3 | Toplam miktar |
 | `BWASL` | CHAR | 3 | Varlık hareket türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## AUAV
 
 Hesaplaştırma belgesi: işlemler ‡
@@ -1785,6 +1960,8 @@ Hesaplaştırma belgesi: işlemler ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## CBPR
 
@@ -1817,6 +1994,8 @@ Hesaplaştırma belgesi: işlemler ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
 | `KOSTL` | [`CSKS`](#csks) | KOSTL eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## CBPT
 
@@ -1835,6 +2014,13 @@ Hesaplaştırma belgesi: işlemler ‡
 | `DATBI` | DATS | 8 | Geçerlilik bitişi |
 | `KTEXT` | CHAR | 20 | Kısa ad |
 | `LTEXT` | CHAR | 40 | Uzun ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS, PRZNR, DATBI` | [`CBPR`](#cbpr) | Üç alan da eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## CEPC_BUKRS
 
@@ -1858,6 +2044,7 @@ Kâr merkezinin şirket kodlarına tayini ‡
 |---|---|---|
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## COEJ
 
@@ -1888,6 +2075,8 @@ Kontrol belgesi: plan kalemleri ‡
 |---|---|---|
 | `KOKRS`, `BELNR` | [`COBK`](#cobk) | Alanların hepsi eşit |
 | `KOKRS`, `KSTAR` | [`CSKB`](#cskb) | Alanların hepsi eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COEJL
 
@@ -1915,6 +2104,8 @@ Kontrol belgesi: faaliyet türü plan kalemleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `BELNR` | [`COBK`](#cobk) | Alanların hepsi eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COEJR
 
@@ -1942,6 +2133,8 @@ Kontrol belgesi: istatistiksel gösterge plan kalemleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `BELNR` | [`COBK`](#cobk) | Alanların hepsi eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COEPB
 
@@ -1967,6 +2160,13 @@ Dönemsel kontrol kalemleri (sonuç analizi, yarı mamul) ‡
 | `WKGBTR` | CURR | 15,2 | Kontrol alanı para biriminde tutar |
 | `WTGBTR` | CURR | 15,2 | İşlem para biriminde tutar |
 | `TWAER` | CUKY | 5 | İşlem para birimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COEPL
 
@@ -1994,6 +2194,8 @@ Kontrol belgesi: faaliyet türü fiili kalemleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `BELNR` | [`COBK`](#cobk) | Alanların hepsi eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COEPR
 
@@ -2021,6 +2223,8 @@ Kontrol belgesi: istatistiksel gösterge fiili kalemleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `BELNR` | [`COBK`](#cobk) | Alanların hepsi eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COKA
 
@@ -2039,6 +2243,12 @@ Nesne ve masraf çeşidi kontrol bilgileri ‡
 | `HRKFT` | CHAR | 14 | Maliyet kökeni |
 | `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
 | `MGEFL` | CHAR | 1 | Miktar da tutulsun (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
 
 ## COKL
 
@@ -2085,6 +2295,13 @@ Birincil maliyet planlama bilgileri ‡
 | `TWAER` | CUKY | 5 | İşlem para birimi |
 | `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## COKS
 
 İkincil maliyet planlama bilgileri ‡
@@ -2109,6 +2326,13 @@ Birincil maliyet planlama bilgileri ‡
 | `BEKNZ` | CHAR | 1 | Borç/alacak göstergesi |
 | `TWAER` | CUKY | 5 | İşlem para birimi |
 | `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COOI
 
@@ -2177,6 +2401,12 @@ Taahhüt kalemleri (açık talep ve siparişler) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR eşit |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL eşit |
 
 ## COSB
 
@@ -2210,6 +2440,13 @@ Fark ve sonuç analizi toplamları ‡
 | `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
 | `MEG001` | QUAN | 15,3 | 1. dönem toplam miktarı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## COSL
 
 Faaliyet türü ve kapasite toplamları ‡
@@ -2231,6 +2468,12 @@ Faaliyet türü ve kapasite toplamları ‡
 | `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
 | `LST001` | QUAN | 15,3 | 1. dönem faaliyet miktarı |
 | `KAP001` | QUAN | 15,3 | 1. dönem kapasitesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COSR
 
@@ -2255,6 +2498,13 @@ Faaliyet türü ve kapasite toplamları ‡
 | `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
 | `SME001` | QUAN | 15,3 | 1. dönem istatistiksel gösterge değeri |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## COST
 
 Faaliyet fiyatları (tarifeler) ‡
@@ -2276,6 +2526,12 @@ Faaliyet fiyatları (tarifeler) ‡
 | `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
 | `TKG001` | CURR | 11,2 | 1. dönem toplam fiyatı |
 | `TKF001` | CURR | 11,2 | 1. dönem fiyatının sabit kısmı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## T811C
 
@@ -2356,6 +2612,12 @@ Dağıtım döngüsü segmentleri ‡
 | `STAGR` | CHAR | 6 | İstatistiksel gösterge |
 | `MSEHI` | UNIT | 3 | Ölçü birimi (iç gösterim) |
 | `GRTYP` | CHAR | 1 | Göstergenin türü (sabit değer veya toplam) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## TKA05
 
@@ -2444,6 +2706,12 @@ Kontrol alanının yıla bağlı ayarları ‡
 | `PCTRP` | CHAR | 1 | Kâr merkezi muhasebesi etkinlik göstergesi |
 | `KAEIN` | CHAR | 1 | Müşteri siparişleri kârlılık analizine aktarılır (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+
 ## COKEY
 
 Kontrol nesnesinin ek boyutları ‡
@@ -2497,6 +2765,14 @@ Kontrol işlemlerinin hata günlüğü ‡
 | `KOKRS` | CHAR | 4 | Kontrol alanı |
 | `WERKS` | CHAR | 4 | Üretim yeri |
 | `LOGSYS` | CHAR | 32 | Mantıksal sistem |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
 
 ## KANZ
 
@@ -2595,6 +2871,8 @@ Maliyet nesnesi ana kaydı ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## CKPHT
 
@@ -2671,6 +2949,12 @@ Kaynak (planlama) adları ‡
 | `LTEXT` | CHAR | 40 | Uzun ad |
 | `MCTXT` | CHAR | 20 | Arama metni (büyük harf) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+
 ## CBAR
 
 İş süreci türleri ‡
@@ -2731,6 +3015,12 @@ Hesaplaştırılan kalemler (değerlemesiz) ‡
 | `URZUO` | CHAR | 3 | Bağlantının sıra anahtarı |
 | `XSTOR` | CHAR | 1 | Ters kayıt göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+
 ## COEPBR
 
 Hesaplaştırılan kalemler (değerlenmiş) ‡
@@ -2749,6 +3039,12 @@ Hesaplaştırılan kalemler (değerlenmiş) ‡
 | `AFABE` | NUMC | 2 | Amortisman alanı |
 | `ANBTR` | CURR | 13,2 | Kaydedilen tutar |
 | `OBJNR` | CHAR | 22 | Nesne numarası (durum ve maliyet kayıtlarına bağlar) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
 
 ## COEPT
 
@@ -2784,6 +3080,8 @@ Fiyat kalemleri (dönem) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `BELNR`, `BUZEI` | [`COEP`](#coep) | Alanların hepsi eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COEJT
 
@@ -2821,6 +3119,8 @@ Fiyat kalemleri (mali yıl) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOKRS`, `BELNR`, `BUZEI`, `PERBL` | [`COEJ`](#coej) | Alanların hepsi eşit |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COSBD
 
@@ -2851,6 +3151,13 @@ Hesaplaştırılan sapma ve tahakkuk toplamları ‡
 | `WKGABG` | CURR | 15,2 | Hesaplaştırılan tutar (kontrol alanı para birimi) |
 | `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## COSLD
 
 Hesaplaştırılan faaliyet türü toplamları ‡
@@ -2871,6 +3178,12 @@ Hesaplaştırılan faaliyet türü toplamları ‡
 | `PERBL` | NUMC | 3 | Dönem bloğu |
 | `MEINH` | UNIT | 3 | Alternatif ölçü birimi |
 | `LSTABG` | QUAN | 15,3 | Hesaplaştırılan faaliyet miktarı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## COSPD
 
@@ -2900,6 +3213,13 @@ Hesaplaştırılan birincil maliyet toplamları ‡
 | `WOGABG` | CURR | 15,2 | Hesaplaştırılan tutar (nesne para birimi) |
 | `WKGABG` | CURR | 15,2 | Hesaplaştırılan tutar (kontrol alanı para birimi) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## COSSD
 
 Hesaplaştırılan ikincil maliyet toplamları ‡
@@ -2928,6 +3248,13 @@ Hesaplaştırılan ikincil maliyet toplamları ‡
 | `WOGABG` | CURR | 15,2 | Hesaplaştırılan tutar (nesne para birimi) |
 | `WKGABG` | CURR | 15,2 | Hesaplaştırılan tutar (kontrol alanı para birimi) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
+
 ## COKR
 
 İstatistiki göstergelerin kontrol verisi ‡
@@ -2949,6 +3276,13 @@ Hesaplaştırılan ikincil maliyet toplamları ‡
 | `VRGNG` | CHAR | 4 | İşlem (iş hareketi) |
 | `KALNR` | NUMC | 12 | Maliyet tahmini numarası |
 | `VARIANTE` | CHAR | 10 | Lojistik bilgi sistemi karakteristikleri |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT eşit |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## AUAI
 
@@ -2999,6 +3333,12 @@ Hesaplaşma belgesi toplamları ‡
 | `PAFBTR` | CURR | 15,2 | Sabit fiyat farkı |
 | `MEGBTR` | QUAN | 15,3 | Toplam miktar |
 | `MEFBTR` | QUAN | 15,3 | Sabit miktar |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG eşit |
 
 ## AUAY
 

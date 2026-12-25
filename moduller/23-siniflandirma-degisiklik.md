@@ -72,6 +72,14 @@ Mühendislik değişiklik ana kaydı ‡
 | `FLUSE` | CHAR | 1 | Değişiklik numarası kullanıldı (X) |
 | `ERLED` | CHAR | 1 | Belge tamamlandı (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AENST` | [`T419S`](09-uretim.md#t419s) | AENST eşit |
+| `CCART` | [`TCC11`](#tcc11) | CCART eşit |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
+
 ## AENV
 
 Değişiklik numarasında izin verilen nesne türleri ‡
@@ -259,6 +267,12 @@ Değişiklik türleri ‡
 | `OBJID` | NUMC | 8 | Nesne numarası |
 | `STSMA` | CHAR | 8 | Durum profili |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA eşit |
+
 ## TCC12
 
 Değişiklik türü adları ‡
@@ -273,6 +287,12 @@ Değişiklik türü adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `CCART` | NUMC | 3 | Değişiklik türü |
 | `CC12T` | CHAR | 40 | Değişiklik türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CCART` | [`TCC11`](#tcc11) | CCART eşit |
 
 ## CUCO
 
@@ -320,6 +340,8 @@ Konfigürasyon profili ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `AENNR` | [`AENR`](#aenr) | AENNR eşit |
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART eşit |
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
 
 ## CUOB
 
@@ -402,6 +424,7 @@ Nesne bağımlılığı adları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KNNUM` | [`CUKB`](#cukb) | KNNUM eşit |
+| `AENNR` | [`AENR`](#aenr) | AENNR eşit |
 
 ## CUKN
 
@@ -529,6 +552,12 @@ Sınıfın uzun metinleri ‡
 | `TXTID` | CHAR | 4 | Metin kimliği |
 | `TXTBZ` | CHAR | 40 | Uzun metin türü |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CLINT` | [`KLAH`](08-malzeme-stok.md#klah) | CLINT eşit |
+
 ## IBIB
 
 Kurulu makine parkı (IBase) başlığı ‡
@@ -617,6 +646,7 @@ Kurulu makine parkı bileşenleri ‡
 |---|---|---|
 | `AENNR` | [`AENR`](#aenr) | AENNR eşit |
 | `IBASE` | [`IBIB`](#ibib) | IBASE eşit |
+| `KLART` | [`TCLA`](08-malzeme-stok.md#tcla) | KLART eşit |
 
 ## IBINT
 
@@ -690,6 +720,12 @@ Kurulu makine parkının muhatap bağı ‡
 | `CRTIM` | DEC | 15 | Oluşturulma zamanı (UTC) |
 | `UPNAM` | CHAR | 12 | Son değiştiren kullanıcı |
 | `UPTIM` | DEC | 15 | Değişikliğin onaylandığı saat |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT eşit |
 
 ## IBSP
 
