@@ -142,6 +142,11 @@ Equipment master record
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR is equal |
+| `EQTYP` | [`T370T`](#t370t) | EQTYP is equal |
+| `EQART` | [`T370K`](#t370k) | EQART is equal |
+| `WARPL` | [`MPLA`](#mpla) | WARPL is equal |
+| `CUOBJ` | [`INOB`](08-malzeme-stok.md#inob) | CUOBJ is equal |
+| `MGANR` | [`BGMK`](#bgmk) | MGANR is equal |
 
 ## EQKT
 
@@ -218,6 +223,7 @@ Time segments of the equipment
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
 | `ILOAN` | [`ILOA`](#iloa) | ILOAN is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
 
 ## ILOA
 
@@ -282,6 +288,15 @@ Location and account assignment of the technical object
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR is equal |
+| `VKGRP` | [`TVKGR`](06-satis.md#tvkgr) | VKGRP is equal |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
 
 ## IFLOT
 
@@ -348,6 +363,11 @@ Functional locations
 |---|---|---|
 | `ILOAN` | [`ILOA`](#iloa) | ILOAN is equal |
 | `OBJNR` | [`JEST`](03-kontrol.md#jest) | OBJNR is equal |
+| `FLTYP` | [`T370F`](#t370f) | FLTYP is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
+| `EQART` | [`T370K`](#t370k) | EQART is equal |
+| `TPLKZ` | [`T370S`](#t370s) | TPLKZ is equal |
+| `TRPNR` | [`IRLOT`](#irlot) | TRPNR is equal |
 
 ## IFLOTX
 
@@ -400,6 +420,11 @@ Maintenance order header
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
+| `ILART` | [`T353I`](#t353i) | ILART is equal |
+| `WARPL` | [`MPLA`](#mpla) | WARPL is equal |
+| `ARTPR` | [`T356A`](#t356a) | ARTPR is equal |
 
 ## QMIH
 
@@ -428,6 +453,8 @@ Maintenance data of the notification
 |---|---|---|
 | `QMNUM` | [`QMEL`](10-kalite.md#qmel) | QMNUM is equal |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
 
 ## MPLA
 
@@ -482,6 +509,10 @@ Maintenance plan items
 | Field | Table | Condition |
 |---|---|---|
 | `WARPL` | [`MPLA`](#mpla) | WARPL is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
 
 ## BGMK
 
@@ -551,6 +582,7 @@ Serial number list of goods movements
 | `OBKNR` | [`OBJK`](#objk) | OBKNR is equal |
 | `MBLNR, MJAHR` | [`MKPF`](08-malzeme-stok.md#mkpf) | Both fields are equal |
 | `MBLNR, MJAHR, ZEILE` | [`MSEG`](08-malzeme-stok.md#mseg) | All three fields are equal |
+| `BWART` | [`T156`](08-malzeme-stok.md#t156) | BWART is equal |
 
 ## BGMP
 
@@ -572,6 +604,12 @@ Services covered by the master warranty
 | `MSEHI` | UNIT | 3 | Unit of measure (internal display) |
 | `DATUV` | DATS | 8 | Validity start |
 | `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MGANR` | [`BGMK`](#bgmk) | MGANR is equal |
 
 ## IHPA
 
@@ -732,6 +770,7 @@ Maintenance plan cycles
 | Field | Table | Condition |
 |---|---|---|
 | `WARPL` | [`MPLA`](#mpla) | WARPL is equal |
+| `POINT` | [`IMPTT`](#imptt) | POINT is equal |
 
 ## OBJK
 
@@ -775,6 +814,12 @@ Maintenance planner groups
 | `INGRP` | CHAR | 3 | Planner group |
 | `INNAM` | CHAR | 18 | Name of the planner group |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
+
 ## T350
 
 Maintenance order types
@@ -792,6 +837,14 @@ Maintenance order types
 | `QMART` | CHAR | 2 | Notification type (for example Q1: Customer complaint, M1: Maintenance request, M2: Malfunction report) * |
 | `SDAUART` | CHAR | 4 | Sales document type |
 | `SERVICE` | CHAR | 1 | Service order (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ILART` | [`T353I`](#t353i) | ILART is equal |
+| `ARTPR` | [`T356A`](#t356a) | ARTPR is equal |
+| `QMART` | [`TQ80`](10-kalite.md#tq80) | QMART is equal |
 
 ## T351
 
@@ -842,6 +895,7 @@ Maintenance revisions (shutdowns)
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
 
 ## T357
 
@@ -881,6 +935,12 @@ Functional location categories
 | `PARGR` | CHAR | 4 | Partner determination procedure |
 | `MPTYP` | CHAR | 2 | Measuring point category |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
+
 ## T353I_T
 
 Maintenance activity type names
@@ -895,6 +955,12 @@ Maintenance activity type names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `ILART` | CHAR | 3 | Maintenance activity type |
 | `ILATX` | CHAR | 30 | Name of the activity type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ILART` | [`T353I`](#t353i) | ILART is equal |
 
 ## T356_T
 
@@ -912,6 +978,12 @@ Maintenance priority names
 | `PRIOK` | CHAR | 1 | Priority |
 | `PRIOKX` | CHAR | 20 | Name of the priority |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ARTPR, PRIOK` | [`T356`](#t356) | Both fields are equal |
+
 ## T370F_T
 
 Functional location category names
@@ -926,6 +998,12 @@ Functional location category names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `FLTYP` | CHAR | 1 | Functional location category |
 | `TYPTX` | CHAR | 30 | Name of the category |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FLTYP` | [`T370F`](#t370f) | FLTYP is equal |
 
 ## T370K_T
 
@@ -942,6 +1020,12 @@ Technical object type names
 | `EQART` | CHAR | 10 | Object type |
 | `EARTX` | CHAR | 20 | Name of the object type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EQART` | [`T370K`](#t370k) | EQART is equal |
+
 ## T370U
 
 Equipment category names
@@ -956,6 +1040,12 @@ Equipment category names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `EQTYP` | CHAR | 1 | Equipment category (M: Machine, S: Serialized) * |
 | `TYPTX` | CHAR | 30 | Name of the category |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EQTYP` | [`T370T`](#t370t) | EQTYP is equal |
 
 ## EAPL
 
@@ -989,6 +1079,9 @@ Assignment of equipment to task lists ‡
 | Field | Table | Condition |
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
 
 ## EQBS
 
@@ -1013,6 +1106,7 @@ Stock data of the serial number ‡
 | Field | Table | Condition |
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `SOBKZ` | [`T148`](08-malzeme-stok.md#t148) | SOBKZ is equal |
 
 ## EQST
 
@@ -1041,6 +1135,7 @@ BOM link of the equipment ‡
 |---|---|---|
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN is equal |
 
 ## IFLOS
 
@@ -1068,6 +1163,7 @@ Alternative labels of the functional location ‡
 | Field | Table | Condition |
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
+| `TPLKZ` | [`T370S`](#t370s) | TPLKZ is equal |
 
 ## IRLOT
 
@@ -1090,6 +1186,13 @@ Reference functional locations ‡
 | `ERNAM` | CHAR | 12 | User who created the record |
 | `LVORM` | CHAR | 1 | Deletion flag (X: To be deleted) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TPLKZ` | [`T370S`](#t370s) | TPLKZ is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
+
 ## IRLOTX
 
 Reference functional location names ‡
@@ -1105,6 +1208,12 @@ Reference functional location names ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `PLTXT` | CHAR | 40 | Functional location description |
 | `KZLTX` | CHAR | 1 | Long text exists (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TRPNR` | [`IRLOT`](#irlot) | TRPNR is equal |
 
 ## PLWP
 
@@ -1130,6 +1239,14 @@ Maintenance task list: maintenance packages of the operations ‡
 | `AENNR` | CHAR | 12 | Change number |
 | `ANDAT` | DATS | 8 | Creation date |
 | `ANNAM` | CHAR | 12 | Created by user |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `STRAT` | [`T351`](#t351) | STRAT is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
 
 ## PMCO
 
@@ -1184,6 +1301,8 @@ Serial numbers in the sales document (header) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## T351P
 
@@ -1207,6 +1326,12 @@ Packages of the maintenance strategy ‡
 | `PUFFP` | NUMC | 3 | Previous tolerance |
 | `PUFFN` | NUMC | 3 | Subsequent tolerance |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STRAT` | [`T351`](#t351) | STRAT is equal |
+
 ## T351X
 
 Maintenance package names ‡
@@ -1223,6 +1348,12 @@ Maintenance package names ‡
 | `PAKET` | NUMC | 2 | Maintenance package |
 | `KTEX1` | CHAR | 30 | Name of the package |
 | `KZYK1` | CHAR | 2 | Short name of the cycle |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STRAT` | [`T351`](#t351) | STRAT is equal |
 
 ## T353I
 
@@ -1257,6 +1388,12 @@ Maintenance priorities ‡
 | `TAGEN` | NUMC | 2 | Time remaining until the end |
 | `EHTEN` | UNIT | 3 | Unit of the end time |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ARTPR` | [`T356A`](#t356a) | ARTPR is equal |
+
 ## T356A
 
 Priority types ‡
@@ -1284,6 +1421,12 @@ Priority type names ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `ARTPR` | CHAR | 2 | Priority type |
 | `ARTPRX` | CHAR | 20 | Name of the priority type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ARTPR` | [`T356A`](#t356a) | ARTPR is equal |
 
 ## T370K
 
@@ -1329,6 +1472,12 @@ Equipment categories ‡
 | `NUMKE` | CHAR | 2 | External number range |
 | `STSMA` | CHAR | 8 | Status profile |
 | `PARGR` | CHAR | 4 | Partner determination procedure |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](03-kontrol.md#tj20) | STSMA is equal |
 
 ## T399I
 
@@ -1398,6 +1547,9 @@ Assignment of the functional location to task lists ‡
 | Field | Table | Condition |
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR is equal |
 
 ## TPST
 
@@ -1426,6 +1578,7 @@ BOM link of the functional location ‡
 |---|---|---|
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN is equal |
 
 ## HIKO
 
@@ -1498,6 +1651,15 @@ Historical maintenance order header ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
+| `ARTPR` | [`T356A`](#t356a) | ARTPR is equal |
+| `ILOAN` | [`ILOA`](#iloa) | ILOAN is equal |
+| `IWERK` | [`T399I`](#t399i) | IWERK is equal |
+| `WARPL` | [`MPLA`](#mpla) | WARPL is equal |
+| `ILART` | [`T353I`](#t353i) | ILART is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
+| `WAPOS` | [`MPOS`](#mpos) | WAPOS is equal |
 
 ## HIVG
 
@@ -1571,6 +1733,15 @@ Historical maintenance order operation ‡
 |---|---|---|
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | Both fields are equal |
+| `PLNTY` | [`TCA01`](09-uretim.md#tca01) | PLNTY is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR is equal |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
+| `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
 
 ## SER04
 
@@ -1589,6 +1760,12 @@ Inspection lot serial number header ‡
 | `UZEIT` | TIMS | 6 | Time / hours |
 | `ANZSN` | INT4 | 10 | Number of serial numbers |
 | `VORGANG` | CHAR | 4 | Serial number procedure |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRUEFLOS` | [`QALS`](10-kalite.md#qals) | PRUEFLOS is equal |
 
 ## SER05
 
@@ -1632,6 +1809,12 @@ Handling unit serial number header ‡
 | `UZEIT` | TIMS | 6 | Time / hours |
 | `ANZSN` | INT4 | 10 | Number of serial numbers |
 | `VORGANG` | CHAR | 4 | Serial number procedure |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VENUM` | [`VEKP`](13-depo.md#vekp) | VENUM is equal |
 
 ## SER07
 
@@ -1685,6 +1868,8 @@ Purchase order serial number header ‡
 | Field | Table | Condition |
 |---|---|---|
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP is equal |
 
 ## SER09
 
@@ -1714,6 +1899,7 @@ Purchase requisition serial number header ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BANFN` | [`EBAN`](07-satinalma.md#eban) | BANFN is equal |
+| `PSTYP` | [`T163`](07-satinalma.md#t163) | PSTYP is equal |
 
 ## SERI
 
@@ -1746,6 +1932,7 @@ Serial numbers ‡
 |---|---|---|
 | `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
 
 ## BGMS
 
@@ -1764,6 +1951,12 @@ Warranty master record item texts ‡
 | `POSTX` | CHAR | 40 | Text of the warranty item |
 | `KZLTX` | CHAR | 1 | Long text exists (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MGANR, POSNM` | [`BGMP`](#bgmp) | Both fields are equal |
+
 ## BGMT
 
 Warranty master record texts ‡
@@ -1779,6 +1972,12 @@ Warranty master record texts ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `GAKTX` | CHAR | 40 | Warranty text |
 | `KZLTX` | CHAR | 1 | Long text exists (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MGANR` | [`BGMK`](#bgmk) | MGANR is equal |
 
 ## BGMZ
 
@@ -1800,6 +1999,12 @@ Warranty counters ‡
 | `GAZWT` | FLTP | 16,16 | Limit value of the counter |
 | `RECDU` | UNIT | 3 | Unit of the value entered |
 | `EXPON` | INT2 | 5 | Base-10 exponent in the display |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MGANR` | [`BGMK`](#bgmk) | MGANR is equal |
 
 ## IHSG
 
@@ -1839,6 +2044,7 @@ Work permits of the maintenance object ‡
 | `EQUNR` | [`EQUI`](#equi) | EQUNR is equal |
 | `TPLNR` | [`IFLOT`](#iflot) | TPLNR is equal |
 | `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR is equal |
+| `PLNTY, PLNNR, PLNAL` | [`PLKO`](09-uretim.md#plko) | All three fields are equal |
 
 ## HIMA
 
@@ -1884,6 +2090,10 @@ Maintenance order history: materials ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `SAKNR` | [`SKB1`](01-finans.md#skb1) | SAKNR is equal |
+| `WERKS, LGORT` | [`T001L`](08-malzeme-stok.md#t001l) | Both fields are equal |
+| `POSTP` | [`T418`](09-uretim.md#t418) | POSTP is equal |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
 
 ## INET
 
@@ -1932,3 +2142,9 @@ Names of maintenance object links ‡
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `KANXT` | CHAR | 40 | Name of the link |
 | `KZLTX` | CHAR | 1 | Long text exists (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KANTE` | [`INET`](#inet) | KANTE is equal |

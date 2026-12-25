@@ -25,8 +25,13 @@
 <tr><td><code>STSMA</code></td><td>Durum profili</td><td>CHAR (8)</td></tr>
 <tr><td><code>QMART</code></td><td>Bildirim türü (örneğin Q1: Müşteri şikâyeti, M1: Bakım talebi, M2: Arıza bildirimi) *</td><td>CHAR (2)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STSMA</code></td><td><a href="TJ20.html"><code>TJ20</code></a></td><td>STSMA eşit</td></tr>
+<tr><td><code>QMART</code></td><td><a href="TQ80.html"><code>TQ80</code></a></td><td>QMART eşit</td></tr>
+</tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="QMAT.html"><code>QMAT</code></a></p>
+<p><a href="QMAT.html"><code>QMAT</code></a>, <a href="TQ30T.html"><code>TQ30T</code></a></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/10-kalite.md#tq30">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>

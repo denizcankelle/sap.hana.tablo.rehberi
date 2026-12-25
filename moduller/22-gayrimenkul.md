@@ -419,6 +419,7 @@ Sözleşme koşulu: organizasyon ataması ‡
 |---|---|---|
 | `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
 | `INTRENO` | [`VICNCN`](#vicncn) | INTRENO eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
 
 ## VITMPY
 

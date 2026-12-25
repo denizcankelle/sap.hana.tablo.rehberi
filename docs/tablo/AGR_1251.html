@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m16">Yetki, Entegrasyon ve Arka Plan İşleri</a></nav>
 <h1><code>AGR_1251</code> tablosu</h1>
 <p>Rollerin yetki değerleri. SAP S/4HANA veritabanında, Yetki, Entegrasyon ve Arka Plan İşleri modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 1 hazır sorgu var</a></p>
 <p class="not">Rolün yetki değerleridir. Rolün menüsündeki işlem kodları ayrı bir tabloda tutulur.</p>
 <p>Birincil anahtar: <code>MANDT, AGR_NAME, COUNTER</code></p>
 <h2>Alanlar</h2>
@@ -32,6 +33,12 @@
 <tr><td><code>MODIFIED</code></td><td>Değiştirilme durumu</td><td>CHAR (1)</td></tr>
 <tr><td><code>DELETED</code></td><td>Etkin değil (X)</td><td>CHAR (1)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AGR_NAME</code></td><td><a href="AGR_DEFINE.html"><code>AGR_DEFINE</code></a></td><td>AGR_NAME eşit</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Kritik%20yetkiler">Kritik yetkiler</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/17-yetki-ve-entegrasyon.md#agr_1251">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>

@@ -209,6 +209,7 @@ Banka ana verileri
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
 
 ## REGUP
 
@@ -249,6 +250,7 @@ Banka ana verileri
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
 
 ## FEBKO
 
@@ -286,6 +288,7 @@ Elektronik banka ekstresi başlığı
 |---|---|---|
 | `BUKRS`, `HBKID`, `HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## FEBEP
 
@@ -320,6 +323,7 @@ Elektronik banka ekstresi kalemleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KUKEY` | [`FEBKO`](#febko) | KUKEY eşit |
+| `VGINT` | [`T028D`](#t028d) | VGINT eşit |
 
 ## BKORM
 
@@ -396,6 +400,7 @@ Muhasebe yazışma talepleri (hesap özeti, mutabakat)
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
 
 ## PAYRQ
 
@@ -425,6 +430,9 @@ Muhasebe yazışma talepleri (hesap özeti, mutabakat)
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
 
 ## REGUT
 
@@ -452,6 +460,12 @@ Muhasebe yazışma talepleri (hesap özeti, mutabakat)
 | `DWDAT` | DATS | 8 | Dosyanın indirildiği tarih |
 | `DWUSR` | CHAR | 12 | Dosyayı indiren kullanıcı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
+
 ## REGUV
 
 Ödeme programı çalıştırmaları
@@ -468,6 +482,12 @@ Muhasebe yazışma talepleri (hesap özeti, mutabakat)
 | `XVORE` | CHAR | 1 | Ödeme önerisi oluşturuldu |
 | `XECHT` | CHAR | 1 | Ödeme çalıştırması yapıldı |
 | `KURST` | CHAR | 4 | Kur türü (M: Ortalama) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST eşit |
 
 ## T028B
 
@@ -508,6 +528,12 @@ Banka işlem kodunun kayıt kuralı
 | `VOZPM` | CHAR | 1 | Tutarın işareti (+ veya -) |
 | `VGINT` | CHAR | 4 | Kayıt kuralı |
 | `INTAG` | NUMC | 3 | Yorumlama algoritması |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VGINT` | [`T028D`](#t028d) | VGINT eşit |
 
 ## T040
 
@@ -566,6 +592,12 @@ Banka işlem kodunun kayıt kuralı
 | `ZFORN` | CHAR | 16 | Ödeme formu |
 | `XEIPO` | CHAR | 1 | Kalem başına ayrı ödeme |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
+
 ## T042I
 
 Ödeme yönteminin banka hesabı
@@ -583,6 +615,12 @@ Banka işlem kodunun kayıt kuralı
 | `WAERS` | CUKY | 5 | Para birimi |
 | `HKTID` | CHAR | 5 | Kendi banka hesabımızın kısa anahtarı |
 | `UKONT` | CHAR | 10 | Bankanın ara (alt) hesabı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
 
 ## T042Z
 
@@ -603,6 +641,13 @@ Banka işlem kodunun kayıt kuralı
 | `XSCHK` | CHAR | 1 | Çek ile ödeme (X) |
 | `XSEPA` | CHAR | 1 | SEPA ödemesi (X) |
 | `XIBAN` | CHAR | 1 | IBAN zorunlu (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
 
 ## T047
 
@@ -641,6 +686,12 @@ Banka işlem kodunun kayıt kuralı
 | `VERTG` | NUMC | 3 | Gecikme günü |
 | `XZINS` | CHAR | 1 | Faiz göstergesi * |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA eşit |
+
 ## T047C
 
 İhtar ücretleri
@@ -658,6 +709,12 @@ Banka işlem kodunun kayıt kuralı
 | `MAHNB` | CURR |  | Tutar sınırı |
 | `MAHNG` | CURR |  | İhtar ücreti |
 | `MAHNP` | DEC | 5,2 | İhtar ücreti yüzdesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA eşit |
 
 ## T053R
 
@@ -754,6 +811,12 @@ Kasa defteri belge kalemleri
 | `KOSTL` | CHAR | 10 | Masraf yeri |
 | `POSITION_TEXT` | CHAR | 50 | Kalem metni |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+
 ## TIBAN
 
 Banka hesaplarının IBAN numaraları
@@ -811,6 +874,12 @@ Banka ekstresi açıklama satırları
 | `ZAHLS` | CHAR | 1 | Ödeme blokajı |
 | `TEXTL` | CHAR | 30 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZAHLS` | [`T008`](#t008) | ZAHLS eşit |
+
 **Yayımlanmış CDS görünümü:** `I_PAYMENTBLOCKINGREASON`
 
 ## T012T
@@ -836,6 +905,7 @@ Banka hesabı adları
 |---|---|---|
 | `BUKRS`, `HBKID`, `HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T040A
 
@@ -852,6 +922,12 @@ Banka hesabı adları
 | `MSCHL` | CHAR | 1 | İhtar anahtarı |
 | `TEXT1` | CHAR | 50 | İhtar anahtarının adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MSCHL` | [`T040`](#t040) | MSCHL eşit |
+
 ## T047T
 
 İhtar prosedürü adları
@@ -867,6 +943,12 @@ Banka hesabı adları
 | `MAHNA` | CHAR | 4 | İhtar prosedürü |
 | `TEXTM` | CHAR | 60 | İhtar prosedürünün adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA eşit |
+
 ## T048T
 
 Yazışma türü adları
@@ -880,6 +962,12 @@ Yazışma türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `EVENT` | CHAR | 5 | Yazışma türü |
 | `LTEXT` | CHAR | 40 | Uzun ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EVENT` | [`T048`](#t048) | EVENT eşit |
 
 ## T053S
 
@@ -1084,6 +1172,14 @@ Banka ekstresi: kapatma ölçütleri ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
+| `BSCHL` | [`TBSL`](01-finans.md#tbsl) | BSCHL eşit |
+| `MSCHL` | [`T040`](#t040) | MSCHL eşit |
+| `MANSP` | [`T040S`](#t040s) | MANSP eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
 
 ## MHNK
 
@@ -1136,6 +1232,9 @@ Banka ekstresi: kapatma ölçütleri ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `MAHNA` | [`T047A`](#t047a) | MAHNA eşit |
+| `MANSP` | [`T040S`](#t040s) | MANSP eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## PCEC
 
@@ -1156,6 +1255,12 @@ Banka ekstresi: kapatma ölçütleri ‡
 | `CHECT` | CHAR | 13 | Çek numarası |
 | `CHECL` | CHAR | 13 | Son kullanılan çek numarası |
 | `ZWELS` | CHAR | 10 | Ödeme yöntemleri |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
 
 ## REGUS
 
@@ -1231,6 +1336,12 @@ Banka ekstresi: kapatma ölçütleri ‡
 | `RANGF` | NUMC | 5 | Bankanın sırası |
 | `HBKID` | CHAR | 5 | Kendi bankamızın kısa anahtarı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
+
 ## T042D
 
 Ödeme programı: banka hesabındaki kullanılabilir tutar ‡
@@ -1257,6 +1368,8 @@ Banka ekstresi: kapatma ölçütleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T047D
 
@@ -1351,6 +1464,12 @@ Yazışma türleri
 | `VOIDR` | NUMC | 2 | Çek iptal nedeni |
 | `VOIDT` | CHAR | 50 | İptal nedeninin adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VOIDR` | [`TVOID`](#tvoid) | VOIDR eşit |
+
 ## FEBVW
 
 Elektronik banka ekstresinin yönetim kayıtları ‡
@@ -1413,6 +1532,8 @@ Elektronik banka ekstresinin yönetim kayıtları ‡
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
+| `UZAWE` | [`T042F`](#t042f) | UZAWE eşit |
 
 ## REGUPO
 
@@ -1461,6 +1582,12 @@ Nakit planlama grupları ‡
 | `DATYP` | CHAR | 2 | Tarih türü |
 | `EBENE` | CHAR | 2 | Nakit planlama düzeyi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EBENE` | [`T036`](#t036) | EBENE eşit |
+
 ## T036
 
 Nakit planlama düzeyleri ‡
@@ -1494,6 +1621,12 @@ Nakit planlama türleri ‡
 | `ARCHK` | CHAR | 1 | Arşivleme kategorisi |
 | `NUMKR` | CHAR | 2 | Numara aralığı |
 | `AUSWA` | CHAR | 64 | Alan seçimi kontrolü |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EBENE` | [`T036`](#t036) | EBENE eşit |
 
 ## T042B
 
@@ -1582,6 +1715,12 @@ Nakit planlama türleri ‡
 | `UZAWE` | CHAR | 2 | Ödeme yöntemi eki |
 | `TXT30` | CHAR | 30 | Ödeme yöntemi ekinin adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `UZAWE` | [`T042F`](#t042f) | UZAWE eşit |
+
 ## T042V
 
 Ödeme programında valör tarihi ‡
@@ -1609,6 +1748,8 @@ Nakit planlama türleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T042W
 
@@ -1624,6 +1765,12 @@ Nakit planlama türleri ‡
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `ZLSCH` | CHAR | 1 | Ödeme yöntemi |
 | `WAERS` | CUKY | 5 | Para birimi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T042L
 
@@ -1643,6 +1790,12 @@ Banka işlem kodu adları ‡
 | `BANKL` | CHAR | 15 | Banka anahtarı |
 | `BKTCD` | CHAR | 2 | Banka işlem kodu |
 | `TXT25` | CHAR | 25 | Ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## T042S
 
@@ -1664,6 +1817,12 @@ Banka işlem kodu adları ‡
 | `SPES1` | CURR | 11,2 | Masraf tutarı 1 |
 | `SPES2` | CURR | 11,2 | Masraf tutarı 2 |
 | `BETRG_R` | CURR | 13,2 | Ödeme tutarı üst sınırı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ZBUKR` | [`T042B`](#t042b) | ZBUKR eşit |
 
 ## T012A
 
@@ -1690,6 +1849,8 @@ Banka hesaplarının ödeme yöntemine atanması ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T012C
 
@@ -1718,6 +1879,8 @@ Banka masraf koşulları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T012D
 
@@ -1745,6 +1908,7 @@ Ana bankanın elektronik ödeme (DME) verileri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T045E
 
@@ -1772,6 +1936,8 @@ Senetlerin elektronik gönderim ayarları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T045T
 
@@ -1796,6 +1962,8 @@ Elektronik gönderim talimat metinleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T047A
 
@@ -1864,6 +2032,12 @@ Elektronik gönderim talimat metinleri ‡
 | `MINPR` | NUMC | 5 | Asgari yüzde |
 | `MINZS` | NUMC | 9 | Faiz için asgari tutar |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MAHNA` | [`T047A`](#t047a) | MAHNA eşit |
+
 ## T028A
 
 Banka ekstresi yükleme verisi ‡
@@ -1926,6 +2100,12 @@ Banka ekstresi iç işlem türü adları ‡
 | `VGINT` | CHAR | 4 | Kayıt kuralı |
 | `TXT20` | CHAR | 40 | İşlemin adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VGINT` | [`T028D`](#t028d) | VGINT eşit |
+
 ## T028H
 
 Elle girilen ekstre için işlem kodları ‡
@@ -1946,6 +2126,12 @@ Elle girilen ekstre için işlem kodları ‡
 | `VORGA` | CHAR | 8 | Bütçe türü |
 | `INTAG` | NUMC | 3 | Yorumlama algoritması |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VGINT` | [`T028D`](#t028d) | VGINT eşit |
+
 ## T028I
 
 Elle girilen ekstre işlem adları ‡
@@ -1962,6 +2148,12 @@ Elle girilen ekstre işlem adları ‡
 | `VGMAN` | CHAR | 4 | Elle ekstre işlemi |
 | `VOZPM` | CHAR | 1 | Tutarın işareti (+ veya -) |
 | `TXT20` | CHAR | 40 | Hesap kısa adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VTYPM, VGMAN, VOZPM` | [`T028H`](#t028h) | Üç alan da eşit |
 
 ## T028P
 
@@ -1992,6 +2184,8 @@ Ekstre açıklamasında arama dizgeleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `BUKRS, HBKID, HKTID` | [`T012K`](#t012k) | Üç alan da eşit |
+| `BUKRS, HBKID` | [`T012`](#t012) | İki alan da eşit |
 
 ## T028V
 
@@ -2020,6 +2214,12 @@ Banka ekstresi işlem türü adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `VGTYP` | CHAR | 8 | Banka ekstresi işlem türü |
 | `VGTXT` | CHAR | 40 | İşlem türünün adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VGTYP` | [`T028V`](#t028v) | VGTYP eşit |
 
 ## T028X
 
@@ -2142,6 +2342,12 @@ Muhasebe yazışma istekleri ‡
 | `DATAB` | DATS | 8 | Geçerlilik başlangıcı |
 | `DATBI` | DATS | 8 | Geçerlilik bitişi |
 | `AUSGDAT` | DATS | 8 | Kartın veriliş tarihi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CCINS` | [`TVCIN`](06-satis.md#tvcin) | CCINS eşit |
 
 ## TCCLT
 

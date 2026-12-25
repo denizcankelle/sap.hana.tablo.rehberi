@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m16">Authorizations, Integration and Background Jobs</a></nav>
 <h1><code>AGR_1251</code> table</h1>
 <p>Authorization values of roles. Part of the Authorizations, Integration and Background Jobs module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">The authorization values of the role. The transaction codes in the role menu are kept in a separate table.</p>
 <p>Primary key: <code>MANDT, AGR_NAME, COUNTER</code></p>
 <h2>Fields</h2>
@@ -32,6 +33,12 @@
 <tr><td><code>MODIFIED</code></td><td>Change status</td><td>CHAR (1)</td></tr>
 <tr><td><code>DELETED</code></td><td>Not active (X)</td><td>CHAR (1)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AGR_NAME</code></td><td><a href="AGR_DEFINE.html"><code>AGR_DEFINE</code></a></td><td>AGR_NAME is equal</td></tr>
+</tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Critical%20authorizations">Critical authorizations</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/17-yetki-ve-entegrasyon.md#agr_1251">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>

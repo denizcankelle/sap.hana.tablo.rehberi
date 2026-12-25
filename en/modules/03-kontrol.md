@@ -139,6 +139,14 @@ Controlling areas
 | `PCACURTP` | CHAR | 2 | Currency type of profit center accounting ‡ |
 | `PCATRCUR` | CHAR | 1 | Transaction currency is stored in the profit center (X) ‡ |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `FIKRS` | [`FM01`](21-butce-fon.md#fm01) | FIKRS is equal |
+
 ## TKA02
 
 Controlling area assigned to the company code
@@ -160,6 +168,7 @@ Controlling area assigned to the company code
 |---|---|---|
 | `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## CSKS
 
@@ -249,6 +258,11 @@ Cost centers
 | `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `OBJNR` | [`JEST`](#jest) | OBJNR is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
+| `KOSAR` | [`TKA05`](#tka05) | KOSAR is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 
 ## CSKT
 
@@ -273,6 +287,7 @@ Cost center names
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, KOSTL, DATBI` | [`CSKS`](#csks) | All three fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## CEPC
 
@@ -330,6 +345,15 @@ Profit centers
 | `VERAK_USER` | CHAR | 12 | User name of the person responsible ‡ |
 | `WAERS` | CUKY | 5 | Currency ‡ |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
+
 ## CEPCT
 
 Profit center names
@@ -353,6 +377,7 @@ Profit center names
 | Field | Table | Condition |
 |---|---|---|
 | `PRCTR, DATBI, KOKRS` | [`CEPC`](#cepc) | All three fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## CSKB
 
@@ -381,6 +406,14 @@ Cost elements (controlling area level)
 | `MSEHI` | UNIT | 3 | Unit of measure (internal display) ‡ |
 | `USNAM` | CHAR | 12 | User ‡ |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `AUFNR` | [`AUFK`](#aufk) | AUFNR is equal |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
+
 ## CSKU
 
 Cost element names
@@ -397,6 +430,13 @@ Cost element names
 | `KSTAR` | CHAR | 10 | Cost element |
 | `KTEXT` | CHAR | 20 | Short name |
 | `LTEXT` | CHAR | 40 | Long name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KTOPL, KSTAR` | [`CSKA`](#cska) | Both fields are equal |
+| `KTOPL` | [`T004`](01-finans.md#t004) | KTOPL is equal |
 
 ## AUFK
 
@@ -513,6 +553,13 @@ Orders: master record of internal, production, maintenance and other orders
 | `OBJNR` | [`JEST`](#jest) | OBJNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
+| `ABKRS` | [`T549A`](14-insan-kaynaklari.md#t549a) | ABKRS is equal |
+| `IZWEK` | [`T087I`](04-duran-varlik.md#t087i) | IZWEK is equal |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
+| `UMWKZ` | [`T087K`](04-duran-varlik.md#t087k) | UMWKZ is equal |
 
 ## COBK
 
@@ -563,6 +610,14 @@ Controlling document header
 | `VALDT` | DATS | 8 | Fixed value date ‡ |
 | `VARNR` | CHAR | 10 | Entry screen variant ‡ |
 | `WSDAT` | DATS | 8 | Valuation (exchange rate) date ‡ |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
 
 ## COEP
 
@@ -661,6 +716,17 @@ Controlling document line items
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, BELNR` | [`COBK`](#cobk) | Both fields are equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
 
 ## JEST
 
@@ -693,6 +759,12 @@ Names of system statuses
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `TXT04` | CHAR | 4 | Abbreviation of the status |
 | `TXT30` | CHAR | 30 | Name of the status |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISTAT` | [`TJ02`](#tj02) | ISTAT is equal |
 
 ## SETHEADER
 
@@ -903,6 +975,7 @@ Distribution rules of the order/project settlement rule
 |---|---|---|
 | `AUFNR` | [`AUFK`](#aufk) | AUFNR is equal |
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR is equal |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
 
 ## COSP
 
@@ -969,6 +1042,11 @@ Primary cost totals
 |---|---|---|
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
 
 ## COSS
 
@@ -1036,6 +1114,11 @@ Secondary cost totals
 |---|---|---|
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+| `SEGMENT` | [`FAGL_SEGM`](01-finans.md#fagl_segm) | SEGMENT is equal |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER is equal |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR is equal |
 
 ## CSKA
 
@@ -1099,6 +1182,7 @@ Activity types
 |---|---|---|
 | `KOKRS, LSTAR, DATBI` | [`CSLT`](#cslt) | All three fields are equal |
 | `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
 
 ## CSSK
 
@@ -1117,6 +1201,13 @@ Link between cost center and cost element
 | `KOSTL` | CHAR | 10 | Cost center |
 | `KSTAR` | CHAR | 10 | Cost element |
 | `MGEFL` | CHAR | 1 | Quantity is also recorded (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
 
 ## CSSL
 
@@ -1144,6 +1235,8 @@ Activity types of the cost center
 | Field | Table | Condition |
 |---|---|---|
 | `OBJNR` | [`JSTO`](#jsto) | OBJNR is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
 
 ## JCDS
 
@@ -1189,6 +1282,12 @@ Status profile of the object
 | `OBTYP` | CHAR | 3 | Object category |
 | `STSMA` | CHAR | 8 | Status profile |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](#tj20) | STSMA is equal |
+
 ## T003O
 
 Internal order and production order types
@@ -1210,6 +1309,7 @@ Internal order and production order types
 | Field | Table | Condition |
 |---|---|---|
 | `AUART` | [`T003P`](#t003p) | AUART is equal |
+| `STSMA` | [`TJ20`](#tj20) | STSMA is equal |
 
 ## TJ30
 
@@ -1230,6 +1330,12 @@ User statuses
 | `STATP` | NUMC | 2 | Status priority |
 | `BERSL` | CHAR | 8 | Authorization key |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](#tj20) | STSMA is equal |
+
 ## TKA07
 
 Fiscal year settings of the controlling version
@@ -1247,6 +1353,13 @@ Fiscal year settings of the controlling version
 | `KURST` | CHAR | 4 | Exchange rate type (M: Average) |
 | `VSPKZ` | CHAR | 1 | Version is locked |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `KURST` | [`TCURV`](15-genel.md#tcurv) | KURST is equal |
+
 ## TKA09
 
 Versions of the controlling area
@@ -1262,6 +1375,12 @@ Versions of the controlling area
 | `VERSN` | CHAR | 3 | Version |
 | `ACTUAL` | CHAR | 1 | Actual value is kept (X) |
 | `PLANNING` | CHAR | 1 | Plan value is kept (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## TKA3A
 
@@ -1287,6 +1406,9 @@ Default account assignment of the cost element
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `AUFNR` | [`AUFK`](#aufk) | AUFNR is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
+| `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
 
 ## CSLT
 
@@ -1312,6 +1434,7 @@ Activity type names
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, LSTAR, DATBI` | [`CSLA`](#csla) | All three fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## T003P
 
@@ -1348,6 +1471,12 @@ Transaction (business transaction) names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `TXT` | CHAR | 30 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## TJ20T
 
 Status profile names
@@ -1362,6 +1491,12 @@ Status profile names
 | `STSMA` | CHAR | 8 | Status profile |
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `TXT` | CHAR | 30 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STSMA` | [`TJ20`](#tj20) | STSMA is equal |
 
 ## TJ30T
 
@@ -1402,6 +1537,13 @@ Statistical key figure names
 | `STAGR` | CHAR | 6 | Statistical key figure |
 | `BEZEI` | CHAR | 20 | Description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS, STAGR` | [`TKA03`](#tka03) | Both fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+
 ## TKT05
 
 Cost center category names
@@ -1417,6 +1559,12 @@ Cost center category names
 | `KOSAR` | CHAR | 1 | Cost center category |
 | `KTEXT` | CHAR | 20 | Short name |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOSAR` | [`TKA05`](#tka05) | KOSAR is equal |
+
 ## TKVST
 
 Controlling version names
@@ -1431,6 +1579,12 @@ Controlling version names
 | `SPRAS` | LANG | 1 | Language key (Turkish: T) |
 | `VERSI` | CHAR | 3 | Version |
 | `VTEXT` | CHAR | 30 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VERSI` | [`TKVS`](#tkvs) | VERSI is equal |
 
 ## CE1XXXX
 
@@ -1495,6 +1649,11 @@ Profitability analysis: actual line items ‡
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
 | `PAOBJNR` | [`CE4XXXX`](#ce4xxxx) | PAOBJNR is equal |
+| `FKART` | [`TVFK`](06-satis.md#tvfk) | FKART is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
 
 ## CE2XXXX
 
@@ -1528,6 +1687,7 @@ Profitability analysis: plan line items ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## CE3XXXX
 
@@ -1560,6 +1720,7 @@ Profitability analysis: period totals ‡
 | Field | Table | Condition |
 |---|---|---|
 | `PAOBJNR` | [`CE4XXXX`](#ce4xxxx) | PAOBJNR is equal |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
 
 ## CE4XXXX
 
@@ -1604,6 +1765,13 @@ Profitability analysis: profitability segments ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG is equal |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
+| `FKART` | [`TVFK`](06-satis.md#tvfk) | FKART is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG is equal |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART is equal |
+| `VKBUR` | [`TVBUR`](06-satis.md#tvbur) | VKBUR is equal |
+| `KDGRP` | [`T151`](06-satis.md#t151) | KDGRP is equal |
 
 ## AUAA
 
@@ -1639,6 +1807,7 @@ Settlement document: receiver items ‡
 | `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
 | `AUFNR` | [`AUFK`](#aufk) | AUFNR is equal |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## AUAB
 
@@ -1727,6 +1896,12 @@ Settlement document: sender items ‡
 | `MEGBTR` | QUAN | 15,3 | Total quantity |
 | `BWASL` | CHAR | 3 | Asset transaction type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## AUAV
 
 Settlement document: transactions ‡
@@ -1753,6 +1928,8 @@ Settlement document: transactions ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## CBPR
 
@@ -1785,6 +1962,8 @@ Business processes (activity-based costing) ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
 | `KOSTL` | [`CSKS`](#csks) | KOSTL is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## CBPT
 
@@ -1803,6 +1982,13 @@ Business process names ‡
 | `DATBI` | DATS | 8 | Validity end |
 | `KTEXT` | CHAR | 20 | Short name |
 | `LTEXT` | CHAR | 40 | Long name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS, PRZNR, DATBI` | [`CBPR`](#cbpr) | All three fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## CEPC_BUKRS
 
@@ -1826,6 +2012,7 @@ Assignment of the profit center to company codes ‡
 |---|---|---|
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## COEJ
 
@@ -1856,6 +2043,8 @@ Controlling document: plan line items ‡
 |---|---|---|
 | `KOKRS, BELNR` | [`COBK`](#cobk) | All fields are equal |
 | `KOKRS, KSTAR` | [`CSKB`](#cskb) | All fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COEJL
 
@@ -1883,6 +2072,8 @@ Controlling document: plan activity type items ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, BELNR` | [`COBK`](#cobk) | All fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COEJR
 
@@ -1910,6 +2101,8 @@ Controlling document: plan statistical key figure items ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, BELNR` | [`COBK`](#cobk) | All fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COEPB
 
@@ -1935,6 +2128,13 @@ Periodic controlling items (results analysis, WIP) ‡
 | `WKGBTR` | CURR | 15,2 | Amount in controlling area currency |
 | `WTGBTR` | CURR | 15,2 | Amount in transaction currency |
 | `TWAER` | CUKY | 5 | Transaction currency |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COEPL
 
@@ -1962,6 +2162,8 @@ Controlling document: actual activity type items ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, BELNR` | [`COBK`](#cobk) | All fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COEPR
 
@@ -1989,6 +2191,8 @@ Controlling document: actual statistical key figure items ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, BELNR` | [`COBK`](#cobk) | All fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COKA
 
@@ -2007,6 +2211,12 @@ Control data of object and cost element ‡
 | `HRKFT` | CHAR | 14 | Cost origin |
 | `MEINH` | UNIT | 3 | Alternative unit of measure |
 | `MGEFL` | CHAR | 1 | Quantity is also recorded (X) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
 
 ## COKL
 
@@ -2053,6 +2263,13 @@ Primary cost planning data ‡
 | `TWAER` | CUKY | 5 | Transaction currency |
 | `KALNR` | NUMC | 12 | Cost estimate number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## COKS
 
 Secondary cost planning data ‡
@@ -2077,6 +2294,13 @@ Secondary cost planning data ‡
 | `BEKNZ` | CHAR | 1 | Debit/credit indicator |
 | `TWAER` | CUKY | 5 | Transaction currency |
 | `KALNR` | NUMC | 12 | Cost estimate number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COOI
 
@@ -2145,6 +2369,12 @@ Commitment items (open requisitions and orders) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `MATNR` | [`MARA`](08-malzeme-stok.md#mara) | MATNR is equal |
+| `MATKL` | [`T023`](08-malzeme-stok.md#t023) | MATKL is equal |
 
 ## COSB
 
@@ -2178,6 +2408,13 @@ Variance and results analysis totals ‡
 | `MEINH` | UNIT | 3 | Alternative unit of measure |
 | `MEG001` | QUAN | 15,3 | Total quantity of period 1 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## COSL
 
 Activity type and capacity totals ‡
@@ -2199,6 +2436,12 @@ Activity type and capacity totals ‡
 | `MEINH` | UNIT | 3 | Alternative unit of measure |
 | `LST001` | QUAN | 15,3 | Activity quantity of period 1 |
 | `KAP001` | QUAN | 15,3 | Capacity of period 1 |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COSR
 
@@ -2223,6 +2466,13 @@ Statistical key figure totals ‡
 | `MEINH` | UNIT | 3 | Alternative unit of measure |
 | `SME001` | QUAN | 15,3 | Statistical key figure value of period 1 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## COST
 
 Activity prices ‡
@@ -2244,6 +2494,12 @@ Activity prices ‡
 | `VRGNG` | CHAR | 4 | Business transaction |
 | `TKG001` | CURR | 11,2 | Total price of period 1 |
 | `TKF001` | CURR | 11,2 | Fixed part of the price in period 1 |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## T811C
 
@@ -2324,6 +2580,12 @@ Statistical key figures ‡
 | `STAGR` | CHAR | 6 | Statistical key figure |
 | `MSEHI` | UNIT | 3 | Unit of measure (internal display) |
 | `GRTYP` | CHAR | 1 | Type of the key figure (fixed value or total) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## TKA05
 
@@ -2412,6 +2674,12 @@ Year-dependent settings of the controlling area ‡
 | `PCTRP` | CHAR | 1 | Profit center accounting activation indicator |
 | `KAEIN` | CHAR | 1 | Sales orders are transferred to profitability analysis (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+
 ## COKEY
 
 Additional dimensions of the controlling object ‡
@@ -2465,6 +2733,14 @@ Error log of controlling processes ‡
 | `KOKRS` | CHAR | 4 | Controlling area |
 | `WERKS` | CHAR | 4 | Plant |
 | `LOGSYS` | CHAR | 32 | Logical system |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## KANZ
 
@@ -2563,6 +2839,8 @@ Cost object master record ‡
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS is equal |
 | `PRCTR` | [`CEPC`](#cepc) | PRCTR is equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## CKPHT
 
@@ -2639,6 +2917,12 @@ Resource (planning) names ‡
 | `LTEXT` | CHAR | 40 | Long name |
 | `MCTXT` | CHAR | 20 | Search text (upper case) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+
 ## CBAR
 
 Business process types ‡
@@ -2699,6 +2983,12 @@ Settled line items (without valuation) ‡
 | `URZUO` | CHAR | 3 | Order key of the link |
 | `XSTOR` | CHAR | 1 | Reversal indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+
 ## COEPBR
 
 Settled line items (valuated) ‡
@@ -2717,6 +3007,12 @@ Settled line items (valuated) ‡
 | `AFABE` | NUMC | 2 | Depreciation area |
 | `ANBTR` | CURR | 13,2 | Amount posted |
 | `OBJNR` | CHAR | 22 | Object number (links to status and cost records) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
 
 ## COEPT
 
@@ -2752,6 +3048,8 @@ Price items (period) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, BELNR, BUZEI` | [`COEP`](#coep) | All fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COEJT
 
@@ -2789,6 +3087,8 @@ Price items (fiscal year) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KOKRS, BELNR, BUZEI, PERBL` | [`COEJ`](#coej) | All fields are equal |
+| `KOKRS` | [`TKA01`](#tka01) | KOKRS is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COSBD
 
@@ -2819,6 +3119,13 @@ Settled variance and accrual totals ‡
 | `WKGABG` | CURR | 15,2 | Amount settled (controlling area currency) |
 | `MEINH` | UNIT | 3 | Alternative unit of measure |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## COSLD
 
 Settled activity type totals ‡
@@ -2839,6 +3146,12 @@ Settled activity type totals ‡
 | `PERBL` | NUMC | 3 | Period block |
 | `MEINH` | UNIT | 3 | Alternative unit of measure |
 | `LSTABG` | QUAN | 15,3 | Activity quantity settled |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## COSPD
 
@@ -2868,6 +3181,13 @@ Settled primary cost totals ‡
 | `WOGABG` | CURR | 15,2 | Amount settled (object currency) |
 | `WKGABG` | CURR | 15,2 | Amount settled (controlling area currency) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## COSSD
 
 Settled secondary cost totals ‡
@@ -2896,6 +3216,13 @@ Settled secondary cost totals ‡
 | `WOGABG` | CURR | 15,2 | Amount settled (object currency) |
 | `WKGABG` | CURR | 15,2 | Amount settled (controlling area currency) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
+
 ## COKR
 
 Control data of statistical key figures ‡
@@ -2917,6 +3244,13 @@ Control data of statistical key figures ‡
 | `VRGNG` | CHAR | 4 | Business transaction |
 | `KALNR` | NUMC | 12 | Cost estimate number |
 | `VARIANTE` | CHAR | 10 | Logistics information system characteristics |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HRKFT` | [`COKEY`](#cokey) | HRKFT is equal |
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## AUAI
 
@@ -2967,6 +3301,12 @@ Settlement document totals ‡
 | `PAFBTR` | CURR | 15,2 | Fixed price variance |
 | `MEGBTR` | QUAN | 15,3 | Total quantity |
 | `MEFBTR` | QUAN | 15,3 | Fixed quantity |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VRGNG` | [`TJ01`](#tj01) | VRGNG is equal |
 
 ## AUAY
 

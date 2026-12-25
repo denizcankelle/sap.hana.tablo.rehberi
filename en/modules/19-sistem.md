@@ -380,6 +380,7 @@ Start authorization check of the transaction code ‡
 | Field | Table | Condition |
 |---|---|---|
 | `TCODE` | [`TSTC`](15-genel.md#tstc) | TCODE is equal |
+| `OBJCT` | [`TOBJ`](17-yetki-ve-entegrasyon.md#tobj) | OBJCT is equal |
 
 ## DOKHL
 

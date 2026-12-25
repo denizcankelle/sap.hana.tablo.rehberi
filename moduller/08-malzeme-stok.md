@@ -301,6 +301,16 @@ Malzeme ana verileri (genel)
 |---|---|---|
 | `MTART` | [`T134T`](#t134t) | MTART eşit, dil filtreli |
 | `MATKL` | [`T023T`](#t023t) | MATKL eşit, dil filtreli |
+| `MBRSH` | [`T137`](#t137) | MBRSH eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `BEHVO` | [`T144`](#t144) | BEHVO eşit |
+| `EKWSL` | [`T405`](07-satinalma.md#t405) | EKWSL eşit |
+| `EXTWG` | [`TWEW`](#twew) | EXTWG eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `LABOR` | [`T024L`](#t024l) | LABOR eşit |
+| `MAGRV` | [`TVEGR`](06-satis.md#tvegr) | MAGRV eşit |
+| `RAUBE` | [`T142`](#t142) | RAUBE eşit |
+| `TEMPB` | [`T143`](#t143) | TEMPB eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PRODUCT`, `I_PRODUCTPROCUREMENT`, `I_PRODUCTQM`, `I_PRODUCTSALES`
 
@@ -554,6 +564,16 @@ Malzemenin üretim yeri verileri
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `MMSTA` | [`T141`](#t141) | MMSTA eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `DISMM` | [`T438A`](09-uretim.md#t438a) | DISMM eşit |
+| `DISLS` | [`T439A`](09-uretim.md#t439a) | DISLS eşit |
+| `CUOBJ` | [`INOB`](#inob) | CUOBJ eşit |
+| `MAABC` | [`TMABC`](#tmabc) | MAABC eşit |
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV eşit |
+| `PLNTY` | [`TCA01`](09-uretim.md#tca01) | PLNTY eşit |
+| `STLAN` | [`T416`](09-uretim.md#t416) | STLAN eşit |
 
 **Yayımlanmış CDS görünümü:** `I_PRODUCTPLANTBASIC`, `I_PRODUCTPLANTCOSTING`, `I_PRODUCTPLANTFORECAST`, `I_PRODUCTPLANTINTLTRD`
 
@@ -755,6 +775,8 @@ Malzeme değerlemesi
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `BWKEY` | [`T001K`](#t001k) | BWKEY eşit |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR eşit |
+| `BKLAS` | [`T025`](#t025) | BKLAS eşit |
 
 ## MARM
 
@@ -878,6 +900,20 @@ Malzemenin satış verileri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `MTPOS` | [`TPTM`](06-satis.md#tptm) | MTPOS eşit |
+| `KTGRM` | [`TVKM`](06-satis.md#tvkm) | KTGRM eşit |
+| `VMSTA` | [`TVMS`](06-satis.md#tvms) | VMSTA eşit |
+| `PRODH` | [`T179`](#t179) | PRODH eşit |
+| `BONUS` | [`TVBO`](06-satis.md#tvbo) | BONUS eşit |
+| `KONDM` | [`T178`](06-satis.md#t178) | KONDM eşit |
+| `MVGR1` | [`TVM1`](06-satis.md#tvm1) | MVGR1 eşit |
+| `MVGR2` | [`TVM2`](06-satis.md#tvm2) | MVGR2 eşit |
+| `MVGR3` | [`TVM3`](06-satis.md#tvm3) | MVGR3 eşit |
+| `MVGR4` | [`TVM4`](06-satis.md#tvm4) | MVGR4 eşit |
+| `MVGR5` | [`TVM5`](06-satis.md#tvm5) | MVGR5 eşit |
+| `PROVG` | [`TVPR`](06-satis.md#tvpr) | PROVG eşit |
 
 ## MATDOC
 
@@ -956,6 +992,11 @@ Malzeme belgeleri ve stok hareketleri
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MATERIALDOCUMENTHEADER_2`
 
@@ -999,6 +1040,12 @@ Malzeme belgesi başlığı (ECC)
 | `BFWMS` | CHAR | 1 | Belge dış depo yönetim sisteminden geldi ‡ |
 | `BLA2D` | CHAR | 2 | Ek belgenin belge türü ‡ |
 | `BLAUM` | CHAR | 2 | Yeniden değerleme belgesinin belge türü ‡ |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BLART` | [`T003`](01-finans.md#t003) | BLART eşit |
 
 ## MSEG
 
@@ -1196,6 +1243,28 @@ Malzeme belgesi kalemi (ECC)
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `BUKRS, ANLN1, ANLN2` | [`ANLA`](04-duran-varlik.md#anla) | Üç alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
+| `BWART` | [`T156`](#t156) | BWART eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `AUFNR` | [`AUFK`](03-kontrol.md#aufk) | AUFNR eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR eşit |
+| `PRCTR` | [`CEPC`](03-kontrol.md#cepc) | PRCTR eşit |
+| `RSNUM` | [`RKPF`](#rkpf) | RSNUM eşit |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `EQUNR` | [`EQUI`](11-bakim.md#equi) | EQUNR eşit |
+| `AKTNR` | [`WAKH`](06-satis.md#wakh) | AKTNR eşit |
+| `EVERS` | [`T027A`](07-satinalma.md#t027a) | EVERS eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MATERIALDOCUMENTITEM_2`
 
@@ -1310,6 +1379,7 @@ Parti stoku
 | `MATNR`, `CHARG` | [`MCH1`](#mch1) | İki alan da eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
 
 ## MSKA
 
@@ -1362,6 +1432,8 @@ Müşteri siparişi stoku
 | `VBELN`, `POSNR` | [`VBAP`](06-satis.md#vbap) | İki alan da eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MATERIALSTOCK`
 
@@ -1410,6 +1482,7 @@ Satıcıdaki (fason) özel stok
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MATERIALSTOCK`
 
@@ -1458,6 +1531,7 @@ Müşterideki (konsinye) özel stok
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MATERIALSTOCK`
 
@@ -1484,6 +1558,7 @@ Malzeme defteri başlığı
 |---|---|---|
 | `MATNR`, `BWKEY`, `BWTAR` | [`MBEW`](#mbew) | Üç alan da eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## CKMLCR
 
@@ -1732,6 +1807,27 @@ Rezervasyon ve bağımlı ihtiyaç kalemleri
 | `AUFNR` | [`AFKO`](09-uretim.md#afko) | AUFNR eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `AUFPL, APLZL` | [`AFVC`](09-uretim.md#afvc) | İki alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
+| `RSNUM` | [`RKPF`](#rkpf) | RSNUM eşit |
+| `BWART` | [`T156`](#t156) | BWART eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
+| `CUOBJ` | [`INOB`](#inob) | CUOBJ eşit |
+| `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
+| `EKGRP` | [`T024`](07-satinalma.md#t024) | EKGRP eşit |
+| `FKBER` | [`TFKB`](01-finans.md#tfkb) | FKBER eşit |
+| `GRANT_NBR` | [`GMGR`](21-butce-fon.md#gmgr) | GRANT_NBR eşit |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER eşit |
+| `HRKFT` | [`COKEY`](03-kontrol.md#cokey) | HRKFT eşit |
+| `INFNR` | [`EINA`](07-satinalma.md#eina) | INFNR eşit |
+| `KNTTP` | [`T163K`](07-satinalma.md#t163k) | KNTTP eşit |
+| `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `MATKL` | [`T023`](#t023) | MATKL eşit |
+| `POSTP` | [`T418`](09-uretim.md#t418) | POSTP eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_RESERVATIONDOCUMENTITEM`
 
@@ -1808,6 +1904,12 @@ Depo yerleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
 
 ## T023T
 
@@ -1825,6 +1927,12 @@ Mal grubu adları
 | `WGBEZ` | CHAR | 20 | Mal grubu adı |
 | `WGBEZ60` | CHAR | 60 | Mal grubu uzun adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATKL` | [`T023`](#t023) | MATKL eşit |
+
 ## T134T
 
 Malzeme türü adları
@@ -1839,6 +1947,12 @@ Malzeme türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `MTART` | CHAR | 4 | Malzeme türü |
 | `MTBEZ` | CHAR | 25 | Malzeme türü adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MTART` | [`T134`](#t134) | MTART eşit |
 
 ## T156
 
@@ -1906,6 +2020,7 @@ Hareket türü adları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BWART` | [`T156`](#t156) | BWART eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## T179T
 
@@ -1921,6 +2036,12 @@ Hareket türü adları
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `PRODH` | CHAR | 18 | Ürün hiyerarşisi |
 | `VTEXT` | CHAR | 40 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PRODH` | [`T179`](#t179) | PRODH eşit |
 
 ## KLAH
 
@@ -1982,6 +2103,13 @@ Sınıf başlığı
 | `VWSTL` | CHAR | 1 | Ürün ağacında kullanılabilir (X) ‡ |
 | `WWSKZ` | - |  | Perakende sınıf türü ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DOKAR` | [`TDWA`](15-genel.md#tdwa) | DOKAR eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+
 ## KSSK
 
 Nesnelerin sınıfları
@@ -2005,6 +2133,7 @@ Nesnelerin sınıfları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `CLINT` | [`KLAH`](#klah) | CLINT eşit |
+| `KLART` | [`TCLA`](#tcla) | KLART eşit |
 
 ## AUSP
 
@@ -2048,6 +2177,8 @@ Nesnelerin özellik değerleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `ATINN` | [`CABN`](#cabn) | ATINN eşit |
+| `KLART` | [`TCLA`](#tcla) | KLART eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
 
 ## CABN
 
@@ -2091,6 +2222,7 @@ Stok sayım belgesi başlığı
 | `IBLNR`, `GJAHR` | [`ISEG`](#iseg) | İki alan da eşit |
 | `WERKS`, `LGORT` | [`T001L`](#t001l) | İki alan da eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## RKPF
 
@@ -2194,6 +2326,8 @@ Parti izleme (nerede kullanıldı) kayıtları
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | İki alan da eşit |
+| `BWART` | [`T156`](#t156) | BWART eşit |
 
 ## EBEW
 
@@ -2226,6 +2360,7 @@ Müşteri siparişi stokunun değeri
 | `VBELN`, `POSNR` | [`VBAP`](06-satis.md#vbap) | İki alan da eşit |
 | `MATNR`, `VBELN`, `POSNR` | [`MSKA`](#mska) | Üç alan da eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## INOB
 
@@ -2282,6 +2417,7 @@ Stok sayım belgesi kalemleri
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `MBLNR`, `MJAHR` | [`MKPF`](#mkpf) | İki alan da eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
 
 ## KSML
 
@@ -2308,6 +2444,8 @@ Sınıfın özellikleri
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `CLINT` | [`KLAH`](#klah) | CLINT eşit |
+| `KLART` | [`TCLA`](#tcla) | KLART eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
 
 ## MEAN
 
@@ -2390,6 +2528,8 @@ Satıcıya ait konsinye stok
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## MLAN
 
@@ -2448,6 +2588,8 @@ Proje stoku
 | `MATNR`, `PSPNR` | [`QBEW`](#qbew) | İki alan da eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 **Yayımlanmış CDS görünümü:** `I_MATERIALSTOCK`
 
@@ -2514,6 +2656,7 @@ Satıcıdaki özel stokun değeri
 | `MATNR`, `BWKEY`, `BWTAR` | [`MBEW`](#mbew) | Üç alan da eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## QBEW
 
@@ -2544,6 +2687,7 @@ Proje stokunun değeri
 | `MATNR`, `BWKEY`, `BWTAR` | [`MBEW`](#mbew) | Üç alan da eşit |
 | `PSPNR` | [`PRPS`](12-proje.md#prps) | PSPNR eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## T134
 
@@ -2752,6 +2896,12 @@ Değerleme sınıfı adları
 | `BKLAS` | CHAR | 4 | Değerleme sınıfı |
 | `BKBEZ` | CHAR | 25 | Değerleme sınıfının adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BKLAS` | [`T025`](#t025) | BKLAS eşit |
+
 ## T141T
 
 Malzeme durumu adları
@@ -2788,6 +2938,12 @@ Malzeme durumu adları
 | `SOBKZ` | CHAR | 1 | Özel stok göstergesi (E: Müşteri siparişi, K: Satıcı konsinyesi, O: Fasoncuda, Q: Proje, W: Müşteri konsinyesi) * |
 | `SOTXT` | CHAR | 20 | Özel stokun adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
+
 ## T157E
 
 Hareket nedeni metinleri
@@ -2803,6 +2959,13 @@ Hareket nedeni metinleri
 | `BWART` | CHAR | 3 | Hareket türü |
 | `GRUND` | NUMC | 4 | Hareket nedeni |
 | `GRTXT` | CHAR | 20 | Hareket nedeninin metni |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWART, GRUND` | [`T157D`](#t157d) | İki alan da eşit |
+| `BWART` | [`T156`](#t156) | BWART eşit |
 
 ## TCLAT
 
@@ -2929,6 +3092,10 @@ Partiler (üretim yeri düzeyi)
 | `MATNR`, `CHARG` | [`MCH1`](#mch1) | Alanların hepsi eşit |
 | `MATNR`, `WERKS` | [`MARC`](#marc) | Alanların hepsi eşit |
 | `MATNR`, `WERKS`, `CHARG` | [`MCHB`](#mchb) | Alanların hepsi eşit |
+| `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 
 ## PROP
 
@@ -3004,6 +3171,9 @@ Malzeme grupları (mal grupları) ‡
 |---|---|---|
 | `MATKL` | [`T023T`](#t023t) | MATKL eşit |
 | `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `ANLKL` | [`ANKA`](04-duran-varlik.md#anka) | ANLKL eşit |
+| `BKLAS` | [`T025`](#t025) | BKLAS eşit |
+| `EKWSL` | [`T405`](07-satinalma.md#t405) | EKWSL eşit |
 
 ## T024L
 
@@ -3032,6 +3202,12 @@ Laboratuvar ve tasarım bürosu adları ‡
 | `SPRAS` | LANG | 1 | Dil anahtarı (Türkçe: T) |
 | `LABOR` | CHAR | 3 | Laboratuvar / tasarım ofisi |
 | `LBTXT` | CHAR | 30 | Laboratuvarın adı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LABOR` | [`T024L`](#t024l) | LABOR eşit |
 
 ## T025
 
@@ -3247,6 +3423,12 @@ Hareket nedenleri ‡
 | `BWART` | CHAR | 3 | Hareket türü |
 | `GRUND` | NUMC | 4 | Hareket nedeni |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BWART` | [`T156`](#t156) | BWART eşit |
+
 ## T179
 
 Ürün hiyerarşisi ‡
@@ -3342,6 +3524,12 @@ Bakımı eksik malzeme kartları ‡
 | `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
+| `BWKEY` | [`T001K`](#t001k) | BWKEY eşit |
+| `MTART` | [`T134`](#t134) | MTART eşit |
+| `MBRSH` | [`T137`](#t137) | MBRSH eşit |
 
 ## MLEA
 
@@ -3407,6 +3595,9 @@ Malzeme hareketi kısa belgesi (dizin) ‡
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `BWART` | [`T156`](#t156) | BWART eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |
 
 ## SKPF
 
@@ -3451,6 +3642,7 @@ Malzeme hareketi kısa belgesi (dizin) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
 
 ## MAEX
 
@@ -3586,6 +3778,13 @@ Temel malzeme grubu hiyerarşisi ‡
 | `WWGPA` | CHAR | 18 | Malzeme grubu malzemesi |
 | `CLINT` | NUMC | 10 | Sınıfın iç numarası |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MATKL` | [`T023`](#t023) | MATKL eşit |
+| `CLINT` | [`KLAH`](#klah) | CLINT eşit |
+
 ## T025L
 
 Hesap kategorisi referans adları ‡
@@ -3669,6 +3868,8 @@ Stok belirleme stratejisi kalemleri ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR eşit |
 
 ## T064S
 
@@ -3698,6 +3899,9 @@ Stok belirleme stratejisi kalemleri ‡
 |---|---|---|
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LGNUM` | [`T300`](13-depo.md#t300) | LGNUM eşit |
+| `WERKS, LGORT` | [`T001L`](#t001l) | İki alan da eşit |
+| `LGNUM, LGTYP` | [`T301`](13-depo.md#t301) | İki alan da eşit |
+| `MTART` | [`T134`](#t134) | MTART eşit |
 
 ## MYMS
 
@@ -3719,6 +3923,7 @@ LIFO malzeme sınıflandırması ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `MYKEY` | [`T001Y`](#t001y) | MYKEY eşit |
 
 ## MYPL
 
@@ -3745,6 +3950,12 @@ LIFO havuzları ‡
 | `MEINS` | UNIT | 3 | Temel ölçü birimi |
 | `MYBAS` | CURR | 13,2 | Katmanın baz değeri |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MYKEY` | [`T001Y`](#t001y) | MYKEY eşit |
+
 ## MYMP
 
 LIFO dönem stokları ‡
@@ -3770,6 +3981,7 @@ LIFO dönem stokları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `MYKEY` | [`T001Y`](#t001y) | MYKEY eşit |
 
 ## MYMFT
 
@@ -3799,6 +4011,7 @@ FIFO sonuçları ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `MATNR` | [`MARA`](#mara) | MATNR eşit |
+| `BWTAR` | [`T149D`](#t149d) | BWTAR eşit |
 
 ## MSCA
 
@@ -3833,3 +4046,4 @@ Müşteri siparişi stoku, satıcıdaki ‡
 | `WERKS` | [`T001W`](15-genel.md#t001w) | WERKS eşit |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
 | `VBELN` | [`VBAK`](06-satis.md#vbak) | VBELN eşit |
+| `SOBKZ` | [`T148`](#t148) | SOBKZ eşit |

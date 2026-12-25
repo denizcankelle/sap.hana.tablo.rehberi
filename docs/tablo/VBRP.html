@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış, Sevkiyat ve Fatura</a></nav>
 <h1><code>VBRP</code> tablosu</h1>
 <p>Satış faturası kalemi. SAP S/4HANA veritabanında, Satış, Sevkiyat ve Fatura modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 3 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>MANDT, VBELN, POSNR</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -206,7 +207,44 @@
 <tr><td><code>AUBEL, AUPOS</code></td><td><a href="VBAP.html"><code>VBAP</code></a></td><td>VBELN = AUBEL ve POSNR = AUPOS</td></tr>
 <tr><td><code>MATNR</code></td><td><a href="MARA.html"><code>MARA</code></a></td><td>MATNR eşit</td></tr>
 <tr><td><code>WERKS</code></td><td><a href="T001W.html"><code>T001W</code></a></td><td>WERKS eşit</td></tr>
+<tr><td><code>WERKS, LGORT</code></td><td><a href="T001L.html"><code>T001L</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>AUFPL, APLZL</code></td><td><a href="AFVC.html"><code>AFVC</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>MATKL</code></td><td><a href="T023.html"><code>T023</code></a></td><td>MATKL eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL eşit</td></tr>
+<tr><td><code>VKBUR</code></td><td><a href="TVBUR.html"><code>TVBUR</code></a></td><td>VKBUR eşit</td></tr>
+<tr><td><code>VKGRP</code></td><td><a href="TVKGR.html"><code>TVKGR</code></a></td><td>VKGRP eşit</td></tr>
+<tr><td><code>AKTNR</code></td><td><a href="WAKH.html"><code>WAKH</code></a></td><td>AKTNR eşit</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR eşit</td></tr>
+<tr><td><code>BONUS</code></td><td><a href="TVBO.html"><code>TVBO</code></a></td><td>BONUS eşit</td></tr>
+<tr><td><code>BWTAR</code></td><td><a href="T149D.html"><code>T149D</code></a></td><td>BWTAR eşit</td></tr>
+<tr><td><code>CUOBJ</code></td><td><a href="INOB.html"><code>INOB</code></a></td><td>CUOBJ eşit</td></tr>
+<tr><td><code>FKBER</code></td><td><a href="TFKB.html"><code>TFKB</code></a></td><td>FKBER eşit</td></tr>
+<tr><td><code>FPLNR</code></td><td><a href="FPLA.html"><code>FPLA</code></a></td><td>FPLNR eşit</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td><a href="GMGR.html"><code>GMGR</code></a></td><td>GRANT_NBR eşit</td></tr>
+<tr><td><code>GSBER</code></td><td><a href="TGSB.html"><code>TGSB</code></a></td><td>GSBER eşit</td></tr>
+<tr><td><code>KOKRS</code></td><td><a href="TKA01.html"><code>TKA01</code></a></td><td>KOKRS eşit</td></tr>
+<tr><td><code>KONDM</code></td><td><a href="T178.html"><code>T178</code></a></td><td>KONDM eşit</td></tr>
+<tr><td><code>KTGRM</code></td><td><a href="TVKM.html"><code>TVKM</code></a></td><td>KTGRM eşit</td></tr>
+<tr><td><code>KVGR1</code></td><td><a href="TVV1.html"><code>TVV1</code></a></td><td>KVGR1 eşit</td></tr>
+<tr><td><code>KVGR2</code></td><td><a href="TVV2.html"><code>TVV2</code></a></td><td>KVGR2 eşit</td></tr>
+<tr><td><code>KVGR3</code></td><td><a href="TVV3.html"><code>TVV3</code></a></td><td>KVGR3 eşit</td></tr>
+<tr><td><code>KVGR4</code></td><td><a href="TVV4.html"><code>TVV4</code></a></td><td>KVGR4 eşit</td></tr>
+<tr><td><code>KVGR5</code></td><td><a href="TVV5.html"><code>TVV5</code></a></td><td>KVGR5 eşit</td></tr>
+<tr><td><code>LOGSYS</code></td><td><a href="TBDLS.html"><code>TBDLS</code></a></td><td>LOGSYS eşit</td></tr>
+<tr><td><code>MVGR1</code></td><td><a href="TVM1.html"><code>TVM1</code></a></td><td>MVGR1 eşit</td></tr>
+<tr><td><code>MVGR2</code></td><td><a href="TVM2.html"><code>TVM2</code></a></td><td>MVGR2 eşit</td></tr>
+<tr><td><code>MVGR3</code></td><td><a href="TVM3.html"><code>TVM3</code></a></td><td>MVGR3 eşit</td></tr>
+<tr><td><code>MVGR4</code></td><td><a href="TVM4.html"><code>TVM4</code></a></td><td>MVGR4 eşit</td></tr>
+<tr><td><code>MVGR5</code></td><td><a href="TVM5.html"><code>TVM5</code></a></td><td>MVGR5 eşit</td></tr>
+<tr><td><code>PRODH</code></td><td><a href="T179.html"><code>T179</code></a></td><td>PRODH eşit</td></tr>
+<tr><td><code>PROVG</code></td><td><a href="TVPR.html"><code>TVPR</code></a></td><td>PROVG eşit</td></tr>
+<tr><td><code>PSTYV</code></td><td><a href="TVPT.html"><code>TVPT</code></a></td><td>PSTYV eşit</td></tr>
+<tr><td><code>SPART</code></td><td><a href="TSPA.html"><code>TSPA</code></a></td><td>SPART eşit</td></tr>
+<tr><td><code>VSTEL</code></td><td><a href="TVST.html"><code>TVST</code></a></td><td>VSTEL eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Ayl%C4%B1k%20sat%C4%B1%C5%9F">Aylık satış</a></li><li><a href="../?g=sorgular&amp;q=%C3%9Cr%C3%BCn%20k%C3%A2rl%C4%B1l%C4%B1%C4%9F%C4%B1">Ürün kârlılığı</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-s4hana-aylik-satis.html">SAP S/4HANA aylık satış SQL sorgusu (VBRK, VBRP)</a></li></ul>
 <h2>Yayımlanmış CDS görünümü</h2>
 <p><code>I_BILLINGDOCUMENTITEMBASIC</code></p>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/06-satis.md#vbrp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

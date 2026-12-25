@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Table Guide</a> / <a href="../tablolar.html#m5">Sales, Shipping and Billing</a></nav>
 <h1><code>VBEP</code> table</h1>
 <p>Sales document schedule lines. Part of the Sales, Shipping and Billing module in the SAP S/4HANA database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p>Primary key: <code>MANDT, VBELN, POSNR, ETENR</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -81,7 +82,13 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>VBELN, POSNR</code></td><td><a href="VBAP.html"><code>VBAP</code></a></td><td>Both fields are equal</td></tr>
+<tr><td><code>ETTYP</code></td><td><a href="TVEP.html"><code>TVEP</code></a></td><td>ETTYP is equal</td></tr>
+<tr><td><code>LIFSP</code></td><td><a href="TVLS.html"><code>TVLS</code></a></td><td>LIFSP is equal</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR is equal</td></tr>
+<tr><td><code>BWART</code></td><td><a href="T156.html"><code>T156</code></a></td><td>BWART is equal</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20sales%20orders">Open sales orders</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/sap-s4hana-acik-satis-siparisleri.html">SAP S/4HANA: open sales orders SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="VBBE.html"><code>VBBE</code></a></p>
 <h2>Released CDS view</h2>

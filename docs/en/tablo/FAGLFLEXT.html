@@ -84,6 +84,14 @@
 <tr><td><code>SCNTR</code></td><td>Sender cost center ‡</td><td>CHAR (10)</td></tr>
 <tr><td><code>TIMESTAMP</code></td><td>Time stamp of the record ‡</td><td>DEC (15)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>RLDNR</code></td><td><a href="FINSC_LEDGER.html"><code>FINSC_LEDGER</code></a></td><td>RLDNR is equal</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR is equal</td></tr>
+<tr><td><code>SEGMENT</code></td><td><a href="FAGL_SEGM.html"><code>FAGL_SEGM</code></a></td><td>SEGMENT is equal</td></tr>
+<tr><td><code>KOKRS</code></td><td><a href="TKA01.html"><code>TKA01</code></a></td><td>KOKRS is equal</td></tr>
+<tr><td><code>LOGSYS</code></td><td><a href="TBDLS.html"><code>TBDLS</code></a></td><td>LOGSYS is equal</td></tr>
+</tbody></table>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/en/modules/01-finans.md#faglflext">Open on GitHub</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>‡ taken from the ECC guide, not seen in an S/4HANA source. * not verified in open sources, - type not certain; check in SE11. The main fields are listed, not all of them. Not official SAP documentation. SAP and S/4HANA are trademarks of SAP SE.</p>

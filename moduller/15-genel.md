@@ -88,6 +88,12 @@
 | `CCCATEGORY` | CHAR | 1 | Üst birimin rolü (P: Canlı, T: Test, C: Uyarlama) * |
 | `LOGSYS` | CHAR | 10 | Mantıksal sistem |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS eşit |
+
 ## T001W
 
 Üretim yerleri
@@ -158,6 +164,16 @@
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BWKEY` | [`T001K`](08-malzeme-stok.md#t001k) | BWKEY eşit |
+| `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR eşit |
+| `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR eşit |
+| `EKORG` | [`T024E`](07-satinalma.md#t024e) | EKORG eşit |
+| `VKORG` | [`TVKO`](06-satis.md#tvko) | VKORG eşit |
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
+| `BZIRK` | [`T171`](06-satis.md#t171) | BZIRK eşit |
+| `IWERK` | [`T399I`](11-bakim.md#t399i) | IWERK eşit |
+| `SPART` | [`TSPA`](06-satis.md#tspa) | SPART eşit |
+| `VSTEL` | [`TVST`](06-satis.md#tvst) | VSTEL eşit |
+| `VTWEG` | [`TVTW`](06-satis.md#tvtw) | VTWEG eşit |
 
 ## T002
 
@@ -254,6 +270,13 @@ Diller
 | `XSKFN` | CHAR | 1 | İskonto matrahı vergisiz net tutardır (X) ‡ |
 | `XXINVE` | CHAR | 1 | Yatırım malı göstergesi kullanılır (X) ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AFAPL` | [`T096`](04-duran-varlik.md#t096) | AFAPL eşit |
+| `KURST` | [`TCURV`](#tcurv) | KURST eşit |
+
 ## T005T
 
 Ülke adları
@@ -295,6 +318,13 @@ Bölge (il) adları
 | `BLAND` | CHAR | 3 | Bölge / il kodu |
 | `BEZEI` | CHAR | 20 | Bölge / il adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, BLAND` | [`T005S`](#t005s) | İki alan da eşit |
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
+
 ## T006
 
 Ölçü birimleri
@@ -330,6 +360,13 @@ Bölge (il) adları
 | `PRIMARY` | CHAR | 1 | ISO kodunun birincil birimi (X) ‡ |
 | `TEMP_UNIT` | UNIT | 3 | Sıcaklık birimi ‡ |
 | `TEMP_VALUE` | FLTP | 16 | Sıcaklık ‡ |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DIMID` | [`T006D`](#t006d) | DIMID eşit |
+| `ISOCODE` | [`T006I`](#t006i) | ISOCODE eşit |
 
 ## T006A
 
@@ -436,6 +473,12 @@ Para birimi adları
 | `WAERS` | CUKY | 5 | Para birimi |
 | `KTEXT` | CHAR | 15 | Kısa ad |
 | `LTEXT` | CHAR | 40 | Uzun ad |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `WAERS` | [`TCURC`](#tcurc) | WAERS eşit |
 
 **Yayımlanmış CDS görünümü:** `I_CURRENCYTEXT`
 
@@ -677,6 +720,12 @@ Kullanıcı oturum bilgileri
 | `PWDSALTEDHASH` | CHAR | 255 | Parolanın tuzlanmış özet değeri ‡ |
 | `SECURITY_POLICY` | CHAR | 40 | Güvenlik ilkesi ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BCODE` | [`USR40`](17-yetki-ve-entegrasyon.md#usr40) | BCODE eşit |
+
 ## TSTC
 
 İşlem kodları
@@ -707,6 +756,12 @@ Kullanıcı oturum bilgileri
 | `SPRSL` | LANG | 1 | Dil anahtarı * |
 | `TCODE` | CHAR | 20 | İşlem kodu * |
 | `TTEXT` | CHAR | 36 | İşlem kodu adı * |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TCODE` | [`TSTC`](#tstc) | TCODE eşit |
 
 ## CDHDR
 
@@ -796,6 +851,12 @@ Dokümanların bağlı olduğu nesneler
 | `OBJKY` | CHAR | 50 | Bağlı nesnenin anahtarı |
 | `DELFLAG` | CHAR | 1 | Silme göstergesi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DOKAR` | [`TDWA`](#tdwa) | DOKAR eşit |
+
 ## DRAW
 
 Doküman bilgi kaydı (DMS)
@@ -824,6 +885,8 @@ Doküman bilgi kaydı (DMS)
 | `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL` | [`DRAT`](#drat) | Dört alan da eşit |
 | `DOKAR`, `DOKNR`, `DOKVR`, `DOKTL` | [`DRAD`](#drad) | Dört alan da eşit |
 | `DOKAR` | [`TDWA`](#tdwa) | DOKAR eşit |
+| `LABOR` | [`T024L`](08-malzeme-stok.md#t024l) | LABOR eşit |
+| `AENNR` | [`AENR`](23-siniflandirma-degisiklik.md#aenr) | AENNR eşit |
 
 ## T005S
 
@@ -840,6 +903,12 @@ Bölgeler / iller
 | `BLAND` | CHAR | 3 | Bölge / il kodu |
 | `FPRCD` | CHAR | 3 | İl vergi kodu |
 | `HERBL` | CHAR | 2 | Üretici ülkenin bölgesi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
 
 ## TADIR
 
@@ -1080,6 +1149,12 @@ Doküman türü adları
 | `DOKAR` | CHAR | 3 | Doküman türü |
 | `DARTXT` | CHAR | 20 | Doküman türünün adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DOKAR` | [`TDWA`](#tdwa) | DOKAR eşit |
+
 ## TFACT
 
 Fabrika takvimi adları
@@ -1170,6 +1245,12 @@ Fabrika takvimi adları
 | `ISOCODE` | CHAR | 3 | ISO kodu |
 | `ISOTXT` | CHAR | 25 | ISO kodunun adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISOCODE` | [`T006I`](#t006i) | ISOCODE eşit |
+
 ## T006T
 
 Ölçü birimi boyutlarının adları
@@ -1238,6 +1319,12 @@ Tatil takvimleri: tatil günleri ‡
 | `DATUM` | DATS | 8 | Tarih |
 | `FTGID` | CHAR | 3 | Resmî tatil kodu |
 | `GARANT` | CHAR | 1 | Tatil kesin (X) |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FTGID` | [`THOL`](#thol) | FTGID eşit |
 
 ## THOCI
 
@@ -1328,6 +1415,13 @@ Bölgelerin vergi numarası denetim kodu ‡
 | `BLAND` | CHAR | 3 | Bölge (il) |
 | `FPRCD` | CHAR | 3 | İl vergi kodu |
 | `BEZEI` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, BLAND` | [`T005S`](#t005s) | İki alan da eşit |
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
 
 ## DD01L
 
@@ -1427,6 +1521,12 @@ Veri öğeleri (data element) ‡
 | `REGIO` | CHAR | 3 | Bölge / il kodu |
 | `COUNC` | CHAR | 3 | İlçe kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
+
 ## T005F
 
 İlçe adları ‡
@@ -1444,6 +1544,13 @@ Veri öğeleri (data element) ‡
 | `COUNC` | CHAR | 3 | İlçe kodu |
 | `BEZEI` | CHAR | 20 | Tanım |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, REGIO, COUNC` | [`T005E`](#t005e) | Üç alan da eşit |
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
+
 ## T005G
 
 Şehir kodları ‡
@@ -1458,6 +1565,12 @@ Veri öğeleri (data element) ‡
 | `LAND1` | CHAR | 3 | Ülke anahtarı |
 | `REGIO` | CHAR | 3 | Bölge / il kodu |
 | `CITYC` | CHAR | 4 | Şehir kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
 
 ## T005H
 
@@ -1475,6 +1588,13 @@ Veri öğeleri (data element) ‡
 | `REGIO` | CHAR | 3 | Bölge / il kodu |
 | `CITYC` | CHAR | 4 | Şehir kodu |
 | `BEZEI` | CHAR | 20 | Tanım |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `LAND1, REGIO, CITYC` | [`T005G`](#t005g) | Üç alan da eşit |
+| `LAND1` | [`T005`](#t005) | LAND1 eşit |
 
 ## T005X
 

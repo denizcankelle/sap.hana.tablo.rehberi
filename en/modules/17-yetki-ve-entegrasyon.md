@@ -69,6 +69,12 @@ Authorization values of roles
 | `MODIFIED` | CHAR | 1 | Change status |
 | `DELETED` | CHAR | 1 | Not active (X) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AGR_NAME` | [`AGR_DEFINE`](#agr_define) | AGR_NAME is equal |
+
 ## AGR_USERS
 
 Roles assigned to users
@@ -88,6 +94,12 @@ Roles assigned to users
 | `CHANGE_TIM` | TIMS | 6 | Change time |
 | `ORG_FLAG` | CHAR | 1 | Assigned from organizational management |
 | `COL_FLAG` | CHAR | 1 | Came from a composite role |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AGR_NAME` | [`AGR_DEFINE`](#agr_define) | AGR_NAME is equal |
 
 ## EDID4
 
@@ -320,6 +332,7 @@ Link between user and address record
 |---|---|---|
 | `PERSNUMBER` | [`ADRP`](02-is-ortagi.md#adrp) | PERSNUMBER is equal |
 | `ADDRNUMBER` | [`ADRC`](02-is-ortagi.md#adrc) | ADDRNUMBER is equal |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
 
 ## AGR_DEFINE
 
@@ -559,6 +572,7 @@ User address data (old) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## USR05
 
@@ -580,6 +594,7 @@ Parameter values of the user ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BNAME` | [`USR02`](15-genel.md#usr02) | BNAME is equal |
+| `PARID` | [`TC20`](09-uretim.md#tc20) | PARID is equal |
 
 ## USR40
 
@@ -697,6 +712,12 @@ Authorizations of the user (object and authorization) ‡
 | `OBJCT` | CHAR | 10 | Authorization object * |
 | `AUTH` | CHAR | 12 | Name of the authorization record |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT is equal |
+
 ## UST10S
 
 Authorizations contained in the authorization profile ‡
@@ -718,6 +739,7 @@ Authorizations contained in the authorization profile ‡
 | Field | Table | Condition |
 |---|---|---|
 | `PROFN` | [`USR10`](#usr10) | PROFN is equal |
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT is equal |
 
 ## UST12
 
@@ -736,6 +758,12 @@ Authorization values ‡
 | `FIELD` | CHAR | 10 | Authorization field |
 | `VON` | CHAR | 40 | Value (lower limit) * |
 | `BIS` | CHAR | 40 | Value (upper limit) * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT is equal |
 
 ## USR10
 
@@ -766,6 +794,12 @@ Authorizations ‡
 | `OBJCT` | CHAR | 10 | Authorization object * |
 | `AUTH` | CHAR | 12 | Name of the authorization record |
 | `AKTPS` | CHAR | 1 | Active or maintenance version (A: Active) * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT is equal |
 
 ## USH02
 

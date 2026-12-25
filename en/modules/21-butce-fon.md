@@ -57,6 +57,12 @@ Financial management areas ‡
 | `DATBIS` | DATS | 8 | Validity end |
 | `FSTVARE` | CHAR | 4 | Field status variant (real estate) |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERIV` | [`T009`](01-finans.md#t009) | PERIV is equal |
+
 ## FM01T
 
 Financial management area names ‡
@@ -160,6 +166,9 @@ Funds centers (responsibility centers) ‡
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
 | `FIKRS` | [`FM01`](#fm01) | FIKRS is equal |
+| `BUKRS, HBKID` | [`T012`](05-banka-odeme.md#t012) | Both fields are equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 is equal |
 
 ## FMCI
 
@@ -223,6 +232,7 @@ Commitment item names ‡
 | Field | Table | Condition |
 |---|---|---|
 | `FIKRS, FIPEX` | [`FMCI`](#fmci) | All fields are equal |
+| `FIKRS` | [`FM01`](#fm01) | FIKRS is equal |
 
 ## FMFINT
 
@@ -391,6 +401,8 @@ Funds management: actual line items from accounting ‡
 | `FIKRS, FISTL` | [`FMFCTR`](#fmfctr) | FIKRS is equal, FISTL = FMFCTR.FICTR |
 | `FIKRS, FIPEX` | [`FMCI`](#fmci) | All fields are equal |
 | `KNBELNR, KNGJAHR, BUKRS` | [`BKPF`](01-finans.md#bkpf) | KNBELNR = BKPF.BELNR, KNGJAHR = BKPF.GJAHR, BUKRS is equal |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG is equal |
 
 ## FMIOI
 
@@ -479,6 +491,8 @@ Funds management: commitment items (requisition, order, earmarked funds) ‡
 | `FIKRS, FIPEX` | [`FMCI`](#fmci) | All fields are equal |
 | `REFBN` | [`EKKO`](07-satinalma.md#ekko) | REFBN = EKKO.EBELN (for purchase order commitments) |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG is equal |
 
 ## FMIT
 
@@ -521,6 +535,8 @@ Funds management period totals ‡
 |---|---|---|
 | `GRANT_NBR` | [`GMGR`](#gmgr) | GRANT_NBR is equal |
 | `FIKRS` | [`FM01`](#fm01) | FIKRS is equal |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## FMIA
 
@@ -580,6 +596,9 @@ Funds management actual line items (special ledger) ‡
 |---|---|---|
 | `GRANT_NBR` | [`GMGR`](#gmgr) | GRANT_NBR is equal |
 | `FIKRS` | [`FM01`](#fm01) | FIKRS is equal |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## FMSU
 
@@ -613,6 +632,7 @@ Funds management summary records (old) ‡
 | Field | Table | Condition |
 |---|---|---|
 | `BUKRS` | [`T001`](01-finans.md#t001) | BUKRS is equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
 
 ## FMEP
 
@@ -672,6 +692,10 @@ Funds management document items (old) ‡
 | `KUNNR` | [`KNA1`](02-is-ortagi.md#kna1) | KUNNR is equal |
 | `LIFNR` | [`LFA1`](02-is-ortagi.md#lfa1) | LIFNR is equal |
 | `EBELN` | [`EKKO`](07-satinalma.md#ekko) | EBELN is equal |
+| `EBELN, EBELP` | [`EKPO`](07-satinalma.md#ekpo) | Both fields are equal |
+| `GSBER` | [`TGSB`](01-finans.md#tgsb) | GSBER is equal |
+| `BLART` | [`T003`](01-finans.md#t003) | BLART is equal |
+| `VRGNG` | [`TJ01`](03-kontrol.md#tj01) | VRGNG is equal |
 
 ## FMAVCT
 
@@ -711,6 +735,8 @@ Budget availability control summary ‡
 | Field | Table | Condition |
 |---|---|---|
 | `RFIKRS, RFUNDSCTR` | [`FMFCTR`](#fmfctr) | RFIKRS = FMFCTR.FIKRS, RFUNDSCTR = FMFCTR.FICTR |
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## FMBDT
 
@@ -744,6 +770,13 @@ Budget totals (budget control system) ‡
 | `HSL01` | CURR | 17,2 | Total of period 1 (company code currency) |
 | `KSLVT` | CURR | 17,2 | Balance carried forward (global currency) |
 | `KSL01` | CURR | 17,2 | Total of period 1 (global currency) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## FMBDP
 
@@ -794,6 +827,13 @@ Budget change items ‡
 | `AWTYP` | CHAR | 5 | Reference transaction (transaction type that created the document) |
 | `AWORG` | CHAR | 10 | Reference organizational units |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
+
 ## FMBH
 
 Budget document header ‡
@@ -820,6 +860,12 @@ Budget document header ‡
 | `AWSYS` | CHAR | 10 | Source logical system |
 | `AWTYP` | CHAR | 5 | Reference transaction (transaction type that created the document) |
 | `XBLNR` | CHAR | 16 | Reference document number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## FMBL
 
@@ -891,6 +937,7 @@ Assignment of the controlling object to funds management accounts ‡
 |---|---|---|
 | `FIKRS` | [`FM01`](#fm01) | FIKRS is equal |
 | `GRANT_NBR` | [`GMGR`](#gmgr) | GRANT_NBR is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## FMZUKA
 
@@ -916,6 +963,7 @@ Assignment of the cost element to funds management accounts ‡
 | Field | Table | Condition |
 |---|---|---|
 | `FIKRS` | [`FM01`](#fm01) | FIKRS is equal |
+| `KOKRS` | [`TKA01`](03-kontrol.md#tka01) | KOKRS is equal |
 
 ## BPGV
 
@@ -1082,6 +1130,13 @@ Grants management actual line items ‡
 | `ERLKZ` | CHAR | 1 | Item completed (X) |
 | `LOEKZ` | CHAR | 1 | Deletion indicator |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
+
 ## GMIT
 
 Grants management totals ‡
@@ -1115,6 +1170,13 @@ Grants management totals ‡
 | `HSL01` | CURR | 17,2 | Total of period 1 (company code currency) |
 | `MSLVT` | QUAN | 15,3 | Quantity carried forward |
 | `MSL01` | QUAN | 15,3 | Period 1 total quantity |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `RLDNR` | [`FINSC_LEDGER`](01-finans.md#finsc_ledger) | RLDNR is equal |
+| `LOGSYS` | [`TBDLS`](17-yetki-ve-entegrasyon.md#tbdls) | LOGSYS is equal |
 
 ## FMFINCODE
 

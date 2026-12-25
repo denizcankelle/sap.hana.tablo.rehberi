@@ -69,6 +69,12 @@ Rollerin yetki değerleri
 | `MODIFIED` | CHAR | 1 | Değiştirilme durumu |
 | `DELETED` | CHAR | 1 | Etkin değil (X) |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AGR_NAME` | [`AGR_DEFINE`](#agr_define) | AGR_NAME eşit |
+
 ## AGR_USERS
 
 Kullanıcılara atanan roller
@@ -88,6 +94,12 @@ Kullanıcılara atanan roller
 | `CHANGE_TIM` | TIMS | 6 | Değişiklik saati |
 | `ORG_FLAG` | CHAR | 1 | Organizasyon yönetiminden atandı |
 | `COL_FLAG` | CHAR | 1 | Bileşik rolden geldi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AGR_NAME` | [`AGR_DEFINE`](#agr_define) | AGR_NAME eşit |
 
 ## EDID4
 
@@ -320,6 +332,7 @@ Kullanıcı ile adres kaydının bağlantısı
 |---|---|---|
 | `PERSNUMBER` | [`ADRP`](02-is-ortagi.md#adrp) | PERSNUMBER eşit |
 | `ADDRNUMBER` | [`ADRC`](02-is-ortagi.md#adrc) | ADDRNUMBER eşit |
+| `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
 
 ## AGR_DEFINE
 
@@ -559,6 +572,7 @@ Kullanıcı adres bilgileri (eski) ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `KOSTL` | [`CSKS`](03-kontrol.md#csks) | KOSTL eşit |
+| `LAND1` | [`T005`](15-genel.md#t005) | LAND1 eşit |
 
 ## USR05
 
@@ -580,6 +594,7 @@ Kullanıcının parametre değerleri ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `BNAME` | [`USR02`](15-genel.md#usr02) | BNAME eşit |
+| `PARID` | [`TC20`](09-uretim.md#tc20) | PARID eşit |
 
 ## USR40
 
@@ -697,6 +712,12 @@ Kullanıcının yetkileri (nesne ve yetki) ‡
 | `OBJCT` | CHAR | 10 | Yetki nesnesi * |
 | `AUTH` | CHAR | 12 | Yetki kaydının adı |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT eşit |
+
 ## UST10S
 
 Yetki profilinin içerdiği yetkiler ‡
@@ -718,6 +739,7 @@ Yetki profilinin içerdiği yetkiler ‡
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `PROFN` | [`USR10`](#usr10) | PROFN eşit |
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT eşit |
 
 ## UST12
 
@@ -736,6 +758,12 @@ Yetki değerleri ‡
 | `FIELD` | CHAR | 10 | Yetki alanı |
 | `VON` | CHAR | 40 | Değer (alt sınır) * |
 | `BIS` | CHAR | 40 | Değer (üst sınır) * |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT eşit |
 
 ## USR10
 
@@ -766,6 +794,12 @@ Yetkiler ‡
 | `OBJCT` | CHAR | 10 | Yetki nesnesi * |
 | `AUTH` | CHAR | 12 | Yetki kaydının adı |
 | `AKTPS` | CHAR | 1 | Etkin veya bakım sürümü (A: Etkin) * |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `OBJCT` | [`TOBJ`](#tobj) | OBJCT eşit |
 
 ## USH02
 

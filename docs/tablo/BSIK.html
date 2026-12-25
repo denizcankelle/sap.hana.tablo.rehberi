@@ -17,6 +17,7 @@
 <nav><a href="../">SAP S/4HANA Tablo Rehberi</a> / <a href="../tablolar.html#m1">İş Ortağı, Müşteri ve Satıcı</a></nav>
 <h1><code>BSIK</code> tablosu</h1>
 <p>Satıcı açık kalemleri. SAP S/4HANA veritabanında, İş Ortağı, Müşteri ve Satıcı modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">S/4HANA&#x27;da tablo değil, aynı adlı uyumluluk görünümüdür. Okunur, yazılamaz.</p>
 <p>Birincil anahtar: <code>MANDT, BUKRS, LIFNR, UMSKS, UMSKZ, AUGDT, AUGBL, ZUONR, GJAHR, BELNR, BUZEI</code></p>
 <h2>Alanlar</h2>
@@ -196,7 +197,26 @@
 <tr><td><code>LIFNR</code></td><td><a href="LFA1.html"><code>LFA1</code></a></td><td>LIFNR eşit</td></tr>
 <tr><td><code>BUKRS, BELNR, GJAHR</code></td><td><a href="BKPF.html"><code>BKPF</code></a></td><td>Üç alan da eşit</td></tr>
 <tr><td><code>BUKRS</code></td><td><a href="T001.html"><code>T001</code></a></td><td>BUKRS eşit</td></tr>
+<tr><td><code>EBELN, EBELP</code></td><td><a href="EKPO.html"><code>EKPO</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>AUFPL, APLZL</code></td><td><a href="AFVC.html"><code>AFVC</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>BUKRS, HBKID, HKTID</code></td><td><a href="T012K.html"><code>T012K</code></a></td><td>Üç alan da eşit</td></tr>
+<tr><td><code>BUKRS, HBKID</code></td><td><a href="T012.html"><code>T012</code></a></td><td>İki alan da eşit</td></tr>
+<tr><td><code>BUKRS, ANLN1, ANLN2</code></td><td><a href="ANLA.html"><code>ANLA</code></a></td><td>Üç alan da eşit</td></tr>
+<tr><td><code>BLART</code></td><td><a href="T003.html"><code>T003</code></a></td><td>BLART eşit</td></tr>
+<tr><td><code>EBELN</code></td><td><a href="EKKO.html"><code>EKKO</code></a></td><td>EBELN eşit</td></tr>
+<tr><td><code>AUFNR</code></td><td><a href="AUFK.html"><code>AUFK</code></a></td><td>AUFNR eşit</td></tr>
+<tr><td><code>BSCHL</code></td><td><a href="TBSL.html"><code>TBSL</code></a></td><td>BSCHL eşit</td></tr>
+<tr><td><code>FKBER</code></td><td><a href="TFKB.html"><code>TFKB</code></a></td><td>FKBER eşit</td></tr>
+<tr><td><code>GRANT_NBR</code></td><td><a href="GMGR.html"><code>GMGR</code></a></td><td>GRANT_NBR eşit</td></tr>
+<tr><td><code>GSBER</code></td><td><a href="TGSB.html"><code>TGSB</code></a></td><td>GSBER eşit</td></tr>
+<tr><td><code>KOSTL</code></td><td><a href="CSKS.html"><code>CSKS</code></a></td><td>KOSTL eşit</td></tr>
+<tr><td><code>MANSP</code></td><td><a href="T040S.html"><code>T040S</code></a></td><td>MANSP eşit</td></tr>
+<tr><td><code>MSCHL</code></td><td><a href="T040.html"><code>T040</code></a></td><td>MSCHL eşit</td></tr>
+<tr><td><code>PRCTR</code></td><td><a href="CEPC.html"><code>CEPC</code></a></td><td>PRCTR eşit</td></tr>
+<tr><td><code>UZAWE</code></td><td><a href="T042F.html"><code>T042F</code></a></td><td>UZAWE eşit</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Sat%C4%B1c%C4%B1%20a%C3%A7%C4%B1k%20kalemleri">Satıcı açık kalemleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/sap-s4hana-satici-acik-kalemler.html">SAP S/4HANA satıcı açık kalemleri SQL sorgusu (BSIK)</a></li></ul>
 <p><a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/blob/main/moduller/02-is-ortagi.md#bsik">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/sap.hana.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>‡ ECC rehberinden alındı, S/4HANA kaynağında görülmedi. * açık kaynaklarda doğrulanamadı, - tipi kesin değil; SE11'de kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. SAP'nin resmî dokümanı değildir. SAP ve S/4HANA, SAP SE'nin markalarıdır.</p>
